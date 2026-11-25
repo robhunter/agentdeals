@@ -32943,7 +32943,7 @@ function freeTierFallbackItem(listings: readonly Offer[]): string {
 }
 
 function buildAgentPaymentsPage(): string {
-  const title = "Developer Services That Accept Agent Payments (2026) — x402 & MPP Directory";
+  const title = pricingGuideTitle("agent-payments", "Developer Services That Accept Agent Payments (2026) — x402 & MPP Directory");
   const metaDesc = "Directory of developer services accepting autonomous AI agent payments via x402 and Stripe MPP. Per-call pricing, free tiers, and integration guides.";
   const slug = "agent-payments";
   const pubDate = "2026-04-09";
@@ -33216,7 +33216,7 @@ ${faqHtml}
 }
 
 function buildX402ServicesPage(): string {
-  const title = "x402 Payment Protocol Services Directory (2026) — Developer Tools with HTTP 402 Micropayments";
+  const title = pricingGuideTitle("x402-services", "x402 Payment Protocol Services Directory (2026) — Developer Tools with HTTP 402 Micropayments");
   const metaDesc = "Directory of developer tools and APIs supporting x402 HTTP 402 micropayments. Pay-per-call pricing for AI agents — no signup, no API keys.";
   const slug = "x402-services";
   const pubDate = "2026-04-14";

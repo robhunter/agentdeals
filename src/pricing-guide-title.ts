@@ -21,6 +21,7 @@ const currentYearAlternatives = new Set([
 ]);
 
 const currentYearComparisons = new Set([
+  "agent-payments", "x402-services",
   "state-of-free-tiers", "free-tier-tracker",
   "google-developer-program-2026", "aws-free-tier-2026", "gcp-free-tier-2026",
   "azure-free-tier-2026", "digitalocean-free-tier-2026",

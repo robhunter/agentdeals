@@ -142,6 +142,13 @@ it("updates guide metadata when a running server crosses the year boundaries", a
         assert.ok(list.includes(title.replaceAll("&amp;", "&")), `${instant}: ${slug} guide metadata`);
       }
       const tracker = await (await fetch(`${base}/free-tier-tracker`)).text();
+      for (const [slug, prefix] of [["agent-payments", "Developer Services That Accept Agent Payments"], ["x402-services", "x402 Payment Protocol Services Directory"]]) {
+        const page = await (await fetch(`${base}/${slug}`)).text();
+        assert.ok(page.includes(`<title>${prefix} (${label})`), `${instant}: ${slug} title`);
+        const field = slug === "agent-payments" ? "headline" : "name";
+        assert.ok(page.includes(`"${field}":"${prefix} (${label})`), `${instant}: ${slug} structured title`);
+        if (slug === "agent-payments") assert.ok(list.includes(`${prefix} (${label})`), `${instant}: ${slug} guide metadata`);
+      }
       assert.ok(tracker.includes(`<title>Free Tier Tracker ${label} — Developer Tool Changes — AgentDeals</title>`), `${instant}: tracker title`);
       assert.ok(tracker.includes(`<h1>Free Tier Tracker ${label}</h1>`), `${instant}: tracker heading`);
       assert.ok(list.includes(`Free Tier Tracker ${label}`), `${instant}: tracker guide title`);
