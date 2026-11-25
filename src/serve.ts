@@ -27651,8 +27651,8 @@ ${buildGlobalNav("guides")}
 }
 
 function buildFreeTierTrackerPage(): string {
-  const title = FREE_TIER_TRACKER_TITLE;
-  const metaDesc = FREE_TIER_TRACKER_META_DESCRIPTION;
+  const title = pricingGuideTitle("free-tier-tracker", FREE_TIER_TRACKER_TITLE);
+  const metaDesc = pricingGuideDescription("free-tier-tracker", FREE_TIER_TRACKER_META_DESCRIPTION);
   const slug = "free-tier-tracker";
   const pubDate = "2026-03-27";
   const servedOn = new Date().toISOString().slice(0, 10);
@@ -27999,7 +27999,7 @@ ${globalNavCss()}
 <div class="container">
   ${buildGlobalNav("changes")}
   <div class="breadcrumb"><a href="/">AgentDeals</a> &rsaquo; <a href="/alternatives">Guides</a> &rsaquo; Free Tier Tracker</div>
-  <h1>${escHtmlServer(FREE_TIER_TRACKER_HEADING)}</h1>
+  <h1>${escHtmlServer(pricingGuideTitle("free-tier-tracker", FREE_TIER_TRACKER_HEADING))}</h1>
   <p class="pub-date">Published ${pubDate} &middot; Tracking ${trackedChangeCount} pricing changes across ${offers.length.toLocaleString()} developer tools &middot; ${pageDataProvenance("/free-tier-tracker", offers.length)}</p>
 
   <div class="summary-stats">
@@ -45743,7 +45743,7 @@ ${globalNavCss()}
     <h3 style="margin:0 0 .75rem;font-family:var(--serif);font-size:1rem;color:var(--text)">More Guides</h3>
     <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.5rem">
       <li><a href="/free-tier-risk">Free Tier Risk Index</a> <span style="color:var(--text-muted);font-size:.85rem">&mdash; sustainability risk scores for ${riskEntries.length} vendors</span></li>
-      <li><a href="/free-tier-tracker">${escHtmlServer(FREE_TIER_TRACKER_HEADING)}</a> <span style="color:var(--text-muted);font-size:.85rem">&mdash; removals, expansions, and trends</span></li>
+      <li><a href="/free-tier-tracker">${escHtmlServer(pricingGuideTitle("free-tier-tracker", FREE_TIER_TRACKER_HEADING))}</a> <span style="color:var(--text-muted);font-size:.85rem">&mdash; removals, expansions, and trends</span></li>
       <li><a href="/startup-credits">Startup Credits Directory</a> <span style="color:var(--text-muted);font-size:.85rem">&mdash; ${STARTUP_PROGRAMS.length} programs</span></li>
       <li><a href="/free-startup-stack">Free Startup Stack</a> <span style="color:var(--text-muted);font-size:.85rem">&mdash; complete infrastructure on $0/month</span></li>
       <li><a href="/q1-2026-developer-pricing-report">Q1 2026 Pricing Report</a> <span style="color:var(--text-muted);font-size:.85rem">&mdash; quarterly pricing analysis</span></li>
@@ -49762,7 +49762,7 @@ ${changeLogSectionsHtml(sections, allChanges.length, buildChangeEntry, escHtmlSe
       <li><a href="/expiring">Expiring Deals Timeline</a></li>
       <li><a href="/stability">Vendor Stability Dashboard</a></li>
       <li><a href="/free-tier-risk">Free Tier Risk Index</a></li>
-      <li><a href="/free-tier-tracker">${escHtmlServer(FREE_TIER_TRACKER_HEADING)}</a></li>
+      <li><a href="/free-tier-tracker">${escHtmlServer(pricingGuideTitle("free-tier-tracker", FREE_TIER_TRACKER_HEADING))}</a></li>
       <li><a href="/state-of-free-tiers">State of Free Tiers 2026</a></li>
       <li><a href="/setup">Connect via MCP</a></li>
     </ul>

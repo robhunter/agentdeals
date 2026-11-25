@@ -21,7 +21,7 @@ const currentYearAlternatives = new Set([
 ]);
 
 const currentYearComparisons = new Set([
-  "state-of-free-tiers",
+  "state-of-free-tiers", "free-tier-tracker",
   "google-developer-program-2026", "aws-free-tier-2026", "gcp-free-tier-2026",
   "azure-free-tier-2026", "digitalocean-free-tier-2026",
   "ai-coding-tools-pricing", "ci-cd-pricing", "database-pricing",
@@ -56,5 +56,8 @@ export function pricingGuideTitle(slug: string, title: string, now: Date = new D
 }
 
 export function pricingGuideDescription(slug: string, description: string, now: Date = new Date()): string {
+  if (slug === "free-tier-tracker" && now.getUTCFullYear() >= 2027) {
+    return "A list of developer tool free tiers that were removed or cut in the last 12 months, grouped by quarter, with dates and what changed.";
+  }
   return currentYearComparisons.has(slug) ? description.replace("2026", currentYearLabel(now)) : description;
 }

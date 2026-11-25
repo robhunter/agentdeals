@@ -141,6 +141,12 @@ it("updates guide metadata when a running server crosses the year boundaries", a
         assert.ok(title?.includes(label), `${instant}: ${slug} page title`);
         assert.ok(list.includes(title.replaceAll("&amp;", "&")), `${instant}: ${slug} guide metadata`);
       }
+      const tracker = await (await fetch(`${base}/free-tier-tracker`)).text();
+      assert.ok(tracker.includes(`<title>Free Tier Tracker ${label} — Developer Tool Changes — AgentDeals</title>`), `${instant}: tracker title`);
+      assert.ok(tracker.includes(`<h1>Free Tier Tracker ${label}</h1>`), `${instant}: tracker heading`);
+      assert.ok(list.includes(`Free Tier Tracker ${label}`), `${instant}: tracker guide title`);
+      const coverage = recent ? "the last 12 months" : label;
+      assert.ok(tracker.includes(`removed or cut in ${coverage}, grouped by quarter`), `${instant}: tracker description`);
       const saas = await (await fetch(`${base}/free-saas-stack`)).text();
       assert.ok(saas.includes(`<h1>The Complete Free SaaS Starter Stack for ${label}</h1>`), `${instant}: SaaS heading`);
       for (const [slug, template, visible] of otherQuestions) {
