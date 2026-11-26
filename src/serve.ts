@@ -22336,7 +22336,7 @@ ${globalNavCss()}
   </div>
 
   <div class="search-cta">
-    <p>This comparison covers Vercel vs Netlify free tiers. For more hosting options, see our <a href="/hosting-free-tier-comparison-2026">hosting free tier comparison</a> with 12+ platforms compared side-by-side, or our <a href="/hosting-alternatives">hosting alternatives hub</a> with 30+ free options. Browse all ${offers.length.toLocaleString()} developer tools at <a href="/search">/search</a>.</p>
+    <p>This comparison covers Vercel vs Netlify free tiers. For more hosting options, see our <a href="/hosting-free-tier-comparison-2026">${escHtmlServer(alternativesPageMap.get("hosting-free-tier-comparison-2026")!.title)}</a> with 12+ platforms compared side-by-side, or our <a href="/hosting-alternatives">${escHtmlServer(alternativesPageMap.get("hosting-alternatives")!.title)}</a> with 30+ free options. Browse all ${offers.length.toLocaleString()} developer tools at <a href="/search">/search</a>.</p>
   </div>
 
   ${buildMoreAlternativesGuides(slug)}
@@ -22965,7 +22965,7 @@ ${globalNavCss()}
   </div>
 
   <div class="search-cta">
-    <p>This comparison covers Railway vs Render free tiers. For more hosting options, see our <a href="/hosting-free-tier-comparison-2026">hosting free tier comparison</a> with 12+ platforms compared side-by-side, or our <a href="/hosting-alternatives">hosting alternatives hub</a> with 30+ free options. Browse all ${offers.length.toLocaleString()} developer tools at <a href="/search">/search</a>.</p>
+    <p>This comparison covers Railway vs Render free tiers. For more hosting options, see our <a href="/hosting-free-tier-comparison-2026">${escHtmlServer(alternativesPageMap.get("hosting-free-tier-comparison-2026")!.title)}</a> with 12+ platforms compared side-by-side, or our <a href="/hosting-alternatives">${escHtmlServer(alternativesPageMap.get("hosting-alternatives")!.title)}</a> with 30+ free options. Browse all ${offers.length.toLocaleString()} developer tools at <a href="/search">/search</a>.</p>
   </div>
 
   ${buildMoreAlternativesGuides(slug)}

@@ -277,6 +277,15 @@ it("updates guide metadata when a running server crosses the year boundaries", a
           assert.ok(page.includes(`href="/${target}"${source === "pricing-changes" ? "" : ' class="related-link"'}>${title}</a>`), `${instant}: ${source} link to ${target}`);
         }
       }
+      for (const source of ["vercel-vs-netlify", "railway-vs-render"]) {
+        const page = await (await fetch(`${base}/${source}`)).text();
+        for (const target of ["hosting-free-tier-comparison-2026", "hosting-alternatives"]) {
+          const destination = await (await fetch(`${base}/${target}`)).text();
+          const title = destination.match(/<title>(.*?)<\/title>/)?.[1].replace(/ (?:—|&mdash;|\|) AgentDeals$/, "");
+          assert.ok(title, `${instant}: ${target} destination title`);
+          assert.ok(page.includes(`href="/${target}">${title}</a>`), `${instant}: ${source} link to ${target}`);
+        }
+      }
       const llm = await (await fetch(`${base}/llm-api-pricing`)).text();
       assert.ok(llm.match(/<title>(.*?)<\/title>/)?.[1].includes(label), `${instant}: LLM title`);
       assert.ok(llm.match(/<h1>(.*?)<\/h1>/)?.[1].includes(label), `${instant}: LLM heading`);
