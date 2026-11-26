@@ -142,6 +142,15 @@ it("updates guide metadata when a running server crosses the year boundaries", a
         assert.ok(list.includes(title.replaceAll("&amp;", "&")), `${instant}: ${slug} guide metadata`);
       }
       const tracker = await (await fetch(`${base}/free-tier-tracker`)).text();
+      const whatsappTitle = `WhatsApp Business API Pricing ${label}: Service Messages No Longer Free`;
+      const whatsapp = await (await fetch(`${base}/whatsapp-business-api-pricing-2026`)).text();
+      assert.ok(whatsapp.includes(`<title>${whatsappTitle} — AgentDeals</title>`), `${instant}: WhatsApp title`);
+      assert.ok(whatsapp.includes(`<h1>${whatsappTitle}</h1>`), `${instant}: WhatsApp heading`);
+      assert.ok(whatsapp.includes(`"headline":"${whatsappTitle}"`), `${instant}: WhatsApp structured title`);
+      assert.ok(whatsapp.includes("Since 2026-10-01 each business phone number"), `${instant}: WhatsApp historical description`);
+      assert.ok(list.includes(whatsappTitle), `${instant}: WhatsApp guide title`);
+      const llms = await (await fetch(`${base}/llms.txt`)).text();
+      assert.ok(llms.includes(`[${whatsappTitle}]`), `${instant}: WhatsApp llms title`);
       for (const [slug, prefix] of [["agent-payments", "Developer Services That Accept Agent Payments"], ["x402-services", "x402 Payment Protocol Services Directory"]]) {
         const page = await (await fetch(`${base}/${slug}`)).text();
         assert.ok(page.includes(`<title>${prefix} (${label})`), `${instant}: ${slug} title`);

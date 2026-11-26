@@ -20486,7 +20486,7 @@ function whatsAppMarketingRateHtml(market: WhatsAppPrices["rates"]["markets"][nu
 }
 
 function buildWhatsAppBusinessApiPricingPage(prices: WhatsAppPrices = whatsAppPrices): string {
-  const title = prices.title;
+  const title = pricingGuideTitle(WHATSAPP_PRICES_SLUG, prices.title);
   const metaDesc = prices.meta_description;
   const slug = WHATSAPP_PRICES_SLUG;
   const pubDate = prices.published;
@@ -54919,7 +54919,7 @@ ${MCP_TOOLS.map(t => `- **${t.name}**: ${t.brief}`).join("\n")}
 - [${pricingGuideTitle(ACCOUNTING_PRICES_SLUG, accountingPrices.title)}](${BASE_URL}${ACCOUNTING_PRICES_PATH})
 - [${pricingGuideTitle(BANKING_FEES_SLUG, bankingFees.title)}](${BASE_URL}${BANKING_FEES_PATH})
 - [${pricingGuideTitle(COMPANY_FORMATION_SLUG, companyFormationPrices.title)}](${BASE_URL}${COMPANY_FORMATION_PATH})
-- [${whatsAppPrices.title}](${BASE_URL}${WHATSAPP_PRICES_PATH})
+- [${pricingGuideTitle(WHATSAPP_PRICES_SLUG, whatsAppPrices.title)}](${BASE_URL}${WHATSAPP_PRICES_PATH})
 - [${mistralPrices.title}](${BASE_URL}${MISTRAL_PRICES_PATH})
 - [Full details for LLMs](${BASE_URL}/llms-full.txt)
 `;
