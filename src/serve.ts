@@ -19754,7 +19754,7 @@ function modelBeliefAnswersHtml(beliefs: ModelBeliefs, factId: string): string {
 }
 
 function buildModelBeliefsPage(beliefs: ModelBeliefs = modelBeliefs): string {
-  const title = MODEL_BELIEFS_TITLE;
+  const title = pricingGuideTitle(MODEL_BELIEFS_SLUG, MODEL_BELIEFS_TITLE);
   const metaDesc = metaDescriptionOf(beliefs);
   const slug = MODEL_BELIEFS_SLUG;
   const pubDate = "2026-10-06";
@@ -33423,7 +33423,7 @@ ${faqHtml}
 }
 
 function buildAppRunnerMigrationPage(): string {
-  const title = "AWS App Runner Migration Guide: Alternatives with Free Tiers & Pricing (2026)";
+  const title = pricingGuideTitle("aws-app-runner-migration", "AWS App Runner Migration Guide: Alternatives with Free Tiers & Pricing (2026)");
   const metaDesc = "AWS App Runner closed to new customers on April 30, 2026. Migrate to ECS Express Mode, Google Cloud Run, Railway, Render, Fly.io, or Azure Container Apps. Free tier comparison, pricing, and migration paths.";
   const slug = "aws-app-runner-migration";
   const pubDate = "2026-04-10";

@@ -141,6 +141,16 @@ it("updates guide metadata when a running server crosses the year boundaries", a
         assert.ok(title?.includes(label), `${instant}: ${slug} page title`);
         assert.ok(list.includes(title.replaceAll("&amp;", "&")), `${instant}: ${slug} guide metadata`);
       }
+      for (const [slug, prefix] of [
+        ["aws-app-runner-migration", "AWS App Runner Migration Guide: Alternatives with Free Tiers & Pricing"],
+        ["free-tier-facts-ai-models-get-wrong", "Free-Tier Facts AI Models Get Wrong"],
+      ]) {
+        const page = await (await fetch(`${base}/${slug}`)).text();
+        const title = `${prefix} (${label})`;
+        assert.ok(page.includes(`<title>${title.replaceAll("&", "&amp;")} — AgentDeals</title>`), `${instant}: ${slug} title`);
+        assert.ok(page.includes(`"headline":"${title}"`), `${instant}: ${slug} structured title`);
+        assert.ok(list.includes(title), `${instant}: ${slug} guide metadata`);
+      }
       const tracker = await (await fetch(`${base}/free-tier-tracker`)).text();
       const whatsappTitle = `WhatsApp Business API Pricing ${label}: Service Messages No Longer Free`;
       const whatsapp = await (await fetch(`${base}/whatsapp-business-api-pricing-2026`)).text();
