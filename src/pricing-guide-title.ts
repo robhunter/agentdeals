@@ -21,6 +21,8 @@ const currentYearAlternatives = new Set([
 ]);
 
 const currentYearComparisons = new Set([
+  "supabase-vs-firebase", "vercel-vs-netlify", "neon-vs-supabase",
+  "railway-vs-render", "datadog-vs-new-relic",
   "agent-payments", "x402-services", "aws-app-runner-migration",
   "free-tier-facts-ai-models-get-wrong",
   "state-of-free-tiers", "free-tier-tracker",

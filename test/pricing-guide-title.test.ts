@@ -224,6 +224,15 @@ it("updates guide metadata when a running server crosses the year boundaries", a
           assert.ok(page.includes("billing changes in March and April 2026"), `${instant}: historical Gemini dates`);
         }
       }
+      for (const slug of ["supabase-vs-firebase", "vercel-vs-netlify", "neon-vs-supabase", "railway-vs-render", "datadog-vs-new-relic"]) {
+        const page = await (await fetch(`${base}/${slug}`)).text();
+        const title = page.match(/<title>(.*?)<\/title>/)?.[1].replace(/ — AgentDeals$/, "");
+        assert.ok(title?.includes(label), `${instant}: ${slug} title`);
+        const article = [...page.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+          .map(match => JSON.parse(match[1])).find(value => value["@type"] === "Article");
+        assert.equal(article?.headline, title, `${instant}: ${slug} structured title`);
+        assert.ok(list.includes(title.replaceAll("&amp;", "&")), `${instant}: ${slug} guide title`);
+      }
       const llm = await (await fetch(`${base}/llm-api-pricing`)).text();
       assert.ok(llm.match(/<title>(.*?)<\/title>/)?.[1].includes(label), `${instant}: LLM title`);
       assert.ok(llm.match(/<h1>(.*?)<\/h1>/)?.[1].includes(label), `${instant}: LLM heading`);

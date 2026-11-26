@@ -8452,7 +8452,7 @@ const ALTERNATIVES_PAGE_CONTENT: Omit<AlternativesPageConfig, "hubDesc">[] = [
   },
   {
     slug: "railway-vs-render",
-    title: "Railway vs Render Free Tier Comparison — 2026 Deep Dive",
+    title: "Railway vs Render — Free Tier Comparison (2026)",
     metaDesc: "Compare Railway and Render free tiers side-by-side. RAM, CPU, databases, sleep behavior, bandwidth — verified data, cost-at-scale analysis, and PaaS alternatives. [[freshness]]",
     contextHtml: "",
     tag: "railway-vs-render",
@@ -8460,7 +8460,7 @@ const ALTERNATIVES_PAGE_CONTENT: Omit<AlternativesPageConfig, "hubDesc">[] = [
   },
   {
     slug: "datadog-vs-new-relic",
-    title: "Datadog vs New Relic Free Tier Comparison — 2026 Deep Dive",
+    title: "Datadog vs New Relic — Free Tier Comparison (2026)",
     metaDesc: "Compare Datadog and New Relic free tiers side-by-side. Hosts, data ingest, APM, logs, retention, synthetics — verified data, cost-at-scale analysis, and monitoring alternatives. [[freshness]]",
     contextHtml: "",
     tag: "datadog-vs-new-relic",
@@ -21711,7 +21711,7 @@ function upcomingDealChangeCardsHtml(vendors: readonly string[]): string {
 }
 
 function buildSupabaseVsFirebasePage(): string {
-  const title = "Supabase vs Firebase Free Tier Comparison — 2026 Deep Dive";
+  const title = pricingGuideTitle("supabase-vs-firebase", "Supabase vs Firebase Free Tier Comparison — 2026 Deep Dive");
   const metaDesc = "Compare Supabase and Firebase free tiers side-by-side. Database, auth, storage, functions, bandwidth — verified data, cost-at-scale analysis, and BaaS alternatives. [[freshness]]";
   const slug = "supabase-vs-firebase";
   const pubDate = "2026-03-26";
@@ -22031,7 +22031,7 @@ ${globalNavCss()}
 }
 
 function buildVercelVsNetlifyPage(): string {
-  const title = "Vercel vs Netlify Free Tier Comparison — 2026 Deep Dive";
+  const title = pricingGuideTitle("vercel-vs-netlify", "Vercel vs Netlify Free Tier Comparison — 2026 Deep Dive");
   const metaDesc = "Compare Vercel and Netlify free tiers side-by-side. Bandwidth, serverless functions, builds, storage, commercial use — verified data, cost-at-scale analysis, and hosting alternatives. [[freshness]]";
   const slug = "vercel-vs-netlify";
   const pubDate = "2026-03-26";
@@ -22348,7 +22348,7 @@ ${globalNavCss()}
 }
 
 function buildNeonVsSupabasePage(): string {
-  const title = "Neon vs Supabase Free Tier Comparison — 2026 Deep Dive";
+  const title = pricingGuideTitle("neon-vs-supabase", "Neon vs Supabase Free Tier Comparison — 2026 Deep Dive");
   const metaDesc = "Compare Neon and Supabase free tiers side-by-side. Storage, compute, branching, auth, edge functions, realtime — verified data, cost-at-scale analysis, and database alternatives. [[freshness]]";
   const slug = "neon-vs-supabase";
   const pubDate = "2026-03-26";
@@ -22659,7 +22659,7 @@ ${globalNavCss()}
 }
 
 function buildRailwayVsRenderPage(): string {
-  const title = "Railway vs Render — Free Tier Comparison (2026)";
+  const title = pricingGuideTitle("railway-vs-render", "Railway vs Render — Free Tier Comparison (2026)");
   const metaDesc = "Compare Railway and Render free tiers side-by-side. RAM, CPU, databases, Redis, sleep behavior, bandwidth, custom domains — verified data from 1,600+ developer tools. Usage-based flexibility vs predictable billing. [[freshness]]";
   const slug = "railway-vs-render";
   const pubDate = "2026-03-26";
@@ -22977,7 +22977,7 @@ ${globalNavCss()}
 }
 
 function buildDatadogVsNewRelicPage(): string {
-  const title = "Datadog vs New Relic — Free Tier Comparison (2026)";
+  const title = pricingGuideTitle("datadog-vs-new-relic", "Datadog vs New Relic — Free Tier Comparison (2026)");
   const metaDesc = "Compare Datadog and New Relic free tiers side-by-side. Hosts, data ingest, APM, logs, synthetics, retention, alerting — verified data from 1,600+ developer tools. Per-host pricing vs per-GB pricing. [[freshness]]";
   const slug = "datadog-vs-new-relic";
   const pubDate = "2026-03-26";
