@@ -129,6 +129,16 @@ it("updates guide metadata when a running server crosses the year boundaries", a
     ] as const) {
       setClock(instant);
       const list = await (await fetch(`${base}/guides`)).text();
+      for (const [source, destination] of [
+        ["hosting-alternatives", "hosting-free-tier-comparison-2026"],
+        ["database-alternatives", "database-free-tier-comparison-2026"],
+      ]) {
+        const sourcePage = await (await fetch(`${base}/${source}`)).text();
+        const destinationPage = await (await fetch(`${base}/${destination}`)).text();
+        const title = destinationPage.match(/<title>(.*?) — AgentDeals<\/title>/)?.[1];
+        assert.ok(title?.includes(label), `${instant}: ${destination} title`);
+        assert.ok(sourcePage.includes(`<a href="/${destination}">${title}</a>`), `${instant}: ${source} link`);
+      }
       const shutdowns = await (await fetch(`${base}/shutdowns`)).text();
       assert.ok(shutdowns.includes(`<h1>Developer Tool Shutdown Tracker ${label}</h1>`), `${instant}: shutdown heading`);
       assert.ok(shutdowns.includes(`service shutdown in ${label}.`), `${instant}: shutdown description`);

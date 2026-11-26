@@ -11262,7 +11262,7 @@ ${buildCards(startupCredits)}
   </div>
 
   <div class="search-cta">
-    <p>Looking for more? See our <a href="/hosting-free-tier-comparison-2026">Hosting Free Tier Comparison 2026</a> for a side-by-side comparison of 12+ platforms. <a href="/category/cloud-hosting">Browse all Cloud Hosting tools</a> or <a href="/category/cloud-iaas">Cloud IaaS tools</a> in our full index of ${offers.length.toLocaleString()}+ developer deals.</p>
+    <p>Looking for more? See our <a href="/hosting-free-tier-comparison-2026">${escHtmlServer(alternativesPageMap.get("hosting-free-tier-comparison-2026")!.title)}</a> for a side-by-side comparison of 12+ platforms. <a href="/category/cloud-hosting">Browse all Cloud Hosting tools</a> or <a href="/category/cloud-iaas">Cloud IaaS tools</a> in our full index of ${offers.length.toLocaleString()}+ developer deals.</p>
   </div>
 
   ${buildMoreAlternativesGuides(slug)}
@@ -11421,7 +11421,7 @@ ${globalNavCss()}
   <div class="context">
     <p>Choosing a database is one of the most consequential infrastructure decisions for any project. The good news: there are <strong>${dbOffers.length} free database options</strong> across every category — relational, document, key-value, edge, graph, vector, and time-series. The bad news: free tiers vary wildly, from <strong>MongoDB Atlas's cramped 512 MB</strong> to <strong>Turso's generous 5 GB</strong>.</p>
     <p>This page compares every free database in our index, organized by type, with exact limits read from live pricing pages. Whether you need a Postgres database, a Redis cache, an edge SQLite store, or a vector database for RAG — we've got the comparison.</p>
-    <p><strong>New:</strong> See our <a href="/database-free-tier-comparison-2026">Database Free Tier Comparison 2026</a> for a focused side-by-side matrix of the top 10 databases with use-case recommendations and the story of PlanetScale&rsquo;s free tier removal.</p>
+    <p><strong>New:</strong> See our <a href="/database-free-tier-comparison-2026">${escHtmlServer(alternativesPageMap.get("database-free-tier-comparison-2026")!.title)}</a> for a focused side-by-side matrix of the top 10 databases with use-case recommendations and the story of PlanetScale&rsquo;s free tier removal.</p>
   </div>
 
   ${changesHtml}
