@@ -163,6 +163,15 @@ it("updates guide metadata when a running server crosses the year boundaries", a
       const stacks = await (await fetch(`${base}/stacks`)).text();
       assert.ok(stacks.includes(`Curated Stack Templates — Best Free Developer Stacks for ${label}`), `${instant}: stacks title`);
       assert.ok(stacks.includes(`"name":"Curated Stack Templates — Best Free Developer Stacks for ${label}"`), `${instant}: stacks structured title`);
+      for (const slug of ["saas-mvp", "side-project", "api-first", "ai-startup", "open-source"]) {
+        const page = await (await fetch(`${base}/stacks/${slug}`)).text();
+        const title = page.match(/<title>(.*?) \| AgentDeals<\/title>/)?.[1];
+        assert.ok(title?.includes(label), `${instant}: ${slug} stack title`);
+        const article = [...page.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+          .map(match => JSON.parse(match[1])).find(value => value["@type"] === "Article");
+        assert.equal(article?.headline, title, `${instant}: ${slug} structured title`);
+        assert.ok(stacks.includes(`"name":${JSON.stringify(title)}`), `${instant}: ${slug} stack index title`);
+      }
       const deadlines = await (await fetch(`${base}/deadlines`)).text();
       assert.ok(deadlines.includes(`Developer Tool Deadlines ${label} — API Shutdowns`), `${instant}: deadlines title`);
       assert.ok(deadlines.includes(`What developer APIs are shutting down in ${label}?`), `${instant}: deadlines question`);

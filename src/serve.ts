@@ -46366,6 +46366,7 @@ for (const t of STACK_TEMPLATES) stackTemplateMap.set(t.slug, t);
 function buildStackTemplatePage(slug: string): string | null {
   const template = stackTemplateMap.get(slug);
   if (!template) return null;
+  const templateTitle = template.title.replace("2026", currentYearLabel());
 
   const templateReadings = new Map<string, StackPickReading>();
   for (const s of template.services) {
@@ -46444,7 +46445,7 @@ function buildStackTemplatePage(slug: string): string | null {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": template.title,
+    "headline": templateTitle,
     "description": template.metaDesc,
     "url": `${BASE_URL}/stacks/${slug}`,
     "publisher": { "@type": "Organization", "name": "AgentDeals", "url": BASE_URL },
@@ -46483,11 +46484,11 @@ function buildStackTemplatePage(slug: string): string | null {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>${escHtmlServer(template.title)} | AgentDeals</title>
+  <title>${escHtmlServer(templateTitle)} | AgentDeals</title>
   <meta name="description" content="${escHtmlServer(template.metaDesc)}">
   <link rel="canonical" href="${BASE_URL}/stacks/${slug}">
   ${feedLinkTag(PER_CHANGE_FEED, BASE_URL)}
-  <meta property="og:title" content="${escHtmlServer(template.title)}">
+  <meta property="og:title" content="${escHtmlServer(templateTitle)}">
   <meta property="og:description" content="${escHtmlServer(template.metaDesc)}">
   <meta property="og:url" content="${BASE_URL}/stacks/${slug}">
   <meta property="og:type" content="article">
@@ -46663,7 +46664,7 @@ function buildStacksIndexPage(): string {
         "position": i + 1,
         "item": {
           "@type": "Article",
-          "name": t.title,
+          "name": t.title.replace("2026", currentYearLabel()),
           "description": t.heroSubtitle,
           "url": `${BASE_URL}/stacks/${t.slug}`,
         },
