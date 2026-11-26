@@ -8815,7 +8815,7 @@ const ALTERNATIVES_PAGE_CONTENT: Omit<AlternativesPageConfig, "hubDesc">[] = [
 
 const ALTERNATIVES_PAGES: AlternativesPageConfig[] = ALTERNATIVES_PAGE_CONTENT.map(page => ({
   ...page,
-  get title() { return pricingGuideTitle(page.slug, page.title); },
+  get title() { return page.slug === "state-of-free-tiers" ? stateOfFreeTiersTitle() : pricingGuideTitle(page.slug, page.title); },
   get metaDesc() { return pricingGuideDescription(page.slug, page.metaDesc); },
   hubDesc: guideBlurb(page.slug),
 }));
@@ -45263,9 +45263,13 @@ const STRUCTURALLY_FREE_CARDS = [
   },
 ];
 
+function stateOfFreeTiersTitle(): string {
+  return `State of Developer Free Tiers (${currentYearLabel()}) — Data from ${offers.length.toLocaleString()}+ Tools`;
+}
+
 function buildStateOfFreeTiersPage(): string {
   const changesInForce = recordsStillInForce(dealChanges);
-  const title = `State of Developer Free Tiers (${currentYearLabel()}) — Data from ${offers.length.toLocaleString()}+ Tools | AgentDeals`;
+  const title = `${stateOfFreeTiersTitle()} | AgentDeals`;
   const metaDesc = `${trackedChanges(changesInForce).length} pricing changes tracked across ${offers.length.toLocaleString()} developer tools. ${categories.length} categories analyzed. The authoritative data on developer free tier trends, erosion patterns, and which vendors are still expanding.`;
   const now = new Date().toISOString().split("T")[0];
 
@@ -46430,8 +46434,12 @@ function buildStackTemplatePage(slug: string): string | null {
     </div>`;
   }).join("\n");
 
-  const comparisonLinks = template.relatedComparisons.map(c => `<a href="${c.href}" class="related-link">${escHtmlServer(c.label)}</a>`).join("");
-  const guideLinks = template.relatedGuides.map(g => `<a href="${g.href}" class="related-link">${escHtmlServer(g.label)}</a>`).join("");
+  const stackRelatedLink = (link: { href: string; label: string }) => {
+    const title = alternativesPageMap.get(link.href.slice(1))?.title ?? link.label;
+    return `<a href="${link.href}" class="related-link">${escHtmlServer(title)}</a>`;
+  };
+  const comparisonLinks = template.relatedComparisons.map(stackRelatedLink).join("");
+  const guideLinks = template.relatedGuides.map(stackRelatedLink).join("");
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -49763,7 +49771,7 @@ ${changeLogSectionsHtml(sections, allChanges.length, buildChangeEntry, escHtmlSe
       <li><a href="/stability">Vendor Stability Dashboard</a></li>
       <li><a href="/free-tier-risk">Free Tier Risk Index</a></li>
       <li><a href="/free-tier-tracker">${escHtmlServer(pricingGuideTitle("free-tier-tracker", FREE_TIER_TRACKER_HEADING))}</a></li>
-      <li><a href="/state-of-free-tiers">State of Free Tiers 2026</a></li>
+      <li><a href="/state-of-free-tiers">${escHtmlServer(alternativesPageMap.get("state-of-free-tiers")!.title)}</a></li>
       <li><a href="/setup">Connect via MCP</a></li>
     </ul>
   </div>

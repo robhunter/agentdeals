@@ -261,6 +261,22 @@ it("updates guide metadata when a running server crosses the year boundaries", a
         assert.equal(article?.headline, title, `${instant}: ${slug} structured title`);
         assert.ok(list.includes(title.replaceAll("&amp;", "&")), `${instant}: ${slug} guide title`);
       }
+      for (const [source, targets] of [
+        ["stacks/saas-mvp", ["supabase-vs-firebase", "vercel-vs-netlify", "free-saas-stack", "free-nextjs-stack", "auth-comparison-2026"]],
+        ["stacks/side-project", ["railway-vs-render", "neon-vs-supabase", "hosting-alternatives", "database-alternatives", "free-frontend-stack"]],
+        ["stacks/ai-startup", ["datadog-vs-new-relic", "neon-vs-supabase", "free-ai-stack", "ai-ml-alternatives", "monitoring-comparison-2026"]],
+        ["stacks/open-source", ["vercel-vs-netlify", "hosting-alternatives", "ci-cd-alternatives", "auth-comparison-2026"]],
+        ["stacks/api-first", ["datadog-vs-new-relic", "railway-vs-render", "free-fastapi-stack", "free-go-stack", "api-development-alternatives"]],
+        ["pricing-changes", ["state-of-free-tiers"]],
+      ] as const) {
+        const page = await (await fetch(`${base}/${source}`)).text();
+        for (const target of targets) {
+          const destination = await (await fetch(`${base}/${target}`)).text();
+          const title = destination.match(/<title>(.*?)<\/title>/)?.[1].replace(/ (?:—|&mdash;|\|) AgentDeals$/, "");
+          assert.ok(title, `${instant}: ${target} destination title`);
+          assert.ok(page.includes(`href="/${target}"${source === "pricing-changes" ? "" : ' class="related-link"'}>${title}</a>`), `${instant}: ${source} link to ${target}`);
+        }
+      }
       const llm = await (await fetch(`${base}/llm-api-pricing`)).text();
       assert.ok(llm.match(/<title>(.*?)<\/title>/)?.[1].includes(label), `${instant}: LLM title`);
       assert.ok(llm.match(/<h1>(.*?)<\/h1>/)?.[1].includes(label), `${instant}: LLM heading`);
