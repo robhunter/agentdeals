@@ -140,6 +140,17 @@ it("updates guide metadata when a running server crosses the year boundaries", a
         assert.ok(sourcePage.includes(`<a href="/${destination}">${title}</a>`), `${instant}: ${source} link`);
       }
       const shutdowns = await (await fetch(`${base}/shutdowns`)).text();
+      const state = await (await fetch(`${base}/state-of-free-tiers`)).text();
+      const comparisonSection = state.split('<div class="cross-links">')[1]?.split('</div>')[0];
+      assert.ok(comparisonSection, `${instant}: comparison links`);
+      const comparisonLinks = [...comparisonSection.matchAll(/<a href="\/([^"]+)"[^>]*>(.*?)<\/a>/g)];
+      assert.equal(comparisonLinks.length, 12, `${instant}: comparison link count`);
+      for (const [, slug, text] of comparisonLinks) {
+        const page = await (await fetch(`${base}/${slug}`)).text();
+        const title = page.match(/<title>(.*?) — AgentDeals<\/title>/)?.[1];
+        assert.ok(title, `${instant}: ${slug} title`);
+        assert.equal(text, title, `${instant}: ${slug} comparison link`);
+      }
       assert.ok(shutdowns.includes(`<h1>Developer Tool Shutdown Tracker ${label}</h1>`), `${instant}: shutdown heading`);
       assert.ok(shutdowns.includes(`service shutdown in ${label}.`), `${instant}: shutdown description`);
       assert.ok(shutdowns.includes(`"headline":"Developer Tool Shutdown Tracker ${label}"`), `${instant}: shutdown structured title`);

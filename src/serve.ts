@@ -45438,7 +45438,7 @@ function buildStateOfFreeTiersPage(): string {
   const comparisonLinks = ALTERNATIVES_PAGES
     .filter(p => p.slug.includes("-comparison-") || p.slug.includes("-vs-"))
     .slice(0, 12)
-    .map(p => `<a href="/${p.slug}" style="display:inline-block;padding:.3rem .7rem;border:1px solid var(--border);border-radius:20px;font-size:.8rem;color:var(--text-muted);transition:all .2s;text-decoration:none">${escHtmlServer(p.title.split(" — ")[0].split(" 2026")[0])}</a>`)
+    .map(p => `<a href="/${p.slug}" style="display:inline-block;padding:.3rem .7rem;border:1px solid var(--border);border-radius:20px;font-size:.8rem;color:var(--text-muted);transition:all .2s;text-decoration:none">${escHtmlServer(p.title)}</a>`)
     .join("\n        ");
 
   const jsonLd = {
