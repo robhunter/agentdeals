@@ -46615,7 +46615,7 @@ function buildStackTemplatePage(slug: string): string | null {
 }
 
 function buildStacksIndexPage(): string {
-  const title = "Curated Stack Templates — Best Free Developer Stacks for 2026";
+  const title = `Curated Stack Templates — Best Free Developer Stacks for ${currentYearLabel()}`;
   const metaDesc = `${STACK_TEMPLATES.length} curated technology stacks for common developer scenarios. Pick a use case, get a complete free-tier stack with published limits, stability ratings, and cost projections at scale.`;
 
   const stabilityMap = publishedStabilityIndex();
@@ -50814,7 +50814,7 @@ ${altHtml}${guideHtml}
       return `<button class="filter-btn" data-type="${type}"><span class="badge" style="background:${badge.color}">${badge.label}</span> (${count})</button>`;
     }).join("\n      ");
 
-  const title = "Developer Tool Deadlines 2026 \u2014 API Shutdowns, Free Tier Removals & Price Changes";
+  const title = `Developer Tool Deadlines ${currentYearLabel()} \u2014 API Shutdowns, Free Tier Removals & Price Changes`;
   const metaDesc = `Track ${entryCount} upcoming developer tool deadlines. API shutdowns, free tier removals, and price increases across cloud, databases, CI/CD, monitoring, and more.`;
 
   const jsonLd = {
@@ -50843,7 +50843,7 @@ ${altHtml}${guideHtml}
   };
 
   const faqJsonLd = faqPageJsonLd("/deadlines", [
-    { q: "What developer APIs are shutting down in 2026?", a: `We're tracking ${entryCount} upcoming developer tool deadlines including API shutdowns, free tier removals, and pricing changes across cloud infrastructure, databases, CI/CD, monitoring, and more. Major shutdowns include Google Tenor API (June 2026), OpenAI Assistants API (August 2026), and several AWS service deprecations.`, },
+    { q: `What developer APIs are shutting down in ${currentYearLabel()}?`, a: `We're tracking ${entryCount} upcoming developer tool deadlines including API shutdowns, free tier removals, and pricing changes across cloud infrastructure, databases, CI/CD, monitoring, and more.${new Date().getUTCFullYear() === 2026 ? " Major shutdowns include Google Tenor API (June 2026), OpenAI Assistants API (August 2026), and several AWS service deprecations." : ""}`, },
     { q: "Which free tiers are being removed?", a: `Multiple developer tools are removing or restructuring their free tiers. We track all changes with deadlines, countdown timers, and migration guides so you can plan ahead.`, },
   ]);
 

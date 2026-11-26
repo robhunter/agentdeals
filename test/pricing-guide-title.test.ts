@@ -129,6 +129,13 @@ it("updates guide metadata when a running server crosses the year boundaries", a
     ] as const) {
       setClock(instant);
       const list = await (await fetch(`${base}/guides`)).text();
+      const stacks = await (await fetch(`${base}/stacks`)).text();
+      assert.ok(stacks.includes(`Curated Stack Templates — Best Free Developer Stacks for ${label}`), `${instant}: stacks title`);
+      assert.ok(stacks.includes(`"name":"Curated Stack Templates — Best Free Developer Stacks for ${label}"`), `${instant}: stacks structured title`);
+      const deadlines = await (await fetch(`${base}/deadlines`)).text();
+      assert.ok(deadlines.includes(`Developer Tool Deadlines ${label} — API Shutdowns`), `${instant}: deadlines title`);
+      assert.ok(deadlines.includes(`What developer APIs are shutting down in ${label}?`), `${instant}: deadlines question`);
+      assert.equal(deadlines.includes("Major shutdowns include Google Tenor API (June 2026)"), !recent, `${instant}: historical examples`);
       for (const [slug, original, future] of guides) {
         const expected = recent ? future.replace("YEAR", label) : original.replace("2026", label);
         const page = await (await fetch(`${base}/${slug}`)).text();
