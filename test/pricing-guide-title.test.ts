@@ -129,6 +129,16 @@ it("updates guide metadata when a running server crosses the year boundaries", a
     ] as const) {
       setClock(instant);
       const list = await (await fetch(`${base}/guides`)).text();
+      const shutdowns = await (await fetch(`${base}/shutdowns`)).text();
+      assert.ok(shutdowns.includes(`<h1>Developer Tool Shutdown Tracker ${label}</h1>`), `${instant}: shutdown heading`);
+      assert.ok(shutdowns.includes(`service shutdown in ${label}.`), `${instant}: shutdown description`);
+      assert.ok(shutdowns.includes(`"headline":"Developer Tool Shutdown Tracker ${label}"`), `${instant}: shutdown structured title`);
+      const mistral = await (await fetch(`${base}/mistral-api-pricing-2026`)).text();
+      const mistralTitle = `Mistral API Pricing ${label}: Free Tier, Costs and Limits`;
+      assert.ok(mistral.includes(`<h1>${mistralTitle}</h1>`), `${instant}: Mistral heading`);
+      assert.ok(mistral.includes(`"headline":"${mistralTitle}"`), `${instant}: Mistral structured title`);
+      assert.ok(mistral.includes("since about 2026-11-05"), `${instant}: Mistral historical date`);
+      assert.ok(list.includes(mistralTitle), `${instant}: Mistral guide title`);
       const stacks = await (await fetch(`${base}/stacks`)).text();
       assert.ok(stacks.includes(`Curated Stack Templates — Best Free Developer Stacks for ${label}`), `${instant}: stacks title`);
       assert.ok(stacks.includes(`"name":"Curated Stack Templates — Best Free Developer Stacks for ${label}"`), `${instant}: stacks structured title`);
@@ -167,6 +177,7 @@ it("updates guide metadata when a running server crosses the year boundaries", a
       assert.ok(whatsapp.includes("Since 2026-10-01 each business phone number"), `${instant}: WhatsApp historical description`);
       assert.ok(list.includes(whatsappTitle), `${instant}: WhatsApp guide title`);
       const llms = await (await fetch(`${base}/llms.txt`)).text();
+      assert.ok(llms.includes(`[${mistralTitle}]`), `${instant}: Mistral llms title`);
       assert.ok(llms.includes(`[${whatsappTitle}]`), `${instant}: WhatsApp llms title`);
       for (const [slug, prefix] of [["agent-payments", "Developer Services That Accept Agent Payments"], ["x402-services", "x402 Payment Protocol Services Directory"]]) {
         const page = await (await fetch(`${base}/${slug}`)).text();

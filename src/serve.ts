@@ -20358,7 +20358,7 @@ function sitePageLinksHtml(text: string, links: readonly { text: string; path: s
 }
 
 function buildMistralApiPricingPage(prices: MistralPrices = mistralPrices): string {
-  const title = prices.title;
+  const title = pricingGuideTitle(MISTRAL_PRICES_SLUG, prices.title);
   const metaDesc = prices.meta_description;
   const slug = MISTRAL_PRICES_SLUG;
   const pubDate = prices.published;
@@ -27291,9 +27291,9 @@ function shutdownPageForEntry(entry: ShutdownEntry, todayDay: string) {
 }
 
 function buildShutdownTrackerPage(): string {
-  const title = "Developer Tool Shutdown Tracker 2026";
+  const title = pricingGuideTitle("shutdowns", "Developer Tool Shutdown Tracker 2026");
   const subtitle = "API sunsets, deprecations & migration deadlines \u2014 updated as new shutdowns are announced";
-  const metaDesc = "Track every developer tool API sunset, deprecation, and service shutdown in 2026. Timelines, impact assessments, migration paths, and free alternatives.";
+  const metaDesc = pricingGuideDescription("shutdowns", "Track every developer tool API sunset, deprecation, and service shutdown in 2026. Timelines, impact assessments, migration paths, and free alternatives.");
   const slug = "shutdowns";
   const pubDate = "2026-04-02";
 
@@ -54920,7 +54920,7 @@ ${MCP_TOOLS.map(t => `- **${t.name}**: ${t.brief}`).join("\n")}
 - [${pricingGuideTitle(BANKING_FEES_SLUG, bankingFees.title)}](${BASE_URL}${BANKING_FEES_PATH})
 - [${pricingGuideTitle(COMPANY_FORMATION_SLUG, companyFormationPrices.title)}](${BASE_URL}${COMPANY_FORMATION_PATH})
 - [${pricingGuideTitle(WHATSAPP_PRICES_SLUG, whatsAppPrices.title)}](${BASE_URL}${WHATSAPP_PRICES_PATH})
-- [${mistralPrices.title}](${BASE_URL}${MISTRAL_PRICES_PATH})
+- [${pricingGuideTitle(MISTRAL_PRICES_SLUG, mistralPrices.title)}](${BASE_URL}${MISTRAL_PRICES_PATH})
 - [Full details for LLMs](${BASE_URL}/llms-full.txt)
 `;
     res.writeHead(200, { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "public, max-age=3600" });

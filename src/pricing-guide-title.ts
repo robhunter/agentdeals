@@ -25,7 +25,7 @@ const currentYearComparisons = new Set([
   "railway-vs-render", "datadog-vs-new-relic",
   "agent-payments", "x402-services", "aws-app-runner-migration",
   "free-tier-facts-ai-models-get-wrong",
-  "state-of-free-tiers", "free-tier-tracker",
+  "state-of-free-tiers", "free-tier-tracker", "shutdowns", "mistral-api-pricing-2026",
   "google-developer-program-2026", "aws-free-tier-2026", "gcp-free-tier-2026",
   "azure-free-tier-2026", "digitalocean-free-tier-2026",
   "ai-coding-tools-pricing", "ci-cd-pricing", "database-pricing",
