@@ -139,6 +139,13 @@ it("updates guide metadata when a running server crosses the year boundaries", a
         assert.ok(title?.includes(label), `${instant}: ${destination} title`);
         assert.ok(sourcePage.includes(`<a href="/${destination}">${title}</a>`), `${instant}: ${source} link`);
       }
+      const cloudComparison = await (await fetch(`${base}/cloud-free-tier-comparison-2026`)).text();
+      const cloudTitle = cloudComparison.match(/<title>(.*?) — AgentDeals<\/title>/)?.[1];
+      assert.ok(cloudTitle?.includes(label), `${instant}: cloud comparison title`);
+      for (const source of ["aws-free-tier-2026", "gcp-free-tier-2026", "azure-free-tier-2026", "digitalocean-free-tier-2026", "database-free-tier-comparison-2026", "cicd-free-tier-comparison-2026", "serverless-free-tier-comparison-2026"]) {
+        const page = await (await fetch(`${base}/${source}`)).text();
+        assert.ok(page.includes(`<a href="/cloud-free-tier-comparison-2026">${cloudTitle}</a>`), `${instant}: ${source} cloud comparison link`);
+      }
       const shutdowns = await (await fetch(`${base}/shutdowns`)).text();
       assert.ok(list.includes(`deprecation deadlines in ${label} — with migration paths`), `${instant}: shutdown guide blurb`);
       const state = await (await fetch(`${base}/state-of-free-tiers`)).text();

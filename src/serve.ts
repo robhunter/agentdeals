@@ -34249,7 +34249,7 @@ ${globalNavCss()}
     <p>The new sign-up does not give every AWS service, does not let you choose the Region, and cannot use AWS Marketplace or earn extra AWS Activate credits. AWS says to <a href="https://docs.aws.amazon.com/accounts/latest/reference/sign-up-for-aws.html" target="_blank" rel="nofollow noopener">use the advanced sign-up for those and for regulated workloads such as HIPAA</a>.</p>
     <p><strong>What's new:</strong> Aurora PostgreSQL serverless joined the Free plan on 2026-03-25 with up to 4 ACUs and 1 GiB per cluster, paid from the credits. The 12-month free tier ended for the last eligible accounts in July 2026.</p>
     <p><strong>The hidden costs:</strong> data transfer, NAT Gateway fees, public IPv4 addresses and EBS volumes on stopped instances use up credits fast. On the Free plan, using up the credits closes the account and nothing is charged to your card; on the Paid plan, usage past the credits is billed. We cover all of them below.</p>
-    <p><strong>Comparing clouds?</strong> See our <a href="/cloud-free-tier-comparison-2026">Cloud Free Tier Comparison</a> for a side-by-side matrix of AWS vs GCP vs Azure vs DigitalOcean.</p>
+    <p><strong>Comparing clouds?</strong> See our <a href="/cloud-free-tier-comparison-2026">${escHtmlServer(alternativesPageMap.get("cloud-free-tier-comparison-2026")!.title)}</a> for a side-by-side matrix of AWS vs GCP vs Azure vs DigitalOcean.</p>
   </div>
 
   <div class="toc">
@@ -34663,7 +34663,7 @@ ${globalNavCss()}
     <p><strong>Three ways to start free.</strong> Google offers the Free Tier, the $300 Free Trial and product-specific free offers such as the Gemini API free tier in Google AI Studio. Google's <strong>Free Tier</strong> table lists 28 products, including Cloud Run (2 million requests a month) and BigQuery (1 TiB of querying a month). It has no end date, but Google can change or remove its limits with 30 days' notice. Most limits are monthly; App Engine's limits and Firestore's operation limits are daily. The <strong>$300 Free Trial</strong> runs for 90 days and needs a credit card or other payment method; the trial billing account is not billed. Only new customers get it: Google gives the Free Trial to accounts that have never been paying users of Google Cloud, Google Maps Platform or Firebase and have not signed up for the Free Trial before. An app built in Google AI Studio can be deployed to Google Cloud (Cloud Run, with Firestore, Firebase Authentication and Cloud SQL for PostgreSQL) using the Starter Tier without a credit card or billing account. The BigQuery sandbox also needs no credit card or billing account and includes 1 TiB of queries a month; its tables expire after 60 days. Accounts opened after 2026-03-02 cannot spend the credit on the Gemini API. The Gemini API free tier has per-minute and per-day limits; the Cloud AI APIs in the Free Tier have monthly limits.</p>
     <p><strong>The free VM:</strong> Always Free includes one e2-micro VM a month in us-west1, us-central1 or us-east1, with 30 GB of standard persistent disk.</p>
     <p><strong>The hidden costs:</strong> the e2-micro VM is free only in us-west1, us-central1 and us-east1. Outbound data transfer beyond each product's free allowance is billed. Firestore's free operations are counted per day. Load balancers are billed (forwarding rules and data processed).</p>
-    <p><strong>Comparing clouds?</strong> See our <a href="/cloud-free-tier-comparison-2026">Cloud Free Tier Comparison</a> for a side-by-side matrix of AWS vs GCP vs Azure vs DigitalOcean.</p>
+    <p><strong>Comparing clouds?</strong> See our <a href="/cloud-free-tier-comparison-2026">${escHtmlServer(alternativesPageMap.get("cloud-free-tier-comparison-2026")!.title)}</a> for a side-by-side matrix of AWS vs GCP vs Azure vs DigitalOcean.</p>
   </div>
 
   <div class="toc">
@@ -35082,7 +35082,7 @@ ${globalNavCss()}
     <p><strong>Three tiers, different rules.</strong> Azure's free offering splits into three categories. <strong>Always Free</strong> services never expire — Azure Functions, Cosmos DB (1,000 RU/s + 25 GB), SQL Database and App Service stay free forever within limits. <strong>12-Month Free</strong> services (B2pts v2 and B2ats v2 VMs, Managed Disks, Blob Storage) expire after your first year. <strong>$200 Trial Credit</strong> lasts 30 days and does not cover Marketplace purchases or Spot VMs.</p>
     <p><strong>Azure's unique advantage:</strong> Cosmos DB's always-free tier (1,000 RU/s + 25 GB) is the most generous lifetime-free managed database from any major cloud provider. It's multi-model (document, graph, key-value, column-family) and globally distributable — no equivalent exists on AWS or GCP's always-free tiers.</p>
     <p><strong>The hidden costs:</strong> The free account has the spending limit turned on by default, so your card is not charged. At 30 days or when the credit runs out, your account and services are disabled unless you move to pay-as-you-go. Only pay-as-you-go has no spending cap: once you exceed free limits there, charges start immediately. Log Analytics ingestion, managed disk charges on deallocated VMs, and App Service F1 compute limits catch the most developers. We cover all of them below.</p>
-    <p><strong>Comparing clouds?</strong> See our <a href="/cloud-free-tier-comparison-2026">Cloud Free Tier Comparison</a> for a side-by-side matrix of AWS vs GCP vs Azure vs DigitalOcean.</p>
+    <p><strong>Comparing clouds?</strong> See our <a href="/cloud-free-tier-comparison-2026">${escHtmlServer(alternativesPageMap.get("cloud-free-tier-comparison-2026")!.title)}</a> for a side-by-side matrix of AWS vs GCP vs Azure vs DigitalOcean.</p>
   </div>
 
   <div class="toc">
@@ -35505,7 +35505,7 @@ ${globalNavCss()}
     <p><strong>Different model than the Big Three.</strong> Unlike AWS, GCP, and Azure which offer always-free compute tiers, DigitalOcean's free offering is limited to <strong>$5 in trial credits (90 days)</strong>, <strong>3 free static sites</strong> on App Platform, <strong>serverless Functions</strong> (90,000 GiB-seconds/month), and <strong>free DNS management</strong>. There is no perpetual free compute — after credits expire, the cheapest Droplet is $4/month.</p>
     <p><strong>The value proposition is simplicity and price.</strong> DigitalOcean's 2026 pricing changes made it significantly more competitive: <strong>per-second billing</strong> (minimum 60 seconds or $0.01). For developers who want straightforward cloud infrastructure without the complexity of AWS/GCP/Azure, DigitalOcean trades free-tier generosity for operational simplicity.</p>
     <p><strong>Best for:</strong> Developers who value simplicity over free tiers, small-to-medium projects that outgrow free hosting, teams that want managed infrastructure without enterprise complexity. Not ideal for bootstrapped projects that need to stay at $0/month indefinitely.</p>
-    <p><strong>Comparing clouds?</strong> See our <a href="/cloud-free-tier-comparison-2026">Cloud Free Tier Comparison</a> for a side-by-side matrix of AWS vs GCP vs Azure vs DigitalOcean.</p>
+    <p><strong>Comparing clouds?</strong> See our <a href="/cloud-free-tier-comparison-2026">${escHtmlServer(alternativesPageMap.get("cloud-free-tier-comparison-2026")!.title)}</a> for a side-by-side matrix of AWS vs GCP vs Azure vs DigitalOcean.</p>
   </div>
 
   <div class="toc">
@@ -37117,7 +37117,7 @@ ${globalNavCss()}
   <h2 id="data-source">Data Source</h2>
   <div class="methodology">
     <strong>Powered by AgentDeals.</strong> The tables on this page were compiled by hand from official pricing pages and have not been re-checked since. We track pricing changes across all major database providers. The pricing changes we track are updated continuously; the tables above are not.<br><br>
-    <strong>Related guides:</strong> <a href="/database-alternatives">Database Alternatives</a> &middot; <a href="/neon-vs-supabase">Neon vs Supabase</a> &middot; <a href="/supabase-vs-firebase">Supabase vs Firebase</a> &middot; <a href="/cloud-free-tier-comparison-2026">Cloud Free Tier Comparison</a><br><br>
+    <strong>Related guides:</strong> <a href="/database-alternatives">Database Alternatives</a> &middot; <a href="/neon-vs-supabase">Neon vs Supabase</a> &middot; <a href="/supabase-vs-firebase">Supabase vs Firebase</a> &middot; <a href="/cloud-free-tier-comparison-2026">${escHtmlServer(alternativesPageMap.get("cloud-free-tier-comparison-2026")!.title)}</a><br><br>
     <strong>Query database pricing programmatically</strong> via our <a href="/setup">MCP tools</a> — compare databases, track pricing changes, or plan your data stack from your AI coding assistant.
   </div>
 
@@ -37775,7 +37775,7 @@ ${globalNavCss()}
   <h2 id="data-source">Data Source</h2>
   <div class="methodology">
     <strong>Powered by AgentDeals.</strong> The tables on this page were compiled by hand from official pricing pages and have not been re-checked since. We track pricing changes across all major CI/CD providers. The pricing changes we track are updated continuously; the tables above are not.<br><br>
-    <strong>Related guides:</strong> <a href="/ci-cd-alternatives">CI/CD Alternatives</a> &middot; <a href="/cloud-free-tier-comparison-2026">Cloud Free Tier Comparison</a> &middot; <a href="/free-devops-stack">Free DevOps Stack</a> &middot; <a href="/free-tier-risk">Free Tier Risk Index</a><br><br>
+    <strong>Related guides:</strong> <a href="/ci-cd-alternatives">CI/CD Alternatives</a> &middot; <a href="/cloud-free-tier-comparison-2026">${escHtmlServer(alternativesPageMap.get("cloud-free-tier-comparison-2026")!.title)}</a> &middot; <a href="/free-devops-stack">Free DevOps Stack</a> &middot; <a href="/free-tier-risk">Free Tier Risk Index</a><br><br>
     <strong>Query CI/CD pricing programmatically</strong> via our <a href="/setup">MCP tools</a> — compare CI/CD providers, track pricing changes, or plan your DevOps stack from your AI coding assistant.
   </div>
 
@@ -38422,7 +38422,7 @@ ${globalNavCss()}
   <h2 id="data-source">Data Source</h2>
   <div class="methodology">
     <strong>Powered by AgentDeals.</strong> The tables on this page were compiled by hand from official pricing pages and have not been re-checked since. We track pricing changes across all major serverless providers. The pricing changes we track are updated continuously; the tables above are not.<br><br>
-    <strong>Related guides:</strong> <a href="/cloud-free-tier-comparison-2026">Cloud Free Tier Comparison</a> &middot; <a href="/hosting-alternatives">Hosting Alternatives</a> &middot; <a href="/free-devops-stack">Free DevOps Stack</a> &middot; <a href="/free-tier-risk">Free Tier Risk Index</a><br><br>
+    <strong>Related guides:</strong> <a href="/cloud-free-tier-comparison-2026">${escHtmlServer(alternativesPageMap.get("cloud-free-tier-comparison-2026")!.title)}</a> &middot; <a href="/hosting-alternatives">Hosting Alternatives</a> &middot; <a href="/free-devops-stack">Free DevOps Stack</a> &middot; <a href="/free-tier-risk">Free Tier Risk Index</a><br><br>
     <strong>Query serverless pricing programmatically</strong> via our <a href="/setup">MCP tools</a> — compare serverless providers, track pricing changes, or plan your infrastructure stack from your AI coding assistant.
   </div>
 
