@@ -31486,7 +31486,7 @@ function buildVectorDatabasePricingPage(): string {
     '  <h2>Related Guides</h2>\n' +
     '  <div class="related-pages">\n' +
     '    <a href="/database-pricing" class="related-page-link">\n' +
-    '      <div class="link-title">Database Pricing Comparison 2026</div>\n' +
+    '      <div class="link-title">Database Pricing Comparison ' + currentYearLabel() + '</div>\n' +
     '      <div class="link-desc">25+ database services compared — managed Postgres, serverless/edge, document/NoSQL, and more</div>\n' +
     '    </a>\n' +
     '    <a href="/free-llm-apis" class="related-page-link">\n' +
@@ -35772,7 +35772,7 @@ function buildComparisonRelatedComparisons(slug: string): string {
   return `<h2>Related Comparisons</h2>
   <div class="related-pages">
     ${related.map(r => `<a href="/${r.slug}" class="related-page-link">
-      <div class="link-title">${escHtmlServer(r.shortName)} Free Tier Comparison 2026</div>
+      <div class="link-title">${escHtmlServer(r.shortName)} Free Tier Comparison ${currentYearLabel()}</div>
       <div class="link-desc">Side-by-side comparison of ${escHtmlServer(r.shortName.toLowerCase())} free tiers — limits, costs, and recommendations</div>
     </a>`).join("\n    ")}
   </div>`;

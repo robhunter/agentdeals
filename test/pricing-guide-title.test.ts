@@ -146,6 +146,16 @@ it("updates guide metadata when a running server crosses the year boundaries", a
         const page = await (await fetch(`${base}/${source}`)).text();
         assert.ok(page.includes(`<a href="/cloud-free-tier-comparison-2026">${cloudTitle}</a>`), `${instant}: ${source} cloud comparison link`);
       }
+      for (const [source] of [...comparisonQuestions, ["serverless-free-tier-comparison-2026", "serverless"]]) {
+        const page = await (await fetch(`${base}/${source}`)).text();
+        const section = page.split("<h2>Related Comparisons</h2>")[1]?.split("<h2")[0];
+        assert.ok(section, `${instant}: ${source} related comparisons`);
+        const titles = [...section.matchAll(/<div class="link-title">(.*?)<\/div>/g)].map(match => match[1]);
+        assert.equal(titles.length, 3, `${instant}: ${source} related comparison count`);
+        for (const title of titles) assert.ok(title.endsWith(` ${label}`), `${instant}: ${source} ${title}`);
+      }
+      const vector = await (await fetch(`${base}/vector-database-pricing`)).text();
+      assert.ok(vector.includes(`<div class="link-title">Database Pricing Comparison ${label}</div>`), `${instant}: vector database link`);
       const shutdowns = await (await fetch(`${base}/shutdowns`)).text();
       assert.ok(list.includes(`deprecation deadlines in ${label} — with migration paths`), `${instant}: shutdown guide blurb`);
       const state = await (await fetch(`${base}/state-of-free-tiers`)).text();
