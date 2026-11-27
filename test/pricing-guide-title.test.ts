@@ -177,12 +177,20 @@ it("updates guide metadata when a running server crosses the year boundaries", a
         const page = await (await fetch(`${base}/${source}`)).text();
         const section = page.split("<h2>Related Comparisons</h2>")[1]?.split("<h2")[0];
         assert.ok(section, `${instant}: ${source} related comparisons`);
-        const titles = [...section.matchAll(/<div class="link-title">(.*?)<\/div>/g)].map(match => match[1]);
-        assert.equal(titles.length, 3, `${instant}: ${source} related comparison count`);
-        for (const title of titles) assert.ok(title.endsWith(` ${label}`), `${instant}: ${source} ${title}`);
+        const links = [...section.matchAll(/<a href="\/([^"]+)" class="related-page-link">\s*<div class="link-title">(.*?)<\/div>/g)];
+        assert.equal(links.length, 3, `${instant}: ${source} related comparison count`);
+        for (const [, target, text] of links) {
+          const targetPage = await (await fetch(`${base}/${target}`)).text();
+          const title = targetPage.match(/<title>(.*?)<\/title>/)?.[1]?.replace(/ (?:—|&mdash;|\|) AgentDeals$/, "");
+          assert.ok(title, `${instant}: ${target} title`);
+          assert.equal(text, title, `${instant}: ${source} link to ${target}`);
+        }
       }
       const vector = await (await fetch(`${base}/vector-database-pricing`)).text();
-      assert.ok(vector.includes(`<div class="link-title">Database Pricing Comparison ${label}</div>`), `${instant}: vector database link`);
+      const databasePricing = await (await fetch(`${base}/database-pricing`)).text();
+      const databaseTitle = databasePricing.match(/<title>(.*?) — AgentDeals<\/title>/)?.[1];
+      assert.ok(databaseTitle, `${instant}: database pricing title`);
+      assert.ok(vector.includes(`<div class="link-title">${databaseTitle}</div>`), `${instant}: vector database link`);
       const shutdowns = await (await fetch(`${base}/shutdowns`)).text();
       assert.ok(list.includes(`deprecation deadlines in ${label} — with migration paths`), `${instant}: shutdown guide blurb`);
       const state = await (await fetch(`${base}/state-of-free-tiers`)).text();
