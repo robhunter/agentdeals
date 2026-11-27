@@ -129,6 +129,9 @@ it("updates guide metadata when a running server crosses the year boundaries", a
     ] as const) {
       setClock(instant);
       const list = await (await fetch(`${base}/guides`)).text();
+      const digitalOcean = await (await fetch(`${base}/digitalocean-free-tier-2026`)).text();
+      assert.ok(digitalOcean.includes(`<a href="#pricing">${label} Pricing Highlights</a>`));
+      assert.ok(digitalOcean.includes(`<h2 id="pricing">${label} Pricing Highlights</h2>`));
       for (const [source, destination] of [
         ["hosting-alternatives", "hosting-free-tier-comparison-2026"],
         ["database-alternatives", "database-free-tier-comparison-2026"],

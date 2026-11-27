@@ -35513,7 +35513,7 @@ ${globalNavCss()}
     <ol>
       <li><a href="#free-credits">$5 Signup Credit</a></li>
       <li><a href="#free-services">Free Services</a></li>
-      <li><a href="#pricing">2026 Pricing Highlights</a></li>
+      <li><a href="#pricing">${currentYearLabel()} Pricing Highlights</a></li>
       <li><a href="#stacks">Best Use Cases</a></li>
       <li><a href="#gotchas">Hidden Costs &amp; Gotchas</a></li>
       <li><a href="#alternatives">DigitalOcean vs Alternatives</a></li>
@@ -35552,7 +35552,7 @@ ${globalNavCss()}
     <strong>App Platform static sites are the standout.</strong> 3 free static sites with automatic HTTPS, global CDN, and Git-based deployments. This competes directly with Vercel, Netlify, and Cloudflare Pages — all of which also offer generous free static hosting. The key difference: DigitalOcean limits outbound transfer to 1 GiB/month per app, while Cloudflare Pages has unlimited bandwidth and Netlify's Free plan covers up to 15 GB a month from its 300 credits.
   </div>
 
-  <h2 id="pricing">2026 Pricing Highlights</h2>
+  <h2 id="pricing">${currentYearLabel()} Pricing Highlights</h2>
   <p class="section-intro">DigitalOcean introduced per-second billing. Here are the key price points developers should know.</p>
 
   <div style="overflow-x:auto">
