@@ -31485,18 +31485,6 @@ function buildVectorDatabasePricingPage(): string {
     '\n' +
     '  <h2>Related Guides</h2>\n' +
     '  <div class="related-pages">\n' +
-    '    <a href="/database-pricing" class="related-page-link">\n' +
-    '      <div class="link-title">' + escHtmlServer(alternativesPageMap.get("database-pricing")!.title) + '</div>\n' +
-    '      <div class="link-desc">25+ database services compared — managed Postgres, serverless/edge, document/NoSQL, and more</div>\n' +
-    '    </a>\n' +
-    '    <a href="/free-llm-apis" class="related-page-link">\n' +
-    '      <div class="link-title">Free LLM APIs Comparison</div>\n' +
-    '      <div class="link-desc">LLM APIs + vector databases = complete RAG stack. Compare free LLM API tiers.</div>\n' +
-    '    </a>\n' +
-    '    <a href="/ai-ml-alternatives" class="related-page-link">\n' +
-    '      <div class="link-title">AI/ML Free Tier Alternatives</div>\n' +
-    '      <div class="link-desc">65+ AI/ML services with free tiers — LLMs, speech, vision, and more</div>\n' +
-    '    </a>\n' +
     relatedPages.map(p =>
       '    <a href="/' + p.slug + '" class="related-page-link">\n' +
       '      <div class="link-title">' + escHtmlServer(p.title) + '</div>\n' +

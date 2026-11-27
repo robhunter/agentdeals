@@ -190,10 +190,17 @@ it("updates guide metadata when a running server crosses the year boundaries", a
         }
       }
       const vector = await (await fetch(`${base}/vector-database-pricing`)).text();
-      const databasePricing = await (await fetch(`${base}/database-pricing`)).text();
-      const databaseTitle = databasePricing.match(/<title>(.*?) — AgentDeals<\/title>/)?.[1];
-      assert.ok(databaseTitle, `${instant}: database pricing title`);
-      assert.ok(vector.includes(`<div class="link-title">${databaseTitle}</div>`), `${instant}: vector database link`);
+      const vectorSection = vector.split("<h2>Related Guides</h2>")[1]?.split("<h2")[0];
+      assert.ok(vectorSection, `${instant}: vector related guides`);
+      const vectorLinks = [...vectorSection.matchAll(/<a href="\/([^"]+)" class="related-page-link">\s*<div class="link-title">(.*?)<\/div>/g)];
+      assert.equal(vectorLinks.length, 4, `${instant}: vector related guide count`);
+      assert.equal(new Set(vectorLinks.map(link => link[1])).size, 4, `${instant}: vector related guides are unique`);
+      for (const [, target, text] of vectorLinks) {
+        const targetPage = await (await fetch(`${base}/${target}`)).text();
+        const title = targetPage.match(/<title>(.*?) (?:—|&mdash;|\|) AgentDeals<\/title>/)?.[1];
+        assert.ok(title, `${instant}: ${target} title`);
+        assert.equal(text, title, `${instant}: vector link to ${target}`);
+      }
       const shutdowns = await (await fetch(`${base}/shutdowns`)).text();
       assert.ok(list.includes(`deprecation deadlines in ${label} — with migration paths`), `${instant}: shutdown guide blurb`);
       const state = await (await fetch(`${base}/state-of-free-tiers`)).text();
