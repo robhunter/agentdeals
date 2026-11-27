@@ -139,6 +139,22 @@ it("updates guide metadata when a running server crosses the year boundaries", a
         assert.ok(title?.includes(label), `${instant}: ${destination} title`);
         assert.ok(sourcePage.includes(`<a href="/${destination}">${title}</a>`), `${instant}: ${source} link`);
       }
+      for (const [source, targets] of [
+        ["database-free-tier-comparison-2026", ["database-alternatives", "neon-vs-supabase", "supabase-vs-firebase"]],
+        ["cicd-free-tier-comparison-2026", ["ci-cd-alternatives", "free-devops-stack", "free-tier-risk"]],
+        ["serverless-free-tier-comparison-2026", ["hosting-alternatives", "free-devops-stack", "free-tier-risk"]],
+        ["auth-comparison-2026", ["supabase-vs-firebase", "security-alternatives", "free-startup-stack", "free-tier-risk"]],
+      ] as const) {
+        const sourcePage = await (await fetch(`${base}/${source}`)).text();
+        const section = sourcePage.match(/<strong>Related guides:<\/strong>(.*?)<br>/)?.[1];
+        assert.ok(section, `${instant}: ${source} related guides`);
+        for (const target of targets) {
+          const targetPage = await (await fetch(`${base}/${target}`)).text();
+          const title = targetPage.match(/<title>(.*?) — AgentDeals<\/title>/)?.[1];
+          assert.ok(title, `${instant}: ${target} title`);
+          assert.ok(section.includes(`<a href="/${target}">${title}</a>`), `${instant}: ${source} link to ${target}`);
+        }
+      }
       const cloudComparison = await (await fetch(`${base}/cloud-free-tier-comparison-2026`)).text();
       const cloudTitle = cloudComparison.match(/<title>(.*?) — AgentDeals<\/title>/)?.[1];
       assert.ok(cloudTitle?.includes(label), `${instant}: cloud comparison title`);

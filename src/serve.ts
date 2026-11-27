@@ -37117,7 +37117,7 @@ ${globalNavCss()}
   <h2 id="data-source">Data Source</h2>
   <div class="methodology">
     <strong>Powered by AgentDeals.</strong> The tables on this page were compiled by hand from official pricing pages and have not been re-checked since. We track pricing changes across all major database providers. The pricing changes we track are updated continuously; the tables above are not.<br><br>
-    <strong>Related guides:</strong> <a href="/database-alternatives">Database Alternatives</a> &middot; <a href="/neon-vs-supabase">Neon vs Supabase</a> &middot; <a href="/supabase-vs-firebase">Supabase vs Firebase</a> &middot; <a href="/cloud-free-tier-comparison-2026">${escHtmlServer(alternativesPageMap.get("cloud-free-tier-comparison-2026")!.title)}</a><br><br>
+    <strong>Related guides:</strong> <a href="/database-alternatives">${escHtmlServer(alternativesPageMap.get("database-alternatives")!.title)}</a> &middot; <a href="/neon-vs-supabase">${escHtmlServer(alternativesPageMap.get("neon-vs-supabase")!.title)}</a> &middot; <a href="/supabase-vs-firebase">${escHtmlServer(alternativesPageMap.get("supabase-vs-firebase")!.title)}</a> &middot; <a href="/cloud-free-tier-comparison-2026">${escHtmlServer(alternativesPageMap.get("cloud-free-tier-comparison-2026")!.title)}</a><br><br>
     <strong>Query database pricing programmatically</strong> via our <a href="/setup">MCP tools</a> — compare databases, track pricing changes, or plan your data stack from your AI coding assistant.
   </div>
 
@@ -37775,7 +37775,7 @@ ${globalNavCss()}
   <h2 id="data-source">Data Source</h2>
   <div class="methodology">
     <strong>Powered by AgentDeals.</strong> The tables on this page were compiled by hand from official pricing pages and have not been re-checked since. We track pricing changes across all major CI/CD providers. The pricing changes we track are updated continuously; the tables above are not.<br><br>
-    <strong>Related guides:</strong> <a href="/ci-cd-alternatives">CI/CD Alternatives</a> &middot; <a href="/cloud-free-tier-comparison-2026">${escHtmlServer(alternativesPageMap.get("cloud-free-tier-comparison-2026")!.title)}</a> &middot; <a href="/free-devops-stack">Free DevOps Stack</a> &middot; <a href="/free-tier-risk">Free Tier Risk Index</a><br><br>
+    <strong>Related guides:</strong> <a href="/ci-cd-alternatives">${escHtmlServer(alternativesPageMap.get("ci-cd-alternatives")!.title)}</a> &middot; <a href="/cloud-free-tier-comparison-2026">${escHtmlServer(alternativesPageMap.get("cloud-free-tier-comparison-2026")!.title)}</a> &middot; <a href="/free-devops-stack">${escHtmlServer(alternativesPageMap.get("free-devops-stack")!.title)}</a> &middot; <a href="/free-tier-risk">${escHtmlServer(alternativesPageMap.get("free-tier-risk")!.title)}</a><br><br>
     <strong>Query CI/CD pricing programmatically</strong> via our <a href="/setup">MCP tools</a> — compare CI/CD providers, track pricing changes, or plan your DevOps stack from your AI coding assistant.
   </div>
 
@@ -38422,7 +38422,7 @@ ${globalNavCss()}
   <h2 id="data-source">Data Source</h2>
   <div class="methodology">
     <strong>Powered by AgentDeals.</strong> The tables on this page were compiled by hand from official pricing pages and have not been re-checked since. We track pricing changes across all major serverless providers. The pricing changes we track are updated continuously; the tables above are not.<br><br>
-    <strong>Related guides:</strong> <a href="/cloud-free-tier-comparison-2026">${escHtmlServer(alternativesPageMap.get("cloud-free-tier-comparison-2026")!.title)}</a> &middot; <a href="/hosting-alternatives">Hosting Alternatives</a> &middot; <a href="/free-devops-stack">Free DevOps Stack</a> &middot; <a href="/free-tier-risk">Free Tier Risk Index</a><br><br>
+    <strong>Related guides:</strong> <a href="/cloud-free-tier-comparison-2026">${escHtmlServer(alternativesPageMap.get("cloud-free-tier-comparison-2026")!.title)}</a> &middot; <a href="/hosting-alternatives">${escHtmlServer(alternativesPageMap.get("hosting-alternatives")!.title)}</a> &middot; <a href="/free-devops-stack">${escHtmlServer(alternativesPageMap.get("free-devops-stack")!.title)}</a> &middot; <a href="/free-tier-risk">${escHtmlServer(alternativesPageMap.get("free-tier-risk")!.title)}</a><br><br>
     <strong>Query serverless pricing programmatically</strong> via our <a href="/setup">MCP tools</a> — compare serverless providers, track pricing changes, or plan your infrastructure stack from your AI coding assistant.
   </div>
 
@@ -39253,7 +39253,7 @@ ${upcomingChangesHtml}
   <h2 id="data-source">Data Source</h2>
   <div class="methodology">
     <strong>Powered by AgentDeals.</strong> The tables on this page were compiled by hand from official pricing pages and have not been re-checked since. We track pricing changes across all major auth providers. The pricing changes we track are updated continuously; the tables above are not.<br><br>
-    <strong>Related guides:</strong> <a href="/supabase-vs-firebase">Supabase vs Firebase</a> &middot; <a href="/security-alternatives">Security Alternatives</a> &middot; <a href="/free-startup-stack">Free Startup Stack</a> &middot; <a href="/free-tier-risk">Free Tier Risk Index</a> &middot; <a href="/stability">Vendor Stability</a> &middot; <a href="/changes">Pricing Changes</a><br><br>
+    <strong>Related guides:</strong> <a href="/supabase-vs-firebase">${escHtmlServer(alternativesPageMap.get("supabase-vs-firebase")!.title)}</a> &middot; <a href="/security-alternatives">${escHtmlServer(alternativesPageMap.get("security-alternatives")!.title)}</a> &middot; <a href="/free-startup-stack">${escHtmlServer(alternativesPageMap.get("free-startup-stack")!.title)}</a> &middot; <a href="/free-tier-risk">${escHtmlServer(alternativesPageMap.get("free-tier-risk")!.title)}</a> &middot; <a href="/stability">Vendor Stability</a> &middot; <a href="/changes">Pricing Changes</a><br><br>
     <strong>Query auth pricing programmatically</strong> via our <a href="/setup">MCP tools</a> &mdash; compare auth providers, track pricing changes, or plan your infrastructure stack from your AI coding assistant.
   </div>
 
