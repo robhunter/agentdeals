@@ -177,13 +177,16 @@ it("updates guide metadata when a running server crosses the year boundaries", a
         const page = await (await fetch(`${base}/${source}`)).text();
         const section = page.split("<h2>Related Comparisons</h2>")[1]?.split("<h2")[0];
         assert.ok(section, `${instant}: ${source} related comparisons`);
-        const links = [...section.matchAll(/<a href="\/([^"]+)" class="related-page-link">\s*<div class="link-title">(.*?)<\/div>/g)];
+        const links = [...section.matchAll(/<a href="\/([^"]+)" class="related-page-link">\s*<div class="link-title">(.*?)<\/div>\s*<div class="link-desc">(.*?)<\/div>/g)];
         assert.equal(links.length, 3, `${instant}: ${source} related comparison count`);
-        for (const [, target, text] of links) {
+        for (const [, target, text, description] of links) {
           const targetPage = await (await fetch(`${base}/${target}`)).text();
           const title = targetPage.match(/<title>(.*?)<\/title>/)?.[1]?.replace(/ (?:—|&mdash;|\|) AgentDeals$/, "");
           assert.ok(title, `${instant}: ${target} title`);
           assert.equal(text, title, `${instant}: ${source} link to ${target}`);
+          const targetDescription = targetPage.match(/<meta name="description" content="([^"]*)"/)?.[1];
+          assert.ok(targetDescription, `${instant}: ${target} description`);
+          assert.equal(description, targetDescription, `${instant}: ${source} description for ${target}`);
         }
       }
       const vector = await (await fetch(`${base}/vector-database-pricing`)).text();

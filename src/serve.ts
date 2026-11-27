@@ -8637,7 +8637,7 @@ const ALTERNATIVES_PAGE_CONTENT: Omit<AlternativesPageConfig, "hubDesc">[] = [
   {
     slug: "email-comparison-2026",
     title: "Email & Transactional Messaging Comparison 2026 — SendGrid Alternatives After Free Tier Death",
-    metaDesc: "Comprehensive comparison of 20+ email service free tiers in 2026. Resend, Postmark, Amazon SES, Brevo, Mailtrap, Maileroo, MailerSend, Loops, Mailchimp, MailerLite, EmailOctopus — SendGrid exodus migration, growth cost at 10K/50K/100K/500K emails, deliverability traps.",
+    metaDesc: "Comprehensive comparison of 20+ email service free tiers in 2026. Resend, Postmark, Amazon SES, Brevo, Mailtrap, Loops, MailerSend, Mailjet, Maileroo, SMTP2GO, Mailchimp, MailerLite, EmailOctopus — SendGrid exodus migration guide, growth cost analysis at 10K/50K/100K/500K emails, deliverability traps.",
     contextHtml: "",
     tag: "email-comparison-2026",
     primaryVendor: "SendGrid",
@@ -35773,7 +35773,7 @@ function buildComparisonRelatedComparisons(slug: string): string {
   <div class="related-pages">
     ${related.map(r => `<a href="/${r.slug}" class="related-page-link">
       <div class="link-title">${escHtmlServer(alternativesPageMap.get(r.slug)!.title)}</div>
-      <div class="link-desc">Side-by-side comparison of ${escHtmlServer(r.shortName.toLowerCase())} free tiers — limits, costs, and recommendations</div>
+      <div class="link-desc">${escHtmlServer(alternativesPageMap.get(r.slug)!.metaDesc)}</div>
     </a>`).join("\n    ")}
   </div>`;
 }
@@ -39286,7 +39286,7 @@ ${upcomingChangesHtml}
 
 function buildEmailComparison2026Page(): string {
   const title = pricingGuideTitle("email-comparison-2026", "Email & Transactional Messaging Comparison 2026 — SendGrid Alternatives After Free Tier Death");
-  const metaDescEmail = `Comprehensive comparison of 20+ email service free tiers in ${currentYearLabel()}. Resend, Postmark, Amazon SES, Brevo, Mailtrap, Loops, MailerSend, Mailjet, Maileroo, SMTP2GO, Mailchimp, MailerLite, EmailOctopus — SendGrid exodus migration guide, growth cost analysis at 10K/50K/100K/500K emails, deliverability traps.`;
+  const metaDescEmail = alternativesPageMap.get("email-comparison-2026")!.metaDesc;
   const slug = "email-comparison-2026";
   const pubDate = "2026-04-03";
 
