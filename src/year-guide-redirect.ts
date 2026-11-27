@@ -5,7 +5,8 @@ const CURRENT_GUIDE_PATHS = new Set([
   "database-free-tier-comparison", "digitalocean-free-tier", "email-comparison", "gcp-free-tier",
   "google-developer-program", "hosting-free-tier-comparison", "mistral-api-pricing",
   "monitoring-comparison", "security-free-tier-comparison", "serverless-free-tier-comparison",
-  "storage-comparison", "testing-free-tier-comparison",
+  "storage-comparison", "testing-free-tier-comparison", "hetzner-pricing",
+  "whatsapp-business-api-pricing", "gemini-api-pricing",
 ]);
 
 export function yearGuideRedirect(path: string, now: Date = new Date()): string | null {

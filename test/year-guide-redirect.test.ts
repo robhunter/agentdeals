@@ -10,12 +10,13 @@ const guides = [
   "database-free-tier-comparison", "digitalocean-free-tier", "email-comparison", "gcp-free-tier",
   "google-developer-program", "hosting-free-tier-comparison", "mistral-api-pricing",
   "monitoring-comparison", "security-free-tier-comparison", "serverless-free-tier-comparison",
-  "storage-comparison", "testing-free-tier-comparison",
+  "storage-comparison", "testing-free-tier-comparison", "hetzner-pricing",
+  "whatsapp-business-api-pricing", "gemini-api-pricing",
 ];
-const excluded = ["hetzner-pricing", "whatsapp-business-api-pricing", "gemini-api-pricing", "events/google-cloud-next", "events/google-io", "events/microsoft-build", "openai-assistants-migration", "q2-pricing-preview"];
+const excluded = ["events/google-cloud-next", "events/google-io", "events/microsoft-build", "openai-assistants-migration", "q2-pricing-preview"];
 
 describe("year-named guide redirects", () => {
-  it("accepts later years through next year while preserving reserved and dated paths", () => {
+  it("accepts later years through next year while preserving dated paths", () => {
     const now = new Date("2027-01-01T00:00:00Z");
     for (const guide of guides) {
       for (const year of [2027, 2028]) assert.equal(yearGuideRedirect(`/${guide}-${year}`, now), `/${guide}-2026`);
