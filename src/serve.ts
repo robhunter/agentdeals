@@ -8817,7 +8817,7 @@ const ALTERNATIVES_PAGES: AlternativesPageConfig[] = ALTERNATIVES_PAGE_CONTENT.m
   ...page,
   get title() { return page.slug === "state-of-free-tiers" ? stateOfFreeTiersTitle() : pricingGuideTitle(page.slug, page.title); },
   get metaDesc() { return pricingGuideDescription(page.slug, page.metaDesc); },
-  hubDesc: guideBlurb(page.slug),
+  get hubDesc() { return guideBlurb(page.slug); },
 }));
 const ALTERNATIVES_GUIDES = ALTERNATIVES_PAGES.filter(page => !page.notAnAlternativesGuide);
 

@@ -140,6 +140,7 @@ it("updates guide metadata when a running server crosses the year boundaries", a
         assert.ok(sourcePage.includes(`<a href="/${destination}">${title}</a>`), `${instant}: ${source} link`);
       }
       const shutdowns = await (await fetch(`${base}/shutdowns`)).text();
+      assert.ok(list.includes(`deprecation deadlines in ${label} — with migration paths`), `${instant}: shutdown guide blurb`);
       const state = await (await fetch(`${base}/state-of-free-tiers`)).text();
       const comparisonSection = state.split('<div class="cross-links">')[1]?.split('</div>')[0];
       assert.ok(comparisonSection, `${instant}: comparison links`);
