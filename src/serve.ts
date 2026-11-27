@@ -36424,7 +36424,7 @@ ${globalNavCss()}
   <h2 id="data-source">Data Source</h2>
   <div class="methodology">
     <strong>Powered by AgentDeals.</strong> The tables on this page were compiled by hand from official cloud provider pricing pages and have not been re-checked since. We track pricing changes across all 4 major clouds. The pricing changes we track are updated continuously; the tables above are not.<br><br>
-    <strong>Deep-dive guides:</strong> <a href="/aws-free-tier-2026">AWS</a> &middot; <a href="/gcp-free-tier-2026">GCP</a> &middot; <a href="/azure-free-tier-2026">Azure</a> &middot; <a href="/digitalocean-free-tier-2026">DigitalOcean</a> &middot; <a href="/database-free-tier-comparison-2026">Databases</a><br><br>
+    <strong>Deep-dive guides:</strong> <a href="/aws-free-tier-2026">${escHtmlServer(alternativesPageMap.get("aws-free-tier-2026")!.title)}</a> &middot; <a href="/gcp-free-tier-2026">${escHtmlServer(alternativesPageMap.get("gcp-free-tier-2026")!.title)}</a> &middot; <a href="/azure-free-tier-2026">${escHtmlServer(alternativesPageMap.get("azure-free-tier-2026")!.title)}</a> &middot; <a href="/digitalocean-free-tier-2026">${escHtmlServer(alternativesPageMap.get("digitalocean-free-tier-2026")!.title)}</a> &middot; <a href="/database-free-tier-comparison-2026">${escHtmlServer(alternativesPageMap.get("database-free-tier-comparison-2026")!.title)}</a><br><br>
     <strong>Query cloud pricing programmatically</strong> via our <a href="/setup">MCP tools</a> — compare cloud services, track pricing changes, or plan your infrastructure stack from your AI coding assistant.
   </div>
 

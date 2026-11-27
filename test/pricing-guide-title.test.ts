@@ -156,6 +156,14 @@ it("updates guide metadata when a running server crosses the year boundaries", a
         }
       }
       const cloudComparison = await (await fetch(`${base}/cloud-free-tier-comparison-2026`)).text();
+      const deepDives = cloudComparison.match(/<strong>Deep-dive guides:<\/strong>(.*?)<br>/)?.[1];
+      assert.ok(deepDives, `${instant}: cloud deep-dive guides`);
+      for (const target of ["aws-free-tier-2026", "gcp-free-tier-2026", "azure-free-tier-2026", "digitalocean-free-tier-2026", "database-free-tier-comparison-2026"]) {
+        const targetPage = await (await fetch(`${base}/${target}`)).text();
+        const title = targetPage.match(/<title>(.*?) — AgentDeals<\/title>/)?.[1];
+        assert.ok(title, `${instant}: ${target} title`);
+        assert.ok(deepDives.includes(`<a href="/${target}">${title}</a>`), `${instant}: cloud link to ${target}`);
+      }
       const cloudTitle = cloudComparison.match(/<title>(.*?) — AgentDeals<\/title>/)?.[1];
       assert.ok(cloudTitle?.includes(label), `${instant}: cloud comparison title`);
       for (const source of ["aws-free-tier-2026", "gcp-free-tier-2026", "azure-free-tier-2026", "digitalocean-free-tier-2026", "database-free-tier-comparison-2026", "cicd-free-tier-comparison-2026", "serverless-free-tier-comparison-2026"]) {
