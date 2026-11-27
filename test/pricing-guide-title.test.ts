@@ -154,6 +154,12 @@ it("updates guide metadata when a running server crosses the year boundaries", a
       assert.ok(shutdowns.includes(`<h1>Developer Tool Shutdown Tracker ${label}</h1>`), `${instant}: shutdown heading`);
       assert.ok(shutdowns.includes(`service shutdown in ${label}.`), `${instant}: shutdown description`);
       assert.ok(shutdowns.includes(`"headline":"Developer Tool Shutdown Tracker ${label}"`), `${instant}: shutdown structured title`);
+      const hetzner = await (await fetch(`${base}/hetzner-pricing-2026`)).text();
+      const hetznerTitle = `Hetzner Cloud Pricing ${label}: After the April and June 2026 Adjustments`;
+      assert.ok(hetzner.includes(`<h1>${hetznerTitle}</h1>`), `${instant}: Hetzner heading`);
+      assert.ok(hetzner.includes(`<title>${hetznerTitle} — AgentDeals</title>`), `${instant}: Hetzner title`);
+      assert.ok(hetzner.includes(`"headline":"${hetznerTitle}"`), `${instant}: Hetzner structured title`);
+      assert.ok(list.includes(hetznerTitle), `${instant}: Hetzner guide title`);
       const mistral = await (await fetch(`${base}/mistral-api-pricing-2026`)).text();
       const mistralTitle = `Mistral API Pricing ${label}: Free Tier, Costs and Limits`;
       assert.ok(mistral.includes(`<h1>${mistralTitle}</h1>`), `${instant}: Mistral heading`);

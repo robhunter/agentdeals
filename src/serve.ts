@@ -8324,7 +8324,7 @@ const ALTERNATIVES_PAGE_CONTENT: Omit<AlternativesPageConfig, "hubDesc">[] = [
   },
   {
     slug: "hetzner-pricing-2026",
-    title: "Hetzner Cloud Pricing After the April and June 2026 Adjustments",
+    title: "Hetzner Cloud Pricing 2026: After the April and June 2026 Adjustments",
     metaDesc: "Hetzner raised cloud prices twice in 2026 — April 1 for all customers, June 15 for new orders and rescales. Current prices for every CX, CAX, CPX and CCX plan, with the Cost-Optimized line marked unavailable.",
     contextHtml: "",
     tag: "hetzner-pricing-analysis",
@@ -19390,7 +19390,7 @@ ${upgradeTable}
 }
 
 function buildHetznerPricing2026Page(): string {
-  const title = "Hetzner Cloud Pricing After the April and June 2026 Adjustments";
+  const title = `Hetzner Cloud Pricing ${currentYearLabel()}: After the April and June 2026 Adjustments`;
   const metaDesc = `Hetzner raised cloud prices twice in 2026 — April 1 for all customers, June 15 for new orders and rescales. Current prices for every CX, CAX, CPX and CCX plan, read from Hetzner's price API on ${HETZNER_PRICES_READ}, with the Cost-Optimized line marked unavailable.`;
   const slug = "hetzner-pricing-2026";
   const pubDate = "2026-03-25";
@@ -19556,8 +19556,8 @@ ${globalNavCss()}
 <body>
 <div class="container">
   ${buildGlobalNav("changes")}
-  <div class="breadcrumb"><a href="/">AgentDeals</a> &rsaquo; <a href="/changes">Changes</a> &rsaquo; Hetzner 2026</div>
-  <h1>Hetzner Cloud Pricing After the April and June 2026 Adjustments</h1>
+  <div class="breadcrumb"><a href="/">AgentDeals</a> &rsaquo; <a href="/changes">Changes</a> &rsaquo; Hetzner ${currentYearLabel()}</div>
+  <h1>${title}</h1>
   <p class="pub-date">Published ${pubDate} &middot; ${pageDataProvenance("/hetzner-pricing-2026", offers.length)} &middot; Plan prices read from Hetzner's price API on ${HETZNER_PRICES_READ}</p>
 
   <div class="summary-stats">

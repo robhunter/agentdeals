@@ -15,7 +15,7 @@ const currentYearAlternatives = new Set([
   "ai-ml-alternatives", "design-alternatives", "email-alternatives",
   "project-management-alternatives", "ide-code-editors-alternatives",
   "free-llm-apis", "api-development-alternatives", "team-collaboration-alternatives",
-  "gemini-api-pricing-2026", "whatsapp-business-api-pricing-2026", "startup-credits",
+  "gemini-api-pricing-2026", "whatsapp-business-api-pricing-2026", "hetzner-pricing-2026", "startup-credits",
   "free-startup-stack", "free-ai-stack", "free-devops-stack", "free-frontend-stack",
   "free-nextjs-stack", "free-django-stack", "free-fastapi-stack", "free-go-stack", "free-saas-stack",
 ]);
