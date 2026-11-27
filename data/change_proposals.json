@@ -3016,6 +3016,36 @@
       ],
       "dropped_on": "2026-11-24",
       "drop_reason": "Not a change: the Free plan is unchanged. railway.com/pricing (read 2026-11-24) gives Free 1 project and 3 services per project, and its trial line says only 'Trial: higher limits and $5 in credits for your first 30 days'; the table no longer prints trial figures. docs.railway.com/pricing/plans (read 2026-11-24) still gives Trial 2 replicas and Free 1."
+    },
+    {
+      "proposal_id": "2026-11-25/qase-io/limits_increased",
+      "proposed_on": "2026-11-25",
+      "vendor": "qase.io",
+      "change_type": "limits_increased",
+      "date": "2026-11-25",
+      "date_source": "discovered",
+      "summary": "The Free plan no longer includes 4 full seats. The page now lists 'Up to 4' full seats for Free, and the Teams plan is now $35/user/month billed yearly (or $42 monthly) with 5+ seats.",
+      "tier": "Free",
+      "tier_direction": "widened",
+      "previous_state": "Qase is a test management system for Dev and QA teams. The Free plan is $0 per user/month, free forever. It is for \"students, hobbyists, educators, and non-profits to learn the basics of a TMS.\" Free limits include up to 2 projects, 500 MB storage, 30-day test history, 5,000 API results a month, 4 full seats, 2 active test runs. Free does not include custom fields, test case review, integrations, webhooks, requirements traceability, dashboards, SSO or audit logs. Teams is $35 per user/month billed annually, from 5 seats.",
+      "current_state": "Free is $0/user/month, free forever, for students, hobbyists, educators, and non-profits. Includes up to 2 projects, 500 MB storage, 30-day test history, 5k/mo API results, MCP Server, Quality Supervisor (Limited), up to 4 full seats, 2 active test runs, 150/min API rate limit. Does not include custom fields, test case review, integrations, webhooks, requirements management, requirement traceability matrix, dashboards & reports, Qase query language, role-based access control, SSO, audit logs, AI credits, AI test case generation, hosted MCP server, collaborator seats, credit card payment, or priority queue.",
+      "impact": "low",
+      "source_url": "https://qase.io/pricing",
+      "category": "Testing",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-11-25",
+      "restatement": [
+        {
+          "url": "https://qase.io/pricing",
+          "refused": "reading_drops_a_figure_our_source_check_found",
+          "figures": [
+            "$35"
+          ]
+        }
+      ],
+      "dropped_on": "2026-11-25",
+      "drop_reason": "Not a change: qase.io/pricing still gives Free up to 4 full seats and Teams $35 per user a month billed yearly ($42 monthly) from 5 seats, as our listing says; the reading took 'Up to 4' for a cut."
     }
   ]
 }

@@ -1,15 +1,59 @@
 {
   "held": [
     {
-      "vendor": "Harness CI",
+      "vendor": "Cloudflare AI Search",
       "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "The free plan now includes Harness Open Source and Litmus Chaos, and community support. It has limits of 60 concurrent pipeline executions, 250GB storage, and up to 5 users.",
-      "previous_state": "CI/CD platform — free plan: 2,000 Harness Cloud credits a month that expire monthly, 2,000 minutes on the 2-core Linux machine and 1,000 on the 4-core one. Harness Cloud on the Free plan needs a business email address and credit card validation. Builds on your own machine with the local runner have no limits. Paid plans have no published price.",
-      "current_state": "The Free Plan includes Harness Open Source, Litmus Chaos, and Community support. It allows up to 5 users, 250GB of storage, and 60 concurrent pipeline executions.",
-      "source_url": "https://www.harness.io/pricing",
-      "category": "CI/CD",
-      "first_read_date": "2026-11-01"
+      "impact": "low",
+      "summary": "Matching.",
+      "previous_state": "Cloudflare AI Search is a managed search service for indexing content and querying it with natural language from a Workers binding, REST API or MCP server. Every account receives 5 million ingestion tokens, 10 GB-month of storage, 1,000 semantic queries, and 1,000 full-text queries each month. The Workers Free plan includes 100 AI Search instances per account, 100,000 files per instance, and 500 pages crawled per day. Billing begins December 1, 2026, and usage before that date is not charged. Beyond the included usage, base ingestion costs $0.75 per million tokens; storage is $2.00 per GB-month; semantic, vector and hybrid queries are $0.75 per 1,000 queries; full-text queries are $0.10 per 1,000 queries. Embedding and reranking usage is included in AI Search usage, while generation and query rewriting are billed separately through Workers AI or the external model provider that runs them.",
+      "current_state": "AI Search billing begins on December 1, 2026. Every account receives 5 million ingestion tokens, 10 GB-month of storage, 1,000 semantic queries, and 1,000 full-text queries each month. Workers Free includes 100 AI Search instances per account, 100,000 files per instance, and 500 pages crawled per day. Beyond included usage: base ingestion $0.75 per million tokens, image processing an additional $0.50 per million tokens, storage $2.00 per GB-month, semantic/vector/hybrid queries $0.75 per 1,000 queries, full-text queries $0.10 per 1,000 queries. Workers Paid has unlimited instances with a default limit of 5,000, and each instance above 5,000 costs $0.10 per month.",
+      "source_url": "https://developers.cloudflare.com/ai-search/platform/limits-pricing/",
+      "category": "AI / ML",
+      "first_read_date": "2026-11-26"
+    },
+    {
+      "vendor": "Cloudflare Vectorize",
+      "change_type": "pricing_restructured",
+      "impact": "low",
+      "summary": "The current page says Workers Paid includes the first 50 million queried vector dimensions/month and the first 10 million stored vector dimensions, with overage at $0.01 per million queried and $0.05 per 100 million stored. The page also states Workers Paid includes 50,000 indexes per account, with additional indexes at $0.10/month.",
+      "previous_state": "Vectorize is Cloudflare's vector database for Workers. Workers Free includes 30 million queried vector dimensions per month and 5 million stored vector dimensions (about 6,500 vectors of 768 dimensions, or about 3,250 vectors of 1,536 dimensions). It allows 100 indexes. Workers Paid includes 50 million queried dimensions per month and 10 million stored dimensions. Overage is $0.01 per million queried dimensions and $0.05 per 100 million stored dimensions. CPU, memory and active index hours are not billed. Each vector can have up to 1536 dimensions. Each index can hold up to 20 million vectors.",
+      "current_state": "Workers Free includes 30 million queried vector dimensions/month, 5 million stored vector dimensions, and 100 indexes. Workers Paid includes the first 50 million queried vector dimensions/month, the first 10 million stored vector dimensions, and 50,000 indexes per account, with additional indexes at $0.10 per month. Overage is $0.01 per million queried vector dimensions and $0.05 per 100 million stored vector dimensions. CPU, memory, and active index hours are not billed.",
+      "source_url": "https://developers.cloudflare.com/vectorize/platform/pricing/",
+      "category": "Databases",
+      "first_read_date": "2026-11-26"
+    },
+    {
+      "vendor": "Fly.io Sprites",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "Previously info describes a $30 free trial credit. The current pricing page states every new Fly.io account gets a $1 trial credit, no credit card required, lasting 7 days.",
+      "previous_state": "$30 in free trial credit, one per user and at most one per org. Sprites are persistent, hardware-isolated Linux VMs on Fly.io for AI agents, dev environments and untrusted code, with sign-in through a Fly.io account. Compute is billed only while a Sprite runs; it pauses after about 30 seconds idle, and a paused Sprite costs nothing beyond its storage. Rates are $0.0385 per CPU-hour, $0.021875 per GB-hour of memory, $0.000683 per GB-hour of hot storage while awake and $0.000027 per GB-hour of cold storage. There is no per-Sprite charge, and bandwidth is not metered. Each Sprite has up to 8 vCPUs and 100 GB of storage. Fly.io does not say whether the credit needs a card.",
+      "current_state": "Every new Fly.io account gets a $1 trial credit, no credit card required. It works across Sprites, Machines and Managed Postgres, and lasts 7 days. Add a card whenever you're ready to keep going.",
+      "source_url": "https://fly.io/sprites/",
+      "category": "Cloud Hosting",
+      "first_read_date": "2026-11-26"
+    },
+    {
+      "vendor": "MiniMax",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The current pricing page confirms pay-as-you-go billing and lists the same LLM prices (M3.1-Flash $0.15/$0.60, cached $0.015. M3 $0.30/$1.20 with permanent 50% off). It also shows a much broader and partly different product lineup: H3 video models with new tiers and provider-hosted variants, H3-Image models replacing image-01 as the headline image offering, speech-2.8 models, and audio packages.",
+      "previous_state": "MiniMax sells API access pay-as-you-go on platform.minimax.io. Its pricing pages list no free API allowance; one docs page mentions a free quota for new pay-as-you-go users but gives no amount. Text: MiniMax-M3.1-Flash $0.15/$0.60 (per 1M tokens; cached input $0.015), on pay-as-you-go since its release on 2026-10-19 and the cheapest text model there; MiniMax-M3 $0.30/$1.20 (per 1M tokens, inputs up to 512k, after a permanent 50% discount). MiniMax retired the M2.5 and M2.7 models on 2026-11-18. Pay-as-you-go API requests to them no longer work. On M Plan and Token Plan, requests that name these models go to M3.1 Flash and the old model names still work. Speech: speech-2.8-turbo $60 and speech-2.8-hd $100 per 1M characters. Video: MiniMax-H3 $0.08 per second at 768P. Image: image-01 $0.0035 per image. Music and lyrics APIs closed to new users on 2026-08-20. Subscriptions: M Plan Go $22, Explore $55 and Build $132 a month, with the first month half price on monthly billing during the M Plan launch; annual billing charges 10 months for 12. The Token Plan no longer takes new purchases.",
+      "current_state": "Pay-as-you-go billing remains available: users add funds to their account and pay per usage in USD, with charges based on tokens, characters, duration, images, voices, or requests depending on the service. LLM pricing lists MiniMax-M3.1-Flash at $0.15 input / $0.60 output / $0.015 cached read per M tokens, and MiniMax-M3 at $0.30/$1.20 (≤512k input) and $0.60/$2.40 (>512k input) with a permanent 50% discount, plus Priority tier at 1.5x standard. Video, image, audio, MCP, and server tool pricing are listed separately, and Audio Packages are offered as an alternative billing option for speech models.",
+      "source_url": "https://platform.minimax.io/docs/guides/pricing-paygo",
+      "category": "AI / ML",
+      "first_read_date": "2026-11-25"
+    },
+    {
+      "vendor": "Parallel",
+      "change_type": "pricing_restructured",
+      "impact": "low",
+      "summary": "The current pricing page now presents this under the 'Build' pay-as-you-go plan and adds 'up to $80 at signup' as part of the included usage. The page also now lists a 'Launch' free tier (free web search via Parallel MCP, no account needed) and a 'Scale' plan at $1,000/mo or $10,000/yr. The $5 monthly credit and card-on-file requirement are still present. The framing and additional signup credit terms have changed.",
+      "previous_state": "Web search and research APIs for AI agents. Organizations with a credit card on file get $5 of free credit each month, and unused credit expires at month end. $5 covers up to 1,000 requests a month in Search's Basic or Advanced mode (Advanced is the API default), or 5,000 in Turbo or Fast mode; usage beyond $5 is billed to the card at standard rates. The $5 monthly credit applies to all Parallel APIs at their standard rates. Extract costs $1 per 1,000 URLs, and the Decisions API costs $1 per 1,000 requests, up to 100 questions per request. One monthly credit per organization and per card; marketplace and postpaid organizations are not eligible. The pricing page also offers \"up to $80 at signup\" without stating its terms. A hosted Search MCP is free without an account or API key, at lower rate limits, for personal and hobby use. Then pay as you go: Search $1 per 1,000 requests (Turbo, Fast) or $5 (Basic, Advanced) with 10 results, at 600 requests a minute.",
+      "current_state": "Build is pay-as-you-go with $5 free monthly with a card on file, plus up to $80 at signup. Includes up to 5,000 free requests per month, all APIs, 100+ integrations, Search and Extract at 600/min, auto-reload and spend limits, up to $250 in startup credits, SOC 2 Type II, support via Docs/Discord, and Specialized Data Connectors. Once credits run out, you pay published API rates.",
+      "source_url": "https://parallel.ai/pricing",
+      "category": "AI / ML",
+      "first_read_date": "2026-11-26"
     }
   ],
   "resolved": [
@@ -3894,6 +3938,30 @@
       "outcome": "contradicted",
       "detail": "a reading on 2026-11-24 read the page as unchanged",
       "resolved_date": "2026-11-24"
+    },
+    {
+      "vendor": "Harness CI",
+      "change_type": "pricing_restructured",
+      "impact": "high",
+      "summary": "The free plan now includes Harness Open Source and Litmus Chaos, and community support. It has limits of 60 concurrent pipeline executions, 250GB storage, and up to 5 users.",
+      "previous_state": "CI/CD platform — free plan: 2,000 Harness Cloud credits a month that expire monthly, 2,000 minutes on the 2-core Linux machine and 1,000 on the 4-core one. Harness Cloud on the Free plan needs a business email address and credit card validation. Builds on your own machine with the local runner have no limits. Paid plans have no published price.",
+      "source_url": "https://www.harness.io/pricing",
+      "first_read_date": "2026-11-01",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-11-25 read it as pricing_restructured too",
+      "resolved_date": "2026-11-25"
+    },
+    {
+      "vendor": "twist.com",
+      "change_type": "product_deprecated",
+      "impact": "high",
+      "summary": "Twist's free plan now caps internal member accounts at 500 and external guest accounts at 500, and the product is being replaced by Todoist Comms with a shutdown date of March 1, 2027.",
+      "previous_state": "An asynchronous-friendly team communication app where conversations stay organized and on-topic. Free and Unlimited plans are available. Discounts are provided for eligible teams.",
+      "source_url": "https://twist.com/pricing",
+      "first_read_date": "2026-11-25",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-11-26 read it as product_deprecated too",
+      "resolved_date": "2026-11-26"
     }
   ]
 }
