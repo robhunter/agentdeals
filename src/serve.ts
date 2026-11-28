@@ -31201,6 +31201,19 @@ function buildVectorDatabasePricingPage(): string {
     ["database-pricing", "free-llm-apis", "ai-ml-alternatives", "database-alternatives"].includes(p.slug)
   );
 
+  const relatedPageBuilders: Record<string, () => string> = {
+    "database-pricing": buildDatabasePricingPage,
+    "free-llm-apis": buildFreeLlmApisPage,
+    "ai-ml-alternatives": buildAiMlAlternativesPage,
+    "database-alternatives": buildDatabaseAlternativesPage,
+  };
+  const relatedDescriptions = new Map(relatedPages.map(p => {
+    const html = withPageFreshness(relatedPageBuilders[p.slug](), `/${p.slug}`);
+    const description = html.match(/<meta name="description" content="([^"]*)"/)?.[1];
+    if (!description) throw new Error(`Missing description for /${p.slug}`);
+    return [p.slug, description];
+  }));
+
   return markEndedVendorRows(compiledFiguresMarked('<!DOCTYPE html>\n<html lang="en">\n<head>\n' +
     '<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n' +
     '<title>' + escHtmlServer(title) + ' \u2014 AgentDeals</title>\n' +
@@ -31488,7 +31501,7 @@ function buildVectorDatabasePricingPage(): string {
     relatedPages.map(p =>
       '    <a href="/' + p.slug + '" class="related-page-link">\n' +
       '      <div class="link-title">' + escHtmlServer(p.title) + '</div>\n' +
-      '      <div class="link-desc">' + escHtmlServer(p.hubDesc) + '</div>\n' +
+      '      <div class="link-desc">' + relatedDescriptions.get(p.slug) + '</div>\n' +
       '    </a>'
     ).join("\n") + '\n' +
     '  </div>\n' +
