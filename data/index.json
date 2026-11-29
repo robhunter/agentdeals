@@ -1232,10 +1232,10 @@
           "read_on": "2026-10-23"
         },
         {
-          "text": "The sign-up without a card is Sign up for AWS (new), launched September 16, 2026, but AWS's docs say it is still being released to a limited number of customers, so a new customer may not be able to use it yet.",
-          "quote": "We're currently releasing our new experience to a limited number of customers. You might not be able to access this experience yet.",
+          "text": "AWS launched Sign up for AWS (new) on September 16, 2026. It accepts a Google, GitHub, Apple or Amazon login. AWS might request payment information during sign-up. AWS places a USD $1 hold for 3-5 days to verify the account. AWS does not charge until you upgrade to a paid plan.",
+          "quote": "When you sign up for AWS, we might request payment information. Our verification process holds USD $1 (or equivalent) for 3-5 days to verify your account and prevent fraud. You will not incur charges until you upgrade to a paid plan.",
           "url": "https://docs.aws.amazon.com/accounts/latest/reference/sign-in-new.html",
-          "read_on": "2026-10-23"
+          "read_on": "2026-11-29"
         },
         {
           "text": "Anyone who has or has had an AWS account is not eligible for AWS's Free plan or Free Tier credits. They must give payment information and go on the Paid plan.",
@@ -4040,6 +4040,12 @@
           "quote": "First 50 million / month included + $1.00 / million rows",
           "url": "https://developers.cloudflare.com/durable-objects/platform/pricing/",
           "read_on": "2026-10-29"
+        },
+        {
+          "text": "On the Workers Free plan, Durable Objects allow 5 million rows read and 100,000 rows written per day. Total SQL stored data per account is limited to 5 GB. Deletes count as rows written. Key-value methods bill as rows read and written.",
+          "quote": "5 million / day",
+          "url": "https://developers.cloudflare.com/durable-objects/platform/pricing/",
+          "read_on": "2026-11-29"
         },
         {
           "text": "On the Free plan, exceeding any free limit causes further operations of that type to fail with an error. Daily free limits reset at 00:00 UTC.",
@@ -32264,12 +32270,7 @@
           "url": "https://foursquare.com/legal/terms/enterprise-developermasterterms/",
           "read_on": "2026-10-23"
         }
-      ],
-      "free_plan_excerpt": {
-        "text": "Free 30-day trial for $0 + usage Free trial for 30 days with no subscription fee – only pay for the compute and storage you use.",
-        "url": "https://foursquare.com/pricing/",
-        "read_on": "2026-11-24"
-      }
+      ]
     },
     {
       "vendor": "geoapify.com",
@@ -40243,7 +40244,7 @@
     {
       "vendor": "Exa",
       "category": "AI / ML",
-      "description": "Web search API for AI agents with Search, Contents, Answer, Monitors and Agent endpoints. The free tier gives $10 in credits each month, up to 2,500 Lite searches, resetting on the first of the month without rollover, plus a one-time $10 onboarding bonus; no credit card or other payment method required. Only a user's first team gets the free credits. Free teams get 10 QPS on search. Search costs $4 per 1,000 requests with up to 10 results for Lite, $7 for Auto, and $12 for Deep. Contents costs $1 per 1,000 pages per content type. Since October 19, 2026, Instant, Fast and Deep Reasoning are legacy search types that keep working at their current prices. Exa recommends Lite in place of Instant and Fast. Search and Contents can also be paid per request over x402 in USDC on Base or Solana, with no API key.",
+      "description": "Web search API for AI agents with Search, Contents, Answer, Monitors and Agent endpoints. The free tier gives $10 in credits each month, up to 2,500 Lite searches, resetting on the first of the month without rollover, plus a one-time $10 onboarding bonus; no credit card or other payment method required. Only a user's first team gets the free credits. Free teams get 10 QPS on search. Search costs $4 per 1,000 requests with up to 10 results for Lite, $7 for Auto, and $12 for Deep. Contents costs $1 per 1,000 pages per content type. Since October 19, 2026, Instant, Fast and Deep Reasoning are legacy search types that keep working at their current prices. Exa recommends Lite in place of Instant and Fast. Search and Contents can also be paid per request over x402 in USDC on Arc, Base, World Chain or Solana, with no API key.",
       "tier": "Free",
       "url": "https://exa.ai/docs/admin/pricing",
       "tags": [
@@ -40297,10 +40298,16 @@
           "read_on": "2026-10-06"
         },
         {
-          "text": "Exa uses anonymized data on default plans to improve its models. Zero Data Retention is available only on Enterprise plans.",
+          "text": "Exa uses anonymized data on default plans to improve its models.",
           "quote": "On default plans, we use anonymized data to make our models more accurate and useful over time.",
           "url": "https://trust.exa.ai/faq",
-          "read_on": "2026-10-06"
+          "read_on": "2026-11-29"
+        },
+        {
+          "text": "Zero Data Retention is available on Growth and Enterprise plans and enabled per team. The Growth plan is billed annually and paid upfront as prepaid credits.",
+          "quote": "Zero Data Retention (ZDR) is available on Growth and Enterprise plans and enabled per team.",
+          "url": "https://exa.ai/docs/admin/security/zero-data-retention",
+          "read_on": "2026-11-29"
         }
       ],
       "official_mcp_servers": [
@@ -40308,10 +40315,10 @@
           "kind": "remote",
           "target": "https://mcp.exa.ai/mcp",
           "transport": "HTTP",
-          "authentication": "OAuth sign-in, or an Exa API key in the x-api-key header",
+          "authentication": "OAuth sign-in, an Exa API key in the x-api-key header, or keyless search and fetch at a free rate limit",
           "doc_url": "https://exa.ai/docs/get-started/exa-mcp",
-          "source_quote": "Use Exa MCP to improve the built-in web search in ChatGPT, Claude, and MCP-compatible tools with Exa’s search capabilities, including web search, code search, Exa Agent, and Exa Connect.",
-          "read_on": "2026-10-20"
+          "source_quote": "Trying search and fetch at a free rate limit, without sign-in or API key.",
+          "read_on": "2026-11-29"
         }
       ]
     },
@@ -40784,10 +40791,10 @@
       },
       "conditions": [
         {
-          "text": "Amazon SES is available on Sign up for AWS (new). That sign-up needs no payment method for most new customers but is still reaching a limited number of customers.",
+          "text": "Amazon SES is available on Sign up for AWS (new). That sign-up needs no payment method for most new customers.",
           "quote": "The following AWS services are included in the Free Tier of Sign up for AWS (new).",
           "url": "https://docs.aws.amazon.com/accounts/latest/reference/supported-services-sign-up-new.html",
-          "read_on": "2026-10-23"
+          "read_on": "2026-11-29"
         }
       ],
       "free_plan_excerpt": {
