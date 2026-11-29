@@ -21,11 +21,11 @@
       "daily": true
     },
     "/ai-free-tiers": {
-      "hash": "569d01aa3a2c2e52",
+      "hash": "070d32f3d68ccd7d",
       "changed": "2026-11-29"
     },
     "/ai-ml-alternatives": {
-      "hash": "69dacd6062a381d0",
+      "hash": "9dbb3ec0220b318d",
       "changed": "2026-11-29"
     },
     "/alternative-to": {
@@ -1113,7 +1113,7 @@
       "changed": "2026-11-28"
     },
     "/category/ai-ml": {
-      "hash": "c7f76a9b948e46b8",
+      "hash": "d3f000ba34bb3522",
       "changed": "2026-11-29"
     },
     "/category/analytics": {
@@ -2750,7 +2750,7 @@
       "changed": "2026-11-28"
     },
     "/developers": {
-      "hash": "bbab7422a624a496",
+      "hash": "77b3f026a9a9c4f9",
       "changed": "2026-11-29"
     },
     "/digest/2022-w48": {
@@ -3152,8 +3152,8 @@
       "changed": "2026-11-24"
     },
     "/digest/2027-w04": {
-      "hash": "60bdfa9293aec410",
-      "changed": "2026-11-21"
+      "hash": "0223a9be9ab3a429",
+      "changed": "2026-11-29"
     },
     "/digest/2027-w05": {
       "hash": "1598078fe43cb646",
@@ -3339,7 +3339,7 @@
       "changed": "2026-11-29"
     },
     "/free-llm-apis": {
-      "hash": "988a1a6b4e06b1b8",
+      "hash": "b94de7babf7f7391",
       "changed": "2026-11-29"
     },
     "/free-nextjs-stack": {
@@ -3375,7 +3375,7 @@
       "daily": true
     },
     "/gemini-api-pricing-2026": {
-      "hash": "db9648910e2342ac",
+      "hash": "4b2c7fcaf72ce487",
       "changed": "2026-11-29"
     },
     "/github-actions-alternatives": {
@@ -3672,7 +3672,7 @@
       "changed": "2026-11-29"
     },
     "/reports/2027-01": {
-      "hash": "a247ee8c371fe68e",
+      "hash": "927ba7be79390062",
       "changed": "2026-11-29"
     },
     "/reports/2027-02": {
@@ -3991,8 +3991,8 @@
       "changed": "2026-11-21"
     },
     "/shutdowns/google-gemini-api-2027-01-28-gemini-3-6-flash-on-gemini-enterprise-agent-platform-formerly-vertex-ai": {
-      "hash": "707e85e4512dc3a1",
-      "changed": "2026-11-21"
+      "hash": "b2a1d8d7a3489dfe",
+      "changed": "2026-11-29"
     },
     "/shutdowns/google-gemini-api-2027-01-28-gemini-3-7-flash-on-gemini-enterprise-agent-platform-formerly-vertex-ai": {
       "hash": "1aacb3bb860e63fb",
@@ -4250,7 +4250,7 @@
       "daily": true
     },
     "/stack-check": {
-      "hash": "b0033e37c9215b25",
+      "hash": "224fddd8271f80d1",
       "changed": "2026-11-29"
     },
     "/stacks": {
