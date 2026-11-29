@@ -32250,9 +32250,9 @@
         }
       ],
       "free_plan_excerpt": {
-        "text": "Free 30-day trial for $0 + usage Free trial for 30 days with no subscription fee – only pay for the compute and storage you use.",
+        "text": "Test out Places API for free in our sandbox and then pay-as-you-go. Enjoy up to 10,000 free calls on Pro endpoints.",
         "url": "https://foursquare.com/pricing/",
-        "read_on": "2026-11-24"
+        "read_on": "2026-11-29"
       }
     },
     {
@@ -40227,7 +40227,7 @@
     {
       "vendor": "Exa",
       "category": "AI / ML",
-      "description": "Web search API for AI agents with Search, Contents, Answer, Monitors and Agent endpoints. The free tier gives $10 in credits each month, up to 2,500 Lite searches, resetting on the first of the month without rollover, plus a one-time $10 onboarding bonus; no credit card or other payment method required. Only a user's first team gets the free credits. Free teams get 10 QPS on search. Search costs $4 per 1,000 requests with up to 10 results for Lite, $7 for Auto, and $12 for Deep. Contents costs $1 per 1,000 pages per content type. Since October 19, 2026, Instant, Fast and Deep Reasoning are legacy search types that keep working at their current prices. Exa recommends Lite in place of Instant and Fast. Search and Contents can also be paid per request over x402 in USDC on Base or Solana, with no API key.",
+      "description": "Web search API for AI agents with Search, Contents, Answer, Monitors and Agent endpoints. The free tier gives $10 in credits each month, up to 2,500 Lite searches, resetting on the first of the month without rollover, plus a one-time $10 onboarding bonus; no credit card or other payment method required. Only a user's first team gets the free credits. Free teams get 10 QPS on search. Search costs $4 per 1,000 requests with up to 10 results for Lite, $7 for Auto, and $12 for Deep. Contents costs $1 per 1,000 pages per content type. Since October 19, 2026, Instant, Fast and Deep Reasoning are legacy search types that keep working at their current prices. Exa recommends Lite in place of Instant and Fast. Search and Contents can also be paid per request over x402 in USDC on Arc, Base, World Chain or Solana, with no API key.",
       "tier": "Free",
       "url": "https://exa.ai/docs/admin/pricing",
       "tags": [
@@ -40269,9 +40269,9 @@
         "reviewed": "2026-09-01"
       },
       "free_plan_excerpt": {
-        "text": "The Free Tier gives you $10 in credits (up to 2,500 Lite searches) the day you sign up, and your free balance resets to $10 on the first of every month. No payment method required.",
+        "text": "The Starter plan gives you $10 in credits (up to 2,500 Lite searches) the day you sign up, and your free balance resets to $10 on the first of every month. No payment method required.",
         "url": "https://exa.ai/docs/admin/pricing",
-        "read_on": "2026-11-17"
+        "read_on": "2026-11-29"
       },
       "conditions": [
         {
@@ -40281,10 +40281,16 @@
           "read_on": "2026-10-06"
         },
         {
-          "text": "Exa uses anonymized data on default plans to improve its models. Zero Data Retention is available only on Enterprise plans.",
+          "text": "Exa uses anonymized data on default plans to improve its models.",
           "quote": "On default plans, we use anonymized data to make our models more accurate and useful over time.",
           "url": "https://trust.exa.ai/faq",
-          "read_on": "2026-10-06"
+          "read_on": "2026-11-29"
+        },
+        {
+          "text": "Zero Data Retention is available on Growth and Enterprise plans and enabled per team. The Growth plan is billed annually and paid upfront as prepaid credits.",
+          "quote": "Zero Data Retention (ZDR) is available on Growth and Enterprise plans and enabled per team.",
+          "url": "https://exa.ai/docs/admin/security/zero-data-retention",
+          "read_on": "2026-11-29"
         }
       ],
       "official_mcp_servers": [
@@ -40292,10 +40298,10 @@
           "kind": "remote",
           "target": "https://mcp.exa.ai/mcp",
           "transport": "HTTP",
-          "authentication": "OAuth sign-in, or an Exa API key in the x-api-key header",
+          "authentication": "OAuth sign-in, an Exa API key in the x-api-key header, or keyless search and fetch at a free rate limit",
           "doc_url": "https://exa.ai/docs/get-started/exa-mcp",
-          "source_quote": "Use Exa MCP to improve the built-in web search in ChatGPT, Claude, and MCP-compatible tools with Exa’s search capabilities, including web search, code search, Exa Agent, and Exa Connect.",
-          "read_on": "2026-10-20"
+          "source_quote": "Trying search and fetch at a free rate limit, without sign-in or API key.",
+          "read_on": "2026-11-29"
         }
       ]
     },
