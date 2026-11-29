@@ -21,11 +21,11 @@
       "daily": true
     },
     "/ai-free-tiers": {
-      "hash": "2a761ddcd4970586",
+      "hash": "853ced0ed13b7fa0",
       "changed": "2026-11-29"
     },
     "/ai-ml-alternatives": {
-      "hash": "26e11fc40b92fe45",
+      "hash": "08a4a248fa959e73",
       "changed": "2026-11-29"
     },
     "/alternative-to": {
@@ -798,11 +798,11 @@
       "changed": "2026-11-29"
     },
     "/analytics-alternatives": {
-      "hash": "16e5995719ff39c3",
+      "hash": "4a74ce635b5be7f7",
       "changed": "2026-11-29"
     },
     "/analytics-free-tier-comparison-2026": {
-      "hash": "903dfe4dc7d45c8d",
+      "hash": "79f817d4b807537a",
       "changed": "2026-11-29"
     },
     "/api-development-alternatives": {
@@ -1113,11 +1113,11 @@
       "changed": "2026-11-28"
     },
     "/category/ai-ml": {
-      "hash": "3591673ec2c4eb25",
+      "hash": "78d6bfbe8d1741d5",
       "changed": "2026-11-29"
     },
     "/category/analytics": {
-      "hash": "e76a3caabd1340df",
+      "hash": "4e577e3a0f5eb051",
       "changed": "2026-11-29"
     },
     "/category/api-development": {
@@ -1153,8 +1153,8 @@
       "changed": "2026-11-29"
     },
     "/category/cloud-iaas": {
-      "hash": "6fa4b53a0779340f",
-      "changed": "2026-11-27"
+      "hash": "df31bb32b1b398d5",
+      "changed": "2026-11-29"
     },
     "/category/cloud-storage": {
       "hash": "8842c781e570ed5e",
@@ -3331,7 +3331,7 @@
       "changed": "2026-11-29"
     },
     "/free-frontend-stack": {
-      "hash": "ded29dfc8ab83369",
+      "hash": "731fb3bc4f7a1d8c",
       "changed": "2026-11-29"
     },
     "/free-go-stack": {
@@ -3339,7 +3339,7 @@
       "changed": "2026-11-29"
     },
     "/free-llm-apis": {
-      "hash": "f80881d5264eeaac",
+      "hash": "d5422f7018b8727a",
       "changed": "2026-11-29"
     },
     "/free-nextjs-stack": {
@@ -3387,16 +3387,16 @@
       "changed": "2026-11-27"
     },
     "/google-developer-program-2026": {
-      "hash": "50242a6f345222fc",
+      "hash": "6676cab3dff393ba",
       "changed": "2026-11-29"
     },
     "/groq-vs-hugging-face": {
-      "hash": "2acf2c5f1cee0c79",
-      "changed": "2026-11-19"
+      "hash": "ab002b2a0e945adb",
+      "changed": "2026-11-29"
     },
     "/groq-vs-mistral-ai": {
-      "hash": "55d53702133e9ad9",
-      "changed": "2026-11-26"
+      "hash": "49707fb51402c306",
+      "changed": "2026-11-29"
     },
     "/guides": {
       "hash": "9920f95c11e72fdd",
@@ -3423,15 +3423,15 @@
       "changed": "2026-11-29"
     },
     "/hetzner-alternatives": {
-      "hash": "38b2067b1bbb1409",
+      "hash": "631fd4dec4061bce",
       "changed": "2026-11-29"
     },
     "/hetzner-pricing-2026": {
-      "hash": "788c169f0b44ff42",
+      "hash": "eb4c69213b7d5461",
       "changed": "2026-11-29"
     },
     "/hosting-alternatives": {
-      "hash": "31379b3968819015",
+      "hash": "c08ad3d05ac3a853",
       "changed": "2026-11-29"
     },
     "/hosting-free-tier-comparison-2026": {
@@ -4250,7 +4250,7 @@
       "daily": true
     },
     "/stack-check": {
-      "hash": "7d03da1ed758b689",
+      "hash": "6e09d36fe3cda440",
       "changed": "2026-11-29"
     },
     "/stacks": {
@@ -4289,8 +4289,8 @@
       "changed": "2026-11-29"
     },
     "/storage-comparison-2026": {
-      "hash": "1780be7fa18459a4",
-      "changed": "2026-11-28"
+      "hash": "456a9d41a2434552",
+      "changed": "2026-11-29"
     },
     "/supabase-vs-firebase": {
       "hash": "bed933113e2c38f1",
@@ -4330,8 +4330,8 @@
       "daily": true
     },
     "/trends/analytics": {
-      "hash": "84ff743a263d5835",
-      "changed": "2026-11-27"
+      "hash": "217c77b1eb63b1f3",
+      "changed": "2026-11-29"
     },
     "/trends/api-development": {
       "hash": "fcd7728ea971d0f6",
@@ -6615,7 +6615,7 @@
       "changed": "2026-11-29"
     },
     "/vendor/google-analytics": {
-      "hash": "faf051336798dfd5",
+      "hash": "fcb6a4b015f6ae9b",
       "changed": "2026-11-29"
     },
     "/vendor/google-antigravity": {
@@ -8130,7 +8130,7 @@
       "changed": "2026-11-29"
     },
     "/vendor/oracle-cloud": {
-      "hash": "0cf6aa7617015c4f",
+      "hash": "9fc8717b42c8c4e5",
       "changed": "2026-11-29"
     },
     "/vendor/orama": {
