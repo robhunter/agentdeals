@@ -2,6 +2,7 @@ import { it } from "node:test";
 import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
 import { everyRouteTheSitemapPublishes } from "./sitemap-routes.ts";
+import { assertPopulationFloor } from "./population-floor.ts";
 
 const datedPages = new Set([
   "/terraform-alternatives", "/hetzner-alternatives", "/hetzner-pricing-2026",
@@ -36,7 +37,7 @@ it("checks current sitemap titles for past years at the year boundary", { timeou
         server.on("exit", code => { clearTimeout(timer); reject(new Error(`Server exited: ${code}`)); });
       });
       const routes = (await everyRouteTheSitemapPublishes(base)).filter(path => !isDatedPage(path));
-      assert.ok(routes.length > 1000, `${instant}: sitemap population`);
+      assertPopulationFloor(routes.length, 1001, `${instant}: sitemap routes checked`);
       assert.ok(routes.includes("/stacks/saas-mvp"), `${instant}: stack route included`);
       let next = 0;
       const failures: string[] = [];
