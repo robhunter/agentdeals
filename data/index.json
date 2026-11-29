@@ -1259,7 +1259,7 @@
     {
       "vendor": "Azure",
       "category": "Cloud IaaS",
-      "description": "65+ always-free services: Functions (1 million requests/month, Consumption plan), Container Apps (180,000 vCPU seconds, 360,000 GiB seconds, 2 million requests), SQL Database (10 serverless databases, 100,000 vCore seconds and 32 GB each a month), Cosmos DB (1,000 RU/s, 25 GB), App Service (10 apps), Entra ID (50,000 objects), DevOps (5 users). 12 months for new customers: B2pts v2 and B2ats v2 VMs (750 hours each), Database for PostgreSQL and Database for MySQL (750 hours each of a B1MS Flexible Server, 32 GB storage), Blob Storage (5 GB), Disk Storage (2 64 GB P6 SSDs). $200 credit for 30 days, spending limit on by default; move to pay-as-you-go to continue.",
+      "description": "65+ always-free services: Functions (1 million requests/month, Consumption plan), Container Apps (180,000 vCPU seconds, 360,000 GiB seconds, 2 million requests), SQL Database (10 serverless databases, 100,000 vCore seconds and 32 GB each a month), Cosmos DB (1,000 RU/s, 25 GB), App Service (10 apps), Entra ID (50,000 objects), DevOps (5 users). 12 months for new customers: B1s, B2pts v2 and B2ats v2 VMs (750 hours a month each), Database for PostgreSQL and Database for MySQL (750 hours each of a B1MS Flexible Server, 32 GB storage), Blob Storage (5 GB), Disk Storage (2 64 GB P6 SSDs). $200 credit for 30 days, spending limit on by default; move to pay-as-you-go to continue.",
       "tier": "Free Tier",
       "url": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account",
       "tags": [
