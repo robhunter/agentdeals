@@ -1259,7 +1259,7 @@
     {
       "vendor": "Azure",
       "category": "Cloud IaaS",
-      "description": "65+ always-free services: Functions (1 million requests/month, Consumption plan), Container Apps (180,000 vCPU seconds, 360,000 GiB seconds, 2 million requests), SQL Database (10 serverless databases, 100,000 vCore seconds and 32 GB each a month), Cosmos DB (1,000 RU/s, 25 GB), App Service (10 apps), Entra ID (50,000 objects), DevOps (5 users). 12 months for new customers: B2pts v2 and B2ats v2 VMs (750 hours each), Database for PostgreSQL and Database for MySQL (750 hours each of a B1MS Flexible Server, 32 GB storage), Blob Storage (5 GB), Disk Storage (2 64 GB P6 SSDs). $200 credit for 30 days, spending limit on by default; move to pay-as-you-go to continue.",
+      "description": "65+ always-free services: Functions (1 million requests/month, Consumption plan), Container Apps (180,000 vCPU seconds, 360,000 GiB seconds, 2 million requests), SQL Database (10 serverless databases, 100,000 vCore seconds and 32 GB each a month), Cosmos DB (1,000 RU/s, 25 GB), App Service (10 apps), Entra ID (50,000 objects), DevOps (5 users). 12 months for new customers: B1s, B2pts v2 and B2ats v2 VMs (750 hours a month each), Database for PostgreSQL and Database for MySQL (750 hours each of a B1MS Flexible Server, 32 GB storage), Blob Storage (5 GB), Disk Storage (2 64 GB P6 SSDs). $200 credit for 30 days, spending limit on by default; move to pay-as-you-go to continue.",
       "tier": "Free Tier",
       "url": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account",
       "tags": [
@@ -8470,7 +8470,15 @@
         "text": "Tier 3 $10k Get started with $10k in credits to build and launch your product, no minimum funding required. Criteria Bootstrapped or self-funded Under $1M raised Benefits Credits: $10k",
         "url": "https://www.cloudflare.com/startups/",
         "read_on": "2026-11-02"
-      }
+      },
+      "conditions": [
+        {
+          "text": "Cloudflare for Startups requires a Cloudflare account with a valid payment method on file. Overages are billed automatically. When credits expire after up to one year, Cloudflare bills the card on file unless the startup signs a contract for prepaid services.",
+          "quote": "You will be automatically billed for any overages. You will be required to create a Cloudflare account and upload a valid payment method on file. Your use of our services is also subject to cloudflare.com/terms/. The Startup Plan does not include a service level agreement. Upon expiration of credits, Cloudflare will bill your credit card on file unless you enter into a contract for prepaid services.",
+          "url": "https://www.cloudflare.com/startups/",
+          "read_on": "2026-11-29"
+        }
+      ]
     },
     {
       "vendor": "Amazon Kiro (AWS Startups)",
@@ -11117,10 +11125,10 @@
           ]
         },
         {
-          "text": "A tailnet created with a custom email domain counts as business use and starts a free trial instead of the Personal plan.",
-          "quote": "If you create a tailnet with a custom domain, it's considered business use, and you'll be automatically enrolled in a free trial.",
+          "text": "Tailscale counts a tailnet created with a custom domain as business use and starts a 14-day Enterprise trial. If no plan is chosen after 14 days, the tailnet keeps working but blocks new users, devices, and auth keys. Personal users can choose the Free plan from the Plans page.",
+          "quote": "If you create a tailnet with a custom domain, it's considered business use, and you'll be automatically enrolled in a free trial. … If you haven't selected a plan after 14 days, your existing tailnet keeps working. Existing users and devices remain connected, and you can continue using your network. Until you choose a plan, however, some changes are restricted. These changes include, but are not limited to: New users and devices cannot become active. Pending users and devices cannot be approved. New auth keys cannot be created.",
           "url": "https://tailscale.com/pricing",
-          "read_on": "2026-10-04"
+          "read_on": "2026-11-29"
         }
       ],
       "free_plan_excerpt": {
@@ -11964,7 +11972,7 @@
     {
       "vendor": "CurrencyFreaks",
       "category": "Dev Utilities",
-      "description": "Currency exchange rate API — free tier: 1,000 API requests/month, 170+ response currencies, daily updated rates, USD base currency only (paid plans unlock all base currencies). Includes latest rates and historical data endpoints.",
+      "description": "CurrencyFreaks is a currency exchange rate API. Open Rates is free with no account or API key. It gives daily rates from 127 central banks and official sources for 170 currencies, any base currency, past dates, at one URL. API keys need a paid plan. Starter is $9.99 a month with hourly updates. CurrencyFreaks' terms say it offers no free plan or free trial.",
       "tier": "Free",
       "url": "https://currencyfreaks.com/pricing.html",
       "tags": [
@@ -11988,7 +11996,15 @@
         "text": "Open Rates Free currency API, no signup required No account needed. Daily rates blended from 127 central banks and official sources, served from one free URL.",
         "url": "https://currencyfreaks.com/pricing.html",
         "read_on": "2026-11-29"
-      }
+      },
+      "conditions": [
+        {
+          "text": "Under CurrencyFreaks' terms, Open Rates data may be used inside your own product, but showing the rates themselves to your users or redistributing them needs the distribution licence, which only Enterprise includes. Open Rates allows caching only.",
+          "quote": "every paid plan includes a commercial licence, so you may use the data inside your own products and show your users the results you build from it. Showing the data itself to your users, or redistributing or reselling it, needs the distribution licence, which is included only in Enterprise. The same rules cover the free Open Rates API.",
+          "url": "https://currencyfreaks.com/tos",
+          "read_on": "2026-11-29"
+        }
+      ]
     },
     {
       "vendor": "MailboxValidator",
@@ -42116,6 +42132,12 @@
           "quote": "we charge a small $0.005 USD/hour fee for static IPs not attached to an instance for more than 1 hour.",
           "url": "https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-frequently-asked-questions-faq-billing-and-account-management.html",
           "read_on": "2026-10-06"
+        },
+        {
+          "text": "On AWS's Free account plan the account closes automatically six months after sign-up or when the credits are used up, whichever comes first, and its resources stop with it; AWS keeps the content for 90 days, and upgrading to a Paid plan within that time keeps the account.",
+          "quote": "Your free account plan ends after six months or when your credits are fully used - whichever occurs first. … After your free account plan expires, your account closes automatically, and you lose access to your resources and data. AWS retains your content for 90 days before permanently deleting your account and all associated resources. To maintain your account access, you can upgrade to a Paid account plan with pay-as-you-go pricing within 90 days.",
+          "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/free-tier-plans.html",
+          "read_on": "2026-11-29"
         }
       ],
       "source_check": {
