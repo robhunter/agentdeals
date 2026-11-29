@@ -256,11 +256,6 @@
   },
   {
     "card_date": "2026-12-01",
-    "card_title": "Railway's Config as Code (railway.json and railway.toml)",
-    "entry": "Railway's Config as Code (railway.json and railway.toml) (December 1, completed; it stopped working for services that still used it; the replacement is Infrastructure as Code in a .railway/railway.ts file; the command \"railway config migrate --apply\" writes that file from existing railway.json or railway.toml files; Railway keeps running)"
-  },
-  {
-    "card_date": "2026-12-01",
     "card_title": "remove.bg's self-service API and website",
     "entry": "remove.bg's self-service API and website (December 1, completed; the self-service API stopped accepting requests at 9:00 CET; the standalone website and accounts closed; unused pay-as-you-go credits expired; background removal moved to Canva and the API to Leonardo.Ai's API; Enterprise API contracts continue)"
   },
