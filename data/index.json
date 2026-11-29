@@ -11663,7 +11663,7 @@
     {
       "vendor": "Prisma Accelerate",
       "category": "Databases",
-      "description": "Global query cache and connection pool for Prisma ORM, retiring December 1, 2026. Every plan includes 60,000 cache operations a month, with no overage rate on Free. Also available: Prisma Postgres, which continues after that date, has a Free plan with 200,000 operations a month, 2 GB of storage, 50 databases and 10 pooled connections, with no credit card required.",
+      "description": "Global query cache and connection pool for Prisma ORM, retiring December 1, 2026 for databases outside Prisma Postgres, while hosted connections for Prisma Postgres keep working after that date. Every plan includes 60,000 cache operations a month, with no overage rate on Free. Also available: Prisma Postgres, which continues after that date, has a Free plan with 200,000 operations a month, 2 GB of storage, 50 databases and 10 pooled connections, with no credit card required.",
       "tier": "Free",
       "url": "https://www.prisma.io/pricing",
       "tags": [
@@ -11689,10 +11689,10 @@
       },
       "conditions": [
         {
-          "text": "Prisma Accelerate, including hosted Accelerate connections for Prisma Postgres, is retired on December 1, 2026, and the Prisma Console no longer offers Accelerate for new setups.",
-          "quote": "Accelerate is retired on December 1, 2026, including Prisma Postgres connections that go through it. The Console no longer offers Accelerate for new setups.",
+          "text": "Accelerate in front of your own database retires on December 1, 2026. Hosted Accelerate connections for Prisma Postgres keep working after that date, and Prisma will give at least 30 days' notice before a new cutoff.",
+          "quote": "Hosted Accelerate connections for Prisma Postgres, which use prisma+postgres://accelerate.prisma-data.net URLs, keep working after December 1, 2026, and we'll give at least 30 days' notice before a new cutoff. December 1, 2026 still applies to Accelerate in front of your own database.",
           "url": "https://www.prisma.io/changelog/2026-10-02",
-          "read_on": "2026-10-12"
+          "read_on": "2026-11-29"
         }
       ],
       "free_plan_excerpt": {
