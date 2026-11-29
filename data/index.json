@@ -989,10 +989,10 @@
           "read_on": "2026-11-23"
         },
         {
-          "text": "Fly.io offers Sprites, its Linux VMs for AI agents, with a one-time $30 trial credit.",
-          "quote": "Each user can grant one $30 trial credit, and each org can receive at most one.",
-          "url": "https://fly.io/sprites/",
-          "read_on": "2026-11-03"
+          "text": "Fly.io offers Sprites, its Linux VMs for AI agents. A new Free plan organization that adds a card also gets a $30 Sprites credit, used before the $5.",
+          "quote": "New Free organizations with a card also get the $30 Sprites credit, which is used before the $5.",
+          "url": "https://docs.fly.io/about/free-plan",
+          "read_on": "2026-11-29"
         }
       ],
       "payment_protocols": [
@@ -5635,7 +5635,7 @@
     {
       "vendor": "PostHog",
       "category": "Analytics",
-      "description": "1M analytics events, 5K session recordings, 1M feature flag requests, experiments billed with feature flags, 100K error tracking exceptions, 1,500 survey responses, 10 GB of logs, 100K AI observability (LLM tracing) events shared with evaluations, 1M data warehouse source rows, 10K destination events and 1M rows, 10K workflow messages per channel, 500 PostHog AI credits worth $5. All allowances reset monthly. The same allowance applies with or without a card on file. No credit card is required.",
+      "description": "1M analytics events, 5K session recordings, 1M feature flag requests, experiments billed with feature flags, 100K error tracking exceptions, 1,500 survey responses, 10 GB of logs, 100K AI observability (LLM tracing) events shared with evaluations, 1M data warehouse source rows, 10K destination events and 1M rows, 10K workflow messages per channel, 500 PostHog AI credits worth $5, 2,500 Replay Vision credits worth $25, 2,000 PostHog Desktop (beta) credits worth $20. All allowances reset monthly. The same allowance applies with or without a card on file. No credit card is required.",
       "tier": "Free",
       "url": "https://posthog.com/pricing",
       "tags": [
@@ -30069,7 +30069,7 @@
     {
       "vendor": "plot.ly",
       "category": "Storage",
-      "description": "Graph and share your data. Plotly's Free plan is $0 with no credit card required: a 10 Plotly credit trial (additional credits are $1 each), 1 Creator seat, 3 private viewers and 10 Dash or Plotly Studio apps.",
+      "description": "Graph and share your data. Plotly's Free plan is $0 with no credit card required: a 10 Plotly credit trial (additional credits are $1 each), 1 Creator seat, 3 private viewers, 10 Dash or Plotly Studio apps and 1,000 Plotly charts.",
       "tier": "Free",
       "url": "https://plotly.com/pricing",
       "tags": [
@@ -42263,7 +42263,7 @@
     {
       "vendor": "Fly.io Sprites",
       "category": "Cloud Hosting",
-      "description": "$30 in free trial credit, one per user and at most one per org. Sprites are persistent, hardware-isolated Linux VMs on Fly.io for AI agents, dev environments and untrusted code, with sign-in through a Fly.io account. Compute is billed only while a Sprite runs; it pauses after about 30 seconds idle, and a paused Sprite costs nothing beyond its storage. Rates are $0.0385 per CPU-hour, $0.021875 per GB-hour of memory, $0.000683 per GB-hour of hot storage while awake and $0.000027 per GB-hour of cold storage. There is no per-Sprite charge, and bandwidth is not metered. Each Sprite has up to 8 vCPUs and 100 GB of storage. Fly.io does not say whether the credit needs a card.",
+      "description": "$30 Sprites credit for a new Fly.io Free plan organization once it adds a card, used before the Free plan's $5 of usage a month. Without a card, a new account gets a one-time $1 credit that lasts 7 days. The Free plan allows up to 3 Sprites. Sprites are persistent, hardware-isolated Linux VMs on Fly.io for AI agents, dev environments and untrusted code, with sign-in through a Fly.io account. Compute is billed only while a Sprite runs; it pauses after about 30 seconds idle, and a paused Sprite costs nothing beyond its storage. Rates are $0.0385 per CPU-hour, $0.021875 per GB-hour of memory, $0.000683 per GB-hour of hot storage while awake and $0.000027 per GB-hour of cold storage. There is no per-Sprite charge, and bandwidth is not metered. Each Sprite has up to 8 vCPUs and 100 GB of storage.",
       "tier": "Free Credits",
       "url": "https://fly.io/sprites/",
       "tags": [
@@ -42320,7 +42320,7 @@
     {
       "vendor": "Cloudflare Vectorize",
       "category": "Databases",
-      "description": "Vectorize is Cloudflare's vector database for Workers. Workers Free includes 30 million queried vector dimensions per month and 5 million stored vector dimensions (about 6,500 vectors of 768 dimensions, or about 3,250 vectors of 1,536 dimensions). It allows 100 indexes. Workers Paid includes 50 million queried dimensions per month and 10 million stored dimensions. Overage is $0.01 per million queried dimensions and $0.05 per 100 million stored dimensions. CPU, memory and active index hours are not billed. Each vector can have up to 1536 dimensions. Each index can hold up to 20 million vectors.",
+      "description": "Vectorize is Cloudflare's vector database for Workers. Workers Free includes 30 million queried vector dimensions per month and 5 million stored vector dimensions (about 6,500 vectors of 768 dimensions, or about 3,250 vectors of 1,536 dimensions). It allows 100 indexes. Workers Paid includes 50 million queried dimensions per month, 10 million stored dimensions and 50,000 indexes per account, then $0.10 a month for each additional index. Overage is $0.01 per million queried dimensions and $0.05 per 100 million stored dimensions. CPU, memory and active index hours are not billed. Each vector can have up to 1536 dimensions. Each index can hold up to 20 million vectors.",
       "tier": "Free",
       "url": "https://developers.cloudflare.com/vectorize/platform/pricing/",
       "tags": [
