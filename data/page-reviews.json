@@ -2138,8 +2138,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 180,
-      "table_figures_from_records": 32,
+      "table_figures": 181,
+      "table_figures_from_records": 33,
       "tables": [
         {
           "label": "1. Every Cloud Plan, Priced Today",
@@ -2153,8 +2153,8 @@
         },
         {
           "label": "6. Alternatives Comparison",
-          "figures": 66,
-          "from_records": 32
+          "figures": 67,
+          "from_records": 33
         }
       ],
       "reads_changes": true,
@@ -2857,13 +2857,13 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 28,
-      "table_figures_from_records": 3,
+      "table_figures": 29,
+      "table_figures_from_records": 4,
       "tables": [
         {
           "label": "Main Comparison Table",
-          "figures": 6,
-          "from_records": 0
+          "figures": 7,
+          "from_records": 1
         },
         {
           "label": "The DevSecOps Cost Trap",
