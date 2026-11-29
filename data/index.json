@@ -11689,7 +11689,7 @@
       },
       "conditions": [
         {
-          "text": "Accelerate in front of your own database retires on December 1, 2026. Hosted Accelerate connections for Prisma Postgres keep working after that date, and Prisma will give at least 30 days' notice before a new cutoff.",
+          "text": "Accelerate in front of your own database retires on December 1, 2026, while hosted Accelerate connections for Prisma Postgres keep working after that date. Prisma will give at least 30 days' notice before a new cutoff for those connections.",
           "quote": "Hosted Accelerate connections for Prisma Postgres, which use prisma+postgres://accelerate.prisma-data.net URLs, keep working after December 1, 2026, and we'll give at least 30 days' notice before a new cutoff. December 1, 2026 still applies to Accelerate in front of your own database.",
           "url": "https://www.prisma.io/changelog/2026-10-02",
           "read_on": "2026-11-29"
