@@ -640,10 +640,10 @@ function movedOnlyBetweenDatedSections(before: Surfaces, after: Surfaces, vendor
     .every(entry => entry.date === after.day);
   if (!lost.every(heading => before.datedHeadings.includes(heading)
     || (heading === "Upcoming Changes" && tableLossDated)
-    || promotesOverflowEntry(before, after, vendor, heading))) return false;
+    || promotesOverflowEntry(before, after, vendor, heading)
+    || promotesOverflowAlternative(before, after, vendor, heading))) return false;
   const sentTo = headingsADeclarationSendsThemTo(before, after, lost);
   return gained.every(heading => after.datedHeadings.includes(heading) || sentTo.has(heading)
-    || (heading === "Upcoming Changes" && lost.some(source => promotesOverflowEntry(before, after, vendor, source)))
     || entersItsEffectiveMonth(before, after, vendor, heading)
     || entersDeclaredTimeline(before, after, vendor, heading)
     || tableDestinations.has(heading)
@@ -680,6 +680,15 @@ function promotesOverflowEntry(before: Surfaces, after: Surfaces, vendor: string
     && after.timelineEntries.filter(next => next.heading === "Upcoming Changes" && next.vendor === vendor && next.date === entry.date).length
       - before.timelineEntries.filter(previous => previous.heading === "Upcoming Changes" && previous.vendor === vendor && previous.date === entry.date).length
       >= entries.filter(previous => previous.date === entry.date).length);
+}
+
+function promotesOverflowAlternative(before: Surfaces, after: Surfaces, vendor: string, heading: string): boolean {
+  const entries = before.timelineAlternatives.filter(entry => entry.heading === heading && entry.vendor === vendor);
+  return entries.length > 0 && entries.every(entry =>
+    promotesOverflowEntry(before, after, entry.owner, heading)
+    && after.timelineAlternatives.filter(next => next.heading === "Upcoming Changes" && next.vendor === vendor && next.owner === entry.owner && next.date === entry.date).length
+      - before.timelineAlternatives.filter(previous => previous.heading === "Upcoming Changes" && previous.vendor === vendor && previous.owner === entry.owner && previous.date === entry.date).length
+      >= entries.filter(previous => previous.owner === entry.owner && previous.date === entry.date).length);
 }
 
 function entersDeclaredTimeline(before: Surfaces, after: Surfaces, vendor: string, heading: string): boolean {
@@ -1151,6 +1160,16 @@ describe("a scheduled entry enters space freed in Upcoming Changes", () => {
       assert.deepEqual(movesWithNoDatedReason(withOlder("2026-10-19", "", entry()), withOlder("2026-10-20", entry(), "")), []);
       const moved = surfacesOf(`<title>Changes</title>${section("March 2027", entry())}${older}`, "2026-10-20");
       assert.ok(movesWithNoDatedReason(withOlder("2026-10-19", "", entry()), moved).includes("alfa"));
+    });
+
+    it(`${layout}: explains promotion of an alternative while another month keeps it`, () => {
+      const alternative = `<div class="${layout}-alts">Alternatives: <a href="/vendor/alfa">alfa</a></div>`;
+      const owner = entry("bravo").replace(/<\/div>$/, `${alternative}</div>`);
+      const older = section("April 2026", entry("alfa", "2026-04-04"));
+      const withOlder = (day: string, upcoming: string, month: string) =>
+        surfacesOf(`<title>Changes</title>${section("Upcoming Changes", `<p>${rule}</p>${upcoming}${day === "2026-10-19" ? overflow() : ""}`)}${section("April 2027", month)}${older}`, day);
+      assert.deepEqual(movesWithNoDatedReason(withOlder("2026-10-19", "", owner), withOlder("2026-10-20", owner, "")), []);
+      assert.ok(movesWithNoDatedReason(withOlder("2026-10-19", "", owner), withOlder("2026-10-20", entry("bravo"), "")).includes("alfa"));
     });
 
     it(`${layout}: counts distinct records sharing a vendor and effective date`, () => {
