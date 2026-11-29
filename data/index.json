@@ -5400,10 +5400,10 @@
           "operating_detail": true
         },
         {
-          "text": "Mistral may train on inputs and outputs from Labs or Preview Models, which its Commercial Terms define as experimental, preview or pre-release models identified as such, including those with the \"labs\" prefix, even if you opted out or use zero data retention. DeepSeek V4.1 Flash and the Voxtral 3 audio models are public previews. Mistral Large 4 has been generally available since about 2026-11-05.",
+          "text": "An API training opt-out applies to generally available models such as Mistral Large 4, but not to Labs or Preview Models such as DeepSeek V4.1 Flash. Mistral may train on inputs and outputs from Labs or Preview Models, which its Commercial Terms define as experimental, preview or pre-release models identified as such, including those with the \"labs\" prefix, even if you opted out or use zero data retention. DeepSeek V4.1 Flash and the Voxtral 3 audio models are public previews. Mistral Large 4 has been generally available since about 2026-11-05.",
           "quote": "the opt-out preferences you selected for other Mistral AI Products (including through zero data retention) does not apply to Labs or Preview Models.",
           "url": "https://legal.mistral.ai/terms/commercial-terms-of-service",
-          "read_on": "2026-10-11"
+          "read_on": "2026-11-29"
         },
         {
           "text": "Le Chat is now called Vibe. \"Vibe is the new name for what you knew as le Chat.\" Accounts and plans moved over. A Le Chat Pro subscription is now Mistral Pro.",
@@ -5447,10 +5447,10 @@
           "operating_detail": true
         },
         {
-          "text": "Only Priority Tier has an uptime SLA of 99.5%. It requires account setup with Mistral and custom per-model limits. Standard and Batch tiers have no SLA.",
+          "text": "Priority Tier requires account setup with Mistral and model-specific Priority Tier rate limits. It routes eligible API requests ahead of Standard Tier traffic during high load. Mistral's page no longer states an uptime SLA for any tier. On 2026-11-16 it listed 99.5% for Priority Tier.",
           "quote": "Priority Tier requires account setup with Mistral.",
           "url": "https://docs.mistral.ai/inference/priority-tier",
-          "read_on": "2026-11-04",
+          "read_on": "2026-11-29",
           "operating_detail": true
         }
       ],

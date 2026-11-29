@@ -131,7 +131,7 @@
     },
     {
       "heading": "What are the Mistral API rate limits?",
-      "text": "Mistral publishes no rate-limit numbers. Limits apply to each Workspace and are shared by every API key in it: requests per second, tokens per minute and tokens per month. Each organization sees its own limits in Admin Panel > API > Limits. Mistral's help center (2026-08-12) says enabling pay-as-you-go unlocks Tier 1. With pay-as-you-go, tiers upgrade automatically based on the cumulative billed amount: Tier 2 over $20 billed, Tier 3 over $100, Tier 4 over $500. Over $2,000 billed, contact support for higher limits. Adding credits does not raise your rate limits. Priority Tier has a 99.5% uptime SLA and needs setup with Mistral. Standard and Batch have no SLA."
+      "text": "Mistral publishes no rate-limit numbers. Limits apply to each Workspace and are shared by every API key in it: requests per second, tokens per minute and tokens per month. Each organization sees its own limits in Admin Panel > API > Limits. Mistral's help center (2026-08-12) says enabling pay-as-you-go unlocks Tier 1. With pay-as-you-go, tiers upgrade automatically based on the cumulative billed amount: Tier 2 over $20 billed, Tier 3 over $100, Tier 4 over $500. Over $2,000 billed, contact support for higher limits. Adding credits does not raise your rate limits. Priority Tier requires account setup with Mistral. It routes eligible API requests ahead of Standard Tier traffic during high load. Mistral's Priority Tier page no longer states an uptime SLA. On 2026-11-16 it listed 99.5% for Priority Tier."
     },
     {
       "heading": "Where does Mistral process API requests?",
