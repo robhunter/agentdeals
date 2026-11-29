@@ -10541,7 +10541,7 @@
     {
       "vendor": "Brave Search API",
       "category": "AI / ML",
-      "description": "$5 in free credits every month, applied automatically. Brave's \"up to $20\" figure is $5 on each of four plans: Search, Answers, Spellcheck and Autosuggest. Search is $5 per 1,000 requests; Answers is $4 per 1,000 requests plus $5 per million tokens. Web search, news, videos, images, LLM context endpoints. 50 queries/sec. Credit card required. The earlier free plan (2,000 queries/mo) ended Feb 2026. The tools of Brave's MCP server include brave_web_search, brave_news_search, brave_image_search, brave_llm_context and brave_answers. brave_answers requires an Answers plan. On November 19, 2026, Brave deprecated brave_summarizer. It still works for existing Pro AI subscribers. New integrations should use brave_answers.",
+      "description": "$5 in free credits every month, applied automatically. Brave's \"up to $20\" figure is $5 on each of four plans: Search, Answers, Spellcheck and Autosuggest. Search is $5 per 1,000 requests; Answers is $4 per 1,000 requests plus $5 per million tokens. Web search, news, videos, images, LLM context endpoints. The Search plan allows 50 queries per second, and the Answers plan allows 2 queries per second. Credit card required. The earlier free plan (2,000 queries/mo) ended Feb 2026. The tools of Brave's MCP server include brave_web_search, brave_news_search, brave_image_search, brave_llm_context and brave_answers. brave_answers requires an Answers plan. On November 19, 2026, Brave deprecated brave_summarizer. It still works for existing Pro AI subscribers. New integrations should use brave_answers.",
       "tier": "Free",
       "url": "https://brave.com/search/api/",
       "tags": [
@@ -10897,10 +10897,10 @@
           "operating_detail": true
         },
         {
-          "text": "Free PythonAnywhere accounts can access api.openai.com, api.anthropic.com, .googleapis.com, api.groq.com, api.mistral.ai, api.deepseek.com, openrouter.ai, api.together.xyz, api.x.ai and api-inference.huggingface.co. Paid accounts have unrestricted access.",
+          "text": "Free PythonAnywhere accounts reach only allowlisted sites. These include api.openai.com, .openai.azure.com, api.anthropic.com, .googleapis.com, .amazonaws.com, api.groq.com, api.mistral.ai, api.deepseek.com, openrouter.ai, api.together.xyz, api.x.ai, api-inference.huggingface.co, router.huggingface.co, api.cohere.com, api.perplexity.ai, api.replicate.com, api.cerebras.ai, api.fireworks.ai, integrate.api.nvidia.com, api.sambanova.ai, api.deepinfra.com, api.cloudflare.com and api.ai21.com. PythonAnywhere takes suggestions for additions to the allowlist, and paid accounts have unrestricted access.",
           "quote": "The following sites are allowlisted for free PythonAnywhere accounts.",
           "url": "https://www.pythonanywhere.com/whitelist/",
-          "read_on": "2026-11-07",
+          "read_on": "2026-11-29",
           "operating_detail": true
         },
         {
@@ -26446,23 +26446,18 @@
         ],
         "reviewed": "2026-08-31"
       },
-      "free_plan_excerpt": {
-        "text": "Sandbox Free No card needed Start free 2 services, 2 jobs, and 1 database Up to $20/mo of resources on Northflank Cloud 1 BYOC cluster, up to 12 vCPU and 48 GB Always on, no sleeping",
-        "url": "https://northflank.com/pricing",
-        "read_on": "2026-11-17"
-      },
       "conditions": [
         {
-          "text": "Northflank's pricing page lists the free Sandbox as \"No card needed\".",
-          "quote": "No card needed",
+          "text": "Northflank's free Sandbox plan requires a valid payment method to help prevent abuse. Entering a card only verifies the card, and a card is charged at the end of the billing cycle.",
+          "quote": "A valid payment method is required to help prevent abuse.",
           "url": "https://northflank.com/pricing",
-          "read_on": "2026-10-23"
+          "read_on": "2026-11-29"
         },
         {
-          "text": "Northflank's billing docs still say all users must add a payment method to start creating resources, regardless of plan.",
+          "text": "All users must add a payment method to start creating resources on Northflank, regardless of plan, to verify identity and prevent malicious use.",
           "quote": "all users must add a payment method to start creating resources on Northflank, regardless of plan selection.",
           "url": "https://northflank.com/docs/v1/application/billing/pricing-on-northflank",
-          "read_on": "2026-10-23"
+          "read_on": "2026-11-29"
         },
         {
           "text": "Northflank says the free Developer Sandbox is for exploring the platform, hobby projects and testing ideas, and should not be used for production applications.",
@@ -30783,7 +30778,7 @@
     {
       "vendor": "framer.com",
       "category": "Design",
-      "description": "Website builder with a visual editor, CMS and hosting. The Free plan is $0 and publishes on a free Framer domain with 1 GB of monthly bandwidth. It gives 500 AI credits a month for workspaces with no paid subscription. Projects on the Free plan get 10 CMS collections, 1,000 pages and 5 MB file uploads, and up to three editors can collaborate. Framer says the Free plan is ideal for non-commercial use. A custom domain needs a paid plan. Basic is $10 a month billed yearly or $15 billed monthly. Pro is $30 a month billed yearly or $45 billed monthly.",
+      "description": "Website builder with a visual editor, CMS and hosting. The Free plan is $0 and publishes on a free Framer domain with 5 GB of monthly bandwidth. It gives 500 AI credits a month for workspaces with no paid subscription. Projects on the Free plan get 10 CMS collections, 1,000 pages and 5 MB file uploads, and up to three editors can collaborate. Framer says the Free plan is ideal for non-commercial use. A custom domain needs a paid plan. Basic is $10 a month billed yearly or $15 billed monthly. Pro is $30 a month billed yearly or $45 billed monthly.",
       "tier": "Free",
       "url": "https://www.framer.com/pricing",
       "tags": [
@@ -36994,7 +36989,7 @@
     {
       "vendor": "Lovable",
       "category": "AI Coding",
-      "description": "AI app builder (formerly GPT Engineer) — The free plan includes a daily grant of 5 build credits (up to 30 a month), plus monthly grants of 20 Cloud credits. The free plan also grants 4 credits usable by AI features built into user apps, to try the feature before subscribing.",
+      "description": "AI app builder (formerly GPT Engineer) — The free plan includes a daily grant of 5 build credits (up to 30 a month), plus monthly grants of 20 Cloud credits. It also grants monthly credits for AI features in your apps, so you can try them before you subscribe, and 1 credit a month for connectors billed by Lovable.",
       "tier": "Free",
       "url": "https://lovable.dev/pricing",
       "tags": [
@@ -39650,7 +39645,7 @@
     {
       "vendor": "DaVinci Resolve",
       "category": "Design & Creative",
-      "description": "Full professional video editor. Multi-track timeline. Color grading. Fairlight audio editing. Fusion visual effects. Limited to UHD resolution (no 8K). No multi-GPU, HDR tools, or team collaboration on free. No watermark.",
+      "description": "DaVinci Resolve is a full professional video editor with a multi-track timeline, colour grading, Fairlight audio and Fusion effects. The free version works with 8-bit video formats at up to 60fps in resolutions up to Ultra HD 3840 x 2160 and includes multi-user collaboration and HDR grading. Studio ($295) adds the DaVinci AI Neural Engine, more Resolve FX, support for 10-bit video up to 120fps and resolutions beyond 4K. There is no watermark.",
       "tier": "Free",
       "url": "https://www.blackmagicdesign.com/products/davinciresolve",
       "tags": [
