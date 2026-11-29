@@ -5,6 +5,8 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { createDocument } from "@mixmark-io/domino";
+import { yearGuideRedirect } from "../dist/year-guide-redirect.js";
+import { assertPopulationFloor } from "./population-floor.ts";
 
 const paths: string[] = JSON.parse(readFileSync("test/fixtures/rollover-guide-paths.json", "utf8"));
 const pathSet = new Set(paths);
@@ -12,23 +14,40 @@ const years = (text: string) => new Set(text.match(/(?<!\d)20\d{2}(?!\d)/g) ?? [
 const historicalExemptions = [
   { target: "/accounting-software-pricing-2026", text: "QuickBooks, Xero, FreshBooks raised prices in 2026", reason: "These increases happened in 2026." },
   { target: "/supabase-vs-firebase", text: "Firebase had major free tier changes in early 2026", reason: "The changes happened in 2026." },
+  { target: "/free-tier-tracker", text: "All Q1 2026 Changes", reason: "The link names a historical quarter." },
 ];
 const normalized = (text: string) => text.replace(/\s+/g, " ").trim();
 
-function internalPath(anchor: Element): string | null {
+function internalPath(anchor: Element, source: string): string | null {
   const href = anchor.getAttribute("href");
   if (!href) return null;
-  const url = new URL(href, "http://localhost");
-  return url.origin === "http://localhost" ? url.pathname : null;
+  try {
+    const url = new URL(href, `https://agentdeals.dev${source}`);
+    return url.origin === "https://agentdeals.dev" || url.origin === "http://localhost" ? url.pathname : null;
+  } catch {
+    return null;
+  }
 }
 
-function attachedText(anchor: Element): string {
+function attachedText(anchor: Element, source: string): string {
   const container = anchor.closest("li, p, div, dd, td");
-  if (container && [...container.querySelectorAll("a[href]")].filter(link => internalPath(link) !== null).length === 1) {
+  if (container && [...container.querySelectorAll("a[href]")].filter(link => internalPath(link, source) !== null).length === 1) {
     return normalized(container.textContent ?? "");
   }
   return normalized(anchor.textContent ?? "");
 }
+
+it("resolves internal guide links and attaches only single-link blurbs", () => {
+  const page = createDocument(`<p><a href="../auth-comparison-2026?x=1#section">Guide</a> 2026 <a href="https://example.com/">source</a></p>
+    <p><a href="https://agentdeals.dev/cloud-free-tier-comparison-2026">Cloud</a> 2026 <a href="/other">other</a></p>
+    <p><a href="http://[invalid">Bad</a></p>`);
+  const [relative, , absolute, , malformed] = page.querySelectorAll("a[href]");
+  assert.equal(internalPath(relative, "/folder/page"), "/auth-comparison-2026");
+  assert.equal(attachedText(relative, "/folder/page"), "Guide 2026 source");
+  assert.equal(internalPath(absolute, "/folder/page"), "/cloud-free-tier-comparison-2026");
+  assert.equal(attachedText(absolute, "/folder/page"), "Cloud");
+  assert.equal(internalPath(malformed, "/folder/page"), null);
+});
 
 it("keeps years in guide links and their blurbs aligned with destination titles", { timeout: 180000 }, async () => {
   assert.equal(paths.length, 88);
@@ -69,13 +88,14 @@ it("keeps years in guide links and their blurbs aligned with destination titles"
       let checked = 0;
       for (const [source, page] of pages) {
         for (const anchor of page.querySelectorAll("a[href]")) {
-          const target = internalPath(anchor);
+          const path = internalPath(anchor, source);
+          const target = path && (yearGuideRedirect(path, new Date(instant)) ?? path);
           if (!target || !pathSet.has(target)) continue;
           const old = baselineYears.get(target)!;
           if (!old.size) continue;
           checked++;
           const current = years(pages.get(target)!.title);
-          const text = attachedText(anchor);
+          const text = attachedText(anchor, source);
           let historical = text
             .replace(/(?:January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\.?\s+(?:\d{1,2},?\s+)?20\d{2}\b/gi, "")
             .replace(/\b\d{1,2}(?:st|nd|rd|th)?\s+(?:of\s+)?(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+20\d{2}\b/gi, "")
@@ -88,7 +108,7 @@ it("keeps years in guide links and their blurbs aligned with destination titles"
           }
         }
       }
-      assert.ok(checked > 1000, `${instant}: guide links checked`);
+      assertPopulationFloor(checked, 1001, `${instant}: guide links checked`);
       assert.deepEqual([...failures], [], `${instant}: stale years`);
     }
   } finally {
