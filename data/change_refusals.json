@@ -933,6 +933,18 @@
       "refused_date": "2026-11-05"
     },
     {
+      "vendor": "AWS",
+      "change_type": "pricing_restructured",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-05 (confirmed_unchanged) claimed the same change, pricing_restructured, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored description says the always-free tier includes Lambda (1M invocations/mo), DynamoDB (25 GB), and CloudWatch, and that new accounts get $100 credit at sign-up plus up to $100 more via activities with a free plan for 6 months. The current page describes a Free plan with up to $200 in credits ($100 immediately plus up to $100 more), a 6-month account life, and states that 30+ AWS services are always free within monthly usage limits, but it no longer lists Lambda, DynamoDB, or CloudWatch among the featured offers and does not confirm the specific always-free limits in the stored description.",
+      "previous_state": "Always-free tier includes Lambda (1M invocations/mo), DynamoDB (25 GB), CloudWatch. New accounts get $100 credit at sign-up + up to $100 more via activities, free plan for 6 months",
+      "current_state": "The page describes a Free plan giving new customers up to $200 in credits ($100 immediately plus up to $100 more earned by exploring key services) over 6 months, with the account closing 6 months after opening or when credits run out, whichever comes first, and no charges unless converting to a Paid plan. It also states that 30+ AWS services are always free within monthly usage limits on both the Free and Paid plans, and that the Paid plan offers access to all AWS services with pay-as-you-go pricing and eligibility for up to $200 in credits for new customers.",
+      "source_url": "https://aws.amazon.com/free/",
+      "category": "Cloud IaaS",
+      "refused_date": "2026-11-27"
+    },
+    {
       "vendor": "Axiom",
       "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
@@ -1312,13 +1324,13 @@
       "vendor": "Brackets",
       "change_type": "rebranded",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-08 (repeats_a_refused_claim) claimed the same change, rebranded, against the same stored description",
-      "summary": "Brackets has been rebranded/superseded by Phoenix Code, and the page now recommends users upgrade to Phoenix Code rather than continuing with Brackets.",
+      "detail": "the reading of this vendor refused on 2026-11-05 (repeats_a_refused_claim) claimed the same change, rebranded, against the same stored description",
+      "summary": "Brackets has been rebranded as Phoenix Code, the next generation of Brackets, and the page now recommends users upgrade to Phoenix Code rather than continuing with Brackets.",
       "previous_state": "Brackets is an open-source text editor specifically designed for web development. It is lightweight, easy to use, and highly customizable.",
-      "current_state": "Brackets is presented as a lightweight, powerful, modern open-source text editor with inline editors, live preview, and preprocessor support, but the page states Phoenix Code is the next generation of Brackets and recommends users upgrade to Phoenix Code.",
+      "current_state": "Phoenix Code is the next generation of Brackets that runs everywhere - Windows, macOS, Linux and Web Browsers; Brackets recommends users upgrade to Phoenix Code, and the project continues as Phoenix Code, the next-generation open source code editor with live preview.",
       "source_url": "http://brackets.io/",
       "category": "IDE & Code Editors",
-      "refused_date": "2026-11-05"
+      "refused_date": "2026-11-28"
     },
     {
       "vendor": "Braid",
@@ -2643,6 +2655,18 @@
     {
       "vendor": "Comet ML",
       "change_type": "limits_increased",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-10-10 (repeats_a_refused_reading) claimed the same change, limits_increased, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored deal info says Opik Free Cloud allows up to 10 team members, 25k spans per month, and 60-day data retention, but the pricing page now states that all plans include unlimited team members, while the Free Cloud plan still lists 25k spans per month and 60-day data retention. The MLOps Free plan also now lists 1 platform user, 100GB data storage, and a 90-day inactivity deletion policy, which is not reflected in the stored description.",
+      "previous_state": "Comet makes Opik, for LLM and agent observability and evaluation, and an MLOps platform for ML experiment tracking. Opik is open source and free to self-host. Opik Free Cloud allows up to 10 team members, 25k spans per month and 60-day data retention, with agent tracing and analysis, test suites and assertions, and Agent Playground. MLOps Free covers 1 platform user, with experiment tracking, dataset management and versioning, Model Registry and 100GB of data storage. Academics can apply for a free Pro plan.",
+      "current_state": "Opik Free Cloud is $0 and includes up to 10 team members, 25k spans per month, 60-day data retention, agent tracing & analysis, test suites & assertions, and Agent Playground. The page also states that all plans include unlimited team members. MLOps Free is $0 and includes 1 platform user, experiment tracking, dataset management and versioning, Model Registry, 100GB data storage, and a 90-day inactivity deletion policy.",
+      "source_url": "https://www.comet.com/site/pricing/",
+      "category": "AI / ML",
+      "refused_date": "2026-11-28"
+    },
+    {
+      "vendor": "Comet ML",
+      "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
       "detail": "the reading of this page refused on 2026-09-21 (confirmed_unchanged) stated the same 3 figures, so the page showed these terms before the date this record gives",
       "summary": "The Free Cloud plan still exists, but the description of the Free Cloud plan has been expanded to include more features. The page also details a Pro Cloud plan and an Enterprise plan, which were not mentioned in the stored deal info. The Opik Connect feature is a free trial then purchase tokens, which was not mentioned in the stored deal info.",
@@ -3181,6 +3205,18 @@
       "source_url": "https://www.cursor.com/pricing",
       "category": "AI Coding",
       "refused_date": "2026-11-06"
+    },
+    {
+      "vendor": "Cursor",
+      "change_type": "pricing_restructured",
+      "reason": "states_no_difference",
+      "detail": "the summary states that the page agrees with what we hold, and names no figure the stored description did not already carry",
+      "summary": "The stored deal info describes Cursor's Free tier as $0 with limited Agent and Chat usage, and paid plans Plus $8, Premium $30, Super $100, Ultra $200. The current pricing page still shows a Free $0/month tier with limited AI usage, limited agent requests, and limited Chat requests, and the same paid plan prices. However, the page now presents Cursor as part of the X Subscription with Grok, and the plan structure/features have been restructured around shared Cursor/Grok usage pools, Grok-only models on Plus, and third-party models at API list price on Premium and above. The stored description's specific claims about model availability, third-party model access, and plan composition no longer match the page.",
+      "previous_state": "AI code editor built on VS Code. Since 2026-10-12, Cursor's pricing docs (cursor.com/docs/models-and-pricing) say: \"Cursor is sold as part of The X Subscription, one subscription for Grok, Cursor, and X.\" Free is $0, with limited Agent and Chat usage. Paid plans are Plus $8/month, Premium $30/month (4x Plus's usage), Super $100/month (15x) and Ultra $200/month (50x), or $80, $300, $1,000 and $2,000 a year. Each paid plan's usage is one weekly pool shared with Grok, covering Grok 4.7, Grok 4.6, Grok 4.5 and Cursor's Composer 2.5. Claude, GPT, Gemini and other third-party models are outside every plan's pool: on Premium and above they cost the model's API list price, paid from prepaid credit, and Free and Plus cannot use them or your own API keys. OpenAI is ending Cursor's access to its models and extended it through November 25, 2026. Neither company has said whether GPT models stay in Cursor after that, and Cursor offers no GPT-6 model. OpenAI says its models can be used in Cursor's local Chat and Agent with your own OpenAI API key, billed by OpenAI, but not in Tab or Cloud Agents. Teams seats are $30, $100 or $200 per user a month, and on Teams and Enterprise third-party models cost API list price plus the Cursor Token Rate. Existing Hobby, Pro ($20), Pro+ ($60), Ultra and Teams Standard and Premium subscribers keep their plans, with monthly usage pools and included third-party usage, until they choose to switch. Cursor announced the change on its forum on 2026-10-12 (forum.cursor.com/t/introducing-the-x-subscription/174450).",
+      "current_state": "Free is $0/month and includes limited AI usage, limited agent requests, and limited Chat requests, plus Post, reply, and follow. Paid plans are Plus $8/month, Premium $30/month, Super $100/month, and Ultra $200/month. Usage is a shared AI usage pool across Cursor and Grok, with Free limited, Plus basic, Premium 4x Plus, Super 15x Plus, and Ultra 50x Plus. Plus includes only Grok models. Premium and above include third-party models at API list price, billed separately by usage.",
+      "source_url": "https://www.cursor.com/pricing",
+      "category": "AI Coding",
+      "refused_date": "2026-11-28"
     },
     {
       "vendor": "dAppling Network",
@@ -4422,6 +4458,18 @@
       "refused_date": "2026-08-28"
     },
     {
+      "vendor": "Flutter Flow",
+      "change_type": "pricing_restructured",
+      "reason": "states_no_difference",
+      "detail": "the summary states that the page agrees with what we hold, and names no figure the stored description did not already carry",
+      "summary": "The free tier still exists, but the stored description's claim of 'limited AI generation (5 lifetime requests)' is not supported; the page now describes the free plan as having 'A free AI allowance' and 'A free allowance' for AI usage, with no mention of 5 lifetime requests. The page also does not mention 'UI Builder' by that name (now 'FlutterFlow Studio' / 'visual development environment') and does not state the 2-project limit is unchanged beyond confirming '2 projects'.",
+      "previous_state": "Build your Flutter App UI without writing a single line of code. Also has a Firebase integration. The free plan includes 2 projects, access to 1,000+ templates, and the UI Builder with limited AI generation (5 lifetime requests). No code download or APK export on free tier.",
+      "current_state": "Free plan is $0 a month, includes 2 projects, 1K+ prebuilt templates, drag & drop visual builder, Firebase integration, and 'A free AI allowance' / 'A free allowance' for AI usage. No code download or APK download on Free.",
+      "source_url": "https://flutterflow.io/pricing",
+      "category": "Cloud Hosting",
+      "refused_date": "2026-11-27"
+    },
+    {
       "vendor": "Fly.io",
       "change_type": "free_tier_removed",
       "reason": "confirmed_unchanged",
@@ -4590,6 +4638,18 @@
       "category": "Forms",
       "refused_date": "2026-10-07",
       "collided_with": "formlets.com|record_corrected|2026-09-01|https://formlets.com/"
+    },
+    {
+      "vendor": "formspark.io",
+      "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-05 (states_no_terms) stated the same 4 figures, so the page showed these terms before the date this record gives",
+      "summary": "Free plan now lists 10 forms (stored info says unlimited forms); submissions remain 250/month and support is Community rather than Customer assistance team.",
+      "previous_state": "Form to Email service, free plan allows unlimited forms, 250 submissions per month, support by Customer assistance team.",
+      "current_state": "Free plan: $0, 250 submissions, 10 forms, 5 team members, Community support.",
+      "source_url": "https://formspark.io/pricing",
+      "category": "Forms",
+      "refused_date": "2026-11-28"
     },
     {
       "vendor": "formspark.io",
@@ -6371,6 +6431,18 @@
       "source_url": "https://ifttt.com",
       "category": "Cloud Hosting",
       "refused_date": "2026-10-08"
+    },
+    {
+      "vendor": "Ilograph",
+      "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-04 (unquantified_limit) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The free tier no longer includes private diagram viewers; private diagram viewers are now a Pro feature (20 viewers per diagram), and the free tier is described as a personal workspace with unlimited public and private diagrams but no viewer sharing.",
+      "previous_state": "interactive diagrams that allow users to see their infrastructure from multiple perspectives and levels of detail. Charts can be expressed in code. The free tier has unlimited private diagrams with up to 3 viewers.",
+      "current_state": "Ilograph Free is a cloud-based personal workspace with unlimited public diagrams, unlimited private diagrams, unlimited diagram size, built-in icons, and 14 days of diagram history for $0 per month. Private diagram viewers (20 viewers per diagram) are listed under Ilograph Pro.",
+      "source_url": "https://www.ilograph.com/pricing.html",
+      "category": "Diagramming",
+      "refused_date": "2026-11-27"
     },
     {
       "vendor": "Ilograph",
@@ -8364,15 +8436,15 @@
     },
     {
       "vendor": "MiniMax",
-      "change_type": "product_deprecated",
+      "change_type": "pricing_restructured",
       "reason": "confirmed_unchanged",
-      "detail": "Report accurately reflects information already present in the stored description.",
-      "summary": "Music and lyrics APIs are no longer available to new users as of 2026-08-20. The Token Plan is no longer accepting new purchases.",
-      "previous_state": "MiniMax sells API access pay-as-you-go on platform.minimax.io. Its pricing pages list no free API allowance; one docs page mentions a free quota for new pay-as-you-go users but gives no amount. Text: MiniMax-M3 $0.30/$1.20 (per 1M tokens, inputs up to 512k, after a permanent 50% discount); MiniMax-M2.7 $0.30/$1.20 (per 1M tokens); MiniMax-M2.7-highspeed $0.60/$2.40 (per 1M tokens). MiniMax M2.5 and M2.7 models are unavailable to new users from 2026-10-19. They are retired on 2026-11-18, after which API requests will not work. For M Plan and Token Plan users, requests to these models are routed to MiniMax-M3.1-Flash-Preview from 2026-10-19. MiniMax-M3.1-Flash-Preview is not available to pay-as-you-go users; MiniMax-M3 is the pay-as-you-go option. Speech: speech-2.8-turbo $60 and speech-2.8-hd $100 per 1M characters. Video: MiniMax-H3 $0.08 per second at 768P. Image: image-01 $0.0035 per image. Music and lyrics APIs closed to new users on 2026-08-20. Subscriptions: M Plan Go $22, Explore $55 and Build $132 a month, with the first month half price on monthly billing during the M Plan launch; annual billing charges 10 months for 12. The Token Plan no longer takes new purchases.",
-      "current_state": "The paid APIs (Music Generation and Lyrics Generation) will no longer be available to new users starting August 20, 2026; existing paying users can continue to use the current API services. The free music generation APIs will be discontinued.",
+      "detail": "The report only adds new H3 variants and notes subscription details are on a different page; all stored terms (M3.1-Flash, M3, H3 $0.08/sec, image-01 $0.0035, speech prices) remain unchanged.",
+      "summary": "The page now lists MiniMax-M3.1-Flash, MiniMax-M3 (with permanent 50% off), and a new H3 video/image model family with different prices than stored. The stored video price of $0.08/sec at 768P for MiniMax-H3 is still present. The stored image-01 price of $0.0035 per image is still listed under Legacy Models. Speech prices ($60/$100 per M characters) are unchanged. The stored M Plan and Token Plan subscription details are not present on this pricing page.",
+      "previous_state": "MiniMax sells API access pay-as-you-go on platform.minimax.io. Its pricing pages list no free API allowance; one docs page mentions a free quota for new pay-as-you-go users but gives no amount. Text: MiniMax-M3.1-Flash $0.15/$0.60 (per 1M tokens; cached input $0.015), on pay-as-you-go since its release on 2026-10-19 and the cheapest text model there; MiniMax-M3 $0.30/$1.20 (per 1M tokens, inputs up to 512k, after a permanent 50% discount). MiniMax retired the M2.5 and M2.7 models on 2026-11-18. Pay-as-you-go API requests to them no longer work. On M Plan and Token Plan, requests that name these models go to M3.1 Flash and the old model names still work. Speech: speech-2.8-turbo $60 and speech-2.8-hd $100 per 1M characters. Video: MiniMax-H3 $0.08 per second at 768P. Image: image-01 $0.0035 per image. Music and lyrics APIs closed to new users on 2026-08-20. Subscriptions: M Plan Go $22, Explore $55 and Build $132 a month, with the first month half price on monthly billing during the M Plan launch; annual billing charges 10 months for 12. The Token Plan no longer takes new purchases.",
+      "current_state": "The pricing page lists pay-as-you-go rates for LLM (MiniMax-M3.1-Flash $0.15/$0.60, MiniMax-M3 $0.30/$1.20 with permanent 50% off), Video (MiniMax-H3 at $0.08/sec 768P, plus many new H3 variants), Image (MiniMax-H3-Image $2.30/$1.50/$3.80 per M tokens, image-01 legacy at $0.0035 per image), Audio (speech-2.8-turbo $60/M chars, speech-2.8-hd $100/M chars), MCP, Server Tools, and Audio Packages.",
       "source_url": "https://platform.minimax.io/docs/guides/pricing-paygo",
       "category": "AI / ML",
-      "refused_date": "2026-11-01"
+      "refused_date": "2026-11-28"
     },
     {
       "vendor": "MiniMax",
@@ -8799,15 +8871,27 @@
     },
     {
       "vendor": "Ninja Outreach",
-      "change_type": "rebranded",
+      "change_type": "product_deprecated",
       "reason": "page_does_not_name_vendor",
       "detail": "the page read never names Ninja Outreach and is not served from its domain, so any terms on it belong to somebody else",
-      "summary": "Ninja Outreach is no longer mentioned on the page. The site has been rebranded to Lime Connect and now offers AI-powered customer communication solutions. The former offer is not available.",
+      "summary": "The cited source now redirects to Lime Connect's blog, which contains no mention of Ninja Outreach or any free tier; the page is a Lime Connect (formerly Userlike) marketing/blog page with no Ninja Outreach product or plan information.",
       "previous_state": "There is no free tier: ninjaoutreach.com no longer serves the product. Checked 2026-09-06, the domain resolves to Cloudflare and returned 522 on three consecutive requests, so the origin is unreachable; the Internet Archive's most recent capture of the site is 2025-09-10. The cited source, userlike.com/en/blog/startup-deals, now redirects to connect.lime-technologies.com/en/blog/ after Userlike's rebrand to Lime Technologies, and the destination does not name Ninja Outreach. The former offer was a 20% lifetime discount on the Blogger plan, which was a discount and not a free tier.",
-      "current_state": "The page does not mention Ninja Outreach or the Blogger plan. It focuses on Lime Connect's AI-powered customer communication platform with features like Connect AI, Message Center, WhatsApp Marketing, and Workflows.",
+      "current_state": "The page is Lime Connect's blog and product marketing page (Userlike rebranded to Lime Connect); it lists Lime Connect products (Connect AI, Message Center, Voice Agents, Workflows, Live Chat & Messaging) and blog articles, with no mention of Ninja Outreach or any Ninja Outreach plan or free tier.",
       "source_url": "https://www.userlike.com/en/blog/startup-deals",
       "category": "Logging",
-      "refused_date": "2026-10-18"
+      "refused_date": "2026-11-28"
+    },
+    {
+      "vendor": "nitropack.io",
+      "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-04 (unquantified_limit) stated the same 6 figures, so the page showed these terms before the date this record gives",
+      "summary": "The free plan's pageview limit is now 1,000/mo. and CDN bandwidth is 1GB/mo., down from the stored 5,000 pageviews/month; the free tier still exists but with reduced limits.",
+      "previous_state": "Accelerate your site's speed on autopilot with complete front-end optimization (caching, images and code optimization, CDN). Free for up to 5,000 pageviews/month",
+      "current_state": "Free plan is $0/mo. and includes 1 website, 1,000/mo. pageviews, 1GB/mo. CDN bandwidth, 1 team member, and no 24/7 live chat support.",
+      "source_url": "https://nitropack.io/pricing",
+      "category": "Storage",
+      "refused_date": "2026-11-27"
     },
     {
       "vendor": "nitropack.io",
@@ -8897,13 +8981,13 @@
       "vendor": "Notion",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-31 (confirmed_unchanged) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The Free plan's page history is now listed as 7 days (matching the stored info), but the page no longer states the Free plan's block limit as 'unlimited pages and blocks for one member' — it now says 'Pages & blocks: Limited for 2+ members' and describes the Free plan as 'For individuals to organize personal projects and life.' The stored description's claim that workspaces with one member have unlimited pages and blocks is not supported by the current page.",
+      "detail": "the reading of this vendor refused on 2026-11-04 (repeats_a_refused_claim) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored description says workspaces with one member have unlimited pages and blocks, while workspaces with two or more members have a block limit. The current pricing page no longer states that single-member Free workspaces have unlimited blocks; it lists 'Block storage: Limited' for the Free plan and explains that Free Plan workspaces can add a limited number of blocks before upgrading.",
       "previous_state": "Notion Free is $0 per member a month. Workspaces with one member have unlimited pages and blocks, while workspaces with two or more members have a block limit. The Free plan includes file uploads up to 5 MB per file, 7 days of page history, and 10 external guests. It also includes a trial of Notion AI, basic forms, basic sites, Notion Calendar, and databases. Plus costs $10 per seat a month and provides unlimited file uploads, 30 days of page history, and unlimited guests.",
-      "current_state": "Free is $0 per member/month, described as 'For individuals to organize personal projects and life.' Pages & blocks are 'Limited for 2+ members.' File uploads are up to 5 MB. Page history is 7 days. External guest limit is 10. Includes trial of Notion AI, basic forms, basic sites, Notion Calendar, and databases.",
+      "current_state": "Free is $0 per seat/month. Block storage is listed as 'Limited' on the Free plan. The page states that Free Plan workspaces can add a limited number of blocks before having to upgrade; when the limit is reached, existing content blocks can still be read, edited, and organized, but new content blocks cannot be added. Free includes file uploads up to 5 MB each, 7 days of page history, 10 external guests, a trial of Notion AI, basic forms, basic sites, Notion Calendar, and databases.",
       "source_url": "https://www.notion.com/pricing",
       "category": "Productivity & Notes",
-      "refused_date": "2026-11-04"
+      "refused_date": "2026-11-27"
     },
     {
       "vendor": "Notion",
@@ -9054,15 +9138,15 @@
     },
     {
       "vendor": "Oaysus",
-      "change_type": "rebranded",
+      "change_type": "product_deprecated",
       "reason": "page_does_not_name_vendor",
       "detail": "the page read never names Oaysus and is not served from its domain, so any terms on it belong to somebody else",
-      "summary": "Oaysus no longer exists and has been replaced by Mirin, which offers a free website redesign with limited features. The original offer of a visual page builder with specific limits (1 site, 3 pages, CDN) is no longer available. Mirin's free plan provides a website hosted at a Mirin address, up to 3 pages, and 10 AI credits per 30 days.",
+      "summary": "Oaysus no longer serves its product; the domain now redirects to Mirin, a website platform for small businesses with a different free plan (1 site at a Mirin address, up to 3 pages, 10 AI credits every 30 days) and paid Pro/Business/Enterprise tiers. The former Oaysus visual page builder for React/Vue/Svelte is gone.",
       "previous_state": "There is no free tier: oaysus.com no longer serves the product. Checked 2026-09-01, the domain redirects to mirin.com, a website design agency with no connection to the former product. The former offer was a visual page builder for React, Vue and Svelte components with 1 site, 3 pages and CDN hosting on the free tier.",
-      "current_state": "The free plan provides a website hosted at a Mirin address, up to 3 pages, and 10 AI credits every 30 days.",
+      "current_state": "Mirin offers a Free plan: $0, no subscription or card required, 10 AI credits every 30 days (rolling, no rollover), one website at a Mirin address, up to 3 pages shared by link, Made with Mirin on every page, visual editor, see AI costs before running, free undo and failed-work refunds. Paid plans: Pro $99/month (or $990/year), Business $199/month (or $1,990/year), and Enterprise custom quote.",
       "source_url": "https://oaysus.com",
       "category": "Cloud Hosting",
-      "refused_date": "2026-10-18"
+      "refused_date": "2026-11-28"
     },
     {
       "vendor": "OCR.Space",
@@ -10398,13 +10482,13 @@
       "vendor": "QRtracer",
       "change_type": "limits_increased",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-02 (no_price_signal) claimed the same change, limits_increased, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The free tier now offers unlimited dynamic codes for a 30-day trial (previously 3 dynamic codes with 14 days of Analytics/QR Studio), and Pro pricing is €5.99/month or €49/year.",
+      "detail": "the reading of this vendor refused on 2026-11-04 (repeats_a_refused_claim) claimed the same change, limits_increased, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The free tier now offers unlimited dynamic codes for a 30-day trial (previously 3 dynamic codes with 14 days of Analytics/QR Studio access), and Pro pricing is now €5.99/month or €49/year.",
       "previous_state": "New Free accounts can create up to 3 dynamic codes and get 14 days of Analytics and QR Studio access. After that, Pro is required to use those premium areas. Existing codes keep redirecting and scans continue to be recorded.",
-      "current_state": "Static QR codes are free with no account. Dynamic codes with scan tracking start with a 30-day trial, then Pro costs €5.99/month or €49/year. The trial includes unlimited dynamic QR codes, Analytics, and QR Studio, with no card required. Existing printed codes keep redirecting whether or not you upgrade.",
+      "current_state": "Free €0: Unlimited dynamic codes for 30 days, edit existing destinations anytime, scan recording continues, Analytics + QR Studio for 30 days, upgrade after 30 days to create more.",
       "source_url": "https://qrtracer.io/pricing",
       "category": "Storage",
-      "refused_date": "2026-11-04"
+      "refused_date": "2026-11-27"
     },
     {
       "vendor": "QRtracer",
@@ -10489,6 +10573,18 @@
       "source_url": "https://www.ravion.com/pricing",
       "category": "Cloud Hosting",
       "refused_date": "2026-10-24"
+    },
+    {
+      "vendor": "ReadMe",
+      "change_type": "record_corrected",
+      "reason": "confirmed_unchanged",
+      "detail": "The stored description already included a custom domain and MCP Server; the report restates the same terms.",
+      "summary": "Starter plan now lists a custom domain and MCP Server. The page shows Starter with 1 project, 1 published version, 1 admin, 24-hour request history, and no custom CSS/HTML.",
+      "previous_state": "API documentation platform Starter plan — 1 project, 1 API reference, 1 published version, 1 admin seat, 24-hour request log retention, AI Dropdown / LLMs.txt / MCP Server included (Ask AI is a $150/mo add-on), ReadMe branding (cannot remove). Includes a custom domain; no custom CSS/HTML/JS",
+      "current_state": "Starter is $0/month and includes custom domain, bi-directional sync, usage analytics, MCP Server, Ask AI, AI Linter, AI Writer, Docs Audit, and AI Discoverability; feature comparison lists 1 project, 1 published version, 1 admin, 24-hour request history, and no custom CSS & HTML or Remove ReadMe logo.",
+      "source_url": "https://readme.com/pricing",
+      "category": "Documentation",
+      "refused_date": "2026-11-28"
     },
     {
       "vendor": "readthedocs.org",
@@ -11709,15 +11805,15 @@
     },
     {
       "vendor": "smartmockups.com",
-      "change_type": "limits_increased",
+      "change_type": "rebranded",
       "reason": "page_does_not_name_vendor",
       "detail": "the page read never names smartmockups.com and is not served from its domain, so any terms on it belong to somebody else",
-      "summary": "The free tier now allows up to 2,500 mockups, whereas the stored information states 200 free mockups.",
+      "summary": "The stored deal info is for smartmockups.com, but the pricing page text is for Canva Mockups (canva.com). The page does not mention smartmockups.com at all, so the vendor's deal/free-tier information cannot be verified from this page.",
       "previous_state": "Create product mockups, 200 free mockups.",
-      "current_state": "As a Canva Free user, you can create and use up to 2,500 mockups for free. If you exceed this total number of uses, you will need a Canva Pro account to create and use more mockups.",
+      "current_state": "The page describes Canva Mockups, stating that as a Canva Free user you can create and use up to 2,500 mockups for free, and that exceeding this requires a Canva Pro account. It does not mention smartmockups.com or a 200-mockup free limit.",
       "source_url": "https://smartmockups.com/",
       "category": "Design",
-      "refused_date": "2026-10-02"
+      "refused_date": "2026-11-28"
     },
     {
       "vendor": "smartmockups.com",
@@ -13067,6 +13163,18 @@
       "refused_date": "2026-10-11"
     },
     {
+      "vendor": "transloadit.com",
+      "change_type": "pricing_restructured",
+      "reason": "states_no_terms",
+      "detail": "every clause of the summary states absence or bookkeeping rather than a term the page carries, so it reports the reading rather than a change",
+      "summary": "The stored deal info describes a free tier for open source, charities, and students via the GitHub Student Developer Pack, plus 2 GB free for commercial test driving. The current pricing page describes a 'Community' plan that includes 5 GB a month and stays free, with no mention of the GitHub Student Developer Pack, charity/student eligibility, or a 2 GB commercial test-drive limit.",
+      "previous_state": "Handles file uploads and encoding of video, audio, images, documents. Free for Open source, charities, and students via the GitHub Student Developer Pack. Commercial applications get 2 GB free for test driving",
+      "current_state": "The Community plan includes 5 GB a month and stays free; no credit card needed. Connecting your own storage requires a paid plan. Transloadit Storage is in beta.",
+      "source_url": "https://transloadit.com/",
+      "category": "Storage",
+      "refused_date": "2026-11-28"
+    },
+    {
       "vendor": "Trello",
       "change_type": "limits_reduced",
       "reason": "confirmed_unchanged",
@@ -13210,6 +13318,18 @@
       "source_url": "https://cloud.typesense.org/",
       "category": "Search",
       "refused_date": "2026-10-09"
+    },
+    {
+      "vendor": "UI Bakery",
+      "change_type": "limits_increased",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-04 (unquantified_limit) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal says the Free tier is 'Free for up to 5 users,' but the current pricing page describes the Free plan as '$0 month per developer' with no 5-user cap; it lists unlimited apps, data sources, public app users, and community support, and does not mention a 5-user limit.",
+      "previous_state": "Low-code platform that enables faster building of custom web applications. Supports building UI using drag and drop with a high level of customization through JavaScript, Python, and SQL. Available as both cloud and self-hosted solutions. Free for up to 5 users.",
+      "current_state": "Free plan is $0 per month per developer and includes unlimited apps & data source connections, monthly AI trial credits, public and private apps, unlimited public app users, release history, hosted database, and community support.",
+      "source_url": "https://uibakery.io/pricing",
+      "category": "Low-Code Platforms",
+      "refused_date": "2026-11-27"
     },
     {
       "vendor": "UI Bakery",
@@ -13672,6 +13792,18 @@
       "source_url": "https://weatherxu.com/pricing",
       "category": "Dev Utilities",
       "refused_date": "2026-11-07"
+    },
+    {
+      "vendor": "Webacus",
+      "change_type": "restriction",
+      "reason": "no_terms_to_narrow",
+      "detail": "a restriction was measured against \"Access a wide range of free developer tools for encoding, decoding, and data manipulation.\", a stored description that states no price, named tier or allowance, so there is nothing for the terms to have narrowed from",
+      "summary": "The free tier still exists but is now explicitly limited to non-commercial personal use with ads, 3 AI ops, 3 workflows, and 25 history items; the stored description implies broad free access to developer tools without noting these restrictions.",
+      "previous_state": "Access a wide range of free developer tools for encoding, decoding, and data manipulation.",
+      "current_state": "FREE $0/year, for non-commercial use, personal use only, you'll see ads, 3 AI ops (custom ops), 3 workflows (composed ops), share ops by downloading, 25 items in history.",
+      "source_url": "https://webacus.dev/pricing",
+      "category": "Dev Utilities",
+      "refused_date": "2026-11-28"
     },
     {
       "vendor": "WebComponents.dev",
@@ -14242,6 +14374,18 @@
       "source_url": "https://www.zenhub.com/pricing",
       "category": "Project Management",
       "refused_date": "2026-11-04"
+    },
+    {
+      "vendor": "zenhub.com",
+      "change_type": "restriction",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-04 (no_terms_to_narrow) stated the same 6 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored description says Zenhub is free for public repos, OSS, and nonprofit organizations. The current pricing page no longer mentions free access for public repos, OSS, or nonprofits; instead it offers a general Free plan with hard limits (1 workspace, up to 50 users, 1 GitHub org, up to 2 connected repos, up to 250 issues).",
+      "previous_state": "The only project management solution inside GitHub. Free for public repos, OSS, and nonprofit organizations",
+      "current_state": "Free plan is $0 per user/mo, built for small teams with essential features and a single workspace; includes 1 team workspace, up to 50 users, 1 connected GitHub organization, up to 2 connected repositories, and up to 250 issues.",
+      "source_url": "https://www.zenhub.com/pricing",
+      "category": "Project Management",
+      "refused_date": "2026-11-27"
     },
     {
       "vendor": "Zenscrape",
