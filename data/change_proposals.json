@@ -78,31 +78,6 @@
           "description": "Full professional video editor — The free version works with virtually all 8-bit video formats at up to 60fps in resolutions as high as Ultra HD 3840 x 2160, and includes multi-user collaboration and HDR grading."
         }
       ]
-    },
-    {
-      "proposal_id": "2026-11-29/currencyfreaks/pricing_restructured",
-      "proposed_on": "2026-11-29",
-      "vendor": "CurrencyFreaks",
-      "change_type": "pricing_restructured",
-      "date": "2026-11-29",
-      "date_source": "discovered",
-      "summary": "The stored free tier (1,000 API requests/month, 170+ response currencies, daily updated rates, USD base currency only) no longer matches the page. The paid plans (Starter $9.99, Growth $49.99, Professional $99.99) are the only ones with API keys and monthly quotas.",
-      "tier": "Open Rates",
-      "tier_direction": "widened",
-      "previous_state": "Currency exchange rate API — free tier: 1,000 API requests/month, 170+ response currencies, daily updated rates, USD base currency only (paid plans unlock all base currencies). Includes latest rates and historical data endpoints.",
-      "current_state": "Open Rates is a free currency API requiring no signup and no API key, served from https://open-rates.currencyfreaks.com/rates, updated daily, supporting any base currency and past dates, with rates blended from 127 central banks and official sources. Paid plans (Starter $9.99/month for 15K API calls, Growth $49.99/month for 150K API calls, Professional $99.99/month for 550K API calls) provide API keys, no throttling, historical exchange rates, all base currencies, and conversion endpoints.",
-      "impact": "medium",
-      "source_url": "https://currencyfreaks.com/pricing.html",
-      "category": "Dev Utilities",
-      "alternatives": [],
-      "detected_by": "reverify-ai",
-      "recorded_date": "2026-11-29",
-      "restatement": [
-        {
-          "url": "https://currencyfreaks.com/pricing.html",
-          "description": "Currency exchange rate API — Open Rates is a free currency API requiring no signup and no API key, served from https://open-rates.currencyfreaks.com/rates, updated daily, supporting any base currency and past dates, with rates blended from 127 central banks and official sources. Paid plans (Starter $9.99/month for 15K API calls, Growth $49.99/month for 150K API calls, Professional $99.99/month for 550K API calls) provide API keys, no throttling, historical exchange rates, all base currencies, and conversion endpoints."
-        }
-      ]
     }
   ],
   "dropped": [

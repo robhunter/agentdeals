@@ -11958,7 +11958,7 @@
     {
       "vendor": "CurrencyFreaks",
       "category": "Dev Utilities",
-      "description": "Currency exchange rate API — free tier: 1,000 API requests/month, 170+ response currencies, daily updated rates, USD base currency only (paid plans unlock all base currencies). Includes latest rates and historical data endpoints.",
+      "description": "CurrencyFreaks is a currency exchange rate API. Open Rates is free with no account or API key. It gives daily rates from 127 central banks and official sources for 170 currencies, any base currency, past dates, at one URL. API keys need a paid plan. Starter is $9.99 a month with hourly updates. CurrencyFreaks' terms say it offers no free plan or free trial.",
       "tier": "Free",
       "url": "https://currencyfreaks.com/pricing.html",
       "tags": [
@@ -11982,7 +11982,15 @@
         "text": "Open Rates Free currency API, no signup required No account needed. Daily rates blended from 127 central banks and official sources, served from one free URL.",
         "url": "https://currencyfreaks.com/pricing.html",
         "read_on": "2026-11-29"
-      }
+      },
+      "conditions": [
+        {
+          "text": "Under CurrencyFreaks' terms, Open Rates data may be used inside your own product, but showing the rates themselves to your users or redistributing them needs the distribution licence, which only Enterprise includes. Open Rates allows caching only.",
+          "quote": "every paid plan includes a commercial licence, so you may use the data inside your own products and show your users the results you build from it. Showing the data itself to your users, or redistributing or reselling it, needs the distribution licence, which is included only in Enterprise. The same rules cover the free Open Rates API.",
+          "url": "https://currencyfreaks.com/tos",
+          "read_on": "2026-11-29"
+        }
+      ]
     },
     {
       "vendor": "MailboxValidator",
