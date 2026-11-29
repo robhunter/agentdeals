@@ -21588,6 +21588,35 @@
           }
         ]
       }
+    },
+    {
+      "vendor": "CurrencyFreaks",
+      "change_type": "limits_increased",
+      "date": "2026-11-27",
+      "date_source": "hand_written",
+      "summary": "By November 27, 2026, CurrencyFreaks replaced its free Developer plan with Open Rates. Open Rates is a free endpoint that needs no account or API key and returns daily rates for 170 currencies in any base currency and for past dates. An API key now needs a paid plan, from $9.99 a month.",
+      "tier": "Free",
+      "tier_direction": "widened",
+      "previous_state": "\"Start free with 1,000 API calls a month, no credit card required, and upgrade as your traffic grows.\" Developer: \"Free/month\", \"1,000 API calls/month\", \"24 hour updates\", \"USD as base currency\" (currencyfreaks.com/pricing, Internet Archive capture of 2026-11-07 19:27 UTC; our read of 2026-11-06 found the same plan)",
+      "current_state": "\"Creating an account is free. To use the API with an API key you need a paid subscription. We do not offer a free plan or a free trial.\" and \"The Open Rates API is free and needs no account.\" (currencyfreaks.com/tos, last updated 27 November 2026, read 2026-11-29). The pricing page lists Starter at \"$9.99/month\" for \"15K API calls/month\" and Open Rates as \"Free, No API key required\", \"Updated daily\", \"Any base currency\", \"Past dates\" (read 2026-11-29).",
+      "impact": "low",
+      "source_url": "https://currencyfreaks.com/pricing.html",
+      "category": "Dev Utilities",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-11-29",
+      "archive_check": {
+        "checked": "2026-11-29",
+        "outcome": "vendor_changed",
+        "brackets": [
+          {
+            "last_old": "2026-11-07",
+            "first_new": "2026-11-27",
+            "last_old_capture": "https://web.archive.org/web/20261107192726/https://currencyfreaks.com/pricing",
+            "first_new_capture": null
+          }
+        ]
+      }
     }
   ]
 }
