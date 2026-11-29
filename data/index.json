@@ -30762,7 +30762,7 @@
     {
       "vendor": "framer.com",
       "category": "Design",
-      "description": "Website builder with a visual editor, CMS and hosting. The Free plan is $0 and publishes on a free Framer domain with 1 GB of monthly bandwidth. It gives 500 AI credits a month for workspaces with no paid subscription. Projects on the Free plan get 10 CMS collections, 1,000 pages and 5 MB file uploads, and up to three editors can collaborate. Framer says the Free plan is ideal for non-commercial use. A custom domain needs a paid plan. Basic is $10 a month billed yearly or $15 billed monthly. Pro is $30 a month billed yearly or $45 billed monthly.",
+      "description": "Website builder with a visual editor, CMS and hosting. The Free plan is $0 and publishes on a free Framer domain with 5 GB of monthly bandwidth. It gives 500 AI credits a month for workspaces with no paid subscription. Projects on the Free plan get 10 CMS collections, 1,000 pages and 5 MB file uploads, and up to three editors can collaborate. Framer says the Free plan is ideal for non-commercial use. A custom domain needs a paid plan. Basic is $10 a month billed yearly or $15 billed monthly. Pro is $30 a month billed yearly or $45 billed monthly.",
       "tier": "Free",
       "url": "https://www.framer.com/pricing",
       "tags": [
@@ -36973,7 +36973,7 @@
     {
       "vendor": "Lovable",
       "category": "AI Coding",
-      "description": "AI app builder (formerly GPT Engineer) — The free plan includes a daily grant of 5 build credits (up to 30 a month), plus monthly grants of 20 Cloud credits. The free plan also grants 4 credits usable by AI features built into user apps, to try the feature before subscribing.",
+      "description": "AI app builder (formerly GPT Engineer) — The free plan includes a daily grant of 5 build credits (up to 30 a month), plus monthly grants of 20 Cloud credits. It also grants monthly credits for AI features in your apps, so you can try them before you subscribe, and 1 credit a month for connectors billed by Lovable.",
       "tier": "Free",
       "url": "https://lovable.dev/pricing",
       "tags": [
@@ -39629,7 +39629,7 @@
     {
       "vendor": "DaVinci Resolve",
       "category": "Design & Creative",
-      "description": "Full professional video editor. Multi-track timeline. Color grading. Fairlight audio editing. Fusion visual effects. Limited to UHD resolution (no 8K). No multi-GPU, HDR tools, or team collaboration on free. No watermark.",
+      "description": "DaVinci Resolve is a full professional video editor with a multi-track timeline, colour grading, Fairlight audio and Fusion effects. The free version works with 8-bit video formats at up to 60fps in resolutions up to Ultra HD 3840 x 2160 and includes multi-user collaboration and HDR grading. Studio ($295) adds the DaVinci AI Neural Engine, more Resolve FX, support for 10-bit video up to 120fps and resolutions beyond 4K. There is no watermark.",
       "tier": "Free",
       "url": "https://www.blackmagicdesign.com/products/davinciresolve",
       "tags": [
