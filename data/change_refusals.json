@@ -1288,13 +1288,13 @@
       "vendor": "bonsai.io",
       "change_type": "free_tier_removed",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-11 (repeats_a_refused_reading) claimed the same change, free_tier_removed, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The Free Sandbox plan (125 MB memory, 125 MB storage, 35K documents, free forever) is no longer listed on the pricing page. The page now shows only paid plans: Staging at $15/mo (1 GB storage, 256 MB memory, 100k documents), Standard tiers from $20–$400/mo, Business from $600–$2,500/mo, and Enterprise starting at $5,500/mo. No free tier is mentioned.",
+      "detail": "the reading of this vendor refused on 2026-11-06 (repeats_a_refused_claim) claimed the same change, free_tier_removed, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The Free Sandbox plan (125 MB memory, 125 MB storage, 35K documents) is no longer listed. The page now shows paid plans only, with the cheapest being a Staging plan at $15/mo (1 GB storage, 256 MB memory, 100k documents), and Standard plans starting at $25/mo.",
       "previous_state": "Free Sandbox plan: 125 MB memory, 125 MB storage, 35K documents. Free forever. Managed Elasticsearch.",
-      "current_state": "The pricing page lists only paid plans: Staging $15/mo (1 GB storage, 256 MB memory, 100k documents), Standard Fir $20/mo, Standard Elm $50/mo, Standard Cork $150/mo, Standard Teak $250/mo, Standard Oak $400/mo, Business L starting at $600/mo, Business XL starting at $850/mo, Business 2X starting at $1,700/mo, and Enterprise starting at $5,500/mo. No free plan is shown.",
+      "current_state": "The pricing page lists no free plan. The lowest-priced option is a Staging plan at $15/mo with 1 GB storage, 256 MB memory, and 100k documents, followed by Standard plans starting at $25/mo.",
       "source_url": "https://bonsai.io/pricing",
       "category": "Search",
-      "refused_date": "2026-11-06"
+      "refused_date": "2026-11-29"
     },
     {
       "vendor": "bonsai.io",
@@ -5075,6 +5075,18 @@
       "refused_date": "2026-11-07"
     },
     {
+      "vendor": "GitGuardian",
+      "change_type": "pricing_restructured",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-07 (confirmed_unchanged) stated the same 4 figures, so the page showed these terms before the date this record gives",
+      "summary": "The free tier is now named 'Starter' and its historical scan detection limit is stated as 'Up to 500 historical scan detection' (matching the stored 500), but the stored description's other specifics (550+ secret types, VSCode extension, ggshield CLI for pre-commit hooks) are not confirmed on the page; the page lists ggshield CLI + pre-commit hooks as 'Limited' on Starter and does not mention 550+ secret types or a VSCode extension.",
+      "previous_state": "Secrets detection for up to 25 developers — 550+ secret types, unlimited real-time scanning, 500 historical scan detections, CLI (ggshield) for pre-commit hooks, VSCode extension, 10K API calls/month",
+      "current_state": "Starter is $0, always free, no credit card required. It includes Internal Secrets Monitoring, up to 25 devs, unlimited real-time scanning, up to 500 historical scan detection, and 10K API calls/month. ggshield CLI + pre-commit hooks and AI IDE hooks are listed as 'Limited' on Starter.",
+      "source_url": "https://www.gitguardian.com/pricing",
+      "category": "Security",
+      "refused_date": "2026-11-29"
+    },
+    {
       "vendor": "GitHub Actions",
       "change_type": "pricing_restructured",
       "reason": "repeats_a_refused_claim",
@@ -6764,13 +6776,13 @@
       "vendor": "ipinfo.io",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-10-15 (repeats_a_refused_reading) stated the same 2 figures, so the page showed these terms before the date this record gives",
-      "summary": "The IPinfo Lite free plan now lists a 50 API requests/month limit for web lookups, whereas the stored deal info describes it as having unlimited requests.",
+      "detail": "the reading of this page refused on 2026-11-07 (repeats_a_refused_reading) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "IPinfo Lite free plan now lists 'Web lookups 50 API req / mo' and 'Unlimited Country-level only', whereas the stored info says the free plan has unlimited requests. The free plan still exists at $0/mo with country/continent-level geolocation and ASN name/domain only, but the API request allowance appears reduced to 50/month for web lookups.",
       "previous_state": "IP geolocation and data API. IPinfo Lite (free plan): unlimited requests, country and continent-level geolocation only (no city/region/postal code), ASN name and domain. Does NOT include company, carrier, or privacy/anonymity detection (paid plans only). Community support.",
-      "current_state": "IPinfo Lite is $0/mo, free forever, no credit card. It includes country-level geolocation, ASN name and domain only, and 50 API requests per month for web lookups. It is community-supported and requires attribution.",
+      "current_state": "IPinfo Lite is $0/mo, free forever, no credit card. It includes Country level geolocation, ASN Name and domain only, Web lookups 50 API req / mo, and Unlimited Country-level only.",
       "source_url": "https://ipinfo.io/pricing",
       "category": "Maps/Geolocation",
-      "refused_date": "2026-11-07"
+      "refused_date": "2026-11-29"
     },
     {
       "vendor": "ipinfo.io",
@@ -7256,6 +7268,18 @@
       "source_url": "https://www.lemonsqueezy.com/pricing",
       "category": "Payments",
       "refused_date": "2026-09-09"
+    },
+    {
+      "vendor": "lensdump.com",
+      "change_type": "free_tier_removed",
+      "reason": "confirmed_unchanged",
+      "detail": "The stored description already says no Free plan is selectable and only paid plans are offered; the report restates this, and the Spark price detail is not a contradiction of the stored terms.",
+      "summary": "The current pricing page shows no Free plan at all. It lists only paid plans (Spark, Ember, Superhero, Titan, Angel) and states 'Plans start at $4 a month.' Spark pricing is now shown as $3.20/month for the first year (20% off) then $48/year. Versus the stored $4/month.",
+      "previous_state": "New accounts must choose a paid plan, from Spark at $4 a month (10,000 images, 10 MB files). The Free plan is kept only by accounts created before paid plans were introduced, or created by Lensdump, and cannot be selected at sign-up (Terms of Service, effective 10 October 2026, section 6.2).",
+      "current_state": "The pricing page lists only paid plans: Spark, Ember, Superhero, Titan, and Angel. Spark starts at $3.20/month for the first year, then $48/year. The page states 'Plans start at $4 a month, with albums, tags and private sharing included.' No Free plan is shown or selectable.",
+      "source_url": "https://lensdump.com/",
+      "category": "Design",
+      "refused_date": "2026-11-29"
     },
     {
       "vendor": "Letta",
@@ -8262,6 +8286,18 @@
       "source_url": "https://www.mendix.com/pricing/",
       "category": "Low-Code Platforms",
       "refused_date": "2026-10-12"
+    },
+    {
+      "vendor": "Mendix",
+      "change_type": "limits_increased",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-06 (no_baseline) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "The Free plan's environment limit differs: the stored info says 1 sandbox environment per app, while the pricing page lists 'Up to 3' environments per app for Free. The page also does not mention the 0.5 GB storage / 1 GB RAM per app or shared database tenancy details.",
+      "previous_state": "Low-code development platform — Free plan: 1 sandbox environment per app on Mendix Cloud, 0.5 GB storage and 1 GB RAM per app, shared database tenancy, unlimited local development. Studio and Studio Pro IDEs included. Community support (no SLA or uptime guarantee). Suited for demos, prototypes, and small apps.",
+      "current_state": "Free plan starts at $0/month; includes Agile Project Management, Collaborative Development, and Mendix Cloud deployment (additional cost noted for Standard/Premium); 'Up to 3' environments per app; Online Academy available; no Support Plan, Uptime Guarantee, Ops Dashboard, IDP Integration, Vertical/Horizontal Scalability, HA/Fallback, Multi-region failover, Private Marketplace, or Project Dashboard. FAQ states the free edition includes a deployment environment for each application with unlimited users, no hidden fees, no credit card required.",
+      "source_url": "https://www.mendix.com/pricing/",
+      "category": "Low-Code Platforms",
+      "refused_date": "2026-11-29"
     },
     {
       "vendor": "Mendix",
@@ -10285,6 +10321,18 @@
       "collided_with": "Prisma Accelerate|limits_increased|2026-09-05|https://www.prisma.io/pricing"
     },
     {
+      "vendor": "Prisma Accelerate",
+      "change_type": "product_deprecated",
+      "reason": "states_no_difference",
+      "detail": "the summary states that the page agrees with what we hold, and names no figure the stored description did not already carry",
+      "summary": "Prisma Accelerate is now shown as 'being retired' on the pricing page, with its cache operations listed at 60,000 across all plans (Free included) and no overage billing on Free, matching the stored description. However, the page no longer states the December 1, 2026 retirement date, and the Free plan's Prisma Postgres terms now show 200k operations, 2 GB storage, 50 databases, and 10 pooled connections, consistent with the stored info. The Accelerate cache section is labeled 'being retired' but no retirement date is given.",
+      "previous_state": "Global query cache and connection pool for Prisma ORM, retiring December 1, 2026. Every plan includes 60,000 cache operations a month, with no overage rate on Free. Also available: Prisma Postgres, which continues after that date, has a Free plan with 200,000 operations a month, 2 GB of storage, 50 databases and 10 pooled connections, with no credit card required.",
+      "current_state": "The page lists 'Accelerate cache (being retired)' with Operations included 60,000 on all plans, Free operation overage 'No usage billing', and a 'How to switch' link. No retirement date is stated on the page.",
+      "source_url": "https://www.prisma.io/pricing",
+      "category": "Databases",
+      "refused_date": "2026-11-29"
+    },
+    {
       "vendor": "Projects",
       "change_type": "pricing_restructured",
       "reason": "confirmed_unchanged",
@@ -11314,6 +11362,18 @@
       "refused_date": "2026-10-25"
     },
     {
+      "vendor": "Screenshotlayer",
+      "change_type": "record_corrected",
+      "reason": "confirmed_unchanged",
+      "detail": "The report concludes no material change; free tier and paid pricing match the stored description, with only added detail (overage fees, extra plan tiers) that the stored description never contradicted.",
+      "summary": "Free tier now shows 100 snapshots/month with overage fees applying, and paid plans start at $19.99/mo for 10,000 snapshots (not $19.99 for 10K as stored. Actually consistent). The page now lists overage fees on the free plan and paid plans start at $19.99/mo for 10,000 snapshots. Matches. The main discrepancy: stored says 'Paid plans from $19.99/mo for 10K captures'. Page confirms $19.99/mo for 10,000 snapshots. Free tier still exists with 100 snapshots/month non-commercial. Output formats PNG/JPEG/GIF confirmed. No material change detected.",
+      "previous_state": "Website screenshot capture API — free tier: 100 screenshots/month, for non-commercial use only. Supports PNG, JPEG, GIF output. Paid plans from $19.99/mo for 10K captures, licensed for commercial use",
+      "current_state": "Free Plan: $0.00/mo, 100 Snapshots, Non-Commercial Use, overage fees apply. Paid plans: Basic $19.99/mo for 10,000 Snapshots (Commercial Use), Professional $59.99/mo for 30,000, Enterprise $149.99/mo for 75,000. Output formats PNG (default), JPEG, GIF.",
+      "source_url": "https://screenshotlayer.com/pricing",
+      "category": "Dev Utilities",
+      "refused_date": "2026-11-29"
+    },
+    {
       "vendor": "ScrumFast",
       "change_type": "limits_increased",
       "reason": "same_transition_graded_differently",
@@ -12081,6 +12141,18 @@
       "refused_date": "2026-10-09"
     },
     {
+      "vendor": "StackHawk",
+      "change_type": "pricing_restructured",
+      "reason": "states_no_terms",
+      "detail": "every clause of the summary states bookkeeping rather than a term the page carries, so it reports the reading rather than a change",
+      "summary": "Stored info says StackHawk has no free tier and is 'Retired,' but the current page shows an active Wingman plan at $10/user/mo with a 14-day free trial, plus a StackHawk Scale plan on request. The stored description's plan structure and free-tier claim no longer match the page.",
+      "previous_state": "Hosted DAST for CI/CD, repositioned as a security platform for AI coding agents. No free tier. stackhawk.com/pricing, read 2026-09-20, publishes two plans: Wingman at $10 per user per month, covering unlimited apps and 50 agentic scans per user per month, and StackHawk Scale on request. The page states \"unlimited apps — no per-app or per-scan math\", so there is no per-app rate, and every occurrence of \"free\" on it names a 14-day trial.",
+      "current_state": "Wingman by StackHawk is $10/user/mo and includes a 14-day free trial (no credit card required), unlimited apps, and 50 scans/user/month. StackHawk Scale is priced on request and includes unlimited apps and unlimited agentic scans.",
+      "source_url": "https://www.stackhawk.com/pricing/",
+      "category": "Security",
+      "refused_date": "2026-11-29"
+    },
+    {
       "vendor": "stadiamaps.com",
       "change_type": "limits_reduced",
       "reason": "no_price_signal",
@@ -12820,6 +12892,18 @@
       "source_url": "https://ecosend.io/",
       "category": "Communication",
       "refused_date": "2026-10-28"
+    },
+    {
+      "vendor": "The Intercom Early Stage Program",
+      "change_type": "pricing_restructured",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-06 (same_transition_graded_differently) claimed the same change, pricing_restructured, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored deal info says Early Stage pricing starts at $33/month, but the current page says the Intercom helpdesk starts from $65/month. The page also now lists 150 Fin outcomes in Year 2 and 75 in Year 3, whereas the stored info only mentioned 300 Fin outcomes and 15 Fin qualifications per month for the first year.",
+      "previous_state": "Intercom Early Stage pricing starts at $33/month, with 93% off in the first year, 50% off in the second and 25% off in the third. The first year includes 300 Fin outcomes and 15 Fin qualifications per month. The discount does not apply to additional outcomes or qualifications; phone, SMS and WhatsApp are charged at list price.",
+      "current_state": "Intercom Early Stage pricing includes 300 free Fin outcomes per month and the Intercom helpdesk from $65 per month. Year 1 is 93% off and includes 300 Fin outcomes; Year 2 is 50% off and includes 150 Fin outcomes; Year 3 is 25% off and includes 75 Fin outcomes. Phone, SMS, and WhatsApp are charged at list price.",
+      "source_url": "https://www.intercom.com/early-stage",
+      "category": "Startup Perks",
+      "refused_date": "2026-11-29"
     },
     {
       "vendor": "The Intercom Early Stage Program",
@@ -13963,6 +14047,18 @@
       "source_url": "https://whimsical.com/pricing",
       "category": "Design",
       "refused_date": "2026-11-06"
+    },
+    {
+      "vendor": "whimsical.com",
+      "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-06 (measures_the_opposite) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The Free plan no longer offers 3 team boards or 100 AI actions per editor; it now limits users to 50 board objects per month and 50 doc blocks per month, with a watermark on exports and 7-day version history.",
+      "previous_state": "Collaborative flowcharts, wireframes, sticky notes and mind maps. Free plan: 3 team boards, 100 AI actions per editor.",
+      "current_state": "Free is $0/month/editor and includes: create up to 50 board objects per month, create up to 50 doc blocks per month, watermark on exports, and 7-day version history.",
+      "source_url": "https://whimsical.com/pricing",
+      "category": "Design",
+      "refused_date": "2026-11-29"
     },
     {
       "vendor": "Whitespace",
