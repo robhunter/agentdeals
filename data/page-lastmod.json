@@ -21,11 +21,11 @@
       "daily": true
     },
     "/ai-free-tiers": {
-      "hash": "070d32f3d68ccd7d",
+      "hash": "2a761ddcd4970586",
       "changed": "2026-11-29"
     },
     "/ai-ml-alternatives": {
-      "hash": "9dbb3ec0220b318d",
+      "hash": "26e11fc40b92fe45",
       "changed": "2026-11-29"
     },
     "/alternative-to": {
@@ -802,8 +802,8 @@
       "changed": "2026-11-29"
     },
     "/analytics-free-tier-comparison-2026": {
-      "hash": "d904343408a3f89b",
-      "changed": "2026-11-28"
+      "hash": "903dfe4dc7d45c8d",
+      "changed": "2026-11-29"
     },
     "/api-development-alternatives": {
       "hash": "bf2f30c8756388b1",
@@ -1113,7 +1113,7 @@
       "changed": "2026-11-28"
     },
     "/category/ai-ml": {
-      "hash": "d3f000ba34bb3522",
+      "hash": "3591673ec2c4eb25",
       "changed": "2026-11-29"
     },
     "/category/analytics": {
@@ -3339,7 +3339,7 @@
       "changed": "2026-11-29"
     },
     "/free-llm-apis": {
-      "hash": "b94de7babf7f7391",
+      "hash": "f80881d5264eeaac",
       "changed": "2026-11-29"
     },
     "/free-nextjs-stack": {
@@ -4250,7 +4250,7 @@
       "daily": true
     },
     "/stack-check": {
-      "hash": "224fddd8271f80d1",
+      "hash": "7d03da1ed758b689",
       "changed": "2026-11-29"
     },
     "/stacks": {
@@ -10276,8 +10276,8 @@
       "changed": "2026-11-29"
     },
     "/whatsapp-business-api-pricing-2026": {
-      "hash": "29f8d26fad136ffe",
-      "changed": "2026-11-13"
+      "hash": "e048ca42c88c5272",
+      "changed": "2026-11-29"
     },
     "/x402-services": {
       "hash": "68bde120be2c312f",
