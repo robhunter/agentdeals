@@ -248,14 +248,14 @@
     "text": "Mistral's help article with those figures now returns a 404 error, and its current docs publish no rate-limit numbers. Mistral stopped stating the Free plan's $10 credit on 2026-10-07."
   },
   "see_also": {
-    "text": "See also: Free LLM APIs and LLM API Free Tiers & Free Credits 2026.",
+    "text": "See also: Free LLM APIs and LLM API Free Tiers & Free Credits.",
     "links": [
       {
         "text": "Free LLM APIs",
         "path": "/free-llm-apis"
       },
       {
-        "text": "LLM API Free Tiers & Free Credits 2026",
+        "text": "LLM API Free Tiers & Free Credits",
         "path": "/llm-api-pricing"
       }
     ]

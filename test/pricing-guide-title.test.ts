@@ -268,6 +268,11 @@ it("updates guide metadata when a running server crosses the year boundaries", a
         assert.ok(list.includes(title), `${instant}: ${slug} guide metadata`);
       }
       const tracker = await (await fetch(`${base}/free-tier-tracker`)).text();
+      const emailComparison = await (await fetch(`${base}/email-comparison-2026`)).text();
+      const trackerBlurb = recent ? "removed or cut in the last 12 months" : "removed or cut in 2026";
+      assert.ok(emailComparison.includes(trackerBlurb), `${instant}: tracker guide blurb`);
+      const mistralPage = await (await fetch(`${base}/mistral-api-pricing-2026`)).text();
+      assert.ok(mistralPage.includes('href="/llm-api-pricing">LLM API Free Tiers &amp; Free Credits</a>'), `${instant}: LLM pricing link`);
       const whatsappTitle = `WhatsApp Business API Pricing ${label}: Service Messages No Longer Free`;
       const whatsapp = await (await fetch(`${base}/whatsapp-business-api-pricing-2026`)).text();
       assert.ok(whatsapp.includes(`<title>${whatsappTitle} — AgentDeals</title>`), `${instant}: WhatsApp title`);

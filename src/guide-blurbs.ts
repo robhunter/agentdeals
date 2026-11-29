@@ -106,5 +106,5 @@ const WRITTEN_BLURBS: Readonly<Record<string, string>> = {
 export function guideBlurb(slug: string): string {
   const written = WRITTEN_BLURBS[slug];
   if (written === undefined) throw new Error(`No blurb is written for the guide ${slug}`);
-  return slug === "shutdowns" ? pricingGuideDescription(slug, written) : written;
+  return slug === "shutdowns" || slug === "free-tier-tracker" ? pricingGuideDescription(slug, written) : written;
 }
