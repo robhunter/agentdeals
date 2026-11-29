@@ -121,7 +121,7 @@ import { COMING_UP_HEADING, lastDayComingUp } from "./coming-up.js";
 import { UPCOMING_CHANGES_HEADING, UPCOMING_CHANGES_INTRO, LATEST_PRICING_CHANGES_HEADING, LATEST_PRICING_CHANGES_SHOWN, splitAtTheDayServed, upcomingDateOf, atUpcomingDate } from "./upcoming-changes.js";
 import { createRegistrationLimiter, rateLimitHeaders } from "./rate-limit.js";
 import { offerForSlug, vendorRates, cheapestRate, dearestRate, spanOfRates, formatRate, formatRateSpan, monthlyTokenCost, formatDollars, amountValue, type ModelRate } from "./model-rates.js";
-import { DECLARED_FIGURE_READS, READ_DATES_THAT_ARE_NOT_FIGURE_READS, STALE_FACT_PAGES_BASELINE, TABLE_STALENESS_DISCLOSURES, declaredFigureReadsFor, everyFigureComesFromOurRecords, factsOutdatedBy, getPageReview, linkifyVerdictBlocks, newestChangeBySlug, overdueReport, pageCompiledClause, pageDataProvenance, pageDateModified, pageFigureSource, tabulatedVendorSlots, tabulatedVendors, utcToday, verdictsOutdatedBy } from "./page-reviews.js";
+import { DECLARED_FIGURE_READS, READ_DATES_THAT_ARE_NOT_FIGURE_READS, STALE_FACT_PAGES_BASELINE, TABLE_STALENESS_DISCLOSURES, declaredFigureReadsFor, factsOutdatedBy, linkifyVerdictBlocks, newestChangeBySlug, overdueReport, pageCompiledClause, pageDataProvenance, pageDateModified, pageFigureSource, tabulatedVendorSlots, tabulatedVendors, utcToday, verdictsOutdatedBy } from "./page-reviews.js";
 import { faqPageJsonLd, type FaqItem, type RecordProvenance } from "./faq-provenance.js";
 import {
   GENEROSITY_JSON_TOKEN,
@@ -29980,11 +29980,9 @@ function buildCiCdPricingPage(): string {
     '</body>\n</html>', pubDate);
 }
 
-const DATABASE_PRICING_DESCRIPTION = "Compare 25+ database services: Supabase, Neon, PlanetScale, MongoDB Atlas, Firebase, CockroachDB, Turso, Upstash, Redis Cloud, DynamoDB and more. Free tiers, storage limits, connections, pricing models, and hidden costs. [[freshness]]";
-
 function buildDatabasePricingPage(): string {
   const title = pricingGuideTitle("database-pricing", "Database Pricing Comparison 2026 — Free Tiers, Storage Limits & Costs Compared");
-  const metaDesc = DATABASE_PRICING_DESCRIPTION;
+  const metaDesc = "Compare 25+ database services: Supabase, Neon, PlanetScale, MongoDB Atlas, Firebase, CockroachDB, Turso, Upstash, Redis Cloud, DynamoDB and more. Free tiers, storage limits, connections, pricing models, and hidden costs. [[freshness]]";
   const slug = "database-pricing";
   const pubDate = "2026-04-09";
 
@@ -31210,11 +31208,7 @@ function buildVectorDatabasePricingPage(): string {
     "database-alternatives": buildDatabaseAlternativesPage,
   };
   const relatedDescriptions = new Map(relatedPages.map(p => {
-    const path = `/${p.slug}`;
-    const review = p.slug === "database-pricing" ? getPageReview(path) : null;
-    const html = withPageFreshness(review && !everyFigureComesFromOurRecords(review)
-      ? `<meta name="description" content="${escHtmlServer(DATABASE_PRICING_DESCRIPTION)}">`
-      : relatedPageBuilders[p.slug](), path);
+    const html = withPageFreshness(relatedPageBuilders[p.slug](), `/${p.slug}`);
     const description = html.match(/<meta name="description" content="([^"]*)"/)?.[1];
     if (!description) throw new Error(`Missing description for /${p.slug}`);
     return [p.slug, description];
