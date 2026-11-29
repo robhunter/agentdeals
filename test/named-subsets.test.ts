@@ -643,6 +643,7 @@ function movedOnlyBetweenDatedSections(before: Surfaces, after: Surfaces, vendor
     || promotesOverflowEntry(before, after, vendor, heading))) return false;
   const sentTo = headingsADeclarationSendsThemTo(before, after, lost);
   return gained.every(heading => after.datedHeadings.includes(heading) || sentTo.has(heading)
+    || (heading === "Upcoming Changes" && lost.some(source => promotesOverflowEntry(before, after, vendor, source)))
     || entersItsEffectiveMonth(before, after, vendor, heading)
     || entersDeclaredTimeline(before, after, vendor, heading)
     || tableDestinations.has(heading)
@@ -1141,6 +1142,15 @@ describe("a scheduled entry enters space freed in Upcoming Changes", () => {
     it(`${layout}: explains a month loss when another entry already names the vendor in Upcoming`, () => {
       const earlier = entry("alfa", "2026-12-01");
       assert.deepEqual(movesWithNoDatedReason(page(earlier, entry()), page(earlier + entry(), "", "", "2026-10-20")), []);
+    });
+
+    it(`${layout}: explains an upcoming gain while another month keeps the vendor`, () => {
+      const older = section("April 2026", entry("alfa", "2026-04-04"));
+      const withOlder = (day: string, upcoming: string, month: string) =>
+        surfacesOf(`<title>Changes</title>${section("Upcoming Changes", `<p>${rule}</p>${upcoming}${day === "2026-10-19" ? overflow() : ""}`)}${section("April 2027", month)}${older}`, day);
+      assert.deepEqual(movesWithNoDatedReason(withOlder("2026-10-19", "", entry()), withOlder("2026-10-20", entry(), "")), []);
+      const moved = surfacesOf(`<title>Changes</title>${section("March 2027", entry())}${older}`, "2026-10-20");
+      assert.ok(movesWithNoDatedReason(withOlder("2026-10-19", "", entry()), moved).includes("alfa"));
     });
 
     it(`${layout}: counts distinct records sharing a vendor and effective date`, () => {
