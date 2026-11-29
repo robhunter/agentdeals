@@ -21530,6 +21530,64 @@
       "alternatives": [],
       "recorded_date": "2026-11-29",
       "date_source": "hand_written"
+    },
+    {
+      "vendor": "framer.com",
+      "change_type": "limits_increased",
+      "date": "2026-11-24",
+      "date_source": "hand_written",
+      "summary": "By November 24, 2026, the Framer Free plan's monthly bandwidth increased from 1 GB to 5 GB.",
+      "tier": "Free",
+      "tier_direction": "widened",
+      "previous_state": "\"1 GB bandwidth\" on the Free plan (framer.com/pricing, Internet Archive capture of 2026-11-16 07:51 UTC)",
+      "current_state": "\"5 GB bandwidth\" on the Free plan (framer.com/pricing, Internet Archive capture of 2026-11-24 06:05 UTC; read 2026-11-29)",
+      "impact": "low",
+      "source_url": "https://www.framer.com/pricing",
+      "category": "Design",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-11-29",
+      "archive_check": {
+        "checked": "2026-11-29",
+        "outcome": "vendor_changed",
+        "brackets": [
+          {
+            "last_old": "2026-11-16",
+            "first_new": "2026-11-24",
+            "last_old_capture": "https://web.archive.org/web/20261116075156/https://www.framer.com/pricing",
+            "first_new_capture": "https://web.archive.org/web/20261124060516/https://www.framer.com/pricing"
+          }
+        ]
+      }
+    },
+    {
+      "vendor": "Lovable",
+      "change_type": "limits_increased",
+      "date": "2026-11-25",
+      "date_source": "hand_written",
+      "summary": "By November 25, 2026, the Lovable free plan's AI feature credits became a monthly grant. The plan also added a grant of 1 credit a month for connectors billed by Lovable. The page no longer states the number of AI-feature credits.",
+      "tier": "Free",
+      "tier_direction": "widened",
+      "previous_state": "\"The free plan also grants 4 credits usable by AI features built into user apps, to try the feature before subscribing.\" (lovable.dev/pricing, Internet Archive capture of 2026-11-21 14:47 UTC)",
+      "current_state": "\"It also grants 4 credits a month for AI features in your apps, so you can try them before you subscribe. It also grants 1 credit a month for connectors billed by Lovable.\" (Internet Archive capture of 2026-11-25 05:46 UTC); on 2026-11-29 the page says \"monthly credits for AI features in your apps\" with no number.",
+      "impact": "low",
+      "source_url": "https://lovable.dev/pricing",
+      "category": "AI Coding",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-11-29",
+      "archive_check": {
+        "checked": "2026-11-29",
+        "outcome": "vendor_changed",
+        "brackets": [
+          {
+            "last_old": "2026-11-21",
+            "first_new": "2026-11-25",
+            "last_old_capture": "https://web.archive.org/web/20261121144758/https://lovable.dev/pricing",
+            "first_new_capture": "https://web.archive.org/web/20261125054622/https://lovable.dev/pricing"
+          }
+        ]
+      }
     }
   ]
 }
