@@ -21,11 +21,11 @@
       "daily": true
     },
     "/ai-free-tiers": {
-      "hash": "fa6636c870758fb2",
+      "hash": "baa8bda6f499c459",
       "changed": "2026-11-29"
     },
     "/ai-ml-alternatives": {
-      "hash": "6615da90940c1dea",
+      "hash": "6ecbc5ee26fcf81e",
       "changed": "2026-11-29"
     },
     "/alternative-to": {
@@ -834,7 +834,7 @@
       "changed": "2026-11-22"
     },
     "/aws-app-runner-migration": {
-      "hash": "4cd93222444b512c",
+      "hash": "d7d8bb1d310d6b17",
       "changed": "2026-11-29"
     },
     "/aws-free-tier-2026": {
@@ -842,7 +842,7 @@
       "changed": "2026-11-29"
     },
     "/azure-free-tier-2026": {
-      "hash": "e648c452f20110e0",
+      "hash": "4e151b9a84f9eb8d",
       "changed": "2026-11-29"
     },
     "/backblaze-b2-vs-cloudflare-r2": {
@@ -1113,7 +1113,7 @@
       "changed": "2026-11-29"
     },
     "/category/ai-ml": {
-      "hash": "47d938ef406bf738",
+      "hash": "eb317ba9ff8d9e4b",
       "changed": "2026-11-29"
     },
     "/category/analytics": {
@@ -1149,11 +1149,11 @@
       "changed": "2026-11-29"
     },
     "/category/cloud-hosting": {
-      "hash": "8145e5f221bbdbea",
+      "hash": "7d34a11caf4e2bbc",
       "changed": "2026-11-29"
     },
     "/category/cloud-iaas": {
-      "hash": "879e77cc85336f9f",
+      "hash": "a2de0a3db9bc448c",
       "changed": "2026-11-29"
     },
     "/category/cloud-storage": {
@@ -1213,7 +1213,7 @@
       "changed": "2026-11-29"
     },
     "/category/email": {
-      "hash": "573488c6287ff1ca",
+      "hash": "6ba7f59529b0fae7",
       "changed": "2026-11-29"
     },
     "/category/error-tracking": {
@@ -1356,7 +1356,7 @@
       "changed": "2026-11-29"
     },
     "/ci-cd-pricing": {
-      "hash": "e73f389843c7eb72",
+      "hash": "9197731a7b3a2407",
       "changed": "2026-11-29"
     },
     "/cicd-free-tier-comparison-2026": {
@@ -1368,7 +1368,7 @@
       "changed": "2026-11-20"
     },
     "/cloud-free-tier-comparison-2026": {
-      "hash": "43346f18f191943c",
+      "hash": "81376f34d09e33a3",
       "changed": "2026-11-29"
     },
     "/cloudflare-pages-vs-vercel": {
@@ -3260,7 +3260,7 @@
       "changed": "2026-11-29"
     },
     "/digitalocean-free-tier-2026": {
-      "hash": "7e585ea59d9f8026",
+      "hash": "bc79841a4b99bf5c",
       "changed": "2026-11-29"
     },
     "/disclosure": {
@@ -3268,11 +3268,11 @@
       "changed": "2026-11-25"
     },
     "/email-alternatives": {
-      "hash": "49d876d86cd6428a",
+      "hash": "4562023d91820677",
       "changed": "2026-11-29"
     },
     "/email-comparison-2026": {
-      "hash": "08704471cfe6f1b6",
+      "hash": "b761bee3a98fef88",
       "changed": "2026-11-29"
     },
     "/email-service-alternatives": {
@@ -3284,7 +3284,7 @@
       "changed": "2026-10-11"
     },
     "/estimate": {
-      "hash": "45bb2aabc8705386",
+      "hash": "2d36d336a6a46f37",
       "changed": "2026-11-29"
     },
     "/events": {
@@ -3386,7 +3386,7 @@
       "changed": "2026-11-27"
     },
     "/google-developer-program-2026": {
-      "hash": "06d73d6ec765e427",
+      "hash": "fb82624b96bf2f3f",
       "changed": "2026-11-29"
     },
     "/groq-vs-hugging-face": {
@@ -3430,7 +3430,7 @@
       "changed": "2026-11-29"
     },
     "/hosting-alternatives": {
-      "hash": "e294d98844021445",
+      "hash": "83662feca8de1f14",
       "changed": "2026-11-29"
     },
     "/hosting-free-tier-comparison-2026": {
@@ -3735,7 +3735,7 @@
       "changed": "2026-11-29"
     },
     "/serverless-free-tier-comparison-2026": {
-      "hash": "2341c46d6f6e70f2",
+      "hash": "8e4769746f53756b",
       "changed": "2026-11-29"
     },
     "/setup": {
@@ -4249,7 +4249,7 @@
       "daily": true
     },
     "/stack-check": {
-      "hash": "03bfabf9fc2e3917",
+      "hash": "380ac2fed8e454b3",
       "changed": "2026-11-29"
     },
     "/stacks": {
@@ -4288,7 +4288,7 @@
       "changed": "2026-11-29"
     },
     "/storage-comparison-2026": {
-      "hash": "42dc1b8208bf6819",
+      "hash": "5d5478bf323991b4",
       "changed": "2026-11-29"
     },
     "/supabase-vs-firebase": {
@@ -6388,7 +6388,7 @@
       "changed": "2026-11-29"
     },
     "/vendor/foursquare": {
-      "hash": "21df2591b31abce3",
+      "hash": "fdbb22c90d03a828",
       "changed": "2026-11-29"
     },
     "/vendor/framagit-org": {
