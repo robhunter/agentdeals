@@ -8464,7 +8464,15 @@
         "text": "Tier 3 $10k Get started with $10k in credits to build and launch your product, no minimum funding required. Criteria Bootstrapped or self-funded Under $1M raised Benefits Credits: $10k",
         "url": "https://www.cloudflare.com/startups/",
         "read_on": "2026-11-02"
-      }
+      },
+      "conditions": [
+        {
+          "text": "Cloudflare for Startups requires a Cloudflare account with a valid payment method on file. Overages are billed automatically. When credits expire after up to one year, Cloudflare bills the card on file unless the startup signs a contract for prepaid services.",
+          "quote": "You will be automatically billed for any overages. You will be required to create a Cloudflare account and upload a valid payment method on file. Your use of our services is also subject to cloudflare.com/terms/. The Startup Plan does not include a service level agreement. Upon expiration of credits, Cloudflare will bill your credit card on file unless you enter into a contract for prepaid services.",
+          "url": "https://www.cloudflare.com/startups/",
+          "read_on": "2026-11-29"
+        }
+      ]
     },
     {
       "vendor": "Amazon Kiro (AWS Startups)",
@@ -11111,10 +11119,10 @@
           ]
         },
         {
-          "text": "A tailnet created with a custom email domain counts as business use and starts a free trial instead of the Personal plan.",
-          "quote": "If you create a tailnet with a custom domain, it's considered business use, and you'll be automatically enrolled in a free trial.",
+          "text": "Tailscale counts a tailnet created with a custom domain as business use and starts a 14-day Enterprise trial. If no plan is chosen after 14 days, the tailnet keeps working but blocks new users, devices, and auth keys. Personal users can choose the Free plan from the Plans page.",
+          "quote": "If you haven't selected a plan after 14 days, your existing tailnet keeps working. Existing users and devices remain connected, and you can continue using your network. Until you choose a plan, however, some changes are restricted. These changes include, but are not limited to: New users and devices cannot become active. Pending users and devices cannot be approved. New auth keys cannot be created.",
           "url": "https://tailscale.com/pricing",
-          "read_on": "2026-10-04"
+          "read_on": "2026-11-29"
         }
       ],
       "free_plan_excerpt": {
@@ -42122,6 +42130,12 @@
           "quote": "we charge a small $0.005 USD/hour fee for static IPs not attached to an instance for more than 1 hour.",
           "url": "https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-frequently-asked-questions-faq-billing-and-account-management.html",
           "read_on": "2026-10-06"
+        },
+        {
+          "text": "On AWS's Free account plan the account closes automatically six months after sign-up or when the credits are used up, whichever comes first, and its resources stop with it; AWS keeps the content for 90 days, and upgrading to a Paid plan within that time keeps the account.",
+          "quote": "Your free account plan ends after six months or when your credits are fully used - whichever occurs first. … After your free account plan expires, your account closes automatically, and you lose access to your resources and data. AWS retains your content for 90 days before permanently deleting your account and all associated resources. To maintain your account access, you can upgrade to a Paid account plan with pay-as-you-go pricing within 90 days.",
+          "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/free-tier-plans.html",
+          "read_on": "2026-11-29"
         }
       ],
       "source_check": {
