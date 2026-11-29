@@ -21,11 +21,11 @@
       "daily": true
     },
     "/ai-free-tiers": {
-      "hash": "ec4e592fcc7810bd",
+      "hash": "f1dafe078397bb39",
       "changed": "2026-11-29"
     },
     "/ai-ml-alternatives": {
-      "hash": "da720bdd55fba5f6",
+      "hash": "7b08d014fba59dae",
       "changed": "2026-11-29"
     },
     "/alternative-to": {
@@ -1113,7 +1113,7 @@
       "changed": "2026-11-29"
     },
     "/category/ai-ml": {
-      "hash": "6c8476af337a6d97",
+      "hash": "ec7abe90c316b087",
       "changed": "2026-11-29"
     },
     "/category/analytics": {
@@ -3098,12 +3098,12 @@
       "changed": "2026-11-26"
     },
     "/digest/2026-w43": {
-      "hash": "fcd19cb399022e96",
-      "changed": "2026-11-26"
+      "hash": "f9bb1488c3fe9bb3",
+      "changed": "2026-11-29"
     },
     "/digest/2026-w44": {
-      "hash": "c1e283412ad05f71",
-      "changed": "2026-11-16"
+      "hash": "db4fbcb734a145db",
+      "changed": "2026-11-29"
     },
     "/digest/2026-w45": {
       "hash": "4262e6a37fd308fd",
@@ -3338,7 +3338,7 @@
       "changed": "2026-11-29"
     },
     "/free-llm-apis": {
-      "hash": "d5422f7018b8727a",
+      "hash": "2b04afd89f33b39a",
       "changed": "2026-11-29"
     },
     "/free-nextjs-stack": {
@@ -3374,7 +3374,7 @@
       "daily": true
     },
     "/gemini-api-pricing-2026": {
-      "hash": "4b2c7fcaf72ce487",
+      "hash": "db8d5fcb09b18442",
       "changed": "2026-11-29"
     },
     "/github-actions-alternatives": {
@@ -3386,7 +3386,7 @@
       "changed": "2026-11-27"
     },
     "/google-developer-program-2026": {
-      "hash": "6676cab3dff393ba",
+      "hash": "20c3c4971e5540f9",
       "changed": "2026-11-29"
     },
     "/groq-vs-hugging-face": {
@@ -3394,7 +3394,7 @@
       "changed": "2026-11-29"
     },
     "/groq-vs-mistral-ai": {
-      "hash": "49707fb51402c306",
+      "hash": "df5a8415c15e5826",
       "changed": "2026-11-29"
     },
     "/guides": {
@@ -3453,8 +3453,8 @@
       "changed": "2026-11-25"
     },
     "/mistral-api-pricing-2026": {
-      "hash": "9e81a356b7c88f48",
-      "changed": "2026-11-26"
+      "hash": "3fd36521cee7b552",
+      "changed": "2026-11-29"
     },
     "/mongodb-alternatives": {
       "hash": "2bfc527f7c9c41e2",
@@ -4249,7 +4249,7 @@
       "daily": true
     },
     "/stack-check": {
-      "hash": "9cae2a8b28bb3b39",
+      "hash": "44f3018c0570e5af",
       "changed": "2026-11-29"
     },
     "/stacks": {
