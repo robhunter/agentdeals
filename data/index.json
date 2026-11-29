@@ -4042,6 +4042,12 @@
           "read_on": "2026-10-29"
         },
         {
+          "text": "On the Workers Free plan, Durable Objects allow 5 million rows read and 100,000 rows written per day. Total SQL stored data per account is limited to 5 GB. Deletes count as rows written. Key-value methods bill as rows read and written.",
+          "quote": "5 million / day",
+          "url": "https://developers.cloudflare.com/durable-objects/platform/pricing/",
+          "read_on": "2026-11-29"
+        },
+        {
           "text": "On the Free plan, exceeding any free limit causes further operations of that type to fail with an error. Daily free limits reset at 00:00 UTC.",
           "quote": "If you exceed any one of the free tier limits, further operations of that type will fail with an error.",
           "url": "https://developers.cloudflare.com/durable-objects/platform/pricing/",
@@ -32248,12 +32254,7 @@
           "url": "https://foursquare.com/legal/terms/enterprise-developermasterterms/",
           "read_on": "2026-10-23"
         }
-      ],
-      "free_plan_excerpt": {
-        "text": "Test out Places API for free in our sandbox and then pay-as-you-go. Enjoy up to 10,000 free calls on Pro endpoints.",
-        "url": "https://foursquare.com/pricing/",
-        "read_on": "2026-11-29"
-      }
+      ]
     },
     {
       "vendor": "geoapify.com",
@@ -40269,9 +40270,9 @@
         "reviewed": "2026-09-01"
       },
       "free_plan_excerpt": {
-        "text": "The Starter plan gives you $10 in credits (up to 2,500 Lite searches) the day you sign up, and your free balance resets to $10 on the first of every month. No payment method required.",
+        "text": "The Free Tier gives you $10 in credits (up to 2,500 Lite searches) the day you sign up, and your free balance resets to $10 on the first of every month. No payment method required.",
         "url": "https://exa.ai/docs/admin/pricing",
-        "read_on": "2026-11-29"
+        "read_on": "2026-11-17"
       },
       "conditions": [
         {
