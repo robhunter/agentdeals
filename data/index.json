@@ -11120,7 +11120,7 @@
         },
         {
           "text": "Tailscale counts a tailnet created with a custom domain as business use and starts a 14-day Enterprise trial. If no plan is chosen after 14 days, the tailnet keeps working but blocks new users, devices, and auth keys. Personal users can choose the Free plan from the Plans page.",
-          "quote": "If you haven't selected a plan after 14 days, your existing tailnet keeps working. Existing users and devices remain connected, and you can continue using your network. Until you choose a plan, however, some changes are restricted. These changes include, but are not limited to: New users and devices cannot become active. Pending users and devices cannot be approved. New auth keys cannot be created.",
+          "quote": "If you create a tailnet with a custom domain, it's considered business use, and you'll be automatically enrolled in a free trial. … If you haven't selected a plan after 14 days, your existing tailnet keeps working. Existing users and devices remain connected, and you can continue using your network. Until you choose a plan, however, some changes are restricted. These changes include, but are not limited to: New users and devices cannot become active. Pending users and devices cannot be approved. New auth keys cannot be created.",
           "url": "https://tailscale.com/pricing",
           "read_on": "2026-11-29"
         }
