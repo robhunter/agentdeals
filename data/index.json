@@ -1232,10 +1232,10 @@
           "read_on": "2026-10-23"
         },
         {
-          "text": "The sign-up without a card is Sign up for AWS (new), launched September 16, 2026, but AWS's docs say it is still being released to a limited number of customers, so a new customer may not be able to use it yet.",
-          "quote": "We're currently releasing our new experience to a limited number of customers. You might not be able to access this experience yet.",
+          "text": "AWS launched Sign up for AWS (new) on September 16, 2026. It accepts a Google, GitHub, Apple or Amazon login. AWS might request payment information during sign-up. AWS places a USD $1 hold for 3-5 days to verify the account. AWS does not charge until you upgrade to a paid plan.",
+          "quote": "When you sign up for AWS, we might request payment information. Our verification process holds USD $1 (or equivalent) for 3-5 days to verify your account and prevent fraud. You will not incur charges until you upgrade to a paid plan.",
           "url": "https://docs.aws.amazon.com/accounts/latest/reference/sign-in-new.html",
-          "read_on": "2026-10-23"
+          "read_on": "2026-11-29"
         },
         {
           "text": "Anyone who has or has had an AWS account is not eligible for AWS's Free plan or Free Tier credits. They must give payment information and go on the Paid plan.",
@@ -40768,10 +40768,10 @@
       },
       "conditions": [
         {
-          "text": "Amazon SES is available on Sign up for AWS (new). That sign-up needs no payment method for most new customers but is still reaching a limited number of customers.",
+          "text": "Amazon SES is available on Sign up for AWS (new). That sign-up needs no payment method for most new customers.",
           "quote": "The following AWS services are included in the Free Tier of Sign up for AWS (new).",
           "url": "https://docs.aws.amazon.com/accounts/latest/reference/supported-services-sign-up-new.html",
-          "read_on": "2026-10-23"
+          "read_on": "2026-11-29"
         }
       ],
       "free_plan_excerpt": {

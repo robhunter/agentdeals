@@ -422,8 +422,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 107,
-      "table_figures_from_records": 67,
+      "table_figures": 109,
+      "table_figures_from_records": 69,
       "tables": [
         {
           "label": "Deprecation Timeline",
@@ -432,8 +432,8 @@
         },
         {
           "label": "Container Deployment Alternatives",
-          "figures": 68,
-          "from_records": 37
+          "figures": 70,
+          "from_records": 39
         },
         {
           "label": "Pricing Comparison",
@@ -551,8 +551,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 99,
-      "table_figures_from_records": 58,
+      "table_figures": 101,
+      "table_figures_from_records": 60,
       "tables": [
         {
           "label": "Always Free Services",
@@ -571,8 +571,8 @@
         },
         {
           "label": "Azure vs Alternatives",
-          "figures": 66,
-          "from_records": 54
+          "figures": 68,
+          "from_records": 56
         },
         {
           "label": "Recent Azure Changes",
@@ -804,8 +804,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 98,
-      "table_figures_from_records": 44,
+      "table_figures": 100,
+      "table_figures_from_records": 46,
       "tables": [
         {
           "label": "Free Trial Credits",
@@ -814,8 +814,8 @@
         },
         {
           "label": "Always-Free Compute",
-          "figures": 17,
-          "from_records": 6
+          "figures": 19,
+          "from_records": 8
         },
         {
           "label": "Always-Free Databases",
@@ -1130,8 +1130,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 164,
-      "table_figures_from_records": 116,
+      "table_figures": 166,
+      "table_figures_from_records": 118,
       "tables": [
         {
           "label": "Free Services (Permanent)",
@@ -1145,8 +1145,8 @@
         },
         {
           "label": "DigitalOcean vs Alternatives",
-          "figures": 125,
-          "from_records": 108
+          "figures": 127,
+          "from_records": 110
         },
         {
           "label": "Recent DigitalOcean Changes",
@@ -1960,8 +1960,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 152,
-      "table_figures_from_records": 103,
+      "table_figures": 154,
+      "table_figures_from_records": 105,
       "tables": [
         {
           "label": "Always Free Products",
@@ -1975,8 +1975,8 @@
         },
         {
           "label": "GCP vs AWS vs Others",
-          "figures": 72,
-          "from_records": 56
+          "figures": 74,
+          "from_records": 58
         },
         {
           "label": "Recent GCP & Google Changes",
@@ -2081,8 +2081,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 89,
-      "table_figures_from_records": 49,
+      "table_figures": 91,
+      "table_figures_from_records": 51,
       "tables": [
         {
           "label": "2. Price Comparison Table",
@@ -2091,8 +2091,8 @@
         },
         {
           "label": "5. Free Cloud Credit Alternatives",
-          "figures": 43,
-          "from_records": 24
+          "figures": 45,
+          "from_records": 26
         },
         {
           "label": "6. Free AI/LLM API Alternatives",
@@ -2917,13 +2917,13 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 104,
-      "table_figures_from_records": 69,
+      "table_figures": 106,
+      "table_figures_from_records": 71,
       "tables": [
         {
           "label": "Main Comparison Table",
-          "figures": 44,
-          "from_records": 19
+          "figures": 46,
+          "from_records": 21
         },
         {
           "label": "Traditional FaaS",
@@ -3283,13 +3283,13 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 93,
-      "table_figures_from_records": 32,
+      "table_figures": 95,
+      "table_figures_from_records": 34,
       "tables": [
         {
           "label": "Main Comparison Table",
-          "figures": 48,
-          "from_records": 15
+          "figures": 50,
+          "from_records": 17
         },
         {
           "label": "Media & Image CDN",
