@@ -20217,11 +20217,11 @@
     {
       "vendor": "Railway",
       "change_type": "product_deprecated",
-      "date": "2026-12-01",
-      "summary": "Railway keeps running. Railway's Config as Code, the railway.json and railway.toml files that configure a service, keeps working for services that already use it until December 1, 2026, a hard cutoff, and stops working then. New services already cannot use Config as Code. The replacement is Infrastructure as Code in a .railway/railway.ts file. The command \"railway config migrate --apply\" writes that file from existing railway.json or railway.toml files.",
+      "date": "2027-01-01",
+      "summary": "Railway keeps running. Railway's Config as Code, the railway.json and railway.toml files that configure a service, keeps working for services that already use it until January 1, 2027, a hard cutoff, and stops working then. Railway moved this cutoff from December 1, 2026. New services already cannot use Config as Code. The replacement is Infrastructure as Code in a .railway/railway.ts file. The command \"railway config migrate --apply\" writes that file from existing railway.json or railway.toml files.",
       "what_ends": "Railway's Config as Code (railway.json and railway.toml)",
       "previous_state": "Railway services could be configured with a railway.json or railway.toml file in the repository.",
-      "current_state": "Railway's docs, Using Config as Code (read 2026-11-15): \"Config as Code is deprecated. Prefer Infrastructure as Code (.railway/railway.ts) for project configuration. Existing railway.json / railway.toml files continue to work for services that already use them until 2026-12-01 (hard cutoff). New services cannot opt into Config as Code.\" Railway's changelog #0304: \"Config as Code is going away in favor of our new IaC SDK.\"",
+      "current_state": "Railway's docs, Using Config as Code (read 2026-11-29): \"Config as Code is deprecated. Prefer Infrastructure as Code (.railway/railway.ts) for project configuration. Existing railway.json / railway.toml files continue to work for services that already use them until 2027-01-01 (hard cutoff). New services cannot opt into Config as Code.\" Its Infrastructure as Code page: \"Existing Config as Code files stop being read on 2027-01-01 (hard cutoff).\" The first page gave 2026-12-01 when we read it on 2026-11-15 and on 2026-11-26. Railway's changelog #0304: \"Config as Code is going away in favor of our new IaC SDK.\"",
       "impact": "medium",
       "source_url": "https://docs.railway.com/config-as-code",
       "category": "Cloud Hosting",
@@ -21501,6 +21501,20 @@
       "category": "Databases",
       "alternatives": [],
       "recorded_date": "2026-11-27",
+      "date_source": "hand_written"
+    },
+    {
+      "vendor": "Railway",
+      "change_type": "record_corrected",
+      "date": "2026-11-29",
+      "summary": "Data correction - our record of Railway's Config as Code cutoff carried December 1, 2026, the date Railway's docs gave when we read them on 2026-11-15 and still gave on 2026-11-26; on 2026-11-27 the same docs gave January 1, 2027, so the record carries that date.",
+      "previous_state": "Dated 2026-12-01 from Railway's docs, Using Config as Code (read 2026-11-15)",
+      "current_state": "Dated 2027-01-01 from the same page (changed between our reads of 2026-11-26 and 2026-11-27) and Railway's Infrastructure as Code page (read 2026-11-29)",
+      "impact": "low",
+      "source_url": "https://docs.railway.com/config-as-code",
+      "category": "Cloud Hosting",
+      "alternatives": [],
+      "recorded_date": "2026-11-29",
       "date_source": "hand_written"
     }
   ]
