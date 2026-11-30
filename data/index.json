@@ -1213,6 +1213,12 @@
           "url": "https://www.koyeb.com/pricing",
           "read_on": "2026-11-07",
           "operating_detail": true
+        },
+        {
+          "text": "Every Koyeb organization, on any plan, can run one web Service on a free instance with 512 MB of RAM, 0.1 vCPU and 2 GB of SSD, in Frankfurt or Washington, D.C. only. It scales to zero after an hour without traffic and cannot run a Worker, use Volumes or set custom scaling. Koyeb says not to use it for production.",
+          "quote": "Each Free Instance provides 512MB of RAM, 0.1 vCPU, and 2GB of SSD. Each organization is limited to one Free Instance. … They can be deployed in only one region, either Frankfurt or Washington, D.C. … They scale down to zero when they don’t receive any traffic for 1 hour.",
+          "url": "https://www.koyeb.com/docs/reference/instances",
+          "read_on": "2026-11-30"
         }
       ]
     },
@@ -6829,7 +6835,7 @@
     {
       "vendor": "Postman",
       "category": "Testing",
-      "description": "Free plan for one user: 50 Postman AI credits a month, the API client and core tools, specs and mock servers, native Git, unlimited manual Flows, automated API testing with the Collection Runner (without data files), unlimited local performance testing and 1,000 API monitoring requests a month. Cloud performance testing is on paid plans only, at $0.04 per virtual-user hour. Team collaboration needs the Team plan ($19 per user a month, billed annually).",
+      "description": "Free plan for one user: the API client and core tools, specs and mock servers, native Git, unlimited manual Flows, automated API testing with the Collection Runner (without data files), unlimited local performance testing and 1,000 API monitoring requests a month. Postman's Free plan card lists 100 AI credits; the plan comparison table on the same page lists 50 a month. Credits renew monthly without rolling over. Cloud performance testing is on paid plans only, at $0.04 per virtual-user hour. Team collaboration needs the Team plan ($19 per user a month, billed annually).",
       "tier": "Free",
       "url": "https://www.postman.com/pricing/",
       "tags": [
@@ -6844,7 +6850,7 @@
       "source_check": {
         "checked": "2026-11-14",
         "outcome": "ok",
-        "detail": "the page names Postman as \"postman\" and states \"$19\" and \"$0.04\" and \"50 credits / month\""
+        "detail": "the page names Postman as \"postman\" and states \"$19\" and \"$0.04\""
       },
       "free_plan_excerpt": {
         "text": "Free For individuals building and testing APIs $0 per month Get Started 100 AI credits API client & core tools Specs & mock servers Native Git Collection Runner & Performance Testing runs Manual Flows",
@@ -27127,29 +27133,35 @@
     {
       "vendor": "Alwaysdata",
       "category": "Cloud Hosting",
-      "description": "1 GB free web hosting with support for MySQL, PostgreSQL, RabbitMQ, .NET, Deno, Elixir, Go, Java, Lua, Node.js, PHP, Python, Ruby, Rust. Custom web servers, access via FTP, WebDAV and SSH. Mailbox, mailing list and app installer included. 256 MB RAM and a quarter of a CPU. Sites get an alwaysdata.net address; email can use your own domain. No credit card is required and the plan has no time limit.",
+      "description": "1 GB free web hosting with support for MySQL, PostgreSQL, RabbitMQ, .NET, Deno, Elixir, Go, Java, Lua, Node.js, PHP, Python, Ruby, Rust. Custom web servers, access via FTP, WebDAV and SSH. Mailbox, mailing list and app installer included. 256 MB RAM and a quarter of a CPU. The 1 GB disk quota includes files, mail and databases. Sites get an alwaysdata.net address; email can use your own domain. No credit card is required and the plan has no time limit.",
       "tier": "Free",
-      "url": "https://www.alwaysdata.com/en/offers/",
+      "url": "https://help.alwaysdata.com/en/docs/admin-billing/billing/public-cloud-prices/",
       "tags": [
         "hosting",
         "paas",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-07-15",
+      "verifiedDate": "2026-11-30",
       "source_check": {
-        "checked": "2026-11-20",
-        "outcome": "states_no_terms",
-        "detail": "the page names Alwaysdata but states no amount, tier or rate we can read, and its markup carries no structured data"
+        "checked": "2026-11-30",
+        "outcome": "ok",
+        "detail": "the page names Alwaysdata as \"alwaysdata\" and states amounts, none of which we matched to the terms we publish"
       },
       "conditions": [
         {
-          "text": "The Free plan is offered for personal use.",
-          "quote": "For personal needs, ad-free offer available for life",
-          "url": "https://www.alwaysdata.com/en/offers/",
-          "read_on": "2026-10-08",
+          "text": "The Free plan cannot be used for profit purposes.",
+          "quote": "The Free plan cannot be used for profit purposes.",
+          "url": "https://help.alwaysdata.com/en/docs/admin-billing/billing/public-cloud-prices/",
+          "read_on": "2026-11-30",
           "rules_out": [
             "commercial use"
           ]
+        },
+        {
+          "text": "Websites on the Free plan are limited to the account's alwaysdata.net address. The Free plan cannot run services, the background programs alwaysdata restarts automatically, which need a paid plan.",
+          "quote": "The creation of websites on this plan is limited to the alwaysdata.net account's address and it cannot be used to run services.",
+          "url": "https://help.alwaysdata.com/en/docs/admin-billing/billing/public-cloud-prices/",
+          "read_on": "2026-11-30"
         }
       ],
       "product_subtypes": {
@@ -27162,11 +27174,6 @@
           }
         ],
         "reviewed": "2026-08-31"
-      },
-      "free_plan_excerpt": {
-        "text": "Free For personal needs, ad-free offer available for life card-content | d-flex fxd-col p-3\"> 0 € /month Disk space SSD 1 Go gift RAM 256 Mo free CPU ¼ this too, for life 3 days of backups Your emails with your own domain names and an alwaysdata.net address for your sites",
-        "url": "https://www.alwaysdata.com/en/offers/",
-        "read_on": "2026-11-20"
       }
     },
     {

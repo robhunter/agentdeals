@@ -21702,6 +21702,34 @@
           }
         ]
       }
+    },
+    {
+      "vendor": "Alwaysdata",
+      "change_type": "limits_reduced",
+      "date": "2026-09-22",
+      "date_source": "hand_written",
+      "summary": "By September 22, 2026, alwaysdata's Free plan could not run services, the background programs alwaysdata restarts automatically; services need a paid plan. Before, alwaysdata's docs set no such limit on the Free plan. The Free plan's disk, memory and CPU did not change.",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "\"The Free plan cannot be used for profit purposes and the creation of websites on this plan is limited to the alwaysdata.net account's address.\" (help.alwaysdata.com price docs, Internet Archive capture of 2026-08-06 21:44 UTC)",
+      "current_state": "\"The Free plan cannot be used for profit purposes. The creation of websites on this plan is limited to the alwaysdata.net account's address and it cannot be used to run services.\" (help.alwaysdata.com price docs, Internet Archive capture of 2026-09-22 13:30 UTC; read 2026-11-30)",
+      "impact": "medium",
+      "source_url": "https://help.alwaysdata.com/en/docs/admin-billing/billing/public-cloud-prices/",
+      "category": "Cloud Hosting",
+      "alternatives": [],
+      "recorded_date": "2026-11-30",
+      "archive_check": {
+        "checked": "2026-11-30",
+        "outcome": "vendor_changed",
+        "brackets": [
+          {
+            "last_old": "2026-08-06",
+            "first_new": "2026-09-22",
+            "last_old_capture": "https://web.archive.org/web/20260806214429/https://help.alwaysdata.com/en/docs/admin-billing/billing/public-cloud-prices/",
+            "first_new_capture": "https://web.archive.org/web/20260922133023/https://help.alwaysdata.com/en/docs/admin-billing/billing/public-cloud-prices/"
+          }
+        ]
+      }
     }
   ]
 }

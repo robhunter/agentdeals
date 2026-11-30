@@ -2782,8 +2782,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 75,
-      "table_figures_from_records": 32,
+      "table_figures": 78,
+      "table_figures_from_records": 35,
       "tables": [
         {
           "label": "1. Free Tier Comparison Table",
@@ -2797,8 +2797,8 @@
         },
         {
           "label": "5. Other PaaS Alternatives",
-          "figures": 33,
-          "from_records": 32
+          "figures": 36,
+          "from_records": 35
         }
       ],
       "reads_changes": true,
