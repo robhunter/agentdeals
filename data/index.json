@@ -10338,6 +10338,12 @@
           "quote": "If you maintain a non-commercial, open-source project, we invite you to apply for a free LocalStack for AWS license (Ultimate tier)",
           "url": "https://www.localstack.cloud/pricing",
           "read_on": "2026-10-05"
+        },
+        {
+          "text": "LocalStack offers a free Student plan through the GitHub Student Developer Pack. It requires a verified GitHub Education student account.",
+          "quote": "We've partnered with GitHub to make our local AWS emulator free to those with access to the GitHub Student Developer Pack.",
+          "url": "https://www.localstack.cloud/localstack-for-students",
+          "read_on": "2026-11-30"
         }
       ],
       "official_mcp_servers": [
@@ -11138,6 +11144,12 @@
           "quote": "Free endpoints have no timeout—they can stay online indefinitely.",
           "url": "https://ngrok.com/docs/pricing-limits/free-plan-limits",
           "read_on": "2026-10-29"
+        },
+        {
+          "text": "ngrok's Free plan allows 3 concurrent agents, 10,000 logs and events a month, 500 webhook verifications a month, and 3 traffic identities (OAuth/OIDC MAU) a month. It allows 15 traffic policy rules per policy. Raw TLS endpoints need a paid plan. HTTPS endpoints include automatic TLS certificates and encryption.",
+          "quote": "The TLS endpoints row above refers to raw TLS endpoints that you terminate yourself, which require a paid plan.",
+          "url": "https://ngrok.com/docs/pricing-limits/free-plan-limits",
+          "read_on": "2026-11-30"
         }
       ],
       "free_plan_excerpt": {
@@ -13749,6 +13761,12 @@
           "text": "On Codemagic's personal accounts, build records, logs and artifacts are deleted automatically after 30 days and cannot be retrieved afterwards.",
           "quote": "Once they have been deleted from Codemagic, they cannot be retrieved.",
           "url": "https://docs.codemagic.io/billing/pricing/",
+          "read_on": "2026-11-30"
+        },
+        {
+          "text": "Codemagic sets builds to time out after 60 minutes by default, adjustable from 30 to 120 minutes per workflow. The Free plan limits build duration to 120 minutes.",
+          "quote": "By default, Codemagic builds are set to time out after 60 minutes.",
+          "url": "https://docs.codemagic.io/yaml-running-builds/timeout/",
           "read_on": "2026-11-30"
         }
       ]
@@ -23892,6 +23910,13 @@
           "url": "https://improvmx.com/guides/api-rate-limits/",
           "read_on": "2026-11-06",
           "operating_detail": true
+        },
+        {
+          "text": "ImprovMX retains email logs for 7 days on the Free plan, up to 180 days on paid plans.",
+          "quote": "7-day Email log retention",
+          "url": "https://improvmx.com/pricing/",
+          "read_on": "2026-11-30",
+          "operating_detail": true
         }
       ]
     },
@@ -27552,6 +27577,12 @@
         {
           "text": "Serv00.com automatically removes an account that has not been logged in through the DevilWEB or SSH panel for 90 days, and its data cannot be recovered.",
           "quote": "A user account that has not been properly logged in by the DevilWEB or SSH panel for a period of 90 days will be automatically removed from the system without the possibility of recovering the data collected on that account.",
+          "url": "https://www.serv00.com/terms-of-service/",
+          "read_on": "2026-11-30"
+        },
+        {
+          "text": "Serv00.com prohibits proxy software, VPNs, and use for purposes other than website, email, or repository hosting. It allows only one account per user.",
+          "quote": "It is forbidden to use serv00.com servers for purposes other than those related to website hosting, e-mail hosting, GIT / SVN / HG repositories.",
           "url": "https://www.serv00.com/terms-of-service/",
           "read_on": "2026-11-30"
         }
