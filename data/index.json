@@ -3648,6 +3648,12 @@
           "read_on": "2026-10-04"
         },
         {
+          "text": "Cloudflare R2 rounds up usage to the next billing unit. For example, one million and one operations are billed as two million, and 1.1 GB-month is billed as 2 GB-month.",
+          "quote": "Cloudflare rounds up your usage to the next billing unit. For example: If you have performed one million and one operations, you will be billed for two million operations. If you have used 1.1 GB-month, you will be billed for 2 GB-month.",
+          "url": "https://developers.cloudflare.com/r2/pricing/",
+          "read_on": "2026-11-30"
+        },
+        {
           "text": "Cloudflare's budget alerts do not pause or cap usage.",
           "quote": "Budget alerts are informational only. They do not pause or cap usage.",
           "url": "https://developers.cloudflare.com/billing/manage/budget-alerts/",
@@ -13861,10 +13867,10 @@
           "read_on": "2026-10-10"
         },
         {
-          "text": "Colab bans file hosting, media serving and other web services not related to interactive compute on every managed runtime, free or paid.",
-          "quote": "The following are disallowed from all managed Colab runtimes: file hosting, media serving, or other web service offerings not related to interactive compute with Colab",
+          "text": "Google Colab bans these on every managed runtime, free or paid: file hosting, media serving and other web services not related to interactive compute; downloading torrents and peer-to-peer file sharing; connecting to remote proxies; mining cryptocurrency; denial-of-service attacks; password cracking; using multiple accounts to work around access or resource usage restrictions; creating deepfakes; and techniques such as containerization that get around anti-abuse policies.",
+          "quote": "The following are disallowed from all managed Colab runtimes: file hosting, media serving, or other web service offerings not related to interactive compute with Colab downloading torrents or engaging in peer-to-peer file-sharing connecting to remote proxies mining cryptocurrency running denial-of-service attacks password cracking using multiple accounts to work around access or resource usage restrictions creating deepfakes employing techniques such as containerization to circumvent anti-abuse policies",
           "url": "https://research.google.com/colaboratory/faq.html",
-          "read_on": "2026-10-10"
+          "read_on": "2026-11-30"
         },
         {
           "text": "Google publishes no RAM figure for Colab. The free version gets VMs with a standard system memory profile. Paid plans can get a high memory system profile, subject to availability and the compute unit balance.",
@@ -40641,6 +40647,13 @@
           "quote": "Model training is a separate opt-in and is off by default. Together uses your data for training only with your explicit consent.",
           "url": "https://docs.together.ai/docs/zero-data-retention",
           "read_on": "2026-11-29"
+        },
+        {
+          "text": "Together AI requires an organization to buy at least $15 of credits before using the playground, creating API keys or inviting teammates. Free credits do not count toward the $15.",
+          "quote": "To use the platform, you must purchase at least $15 of credits. Free credits on your balance don’t count toward this minimum. Until you make that purchase, you can’t use the playground, create API keys, or invite teammates in the Together AI console.",
+          "url": "https://docs.together.ai/docs/billing-credits",
+          "read_on": "2026-11-30",
+          "operating_detail": true
         },
         {
           "text": "When the prepaid balance reaches zero, API access is suspended until credits are added.",
