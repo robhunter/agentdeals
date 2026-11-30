@@ -1,6 +1,6 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
-import { pricingGuideTitle } from "../dist/pricing-guide-title.js";
+import { pricingGuideDescription, pricingGuideTitle } from "../dist/pricing-guide-title.js";
 
 const guides = [
   ["accounting-software-pricing-2026", "Accounting Software 2026: Free Plans and Price Increases", "Accounting Software YEAR: Free Plans and Recent Price Increases"],
@@ -51,6 +51,12 @@ const otherQuestions = [
 ] as const;
 
 describe("pricing guide titles", () => {
+  it("preserves the App Runner closure date in guide descriptions", () => {
+    const description = "AWS App Runner closed to new customers on April 30, 2026.";
+    for (const instant of ["2026-12-10T00:00:00Z", "2027-01-01T00:00:00Z", "2027-12-15T00:00:00Z"]) {
+      assert.equal(pricingGuideDescription("aws-app-runner-migration", description, new Date(instant)), description);
+    }
+  });
   it("rolls over on December 10 and adopts recent-change wording in 2027", () => {
     for (const [slug, original, future] of guides) {
       assert.equal(pricingGuideTitle(slug, original, new Date("2026-12-09T23:59:59Z")), original);
