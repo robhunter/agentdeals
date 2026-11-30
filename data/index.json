@@ -1396,7 +1396,7 @@
     {
       "vendor": "Oracle Cloud",
       "category": "Cloud IaaS",
-      "description": "Always Free includes 2 AMD VMs (1/8 OCPU, 1 GB each), Arm Ampere A1 at 2 OCPUs and 12 GB total across 1-2 VMs, 200 GB block volumes, 20 GB object storage, 2 Autonomous Databases, Load Balancer",
+      "description": "Always Free includes 2 AMD VMs (1/8 OCPU, 1 GB each), Arm Ampere A1 at 2 OCPUs and 12 GB total across 1-2 VMs, 200 GB block volumes, 20 GB object storage, 2 Autonomous Databases, Load Balancer, 10 TB of outbound data transfer a month",
       "tier": "Always Free",
       "url": "https://www.oracle.com/cloud/free/",
       "tags": [
@@ -1442,12 +1442,6 @@
         {
           "text": "Oracle Cloud deletes all objects if you use more than the 20-GB limit when your Free Trial ends.",
           "quote": "If you are using more than the 20-GB limit when your Free Trial ends, all of your objects will be deleted.",
-          "url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm",
-          "read_on": "2026-11-30"
-        },
-        {
-          "text": "Oracle Cloud's Always Free tier includes 10 TB of outbound data transfer and 50,000 Object Storage API requests per month.",
-          "quote": "As part of your Always Free resources, you get 10 TB per month of outbound data.",
           "url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm",
           "read_on": "2026-11-30"
         },
