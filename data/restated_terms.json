@@ -1540,7 +1540,8 @@
       "source_url": "https://whitespace.dev",
       "record_date": "2026-09-01",
       "change_type": "limits_reduced",
-      "summary": "The free tier now has limitations on team members and projects. It also includes a 60-second recording limit."
+      "summary": "The free tier now has limitations on team members and projects. It also includes a 60-second recording limit.",
+      "reverted_on": "2026-11-30"
     },
     {
       "vendor": "forwardemail.net",
