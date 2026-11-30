@@ -502,9 +502,9 @@
       "vendor": "Cloudflare Durable Objects",
       "change_type": "pricing_restructured",
       "date": "2026-01-07",
-      "summary": "SQLite storage billing began for Durable Objects — previously free during beta",
+      "summary": "Cloudflare set January 7, 2026 as the target date, no earlier, for starting to bill SQLite storage in Durable Objects, which was free during beta.",
       "previous_state": "SQLite storage in Durable Objects was free during public beta (compute already billed)",
-      "current_state": "Storage charged per GB-hour on Workers Paid plan, first 10 GB included. Free plan users unaffected",
+      "current_state": "Workers Paid includes 5 GB-month of SQLite stored data, then $0.20 per GB-month. Workers Free is not charged and allows 5 GB in total.",
       "impact": "low",
       "source_url": "https://developers.cloudflare.com/durable-objects/platform/pricing/",
       "category": "Cloud IaaS",
@@ -18906,7 +18906,7 @@
       "previous_state": "Free: \"1k API keys\", \"150K valid requests / mo\", \"1-day logs retention\", \"3-day audit log retention\", \"Unlimited APIs\" (unkey.com/pricing, archived 2026-09-20).",
       "current_state": "Free, 0 USD / mo: \"1k API keys\", \"150K valid requests / mo\", \"7-day logs retention\", \"30-day audit log retention\", \"Unlimited APIs\". Pro: \"90-day logs retention\", \"90-day audit log retention\" (unkey.com/pricing, read 2026-11-08).",
       "impact": "low",
-      "source_url": "https://github.com/unkeyed/marketing-site/commit/b0d3363f8d650f4621ac33562f40f70f4f31623a",
+      "source_url": "https://www.unkey.com/pricing",
       "category": "API Gateway",
       "alternatives": [],
       "detected_by": "reverify-ai",
@@ -21617,6 +21617,20 @@
           }
         ]
       }
+    },
+    {
+      "vendor": "Cloudflare Durable Objects",
+      "change_type": "record_corrected",
+      "date": "2026-11-30",
+      "summary": "Data correction - our record said storage was billed per GB-hour with the first 10 GB included on Workers Paid, and that billing began on January 7, 2026; Cloudflare bills per GB-month with 5 GB-month included, and gave January 7, 2026 as a target date, no earlier.",
+      "previous_state": "Recorded 2026-02-25 as: SQLite storage billing for Durable Objects started on 2026-01-07, charged by the GB-hour on Workers Paid with ten gigabytes included, dated 2026-01-07",
+      "current_state": "SQL Stored data: Workers Free \"5 GB (total)\"; Workers Paid \"5 GB-month, + $0.20/ GB-month\". \"Storage billing for SQLite-backed Durable Objects will be enabled in January 2026, with a target date of January 7, 2026 (no earlier).\"",
+      "impact": "low",
+      "source_url": "https://developers.cloudflare.com/durable-objects/platform/pricing/",
+      "category": "Cloud IaaS",
+      "alternatives": [],
+      "recorded_date": "2026-11-30",
+      "date_source": "hand_written"
     }
   ]
 }

@@ -293,5 +293,10 @@
     "card_title": "HubSpot's Pipelines API v1",
     "card_date": "2026-12-04",
     "entry": "HubSpot's Pipelines API v1 (December 4, completed; calls to v1 endpoints no longer work; migrate to Pipelines API 2026-09 or any 2026-03 or newer version)"
+  },
+  {
+    "card_date": "2026-12-07",
+    "card_title": "AWS Infrastructure Composer's standalone console",
+    "entry": "AWS Infrastructure Composer's standalone console (December 7, completed; the standalone console no longer opens, including for existing customers; the visual editor remains in the AWS Toolkit for Visual Studio Code; CloudFormation templates and stacks keep working)"
   }
 ]
