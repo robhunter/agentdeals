@@ -2942,6 +2942,12 @@
       },
       "conditions": [
         {
+          "text": "Grafana Cloud's free tier is limited to 3 active users a month and needs no credit card.",
+          "quote": "Limited to 3 active users per month",
+          "url": "https://grafana.com/pricing/",
+          "read_on": "2026-11-30"
+        },
+        {
           "text": "Free and Trial accounts opened on or after 2026-04-20 can only send email alerts and reports to users in their own Grafana instance. Other email recipients are rejected. Cloud Alertmanager is unavailable; native Grafana Alertmanager is used. Webhooks and other alert integrations are unaffected. Upgrading lifts the email limit. Older free accounts are unaffected.",
           "quote": "Users who open Grafana Cloud Free and Trial accounts can only send email alerts and reports to users within their Grafana instance. Other email recipients will be rejected.",
           "url": "https://status.grafana.com/incidents/xg2h8ht1d44n",
@@ -10316,10 +10322,16 @@
           "read_on": "2026-10-05"
         },
         {
-          "text": "LocalStack for Azure, LocalStack's Azure emulator, is free during its Public Preview.",
-          "quote": "Free during Public Preview",
+          "text": "LocalStack may mark an account inactive and notify its owner if it is unused for more than 90 days; if the owner does not sign in within 30 days of the notice, LocalStack may suspend or terminate the account.",
+          "quote": "if you do not use your account for a period of greater than 90 days, we may mark it inactive and notify you",
+          "url": "https://www.localstack.cloud/legal/terms-of-service",
+          "read_on": "2026-11-30"
+        },
+        {
+          "text": "LocalStack for Azure is free during Public Preview. Pricing will be announced at GA, expected early 2027. Preview access ends at GA with at least 30 days' notice.",
+          "quote": "Pricing will be announced at GA, currently expected in early 2027.",
           "url": "https://www.localstack.cloud/pricing",
-          "read_on": "2026-10-30"
+          "read_on": "2026-11-30"
         },
         {
           "text": "Maintainers of a non-commercial open-source project can apply for a free Ultimate license if the project is not owned by a for-profit entity, uses an OSI-approved license, has a public repository and shows active maintenance.",
@@ -11086,10 +11098,22 @@
           "read_on": "2026-10-29"
         },
         {
+          "text": "Besides the monthly quotas, ngrok's Free plan limits sustained throughput to 4,000 HTTP requests a minute and 100 TCP connections a minute.",
+          "quote": "Rate limits: the maximum sustained throughput at any moment, separate from the monthly quotas above.",
+          "url": "https://ngrok.com/docs/pricing-limits/free-plan-limits",
+          "read_on": "2026-11-30"
+        },
+        {
           "text": "The Free plan includes no usage beyond its credit. Hobbyist costs $10 monthly with $10 of included usage; Pay-as-you-go costs $20 monthly with $20 of included usage. Data transfer over 5 GB costs $0.10 per GB, and HTTP/S requests over 100,000 cost $1 per 100,000.",
           "quote": "No additional usage beyond credit … $10 of monthly included usage … $20 monthly + additional usage … $20 of monthly included usage … 5 GB then $0.10 per GB … 100k then $1 per 100k",
           "url": "https://ngrok.com/pricing",
           "read_on": "2026-10-29"
+        },
+        {
+          "text": "ngrok's one-time $5 credit lasts a year after it is granted, can be spent only while the account is on the Free plan, and cannot pay for data transfer out.",
+          "quote": "It lasts for a year after being granted.",
+          "url": "https://ngrok.com/pricing",
+          "read_on": "2026-11-30"
         },
         {
           "text": "When usage credit runs out on Hobbyist, endpoints stop working until the end of the billing cycle, when the credit resets. On Pay-as-you-go, endpoints continue working and additional usage is billed at the end of the billing cycle.",
@@ -13713,7 +13737,21 @@
         "text": "For individuals Single-user plan with unlimited number of applications and 500 free build minutes refilled every month.",
         "url": "https://codemagic.io/pricing/",
         "read_on": "2026-11-28"
-      }
+      },
+      "conditions": [
+        {
+          "text": "Codemagic's free personal plan runs at most 1 build at a time.",
+          "quote": "Max 1 parallel build",
+          "url": "https://codemagic.io/pricing/",
+          "read_on": "2026-11-30"
+        },
+        {
+          "text": "On Codemagic's personal accounts, build records, logs and artifacts are deleted automatically after 30 days and cannot be retrieved afterwards.",
+          "quote": "Once they have been deleted from Codemagic, they cannot be retrieved.",
+          "url": "https://docs.codemagic.io/billing/pricing/",
+          "read_on": "2026-11-30"
+        }
+      ]
     },
     {
       "vendor": "Appcircle",
@@ -27512,7 +27550,15 @@
           }
         ],
         "reviewed": "2026-08-31"
-      }
+      },
+      "conditions": [
+        {
+          "text": "Serv00.com automatically removes an account that has not been logged in through the DevilWEB or SSH panel for 90 days, and its data cannot be recovered.",
+          "quote": "A user account that has not been properly logged in by the DevilWEB or SSH panel for a period of 90 days will be automatically removed from the system without the possibility of recovering the data collected on that account.",
+          "url": "https://www.serv00.com/terms-of-service/",
+          "read_on": "2026-11-30"
+        }
+      ]
     },
     {
       "vendor": "SourceForge",

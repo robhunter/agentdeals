@@ -5269,7 +5269,7 @@
       "previous_state": "Standard pricing on Public Cloud instances, Private Cloud, and Bare Metal servers",
       "current_state": "9-11% increase on new deployments (2026-2028), 2-6% on pre-2025 deployments. IPv4 pricing increased",
       "impact": "medium",
-      "source_url": "https://blog.ovhcloud.com/en/posts/pricing-evolution-of-public-cloud-bare-metal-and-vps-at-ovhcloud/",
+      "source_url": "https://www.ovhcloud.com/en/pricing/",
       "category": "Cloud IaaS",
       "alternatives": [
         "Hetzner",
