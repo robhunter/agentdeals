@@ -831,8 +831,8 @@
       "changed": "2026-11-22"
     },
     "/aws-app-runner-migration": {
-      "hash": "d7d8bb1d310d6b17",
-      "changed": "2026-11-29"
+      "hash": "c028a23563b03b84",
+      "changed": "2026-11-30"
     },
     "/aws-free-tier-2026": {
       "hash": "407d7a3461f86027",
@@ -1110,7 +1110,7 @@
       "changed": "2026-11-29"
     },
     "/category/ai-ml": {
-      "hash": "5d7111647985f6ed",
+      "hash": "f7fd12e800576143",
       "changed": "2026-11-30"
     },
     "/category/analytics": {
@@ -1146,12 +1146,12 @@
       "changed": "2026-11-30"
     },
     "/category/cloud-hosting": {
-      "hash": "98b1550e19925c28",
+      "hash": "8c97605b6d167649",
       "changed": "2026-11-30"
     },
     "/category/cloud-iaas": {
-      "hash": "a2de0a3db9bc448c",
-      "changed": "2026-11-29"
+      "hash": "02637842c086a43a",
+      "changed": "2026-11-30"
     },
     "/category/cloud-storage": {
       "hash": "ef0a4e96c0e536b7",
@@ -1178,7 +1178,7 @@
       "changed": "2026-11-26"
     },
     "/category/databases": {
-      "hash": "0a95f2042b99b7ae",
+      "hash": "953df40cd7629d58",
       "changed": "2026-11-30"
     },
     "/category/design": {
@@ -1262,7 +1262,7 @@
       "changed": "2026-11-28"
     },
     "/category/monitoring": {
-      "hash": "9ceee3d73a032aef",
+      "hash": "522bc3adceda9999",
       "changed": "2026-11-30"
     },
     "/category/notebooks-data-science": {
@@ -2718,7 +2718,7 @@
       "daily": true
     },
     "/datadog-alternatives": {
-      "hash": "fc57eecd8410683d",
+      "hash": "f11a941666c6efbe",
       "changed": "2026-11-30"
     },
     "/datadog-vs-grafana-cloud": {
@@ -3276,7 +3276,7 @@
       "changed": "2026-10-11"
     },
     "/estimate": {
-      "hash": "37aa0b487ac91137",
+      "hash": "d72da3246cd47098",
       "changed": "2026-11-30"
     },
     "/events": {
@@ -3356,8 +3356,8 @@
       "daily": true
     },
     "/freshping-alternatives": {
-      "hash": "a7cc12ef43ea278d",
-      "changed": "2026-11-26"
+      "hash": "66747c74dbe76042",
+      "changed": "2026-11-30"
     },
     "/gcp-free-tier-2026": {
       "daily": true
@@ -3377,12 +3377,12 @@
       "daily": true
     },
     "/groq-vs-hugging-face": {
-      "hash": "ab002b2a0e945adb",
-      "changed": "2026-11-29"
+      "hash": "518d3f491862227b",
+      "changed": "2026-11-30"
     },
     "/groq-vs-mistral-ai": {
-      "hash": "df5a8415c15e5826",
-      "changed": "2026-11-29"
+      "hash": "aedc269d5fe06909",
+      "changed": "2026-11-30"
     },
     "/guides": {
       "hash": "9920f95c11e72fdd",
@@ -3405,28 +3405,28 @@
       "changed": "2026-11-25"
     },
     "/heroku-alternatives": {
-      "hash": "fa1e2f86b8fad897",
-      "changed": "2026-11-29"
+      "hash": "2355cef53bea2ae5",
+      "changed": "2026-11-30"
     },
     "/hetzner-alternatives": {
-      "hash": "264f28633967b369",
-      "changed": "2026-11-29"
+      "hash": "414639ee01aab15a",
+      "changed": "2026-11-30"
     },
     "/hetzner-pricing-2026": {
-      "hash": "ab8d93bfebb10c91",
-      "changed": "2026-11-29"
+      "hash": "e830572e7e510897",
+      "changed": "2026-11-30"
     },
     "/hosting-alternatives": {
-      "hash": "6bcef1e5f667e0fb",
+      "hash": "f2da6aa064ef88d0",
       "changed": "2026-11-30"
     },
     "/hosting-free-tier-comparison-2026": {
-      "hash": "5c5c70d15fbd2686",
-      "changed": "2026-11-29"
+      "hash": "7292e226c280af55",
+      "changed": "2026-11-30"
     },
     "/hosting-pricing": {
-      "hash": "fe85c0aa04b3214e",
-      "changed": "2026-11-29"
+      "hash": "b01bbdd2cded50a6",
+      "changed": "2026-11-30"
     },
     "/ide-code-editors-alternatives": {
       "daily": true
@@ -3443,11 +3443,11 @@
       "changed": "2026-11-29"
     },
     "/mongodb-alternatives": {
-      "hash": "2bfc527f7c9c41e2",
-      "changed": "2026-11-25"
+      "hash": "a589e36abf43cbb7",
+      "changed": "2026-11-30"
     },
     "/monitoring-alternatives": {
-      "hash": "0daad3a67b2d5173",
+      "hash": "d44c313a5f41feeb",
       "changed": "2026-11-30"
     },
     "/monitoring-comparison-2026": {
@@ -3455,12 +3455,12 @@
       "changed": "2026-11-30"
     },
     "/neon-vs-supabase": {
-      "hash": "b85c45515c68961f",
-      "changed": "2026-11-29"
+      "hash": "098207d52c421ba3",
+      "changed": "2026-11-30"
     },
     "/neon-vs-turso": {
-      "hash": "8c7293f96aeeecd7",
-      "changed": "2026-11-18"
+      "hash": "78b610a776fe9c2d",
+      "changed": "2026-11-30"
     },
     "/netlify-vs-render": {
       "hash": "552a6b63b2dfab76",
@@ -3507,8 +3507,8 @@
       "changed": "2026-11-30"
     },
     "/railway-vs-render": {
-      "hash": "698ebde6b0034b05",
-      "changed": "2026-11-29"
+      "hash": "0d8eb2db32c8f36e",
+      "changed": "2026-11-30"
     },
     "/redis-alternatives": {
       "hash": "5e2737a08f9362c5",
@@ -4265,7 +4265,7 @@
       "daily": true
     },
     "/storage-comparison-2026": {
-      "hash": "79359b6256699a74",
+      "hash": "88dbea0692557ca1",
       "changed": "2026-11-30"
     },
     "/supabase-vs-firebase": {
@@ -8103,8 +8103,8 @@
       "changed": "2026-11-29"
     },
     "/vendor/oracle-cloud": {
-      "hash": "49d0298fe014d9ec",
-      "changed": "2026-11-29"
+      "hash": "15ee4cd69098fc50",
+      "changed": "2026-11-30"
     },
     "/vendor/orama": {
       "hash": "ad35a75a4a58779a",
@@ -10241,12 +10241,12 @@
       "changed": "2026-11-29"
     },
     "/vercel-alternatives": {
-      "hash": "b99818569d559dd1",
-      "changed": "2026-11-29"
+      "hash": "ac075c2d936fb17f",
+      "changed": "2026-11-30"
     },
     "/vercel-vs-netlify": {
-      "hash": "9b35d1df7cb55228",
-      "changed": "2026-11-29"
+      "hash": "6a3db2edcadbb442",
+      "changed": "2026-11-30"
     },
     "/whatsapp-business-api-pricing-2026": {
       "hash": "e048ca42c88c5272",
