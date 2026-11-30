@@ -421,7 +421,7 @@ describe("the paragraph on /hetzner-pricing-2026 that says every Cost-Optimized 
     assert.deepEqual([...paragraph.matchAll(/<a href="([^"]+)"[^>]*>([^<]+)<\/a>/g)].map(([, href, text]) => `${text} -> ${href}`), [
       "hetzner.com -> https://www.hetzner.com/cloud/cost-optimized/",
       "https://www.hetzner.com/cloud/cost-optimized/ -> https://www.hetzner.com/cloud/cost-optimized/",
-      "price-adjustment page -> https://docs.hetzner.com/general/infrastructure-and-availability/price-adjustment/",
+      "price-adjustment page -> https://web.archive.org/web/20261022142746/https://docs.hetzner.com/general/infrastructure-and-availability/price-adjustment/",
       `Hetzner marked the notice resolved -> ${HETZNER_CUSTOMER_STATUS_URL}`,
     ]);
   });
@@ -431,6 +431,7 @@ describe("the pricing page prices what Hetzner sells today", () => {
   it("renders, so the assertions below are about a real page", async () => {
     const res = await get("/hetzner-pricing-2026");
     assert.equal(res.status, 200);
+    assert.doesNotMatch(res.body, /href=["']https:\/\/docs\.hetzner\.com\/general\/infrastructure-and-availability\/price-adjustment\//i);
   });
 
   it("names the date its prices were read, and where from", async () => {
