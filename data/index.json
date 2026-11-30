@@ -1232,10 +1232,10 @@
           "read_on": "2026-10-23"
         },
         {
-          "text": "The sign-up without a card is Sign up for AWS (new), launched September 16, 2026, but AWS's docs say it is still being released to a limited number of customers, so a new customer may not be able to use it yet.",
-          "quote": "We're currently releasing our new experience to a limited number of customers. You might not be able to access this experience yet.",
+          "text": "AWS launched Sign up for AWS (new) on September 16, 2026. It accepts a Google, GitHub, Apple or Amazon login. AWS might request payment information during sign-up. AWS places a USD $1 hold for 3-5 days to verify the account. AWS does not charge until you upgrade to a paid plan.",
+          "quote": "When you sign up for AWS, we might request payment information. Our verification process holds USD $1 (or equivalent) for 3-5 days to verify your account and prevent fraud. You will not incur charges until you upgrade to a paid plan.",
           "url": "https://docs.aws.amazon.com/accounts/latest/reference/sign-in-new.html",
-          "read_on": "2026-10-23"
+          "read_on": "2026-11-29"
         },
         {
           "text": "Anyone who has or has had an AWS account is not eligible for AWS's Free plan or Free Tier credits. They must give payment information and go on the Paid plan.",
@@ -1259,7 +1259,7 @@
     {
       "vendor": "Azure",
       "category": "Cloud IaaS",
-      "description": "65+ always-free services: Functions (1 million requests/month, Consumption plan), Container Apps (180,000 vCPU seconds, 360,000 GiB seconds, 2 million requests), SQL Database (10 serverless databases, 100,000 vCore seconds and 32 GB each a month), Cosmos DB (1,000 RU/s, 25 GB), App Service (10 apps), Entra ID (50,000 objects), DevOps (5 users). 12 months for new customers: B2pts v2 and B2ats v2 VMs (750 hours each), Database for PostgreSQL and Database for MySQL (750 hours each of a B1MS Flexible Server, 32 GB storage), Blob Storage (5 GB), Disk Storage (2 64 GB P6 SSDs). $200 credit for 30 days, spending limit on by default; move to pay-as-you-go to continue.",
+      "description": "65+ always-free services: Functions (1 million requests/month, Consumption plan), Container Apps (180,000 vCPU seconds, 360,000 GiB seconds, 2 million requests), SQL Database (10 serverless databases, 100,000 vCore seconds and 32 GB each a month), Cosmos DB (1,000 RU/s, 25 GB), App Service (10 apps), Entra ID (50,000 objects), DevOps (5 users). 12 months for new customers: B1s, B2pts v2 and B2ats v2 VMs (750 hours a month each), Database for PostgreSQL and Database for MySQL (750 hours each of a B1MS Flexible Server, 32 GB storage), Blob Storage (5 GB), Disk Storage (2 64 GB P6 SSDs). $200 credit for 30 days, spending limit on by default; move to pay-as-you-go to continue.",
       "tier": "Free Tier",
       "url": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account",
       "tags": [
@@ -4042,6 +4042,12 @@
           "read_on": "2026-10-29"
         },
         {
+          "text": "On the Workers Free plan, Durable Objects allow 5 million rows read and 100,000 rows written per day. Total SQL stored data per account is limited to 5 GB. Deletes count as rows written. Key-value methods bill as rows read and written.",
+          "quote": "5 million / day",
+          "url": "https://developers.cloudflare.com/durable-objects/platform/pricing/",
+          "read_on": "2026-11-29"
+        },
+        {
           "text": "On the Free plan, exceeding any free limit causes further operations of that type to fail with an error. Daily free limits reset at 00:00 UTC.",
           "quote": "If you exceed any one of the free tier limits, further operations of that type will fail with an error.",
           "url": "https://developers.cloudflare.com/durable-objects/platform/pricing/",
@@ -4421,7 +4427,7 @@
     {
       "vendor": "Hetzner",
       "category": "Infrastructure",
-      "description": "Budget cloud VMs, no free tier. As of 2026-10-07 hetzner.com marks every Cost-Optimized plan — CX23, CX33, CX43, CX53 and the Arm CAX11–CAX41 — \"not available\". The cheapest orderable plan is CPX02 at €6.49/month in Falkenstein and Nuremberg and €5.49 in Helsinki (1 vCPU AMD, 1 GB RAM, 20 GB NVMe), which Hetzner added on 2026-10-06 in the EU and Singapore (€7.99 there). CPX12 is €11.99 (1 vCPU, 2 GB, 40 GB) and CPX22 is €19.99 (2 vCPU, 4 GB, 80 GB) in Falkenstein and Nuremberg, and €9.99 and €16.99 in Helsinki. All three include 20 TB of traffic a month in the EU and less in Singapore (0.5 TB for CPX02 and CPX12). Dedicated-vCPU CCX13 is €43.49/month in Falkenstein and Nuremberg, €36.99 in Helsinki and $51.59 in the US. These are hetzner.com's displayed prices and include the €0.50/month primary IPv4. Two 2026 increases: April 1 across all lines, then June 15, which applies to new orders and rescales only — existing contracts keep their terms. On November 10, 2026, Hetzner cut CPX and CCX prices in Helsinki by 15% for new orders and rescales, and existing servers keep their prices. The June standardization renamed dedicated server models (-1, -2 and -3 suffixes, plus a -1-Ltd limited line) and left the cloud plan names unchanged; the older CX22/CX32/CX42 names went before it. Server Auction, IPs, storage, Load Balancers, Volumes, Snapshots and Object Storage were excluded from the June round. New accounts can get €50 of credit with Hetzner's sign-up code (hetzner.com/promo-code), valid only for the billing period in which it is redeemed.",
+      "description": "Budget cloud VMs, no free tier. As of 2026-10-07 hetzner.com marks every Cost-Optimized plan — CX23, CX33, CX43, CX53 and the Arm CAX11–CAX41 — \"not available\". The cheapest orderable plan is CPX02 at €6.49/month in Falkenstein and Nuremberg and €5.49 in Helsinki (1 vCPU AMD, 1 GB RAM, 20 GB NVMe), which Hetzner added on 2026-10-06 in the EU and Singapore (€7.99 there). CPX12 is €11.99 (1 vCPU, 2 GB, 40 GB) and CPX22 is €19.99 (2 vCPU, 4 GB, 80 GB) in Falkenstein and Nuremberg, and €9.99 and €16.99 in Helsinki. All three include 20 TB of traffic a month in the EU and less in Singapore (0.5 TB for CPX02 and CPX12). Dedicated-vCPU CCX13 is €43.49/month in Falkenstein and Nuremberg, €36.99 in Helsinki and $51.59 in the US. These are hetzner.com's displayed prices and include the €0.50/month primary IPv4. Two 2026 increases: April 1 across all lines, then June 15, which applies to new orders and rescales only — existing contracts keep their terms. On November 10, 2026, Hetzner cut CPX and CCX prices in Helsinki by 15% for new orders and rescales, and existing servers keep their prices. The June standardization renamed dedicated server models (-1, -2 and -3 suffixes, plus a -1-Ltd limited line) and left the cloud plan names unchanged; the older CX22/CX32/CX42 names went before it. Server Auction, IPs, storage, Load Balancers, Volumes, Snapshots and Object Storage were excluded from the June round. New accounts can get €50 of credit with Hetzner's sign-up code (hetzner.com/promo-code). The code must be redeemed within 14 days of account creation, and the credit is valid only for the billing period in which it is redeemed.",
       "tier": "Paid",
       "url": "https://www.hetzner.com/cloud/",
       "tags": [
@@ -5339,7 +5345,7 @@
     {
       "vendor": "Mistral AI",
       "category": "AI / ML",
-      "description": "Since about 2026-11-05, Mistral's Free plan covers Vibe and Studio and does not include API access. Creating API keys and calling the API require billing activation and pay-as-you-go with prepaid credits. Before then, Free mode let anyone create API keys with no credit card. The pricing page listed $10 a month of API credits on the Free plan until 2026-10-07. Mistral Pro costs $14.99 a month and includes two separate monthly allowances, one for Vibe and Studio and one for the API. Usage through third-party coding tools counts toward the API allowance. Mistral's pricing page has not stated the amount since November 20, 2026. Until then it listed $25.50 a month in API credits. It included $30 a month until 2026-10-07. Verified students who have not used Vibe or Le Chat before can take the Education plan for $5.99 a month, for up to 12 months. The pricing page listed $15 a month in API credits for it until November 20, 2026 and now states no amount. The Free plan has limited messages, web searches and coding sessions in Vibe. API prices: Ministral 3 (3B) $0.1/$0.1 (per 1M tokens); Mistral Small 4 $0.15/$0.6 (per 1M tokens); Mistral Large 3 $0.5/$1.5 (per 1M tokens); Mistral Large 4 (mistral-large-4; public preview since 2026-10-06, 1M-token context) $0.7/$2.1 (per 1M tokens); this price started on 2026-10-29; from 2026-10-20 until then, it was $1.36/$4.18; Mistral Medium 3.5 $1.5/$7.5 (per 1M tokens); Codestral $0.3/$0.9 (per 1M tokens). To call Mistral Large 4, use the model name mistral-large-4; mistral-large-latest still points to Mistral Large 3 (mistral-large-2512). Mistral Embed is $0.1 per 1M input tokens, and Codestral Embed is $0.15 per 1M input tokens. OCR 3 (mistral-ocr-2512) costs $2 per 1,000 pages and $3 per 1,000 annotated pages. OCR 4.1 (mistral-ocr-4-1) costs $4 per 1,000 pages and $5 per 1,000 annotated pages. OCR 3 remains available. Mistral Moderation 2 is free. Speech: Voxtral 3 models, released 2026-10-20: Voxtral Mini Transcribe 3 (batch) costs $0.0035 per minute of audio, Voxtral Small Transcribe 3 $0.004 per minute, Voxtral Mini Transcribe Realtime 3 $0.008 per minute, and Voxtral Speech 3 (text-to-speech) $13 per 1M characters. The earlier models are still offered: Voxtral Mini Transcribe 2 $0.003 per minute, Voxtral Mini Transcribe Realtime $0.006 per minute, and Voxtral TTS (text-to-speech) $16 per 1M characters. Mistral's voice agent API costs $0.04 per minute with Mistral Small 4 for reasoning, and $0.08 per minute with any other reasoning model. Mistral retired these models in 2026, and a request to a retired model fails with a 404 error: Mistral Large 2.1 (mistral-large-2411), Pixtral Large (pixtral-large-2411) and Devstral Medium 1.0 (devstral-medium-2507) on 2026-05-31, replaced by Mistral Medium 3.5; Devstral Small 1.1 (devstral-small-2507) on 2026-05-31, replaced by Mistral Small 4; Voxtral Mini and Voxtral Mini Transcribe (voxtral-mini-2507) on 2026-05-31, replaced by Voxtral Mini Transcribe 2; OCR 2 (mistral-ocr-2505) on 2026-05-31 and OCR 4.0 (mistral-ocr-4-0) on 2026-09-30, replaced by OCR 4.1; Mistral Moderation (mistral-moderation-2411) on 2026-06-30, replaced by Mistral Moderation 2; Mistral Small 3.2 (mistral-small-2506) and Magistral Small 1.2 (magistral-small-2509) on 2026-07-31, replaced by Mistral Small 4; Mistral Nemo 12B (open-mistral-nemo-2407) on 2026-07-31, replaced by Ministral 3 8B; Devstral 2 (devstral-2512) and Magistral Medium 1.2 (magistral-medium-2509) on 2026-07-31, and Mistral Medium 3 and 3.1 (mistral-medium-2505, mistral-medium-2508) on 2026-08-31, replaced by Mistral Medium 3.5. Mistral's table at docs.mistral.ai/models also lists the Labs models it retired. Z.ai GLM 5.2 (zai-glm-5-2) retired on 2026-10-31, replaced by GLM 5.3. Mistral deprecated Mistral Large 3 (mistral-large-2512), Mistral Medium 3.5 (mistral-medium-3-5), Voxtral TTS (voxtral-mini-tts-2603), Voxtral Mini Transcribe 2 (voxtral-mini-2602) and Voxtral Mini Transcribe Realtime (voxtral-mini-transcribe-realtime-2602) on 2026-10-31; all five retire on 2027-04-30, replaced by Mistral Large 4 for the two text models, Voxtral TTS 3 for Voxtral TTS, Voxtral Mini Transcribe 3 for Voxtral Mini Transcribe 2 and Voxtral Mini Transcribe Realtime 3 for Voxtral Mini Transcribe Realtime. Batch processing is half price, and cached input tokens cost up to 90% less. Mistral publishes no rate-limit figures. Each organization's per-model limits (tokens per minute, requests per second) appear in Admin Panel > API > Limits. The tools of Mistral's MCP server are grouped by Studio capability: Skills, Workflows, Connectors, Observability, Evaluations, Organization and Apps.",
+      "description": "Since about 2026-11-05, Mistral's Free plan covers Vibe and Studio and does not include API access. Creating API keys and calling the API require billing activation and pay-as-you-go with prepaid credits. Before then, Free mode let anyone create API keys with no credit card. The pricing page listed $10 a month of API credits on the Free plan until 2026-10-07. Mistral Pro costs $14.99 a month and includes two separate monthly allowances, one for Vibe and Studio and one for the API. Usage through third-party coding tools counts toward the API allowance. Mistral's pricing page has not stated the amount since November 20, 2026. Until then it listed $25.50 a month in API credits. It included $30 a month until 2026-10-07. Verified students who have not used Vibe or Le Chat before can take the Education plan for $5.99 a month, for up to 12 months. The pricing page listed $15 a month in API credits for it until November 20, 2026 and now states no amount. The Free plan has limited messages, web searches and coding sessions in Vibe. API prices: Ministral 3 (3B) $0.1/$0.1 (per 1M tokens); Mistral Small 4 $0.15/$0.6 (per 1M tokens); Mistral Large 3 $0.5/$1.5 (per 1M tokens); Mistral Large 4 (mistral-large-4; generally available since about 2026-11-05, 1M-token context) $0.7/$2.1 (per 1M tokens); this price started on 2026-10-29; from 2026-10-20 until then, it was $1.36/$4.18; Mistral Medium 3.5 $1.5/$7.5 (per 1M tokens); Codestral $0.3/$0.9 (per 1M tokens). To call Mistral Large 4, use the model name mistral-large-4. mistral-large-latest now calls Mistral Large 4, and Mistral Large 3 is called as mistral-large-2512 until it retires on 2027-04-30. Mistral Embed is $0.1 per 1M input tokens, and Codestral Embed is $0.15 per 1M input tokens. OCR 3 (mistral-ocr-2512) costs $2 per 1,000 pages and $3 per 1,000 annotated pages. OCR 4.1 (mistral-ocr-4-1) costs $4 per 1,000 pages and $5 per 1,000 annotated pages. OCR 3 remains available. Mistral Moderation 2 is free. Speech: Voxtral 3 models, released 2026-10-20: Voxtral Mini Transcribe 3 (batch) costs $0.0035 per minute of audio, Voxtral Small Transcribe 3 $0.004 per minute, Voxtral Mini Transcribe Realtime 3 $0.008 per minute, and Voxtral Speech 3 (text-to-speech) $13 per 1M characters. The earlier models are still offered: Voxtral Mini Transcribe 2 $0.003 per minute, Voxtral Mini Transcribe Realtime $0.006 per minute, and Voxtral TTS (text-to-speech) $16 per 1M characters. Mistral's voice agent API costs $0.04 per minute with Mistral Small 4 for reasoning, and $0.08 per minute with any other reasoning model. Mistral retired these models in 2026, and a request to a retired model fails with a 404 error: Mistral Large 2.1 (mistral-large-2411), Pixtral Large (pixtral-large-2411) and Devstral Medium 1.0 (devstral-medium-2507) on 2026-05-31, replaced by Mistral Medium 3.5; Devstral Small 1.1 (devstral-small-2507) on 2026-05-31, replaced by Mistral Small 4; Voxtral Mini and Voxtral Mini Transcribe (voxtral-mini-2507) on 2026-05-31, replaced by Voxtral Mini Transcribe 2; OCR 2 (mistral-ocr-2505) on 2026-05-31 and OCR 4.0 (mistral-ocr-4-0) on 2026-09-30, replaced by OCR 4.1; Mistral Moderation (mistral-moderation-2411) on 2026-06-30, replaced by Mistral Moderation 2; Mistral Small 3.2 (mistral-small-2506) and Magistral Small 1.2 (magistral-small-2509) on 2026-07-31, replaced by Mistral Small 4; Mistral Nemo 12B (open-mistral-nemo-2407) on 2026-07-31, replaced by Ministral 3 8B; Devstral 2 (devstral-2512) and Magistral Medium 1.2 (magistral-medium-2509) on 2026-07-31, and Mistral Medium 3 and 3.1 (mistral-medium-2505, mistral-medium-2508) on 2026-08-31, replaced by Mistral Medium 3.5. Mistral's table at docs.mistral.ai/models also lists the Labs models it retired. Z.ai GLM 5.2 (zai-glm-5-2) retired on 2026-10-31, replaced by GLM 5.3. Mistral deprecated Mistral Large 3 (mistral-large-2512), Mistral Medium 3.5 (mistral-medium-3-5), Voxtral TTS (voxtral-mini-tts-2603), Voxtral Mini Transcribe 2 (voxtral-mini-2602) and Voxtral Mini Transcribe Realtime (voxtral-mini-transcribe-realtime-2602) on 2026-10-31; all five retire on 2027-04-30, replaced by Mistral Large 4 for the two text models, Voxtral TTS 3 for Voxtral TTS, Voxtral Mini Transcribe 3 for Voxtral Mini Transcribe 2 and Voxtral Mini Transcribe Realtime 3 for Voxtral Mini Transcribe Realtime. Batch processing is half price, and cached input tokens cost up to 90% less. Mistral publishes no rate-limit figures. Each organization's per-model limits (tokens per minute, requests per second) appear in Admin Panel > API > Limits. The tools of Mistral's MCP server are grouped by Studio capability: Skills, Workflows, Connectors, Observability, Evaluations, Organization and Apps.",
       "tier": "Pay-as-you-go",
       "url": "https://mistral.ai/pricing",
       "tags": [
@@ -5400,10 +5406,10 @@
           "operating_detail": true
         },
         {
-          "text": "Mistral may train on inputs and outputs from Labs or Preview Models, which its Commercial Terms define as experimental, preview or pre-release models identified as such, including those with the \"labs\" prefix, even if you opted out or use zero data retention. Mistral Large 4 is a public preview.",
+          "text": "An API training opt-out applies to generally available models such as Mistral Large 4, but not to Labs or Preview Models such as DeepSeek V4.1 Flash. Mistral may train on inputs and outputs from Labs or Preview Models, which its Commercial Terms define as experimental, preview or pre-release models identified as such, including those with the \"labs\" prefix, even if you opted out or use zero data retention. DeepSeek V4.1 Flash and the Voxtral 3 audio models are public previews. Mistral Large 4 has been generally available since about 2026-11-05.",
           "quote": "the opt-out preferences you selected for other Mistral AI Products (including through zero data retention) does not apply to Labs or Preview Models.",
           "url": "https://legal.mistral.ai/terms/commercial-terms-of-service",
-          "read_on": "2026-10-11"
+          "read_on": "2026-11-29"
         },
         {
           "text": "Le Chat is now called Vibe. \"Vibe is the new name for what you knew as le Chat.\" Accounts and plans moved over. A Le Chat Pro subscription is now Mistral Pro.",
@@ -5447,10 +5453,10 @@
           "operating_detail": true
         },
         {
-          "text": "Only Priority Tier has an uptime SLA of 99.5%. It requires account setup with Mistral and custom per-model limits. Standard and Batch tiers have no SLA.",
+          "text": "Priority Tier requires account setup with Mistral and model-specific Priority Tier rate limits. It routes eligible API requests ahead of Standard Tier traffic during high load. Mistral's page no longer states an uptime SLA for any tier. On 2026-11-16 it listed 99.5% for Priority Tier.",
           "quote": "Priority Tier requires account setup with Mistral.",
           "url": "https://docs.mistral.ai/inference/priority-tier",
-          "read_on": "2026-11-04",
+          "read_on": "2026-11-29",
           "operating_detail": true
         }
       ],
@@ -8464,7 +8470,15 @@
         "text": "Tier 3 $10k Get started with $10k in credits to build and launch your product, no minimum funding required. Criteria Bootstrapped or self-funded Under $1M raised Benefits Credits: $10k",
         "url": "https://www.cloudflare.com/startups/",
         "read_on": "2026-11-02"
-      }
+      },
+      "conditions": [
+        {
+          "text": "Cloudflare for Startups requires a Cloudflare account with a valid payment method on file. Overages are billed automatically. When credits expire after up to one year, Cloudflare bills the card on file unless the startup signs a contract for prepaid services.",
+          "quote": "You will be automatically billed for any overages. You will be required to create a Cloudflare account and upload a valid payment method on file. Your use of our services is also subject to cloudflare.com/terms/. The Startup Plan does not include a service level agreement. Upon expiration of credits, Cloudflare will bill your credit card on file unless you enter into a contract for prepaid services.",
+          "url": "https://www.cloudflare.com/startups/",
+          "read_on": "2026-11-29"
+        }
+      ]
     },
     {
       "vendor": "Amazon Kiro (AWS Startups)",
@@ -10533,7 +10547,7 @@
     {
       "vendor": "Brave Search API",
       "category": "AI / ML",
-      "description": "$5 in free credits every month, applied automatically. Brave's \"up to $20\" figure is $5 on each of four plans: Search, Answers, Spellcheck and Autosuggest. Search is $5 per 1,000 requests; Answers is $4 per 1,000 requests plus $5 per million tokens. Web search, news, videos, images, LLM context endpoints. 50 queries/sec. Credit card required. The earlier free plan (2,000 queries/mo) ended Feb 2026. The tools of Brave's MCP server include brave_web_search, brave_news_search, brave_image_search, brave_llm_context and brave_answers. brave_answers requires an Answers plan. On November 19, 2026, Brave deprecated brave_summarizer. It still works for existing Pro AI subscribers. New integrations should use brave_answers.",
+      "description": "$5 in free credits every month, applied automatically. Brave's \"up to $20\" figure is $5 on each of four plans: Search, Answers, Spellcheck and Autosuggest. Search is $5 per 1,000 requests; Answers is $4 per 1,000 requests plus $5 per million tokens. Web search, news, videos, images, LLM context endpoints. The Search plan allows 50 queries per second, and the Answers plan allows 2 queries per second. Credit card required. The earlier free plan (2,000 queries/mo) ended Feb 2026. The tools of Brave's MCP server include brave_web_search, brave_news_search, brave_image_search, brave_llm_context and brave_answers. brave_answers requires an Answers plan. On November 19, 2026, Brave deprecated brave_summarizer. It still works for existing Pro AI subscribers. New integrations should use brave_answers.",
       "tier": "Free",
       "url": "https://brave.com/search/api/",
       "tags": [
@@ -10889,10 +10903,10 @@
           "operating_detail": true
         },
         {
-          "text": "Free PythonAnywhere accounts can access api.openai.com, api.anthropic.com, .googleapis.com, api.groq.com, api.mistral.ai, api.deepseek.com, openrouter.ai, api.together.xyz, api.x.ai and api-inference.huggingface.co. Paid accounts have unrestricted access.",
+          "text": "Free PythonAnywhere accounts reach only allowlisted sites. These include api.openai.com, .openai.azure.com, api.anthropic.com, .googleapis.com, .amazonaws.com, api.groq.com, api.mistral.ai, api.deepseek.com, openrouter.ai, api.together.xyz, api.x.ai, api-inference.huggingface.co, router.huggingface.co, api.cohere.com, api.perplexity.ai, api.replicate.com, api.cerebras.ai, api.fireworks.ai, integrate.api.nvidia.com, api.sambanova.ai, api.deepinfra.com, api.cloudflare.com and api.ai21.com. PythonAnywhere takes suggestions for additions to the allowlist, and paid accounts have unrestricted access.",
           "quote": "The following sites are allowlisted for free PythonAnywhere accounts.",
           "url": "https://www.pythonanywhere.com/whitelist/",
-          "read_on": "2026-11-07",
+          "read_on": "2026-11-29",
           "operating_detail": true
         },
         {
@@ -11111,10 +11125,10 @@
           ]
         },
         {
-          "text": "A tailnet created with a custom email domain counts as business use and starts a free trial instead of the Personal plan.",
-          "quote": "If you create a tailnet with a custom domain, it's considered business use, and you'll be automatically enrolled in a free trial.",
+          "text": "Tailscale counts a tailnet created with a custom domain as business use and starts a 14-day Enterprise trial. If no plan is chosen after 14 days, the tailnet keeps working but blocks new users, devices, and auth keys. Personal users can choose the Free plan from the Plans page.",
+          "quote": "If you create a tailnet with a custom domain, it's considered business use, and you'll be automatically enrolled in a free trial. … If you haven't selected a plan after 14 days, your existing tailnet keeps working. Existing users and devices remain connected, and you can continue using your network. Until you choose a plan, however, some changes are restricted. These changes include, but are not limited to: New users and devices cannot become active. Pending users and devices cannot be approved. New auth keys cannot be created.",
           "url": "https://tailscale.com/pricing",
-          "read_on": "2026-10-04"
+          "read_on": "2026-11-29"
         }
       ],
       "free_plan_excerpt": {
@@ -11649,7 +11663,7 @@
     {
       "vendor": "Prisma Accelerate",
       "category": "Databases",
-      "description": "Global query cache and connection pool for Prisma ORM, retiring December 1, 2026. Every plan includes 60,000 cache operations a month, with no overage rate on Free. Also available: Prisma Postgres, which continues after that date, has a Free plan with 200,000 operations a month, 2 GB of storage, 50 databases and 10 pooled connections, with no credit card required.",
+      "description": "Global query cache and connection pool for Prisma ORM, retiring December 1, 2026 for databases outside Prisma Postgres, while hosted connections for Prisma Postgres keep working after that date. Every plan includes 60,000 cache operations a month, with no overage rate on Free. Also available: Prisma Postgres, which continues after that date, has a Free plan with 200,000 operations a month, 2 GB of storage, 50 databases and 10 pooled connections, with no credit card required.",
       "tier": "Free",
       "url": "https://www.prisma.io/pricing",
       "tags": [
@@ -11675,10 +11689,10 @@
       },
       "conditions": [
         {
-          "text": "Prisma Accelerate, including hosted Accelerate connections for Prisma Postgres, is retired on December 1, 2026, and the Prisma Console no longer offers Accelerate for new setups.",
-          "quote": "Accelerate is retired on December 1, 2026, including Prisma Postgres connections that go through it. The Console no longer offers Accelerate for new setups.",
+          "text": "Accelerate in front of your own database retires on December 1, 2026, while hosted Accelerate connections for Prisma Postgres keep working after that date. Prisma will give at least 30 days' notice before a new cutoff for those connections.",
+          "quote": "Hosted Accelerate connections for Prisma Postgres, which use prisma+postgres://accelerate.prisma-data.net URLs, keep working after December 1, 2026, and we'll give at least 30 days' notice before a new cutoff. December 1, 2026 still applies to Accelerate in front of your own database.",
           "url": "https://www.prisma.io/changelog/2026-10-02",
-          "read_on": "2026-10-12"
+          "read_on": "2026-11-29"
         }
       ],
       "free_plan_excerpt": {
@@ -11958,7 +11972,7 @@
     {
       "vendor": "CurrencyFreaks",
       "category": "Dev Utilities",
-      "description": "Currency exchange rate API — free tier: 1,000 API requests/month, 170+ response currencies, daily updated rates, USD base currency only (paid plans unlock all base currencies). Includes latest rates and historical data endpoints.",
+      "description": "CurrencyFreaks is a currency exchange rate API. Open Rates is free with no account or API key. It gives daily rates from 127 central banks and official sources for 170 currencies, any base currency, past dates, at one URL. API keys need a paid plan. Starter is $9.99 a month with hourly updates. CurrencyFreaks' terms say it offers no free plan or free trial.",
       "tier": "Free",
       "url": "https://currencyfreaks.com/pricing.html",
       "tags": [
@@ -11982,7 +11996,15 @@
         "text": "Open Rates Free currency API, no signup required No account needed. Daily rates blended from 127 central banks and official sources, served from one free URL.",
         "url": "https://currencyfreaks.com/pricing.html",
         "read_on": "2026-11-29"
-      }
+      },
+      "conditions": [
+        {
+          "text": "Under CurrencyFreaks' terms, Open Rates data may be used inside your own product, but showing the rates themselves to your users or redistributing them needs the distribution licence, which only Enterprise includes. Open Rates allows caching only.",
+          "quote": "every paid plan includes a commercial licence, so you may use the data inside your own products and show your users the results you build from it. Showing the data itself to your users, or redistributing or reselling it, needs the distribution licence, which is included only in Enterprise. The same rules cover the free Open Rates API.",
+          "url": "https://currencyfreaks.com/tos",
+          "read_on": "2026-11-29"
+        }
+      ]
     },
     {
       "vendor": "MailboxValidator",
@@ -26430,23 +26452,18 @@
         ],
         "reviewed": "2026-08-31"
       },
-      "free_plan_excerpt": {
-        "text": "Sandbox Free No card needed Start free 2 services, 2 jobs, and 1 database Up to $20/mo of resources on Northflank Cloud 1 BYOC cluster, up to 12 vCPU and 48 GB Always on, no sleeping",
-        "url": "https://northflank.com/pricing",
-        "read_on": "2026-11-17"
-      },
       "conditions": [
         {
-          "text": "Northflank's pricing page lists the free Sandbox as \"No card needed\".",
-          "quote": "No card needed",
+          "text": "Northflank's free Sandbox plan requires a valid payment method to help prevent abuse. Entering a card only verifies the card, and a card is charged at the end of the billing cycle.",
+          "quote": "A valid payment method is required to help prevent abuse.",
           "url": "https://northflank.com/pricing",
-          "read_on": "2026-10-23"
+          "read_on": "2026-11-29"
         },
         {
-          "text": "Northflank's billing docs still say all users must add a payment method to start creating resources, regardless of plan.",
+          "text": "All users must add a payment method to start creating resources on Northflank, regardless of plan, to verify identity and prevent malicious use.",
           "quote": "all users must add a payment method to start creating resources on Northflank, regardless of plan selection.",
           "url": "https://northflank.com/docs/v1/application/billing/pricing-on-northflank",
-          "read_on": "2026-10-23"
+          "read_on": "2026-11-29"
         },
         {
           "text": "Northflank says the free Developer Sandbox is for exploring the platform, hobby projects and testing ideas, and should not be used for production applications.",
@@ -30767,7 +30784,7 @@
     {
       "vendor": "framer.com",
       "category": "Design",
-      "description": "Website builder with a visual editor, CMS and hosting. The Free plan is $0 and publishes on a free Framer domain with 1 GB of monthly bandwidth. It gives 500 AI credits a month for workspaces with no paid subscription. Projects on the Free plan get 10 CMS collections, 1,000 pages and 5 MB file uploads, and up to three editors can collaborate. Framer says the Free plan is ideal for non-commercial use. A custom domain needs a paid plan. Basic is $10 a month billed yearly or $15 billed monthly. Pro is $30 a month billed yearly or $45 billed monthly.",
+      "description": "Website builder with a visual editor, CMS and hosting. The Free plan is $0 and publishes on a free Framer domain with 5 GB of monthly bandwidth. It gives 500 AI credits a month for workspaces with no paid subscription. Projects on the Free plan get 10 CMS collections, 1,000 pages and 5 MB file uploads, and up to three editors can collaborate. Framer says the Free plan is ideal for non-commercial use. A custom domain needs a paid plan. Basic is $10 a month billed yearly or $15 billed monthly. Pro is $30 a month billed yearly or $45 billed monthly.",
       "tier": "Free",
       "url": "https://www.framer.com/pricing",
       "tags": [
@@ -32253,12 +32270,7 @@
           "url": "https://foursquare.com/legal/terms/enterprise-developermasterterms/",
           "read_on": "2026-10-23"
         }
-      ],
-      "free_plan_excerpt": {
-        "text": "Free 30-day trial for $0 + usage Free trial for 30 days with no subscription fee – only pay for the compute and storage you use.",
-        "url": "https://foursquare.com/pricing/",
-        "read_on": "2026-11-24"
-      }
+      ]
     },
     {
       "vendor": "geoapify.com",
@@ -36978,7 +36990,7 @@
     {
       "vendor": "Lovable",
       "category": "AI Coding",
-      "description": "AI app builder (formerly GPT Engineer) — The free plan includes a daily grant of 5 build credits (up to 30 a month), plus monthly grants of 20 Cloud credits. The free plan also grants 4 credits usable by AI features built into user apps, to try the feature before subscribing.",
+      "description": "AI app builder (formerly GPT Engineer) — The free plan includes a daily grant of 5 build credits (up to 30 a month), plus monthly grants of 20 Cloud credits. It also grants monthly credits for AI features in your apps, so you can try them before you subscribe, and 1 credit a month for connectors billed by Lovable.",
       "tier": "Free",
       "url": "https://lovable.dev/pricing",
       "tags": [
@@ -37725,6 +37737,13 @@
           "quote": "Your remaining credit is available for use on products and services covered by the Free Trial, but they must be consumed within the original 90 days period from your sign-up date.",
           "url": "https://docs.cloud.google.com/free/docs/free-cloud-features",
           "read_on": "2026-11-05",
+          "operating_detail": true
+        },
+        {
+          "text": "The $300 credit cannot pay for the Gemini API in Google AI Studio. A Free Trial opened before November 16, 2026 and not upgraded since can still spend it on Gemini platform (formerly Vertex AI). Upgrading to a paid account on or after November 16, 2026 cancels that, even for a trial opened earlier. A Free Trial opened on or after November 16, 2026 cannot use the credit for Gemini platform (formerly Vertex AI).",
+          "quote": "The $300 credit can't pay for Gemini platform (formerly known as Gemini Enterprise Agent Platform, Vertex AI) services if you sign up for a free trial or upgrade to a paid account on or after November 16, 2026. The $300 credit can't pay for Gemini API in AI Studio costs.",
+          "url": "https://docs.cloud.google.com/free/docs/free-cloud-features",
+          "read_on": "2026-11-29",
           "operating_detail": true
         }
       ],
@@ -39634,7 +39653,7 @@
     {
       "vendor": "DaVinci Resolve",
       "category": "Design & Creative",
-      "description": "Full professional video editor. Multi-track timeline. Color grading. Fairlight audio editing. Fusion visual effects. Limited to UHD resolution (no 8K). No multi-GPU, HDR tools, or team collaboration on free. No watermark.",
+      "description": "DaVinci Resolve is a full professional video editor with a multi-track timeline, colour grading, Fairlight audio and Fusion effects. The free version works with 8-bit video formats at up to 60fps in resolutions up to Ultra HD 3840 x 2160 and includes multi-user collaboration and HDR grading. Studio ($295) adds the DaVinci AI Neural Engine, more Resolve FX, support for 10-bit video up to 120fps and resolutions beyond 4K. There is no watermark.",
       "tier": "Free",
       "url": "https://www.blackmagicdesign.com/products/davinciresolve",
       "tags": [
@@ -40232,7 +40251,7 @@
     {
       "vendor": "Exa",
       "category": "AI / ML",
-      "description": "Web search API for AI agents with Search, Contents, Answer, Monitors and Agent endpoints. The free tier gives $10 in credits each month, up to 2,500 Lite searches, resetting on the first of the month without rollover, plus a one-time $10 onboarding bonus; no credit card or other payment method required. Only a user's first team gets the free credits. Free teams get 10 QPS on search. Search costs $4 per 1,000 requests with up to 10 results for Lite, $7 for Auto, and $12 for Deep. Contents costs $1 per 1,000 pages per content type. Since October 19, 2026, Instant, Fast and Deep Reasoning are legacy search types that keep working at their current prices. Exa recommends Lite in place of Instant and Fast. Search and Contents can also be paid per request over x402 in USDC on Base or Solana, with no API key.",
+      "description": "Web search API for AI agents with Search, Contents, Answer, Monitors and Agent endpoints. The free tier gives $10 in credits each month, up to 2,500 Lite searches, resetting on the first of the month without rollover, plus a one-time $10 onboarding bonus; no credit card or other payment method required. Only a user's first team gets the free credits. Free teams get 10 QPS on search. Search costs $4 per 1,000 requests with up to 10 results for Lite, $7 for Auto, and $12 for Deep. Contents costs $1 per 1,000 pages per content type. Since October 19, 2026, Instant, Fast and Deep Reasoning are legacy search types that keep working at their current prices. Exa recommends Lite in place of Instant and Fast. Search and Contents can also be paid per request over x402 in USDC on Arc, Base, World Chain or Solana, with no API key.",
       "tier": "Free",
       "url": "https://exa.ai/docs/admin/pricing",
       "tags": [
@@ -40286,10 +40305,16 @@
           "read_on": "2026-10-06"
         },
         {
-          "text": "Exa uses anonymized data on default plans to improve its models. Zero Data Retention is available only on Enterprise plans.",
+          "text": "Exa uses anonymized data on default plans to improve its models.",
           "quote": "On default plans, we use anonymized data to make our models more accurate and useful over time.",
           "url": "https://trust.exa.ai/faq",
-          "read_on": "2026-10-06"
+          "read_on": "2026-11-29"
+        },
+        {
+          "text": "Zero Data Retention is available on Growth and Enterprise plans and enabled per team. The Growth plan is billed annually and paid upfront as prepaid credits.",
+          "quote": "Zero Data Retention (ZDR) is available on Growth and Enterprise plans and enabled per team.",
+          "url": "https://exa.ai/docs/admin/security/zero-data-retention",
+          "read_on": "2026-11-29"
         }
       ],
       "official_mcp_servers": [
@@ -40297,10 +40322,10 @@
           "kind": "remote",
           "target": "https://mcp.exa.ai/mcp",
           "transport": "HTTP",
-          "authentication": "OAuth sign-in, or an Exa API key in the x-api-key header",
+          "authentication": "OAuth sign-in, an Exa API key in the x-api-key header, or keyless search and fetch at a free rate limit",
           "doc_url": "https://exa.ai/docs/get-started/exa-mcp",
-          "source_quote": "Use Exa MCP to improve the built-in web search in ChatGPT, Claude, and MCP-compatible tools with Exa’s search capabilities, including web search, code search, Exa Agent, and Exa Connect.",
-          "read_on": "2026-10-20"
+          "source_quote": "Trying search and fetch at a free rate limit, without sign-in or API key.",
+          "read_on": "2026-11-29"
         }
       ]
     },
@@ -40606,16 +40631,16 @@
       "description": "Inference API for open-source models, billed per token. Together AI does not currently offer free trials; access requires a minimum $15 credit purchase for an organization's first purchase ($5 for later purchases), and the platform is fully prepaid. openai/gpt-oss-120b costs $0.15/$0.60 per 1M tokens until Together removes it from serverless inference on 2026-12-09. Together deprecated Llama 3.3 70B (meta-llama/Llama-3.3-70B-Instruct-Turbo) and removed it from serverless inference on 2026-10-22; Together's deprecations page (docs.together.ai/docs/deprecations) recommends meta-models/Muse-Glimmer-30B ($0.35/$1.50) or a dedicated endpoint instead. Together also removed deepseek-ai/DeepSeek-V4-Flash-0731 from serverless on 2026-10-22; its recommended replacement, deepseek-ai/DeepSeek-V4.1-Flash, costs $0.30/$1.20. Together removes deepseek-ai/DeepSeek-V4-Pro-0813 ($1.32/$3.96) from serverless inference on 2026-12-09; its deprecations page recommends deepseek-ai/DeepSeek-V4.1-Flash-1017 ($0.30/$1.20). The earlier ID deepseek-ai/DeepSeek-V4-Pro was removed on 2026-08-27. Together AI serverless serves Kimi K3 (moonshotai/Kimi-K3) at $3.00/$15.00 and Kimi K3.1 Pro (moonshotai/Kimi-K3.1-Pro) at $2.00/$10.00; moonshotai/Kimi-K2.7-Code was removed on 2026-08-27, moonshotai/Kimi-K2.6 on 2026-08-19 and moonshotai/Kimi-K2.5 on 2026-05-21. Together removed MiniMaxAI/MiniMax-M3 from serverless inference on 2026-11-06; its deprecations page recommends MiniMaxAI/MiniMax-M3.1-Flash ($0.15/$0.60). Together now lists thinkingmachines/Inkling for removal on 2026-12-09; its page had listed 2026-11-06. The replacement is thinkingmachines/Inkling-2-Small ($0.30/$1.00). It removed Qwen/Qwen3.8-2.4T-A95B on 2026-11-04 and recommends Qwen/Qwen3.7-Max ($2.50/$7.50); the old model is not offered on dedicated endpoints. Together also removed these models from serverless inference in 2026, so requests for them fail: openai/gpt-oss-20b on 2026-09-15 (Together recommends Qwen/Qwen3.5-9B); google/gemma-4-31B-it on 2026-09-15 (recommended: zai-org/GLM-5.3-Flash); zai-org/GLM-5.1 on 2026-07-10; Qwen/Qwen3-Coder-480B-A35B-Instruct-FP8 on 2026-06-04; deepseek-ai/DeepSeek-R1 on 2026-05-14; deepseek-ai/DeepSeek-V3.1 on 2026-05-14; meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8 on 2026-03-31; meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo on 2026-03-06; meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo on 2026-02-25; meta-llama/Meta-Llama-3.1-405B-Instruct-Turbo on 2026-02-06; meta-llama/Llama-4-Scout-17B-16E-Instruct on 2026-02-06. Together's deprecations page says a model can still appear in catalog listings during a transition, and that the runtime API and that page are the source of truth.",
       "conditions": [
         {
-          "text": "By default, Together stores prompts and responses and may use them for product improvements. Organization admins can turn storage off in privacy settings, enabling zero data retention.",
-          "quote": "By default, Together stores the prompts you send and the responses models return, and may use them for product improvements.",
-          "url": "https://docs.together.ai/docs/privacy-and-security",
-          "read_on": "2026-10-06"
+          "text": "Together starts new organizations with zero data retention and prompt storage off. When prompt storage is on, Together stores prompts and responses and may use them for product improvements. As late as November 20, 2026, Together's docs said prompt storage was on by default, so an older organization may still have it on; an admin can turn it off in the Privacy section of Organization Settings. Passthrough models work only while prompt storage is on.",
+          "quote": "New organizations start with ZDR enabled and Prompt storage turned off. Passthrough models are unavailable while prompt storage is off. When prompt storage is on, Together stores your prompts and model responses and may use them for product improvements.",
+          "url": "https://docs.together.ai/docs/zero-data-retention",
+          "read_on": "2026-11-29"
         },
         {
           "text": "Together does not train on your data unless you opt in; the setting is off by default.",
-          "quote": "Together does not train on your data without your explicit consent, whether or not ZDR is enabled.",
+          "quote": "Model training is a separate opt-in and is off by default. Together uses your data for training only with your explicit consent.",
           "url": "https://docs.together.ai/docs/zero-data-retention",
-          "read_on": "2026-10-06"
+          "read_on": "2026-11-29"
         },
         {
           "text": "When the prepaid balance reaches zero, API access is suspended until credits are added.",
@@ -40773,10 +40798,10 @@
       },
       "conditions": [
         {
-          "text": "Amazon SES is available on Sign up for AWS (new). That sign-up needs no payment method for most new customers but is still reaching a limited number of customers.",
+          "text": "Amazon SES is available on Sign up for AWS (new). That sign-up needs no payment method for most new customers.",
           "quote": "The following AWS services are included in the Free Tier of Sign up for AWS (new).",
           "url": "https://docs.aws.amazon.com/accounts/latest/reference/supported-services-sign-up-new.html",
-          "read_on": "2026-10-23"
+          "read_on": "2026-11-29"
         }
       ],
       "free_plan_excerpt": {
@@ -42114,6 +42139,12 @@
           "quote": "we charge a small $0.005 USD/hour fee for static IPs not attached to an instance for more than 1 hour.",
           "url": "https://docs.aws.amazon.com/lightsail/latest/userguide/amazon-lightsail-frequently-asked-questions-faq-billing-and-account-management.html",
           "read_on": "2026-10-06"
+        },
+        {
+          "text": "On AWS's Free account plan the account closes automatically six months after sign-up or when the credits are used up, whichever comes first, and its resources stop with it; AWS keeps the content for 90 days, and upgrading to a Paid plan within that time keeps the account.",
+          "quote": "Your free account plan ends after six months or when your credits are fully used - whichever occurs first. … After your free account plan expires, your account closes automatically, and you lose access to your resources and data. AWS retains your content for 90 days before permanently deleting your account and all associated resources. To maintain your account access, you can upgrade to a Paid account plan with pay-as-you-go pricing within 90 days.",
+          "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/free-tier-plans.html",
+          "read_on": "2026-11-29"
         }
       ],
       "source_check": {

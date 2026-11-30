@@ -17485,11 +17485,11 @@
       "date": "2026-10-02",
       "discontinued_date": "2026-12-01",
       "date_source": "vendor_page",
-      "summary": "Prisma stopped offering Accelerate for new setups in its Console by 2026-10-02, and Accelerate, including Prisma Postgres connections that go through it, is retired on 2026-12-01. Existing Accelerate connections keep working until then. Prisma Postgres keeps running, and its databases come with connection pooling.",
+      "summary": "Accelerate retires on 2026-12-01 for databases outside Prisma Postgres, and hosted Accelerate connections for Prisma Postgres keep working after that date. Prisma will give at least 30 days' notice before a new cutoff for those connections. The Console stopped offering Accelerate for new setups by 2026-10-02. Prisma Postgres keeps running, and its databases come with connection pooling.",
       "what_ends": "Prisma Accelerate",
       "listing_effect": "none",
       "previous_state": "Prisma offered Accelerate, a managed connection pool and query cache, with a free plan, and its Console offered Accelerate when creating a database. From 2026-09-03 Prisma's docs gave December 1, 2026 as the retirement date for standalone Accelerate.",
-      "current_state": "\"Accelerate is retired on December 1, 2026, including Prisma Postgres connections that go through it. The Console no longer offers Accelerate for new setups.\" (prisma.io/changelog/2026-10-02)",
+      "current_state": "\"Hosted Accelerate connections for Prisma Postgres, which use prisma+postgres://accelerate.prisma-data.net URLs, keep working after December 1, 2026, and we'll give at least 30 days' notice before a new cutoff. December 1, 2026 still applies to Accelerate in front of your own database.\" (prisma.io/changelog/2026-10-02)",
       "impact": "high",
       "source_url": "https://www.prisma.io/changelog/2026-10-02",
       "category": "Databases",
@@ -21530,6 +21530,93 @@
       "alternatives": [],
       "recorded_date": "2026-11-29",
       "date_source": "hand_written"
+    },
+    {
+      "vendor": "framer.com",
+      "change_type": "limits_increased",
+      "date": "2026-11-24",
+      "date_source": "hand_written",
+      "summary": "By November 24, 2026, the Framer Free plan's monthly bandwidth increased from 1 GB to 5 GB.",
+      "tier": "Free",
+      "tier_direction": "widened",
+      "previous_state": "\"1 GB bandwidth\" on the Free plan (framer.com/pricing, Internet Archive capture of 2026-11-16 07:51 UTC)",
+      "current_state": "\"5 GB bandwidth\" on the Free plan (framer.com/pricing, Internet Archive capture of 2026-11-24 06:05 UTC; read 2026-11-29)",
+      "impact": "low",
+      "source_url": "https://www.framer.com/pricing",
+      "category": "Design",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-11-29",
+      "archive_check": {
+        "checked": "2026-11-29",
+        "outcome": "vendor_changed",
+        "brackets": [
+          {
+            "last_old": "2026-11-16",
+            "first_new": "2026-11-24",
+            "last_old_capture": "https://web.archive.org/web/20261116075156/https://www.framer.com/pricing",
+            "first_new_capture": "https://web.archive.org/web/20261124060516/https://www.framer.com/pricing"
+          }
+        ]
+      }
+    },
+    {
+      "vendor": "Lovable",
+      "change_type": "limits_increased",
+      "date": "2026-11-25",
+      "date_source": "hand_written",
+      "summary": "By November 25, 2026, the Lovable free plan's AI feature credits became a monthly grant. The plan also added a grant of 1 credit a month for connectors billed by Lovable. The page no longer states the number of AI-feature credits.",
+      "tier": "Free",
+      "tier_direction": "widened",
+      "previous_state": "\"The free plan also grants 4 credits usable by AI features built into user apps, to try the feature before subscribing.\" (lovable.dev/pricing, Internet Archive capture of 2026-11-21 14:47 UTC)",
+      "current_state": "\"It also grants 4 credits a month for AI features in your apps, so you can try them before you subscribe. It also grants 1 credit a month for connectors billed by Lovable.\" (Internet Archive capture of 2026-11-25 05:46 UTC); on 2026-11-29 the page says \"monthly credits for AI features in your apps\" with no number.",
+      "impact": "low",
+      "source_url": "https://lovable.dev/pricing",
+      "category": "AI Coding",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-11-29",
+      "archive_check": {
+        "checked": "2026-11-29",
+        "outcome": "vendor_changed",
+        "brackets": [
+          {
+            "last_old": "2026-11-21",
+            "first_new": "2026-11-25",
+            "last_old_capture": "https://web.archive.org/web/20261121144758/https://lovable.dev/pricing",
+            "first_new_capture": "https://web.archive.org/web/20261125054622/https://lovable.dev/pricing"
+          }
+        ]
+      }
+    },
+    {
+      "vendor": "CurrencyFreaks",
+      "change_type": "limits_increased",
+      "date": "2026-11-27",
+      "date_source": "hand_written",
+      "summary": "By November 27, 2026, CurrencyFreaks replaced its free Developer plan with Open Rates. Open Rates is a free endpoint that needs no account or API key and returns daily rates for 170 currencies in any base currency and for past dates. An API key now needs a paid plan, from $9.99 a month.",
+      "tier": "Free",
+      "tier_direction": "widened",
+      "previous_state": "\"Start free with 1,000 API calls a month, no credit card required, and upgrade as your traffic grows.\" Developer: \"Free/month\", \"1,000 API calls/month\", \"24 hour updates\", \"USD as base currency\" (currencyfreaks.com/pricing, Internet Archive capture of 2026-11-07 19:27 UTC; our read of 2026-11-06 found the same plan)",
+      "current_state": "\"Creating an account is free. To use the API with an API key you need a paid subscription. We do not offer a free plan or a free trial.\" and \"The Open Rates API is free and needs no account.\" (currencyfreaks.com/tos, last updated 27 November 2026, read 2026-11-29). The pricing page lists Starter at \"$9.99/month\" for \"15K API calls/month\" and Open Rates as \"Free, No API key required\", \"Updated daily\", \"Any base currency\", \"Past dates\" (read 2026-11-29).",
+      "impact": "low",
+      "source_url": "https://currencyfreaks.com/pricing.html",
+      "category": "Dev Utilities",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-11-29",
+      "archive_check": {
+        "checked": "2026-11-29",
+        "outcome": "vendor_changed",
+        "brackets": [
+          {
+            "last_old": "2026-11-07",
+            "first_new": "2026-11-27",
+            "last_old_capture": "https://web.archive.org/web/20261107192726/https://currencyfreaks.com/pricing",
+            "first_new_capture": null
+          }
+        ]
+      }
     }
   ]
 }
