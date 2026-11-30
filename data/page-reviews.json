@@ -4,7 +4,7 @@
     "A": 30,
     "B": 90
   },
-  "measured_on": "2026-11-29",
+  "measured_on": "2026-11-30",
   "pages": [
     {
       "path": "/agent-payments",
@@ -2346,8 +2346,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 123,
-      "table_figures_from_records": 122,
+      "table_figures": 122,
+      "table_figures_from_records": 121,
       "tables": [
         {
           "label": "Pricing Comparison Table",
@@ -2366,8 +2366,8 @@
         },
         {
           "label": "Recent Pricing Changes",
-          "figures": 11,
-          "from_records": 11
+          "figures": 10,
+          "from_records": 10
         }
       ],
       "reads_changes": true,
@@ -3283,18 +3283,18 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 95,
-      "table_figures_from_records": 34,
+      "table_figures": 97,
+      "table_figures_from_records": 36,
       "tables": [
         {
           "label": "Main Comparison Table",
-          "figures": 50,
-          "from_records": 17
+          "figures": 52,
+          "from_records": 18
         },
         {
           "label": "Media & Image CDN",
           "figures": 6,
-          "from_records": 0
+          "from_records": 1
         },
         {
           "label": "Growth Cost Trap: Scaling from Free to Enterprise",

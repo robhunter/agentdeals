@@ -851,7 +851,7 @@
       "previous_state": "EU prices excluding IPv4 after the April 2026 adjustment: CX23 €3.99/mo, CX33 €6.49, CX43 €11.99, CX53 €22.49, CAX11 €4.49, CPX22 €7.99, CPX62 €50.49, CCX13 €15.99, CCX63 €374.49. Cost-Optimized, Regular Performance and General Purpose plans all orderable.",
       "current_state": "EU prices excluding IPv4 from 2026-06-15: CX23 €5.49 (+37.6%), CX33 €8.49 (+30.8%), CX43 €15.99 (+33.4%), CX53 €29.49 (+31.1%), CAX11 €5.99 (+33.4%), CPX22 €19.49 (+143.9%), CPX62 €129.99 (+157.5%), CCX13 €42.99 (+168.9%), CCX63 €853.49 (+127.9%). US prices rose 107-209% and Singapore 51-111%. From 15 June, new AX42 and AX102 cost €187.30 and €452.30 a month. On 30 June, Hetzner cut them to €97.30 and €257.30. Setup fees on most dedicated servers were cut. Read on 2026-09-04: every Cost-Optimized plan (CX23-CX53, CAX11-CAX41) is marked \"not available\".",
       "impact": "high",
-      "source_url": "https://docs.hetzner.com/general/infrastructure-and-availability/price-adjustment/",
+      "source_url": "https://web.archive.org/web/20260905115902/https://docs.hetzner.com/general/infrastructure-and-availability/price-adjustment/",
       "category": "Cloud Hosting",
       "alternatives": [
         "DigitalOcean",
