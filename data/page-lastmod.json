@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "pages": {
     "/": {
       "daily": true
@@ -18,19 +18,17 @@
       "changed": "2026-11-29"
     },
     "/ai-coding-tools-pricing": {
-      "daily": true
+      "hash": "3eb74d0d7323d149",
+      "changed": "2026-11-30"
     },
     "/ai-free-tiers": {
-      "hash": "baa8bda6f499c459",
-      "changed": "2026-11-29"
+      "daily": true
     },
     "/ai-ml-alternatives": {
-      "hash": "6ecbc5ee26fcf81e",
-      "changed": "2026-11-29"
+      "daily": true
     },
     "/alternative-to": {
-      "hash": "2f4c07cce216f20a",
-      "changed": "2026-11-29"
+      "daily": true
     },
     "/alternative-to/360-monitoring": {
       "daily": true
@@ -818,8 +816,7 @@
       "changed": "2026-10-09"
     },
     "/auth-comparison-2026": {
-      "hash": "ab2bd0532a22e249",
-      "changed": "2026-11-29"
+      "daily": true
     },
     "/auth0-alternatives": {
       "hash": "95caea74b34931bb",
@@ -1113,8 +1110,8 @@
       "changed": "2026-11-29"
     },
     "/category/ai-ml": {
-      "hash": "eb317ba9ff8d9e4b",
-      "changed": "2026-11-29"
+      "hash": "be5ee5f6ad17cede",
+      "changed": "2026-11-30"
     },
     "/category/analytics": {
       "hash": "60b52226db813b95",
@@ -1181,8 +1178,8 @@
       "changed": "2026-11-26"
     },
     "/category/databases": {
-      "hash": "d24aa63f289cee7c",
-      "changed": "2026-11-29"
+      "hash": "0a95f2042b99b7ae",
+      "changed": "2026-11-30"
     },
     "/category/design": {
       "hash": "2a86d416035a0f46",
@@ -1237,8 +1234,8 @@
       "changed": "2026-11-29"
     },
     "/category/infrastructure": {
-      "hash": "90fba001824822c7",
-      "changed": "2026-11-29"
+      "hash": "29c840655df60550",
+      "changed": "2026-11-30"
     },
     "/category/localization": {
       "hash": "e5d014da8818b7e1",
@@ -1452,12 +1449,10 @@
       "changed": "2026-11-16"
     },
     "/compare/amazon-kiro-vs-jetbrains-ai": {
-      "hash": "5e423e3189f53921",
-      "changed": "2026-11-24"
+      "daily": true
     },
     "/compare/amazon-kiro-vs-openai-codex": {
-      "hash": "9c40b4237dc2a50c",
-      "changed": "2026-11-24"
+      "daily": true
     },
     "/compare/amazon-q-developer-vs-github-copilot": {
       "hash": "d15a89a8efcbddbf",
@@ -2711,20 +2706,16 @@
       "daily": true
     },
     "/cursor-alternatives": {
-      "hash": "c77476cf04f9712f",
-      "changed": "2026-11-28"
+      "daily": true
     },
     "/database-alternatives": {
-      "hash": "ccf1126c46e4fd52",
-      "changed": "2026-11-29"
+      "daily": true
     },
     "/database-free-tier-comparison-2026": {
-      "hash": "33a1d89d444c5129",
-      "changed": "2026-11-29"
+      "daily": true
     },
     "/database-pricing": {
-      "hash": "cd174eee03203e11",
-      "changed": "2026-11-29"
+      "daily": true
     },
     "/datadog-alternatives": {
       "hash": "343fe7c98affdb1a",
@@ -3086,8 +3077,8 @@
       "changed": "2026-11-17"
     },
     "/digest/2026-w40": {
-      "hash": "6916a85f088d3810",
-      "changed": "2026-11-16"
+      "hash": "bc0ac79cdf57a559",
+      "changed": "2026-11-30"
     },
     "/digest/2026-w41": {
       "hash": "7c4cee8237ad2d5f",
@@ -3118,7 +3109,8 @@
       "changed": "2026-11-27"
     },
     "/digest/2026-w48": {
-      "daily": true
+      "hash": "1ad29eb2ae72114a",
+      "changed": "2026-11-30"
     },
     "/digest/2026-w49": {
       "daily": true
@@ -3315,11 +3307,11 @@
       "daily": true
     },
     "/free-ai-stack": {
-      "hash": "4e472179d5eb247b",
-      "changed": "2026-11-29"
+      "daily": true
     },
     "/free-devops-stack": {
-      "daily": true
+      "hash": "6d8b2ba2b0d8a6b9",
+      "changed": "2026-11-30"
     },
     "/free-django-stack": {
       "hash": "cc7fd9c59f418364",
@@ -3330,16 +3322,14 @@
       "changed": "2026-11-29"
     },
     "/free-frontend-stack": {
-      "hash": "8e8947a27acd40ec",
-      "changed": "2026-11-29"
+      "daily": true
     },
     "/free-go-stack": {
       "hash": "779707224b31033c",
       "changed": "2026-11-29"
     },
     "/free-llm-apis": {
-      "hash": "42d30a901689149f",
-      "changed": "2026-11-29"
+      "daily": true
     },
     "/free-nextjs-stack": {
       "hash": "e87d1bcbc748722e",
@@ -3350,8 +3340,7 @@
       "changed": "2026-11-29"
     },
     "/free-startup-stack": {
-      "hash": "d70b161099c1a63e",
-      "changed": "2026-11-29"
+      "daily": true
     },
     "/free-tier-facts-ai-models-get-wrong": {
       "hash": "b65298e1ec9a77e1",
@@ -3374,8 +3363,7 @@
       "daily": true
     },
     "/gemini-api-pricing-2026": {
-      "hash": "9aed209a56ff8ae6",
-      "changed": "2026-11-29"
+      "daily": true
     },
     "/github-actions-alternatives": {
       "hash": "3d1e947b2e339ba0",
@@ -3386,8 +3374,7 @@
       "changed": "2026-11-27"
     },
     "/google-developer-program-2026": {
-      "hash": "fb82624b96bf2f3f",
-      "changed": "2026-11-29"
+      "daily": true
     },
     "/groq-vs-hugging-face": {
       "hash": "ab002b2a0e945adb",
@@ -3442,8 +3429,7 @@
       "changed": "2026-11-29"
     },
     "/ide-code-editors-alternatives": {
-      "hash": "599f9df07a7e6742",
-      "changed": "2026-11-29"
+      "daily": true
     },
     "/llm-api-pricing": {
       "daily": true
@@ -3660,15 +3646,14 @@
       "changed": "2026-11-16"
     },
     "/reports/2026-10": {
-      "hash": "b60329529c52c03c",
-      "changed": "2026-11-26"
+      "hash": "088f1018336a6e6d",
+      "changed": "2026-11-30"
     },
     "/reports/2026-11": {
       "daily": true
     },
     "/reports/2026-12": {
-      "hash": "c083426979733df2",
-      "changed": "2026-11-29"
+      "daily": true
     },
     "/reports/2027-01": {
       "hash": "927ba7be79390062",
@@ -3754,8 +3739,7 @@
       "changed": "2026-11-25"
     },
     "/shutdowns/anthropic-api-2026-11-30-claude-sonnet-4-5-on-the-claude-api": {
-      "hash": "2cc7b721524eb53f",
-      "changed": "2026-11-22"
+      "daily": true
     },
     "/shutdowns/anthropic-api-2027-01-22-claude-opus-4-5-on-the-claude-api": {
       "hash": "cc3d9e9e07065504",
@@ -3934,12 +3918,10 @@
       "changed": "2026-11-26"
     },
     "/shutdowns/google-antigravity-2026-11-30-claude-4-6-models-and-gpt-oss-120b-on-antigravity-s-free-and-google-ai-plus-plans": {
-      "hash": "1dc1179ae1015f86",
-      "changed": "2026-11-24"
+      "daily": true
     },
     "/shutdowns/google-antigravity-2026-11-30-gemini-4-argon-and-gemini-3-8-flash-in-google-antigravity": {
-      "hash": "7f2d28518c334df4",
-      "changed": "2026-11-24"
+      "daily": true
     },
     "/shutdowns/google-app-engine-2027-01-31-google-app-engine-standard-python-2-7-java-8-php-5-5-and-go-1-11": {
       "hash": "2d4bb3c920b44d63",
@@ -4118,8 +4100,7 @@
       "changed": "2026-11-21"
     },
     "/shutdowns/openai-2026-11-30-openai-agent-builder-evals-platform-and-reusable-prompts": {
-      "hash": "97c82d797cbc76e6",
-      "changed": "2026-11-21"
+      "daily": true
     },
     "/shutdowns/openai-2026-12-01-gpt-image-1-mini-gpt-image-1-5-and-chatgpt-image-latest": {
       "hash": "bb14c123098d5f31",
@@ -4178,8 +4159,8 @@
       "changed": "2026-11-21"
     },
     "/shutdowns/prisma-accelerate-2026-12-01-prisma-accelerate": {
-      "hash": "0d67337456288720",
-      "changed": "2026-11-21"
+      "hash": "d13386496258a5a8",
+      "changed": "2026-11-30"
     },
     "/shutdowns/rackspace-spot-2026-12-08-rackspace-spot": {
       "hash": "c0d853765366f087",
@@ -4206,8 +4187,7 @@
       "changed": "2026-11-21"
     },
     "/shutdowns/solo-2026-11-30-solo": {
-      "hash": "f6d2450c014ea9d1",
-      "changed": "2026-11-21"
+      "daily": true
     },
     "/shutdowns/sourcegraph-cody-2027-01-31-sourcegraph-cody": {
       "hash": "bbc14b818263463f",
@@ -4249,8 +4229,7 @@
       "daily": true
     },
     "/stack-check": {
-      "hash": "380ac2fed8e454b3",
-      "changed": "2026-11-29"
+      "daily": true
     },
     "/stacks": {
       "hash": "d2bf0d9f002da6fe",
@@ -4277,23 +4256,20 @@
       "changed": "2026-11-27"
     },
     "/startup-credits": {
-      "hash": "95100e6719d28e52",
-      "changed": "2026-11-29"
+      "daily": true
     },
     "/state-of-free-tiers": {
       "daily": true
     },
     "/storage-alternatives": {
-      "hash": "16c41d6799f20770",
-      "changed": "2026-11-29"
+      "daily": true
     },
     "/storage-comparison-2026": {
       "hash": "5d5478bf323991b4",
       "changed": "2026-11-29"
     },
     "/supabase-vs-firebase": {
-      "hash": "c4915b66890a243c",
-      "changed": "2026-11-29"
+      "daily": true
     },
     "/team-collaboration-alternatives": {
       "hash": "dc906b18ac386500",
@@ -4435,8 +4411,7 @@
       "changed": "2026-11-16"
     },
     "/trends/ide-code-editors": {
-      "hash": "86a9816fba7f911a",
-      "changed": "2026-11-26"
+      "daily": true
     },
     "/trends/infrastructure": {
       "daily": true
@@ -5401,15 +5376,13 @@
       "changed": "2026-11-29"
     },
     "/vendor/cloudflare-ai-search": {
-      "hash": "224852b16f03c584",
-      "changed": "2026-11-29"
+      "daily": true
     },
     "/vendor/cloudflare-d1": {
       "daily": true
     },
     "/vendor/cloudflare-dns": {
-      "hash": "1307eaaa2c6f3787",
-      "changed": "2026-11-29"
+      "daily": true
     },
     "/vendor/cloudflare-durable-objects": {
       "daily": true
@@ -6618,7 +6591,8 @@
       "changed": "2026-11-29"
     },
     "/vendor/google-antigravity": {
-      "daily": true
+      "hash": "7ace9b7545c5d2fe",
+      "changed": "2026-11-30"
     },
     "/vendor/google-artifact-registry": {
       "hash": "908adaaeef13d986",
@@ -6657,8 +6631,8 @@
       "daily": true
     },
     "/vendor/google-compute-engine": {
-      "hash": "6ae1cfa5693bcab7",
-      "changed": "2026-11-29"
+      "hash": "27b7a309fe642478",
+      "changed": "2026-11-30"
     },
     "/vendor/google-content-api-for-shopping": {
       "hash": "3351e6ff2a4c5b00",
@@ -8432,8 +8406,8 @@
       "changed": "2026-11-29"
     },
     "/vendor/prisma-accelerate": {
-      "hash": "6da6e2bd40184e04",
-      "changed": "2026-11-29"
+      "hash": "4ea8e5aa35698ea9",
+      "changed": "2026-11-30"
     },
     "/vendor/prismic": {
       "hash": "c92819763558f0fc",
