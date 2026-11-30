@@ -732,13 +732,13 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 70,
-      "table_figures_from_records": 20,
+      "table_figures": 72,
+      "table_figures_from_records": 22,
       "tables": [
         {
           "label": "Main Comparison Table",
-          "figures": 40,
-          "from_records": 7
+          "figures": 42,
+          "from_records": 9
         },
         {
           "label": "General-Purpose CI/CD",
@@ -3444,13 +3444,13 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 29,
-      "table_figures_from_records": 11,
+      "table_figures": 31,
+      "table_figures_from_records": 13,
       "tables": [
         {
           "label": "Main Comparison Table",
-          "figures": 4,
-          "from_records": 0
+          "figures": 6,
+          "from_records": 2
         },
         {
           "label": "The Testing Cost Trap",
