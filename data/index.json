@@ -1215,7 +1215,7 @@
           "operating_detail": true
         },
         {
-          "text": "Every Koyeb organization, on any plan, can run one free web Service instance with 512 MB of RAM, 0.1 vCPU and 2 GB of SSD, in Frankfurt or Washington, D.C. only. It scales to zero after an hour without traffic and cannot run a Worker, use Volumes or set custom scaling. Koyeb says not to use it for production.",
+          "text": "Every Koyeb organization, on any plan, can run one web Service on a free instance with 512 MB of RAM, 0.1 vCPU and 2 GB of SSD, in Frankfurt or Washington, D.C. only. It scales to zero after an hour without traffic and cannot run a Worker, use Volumes or set custom scaling. Koyeb says not to use it for production.",
           "quote": "Each Free Instance provides 512MB of RAM, 0.1 vCPU, and 2GB of SSD. Each organization is limited to one Free Instance. … They can be deployed in only one region, either Frankfurt or Washington, D.C. … They scale down to zero when they don’t receive any traffic for 1 hour.",
           "url": "https://www.koyeb.com/docs/reference/instances",
           "read_on": "2026-11-30"
@@ -27174,11 +27174,6 @@
           }
         ],
         "reviewed": "2026-08-31"
-      },
-      "free_plan_excerpt": {
-        "text": "Free For personal needs, ad-free offer available for life card-content | d-flex fxd-col p-3\"> 0 € /month Disk space SSD 1 Go gift RAM 256 Mo free CPU ¼ this too, for life 3 days of backups Your emails with your own domain names and an alwaysdata.net address for your sites",
-        "url": "https://www.alwaysdata.com/en/offers/",
-        "read_on": "2026-11-20"
       }
     },
     {
