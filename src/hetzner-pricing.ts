@@ -6,7 +6,7 @@ export const HETZNER_AVAILABILITY_READ = HETZNER_PLAN_AVAILABILITY_READ_ON;
 export const HETZNER_PRICE_SOURCE = "https://www.hetzner.com/cloud/";
 export const HETZNER_PROMO_CODE_PAGE = "https://www.hetzner.com/promo-code/";
 export const HETZNER_COST_OPTIMIZED_PAGE = "https://www.hetzner.com/cloud/cost-optimized/";
-export const HETZNER_PRICE_ADJUSTMENT_PAGE = "https://docs.hetzner.com/general/infrastructure-and-availability/price-adjustment/";
+export const HETZNER_PRICE_ADJUSTMENT_PAGE = "https://web.archive.org/web/20261022142746/https://docs.hetzner.com/general/infrastructure-and-availability/price-adjustment/";
 
 export interface HetznerPlan {
   sku: string;

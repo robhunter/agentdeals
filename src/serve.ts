@@ -19395,6 +19395,16 @@ function buildHetznerPricing2026Page(): string {
   const slug = "hetzner-pricing-2026";
   const pubDate = "2026-03-25";
 
+  const primary = vendorVerdictContext("Hetzner", utcDate())?.primary;
+  const conditions = primary ? [...conditionsBesideTheStoredTerms(primary, true)] : [];
+  const backupIndex = conditions.findIndex(condition => condition.text.startsWith("Backups are automatic"));
+  if (backupIndex >= 0) conditions.splice(backupIndex + 1, 0, {
+    text: "Server backups and snapshots do not include attached Volumes. Hetzner does not offer backups or snapshots for Volumes.",
+    quote: "Backups and Snapshots for servers do not include any Volumes which are attached to your server.",
+    url: "https://docs.hetzner.com/cloud/volumes/overview/",
+    read_on: "2026-11-29",
+  });
+
   const hetznerChange = dealChanges.find(c => c.vendor === "Hetzner");
 
   const altOffers = offers.filter(o => (o.tags ?? []).includes("hetzner-alternative"));
@@ -19571,7 +19581,7 @@ ${globalNavCss()}
   <div class="executive-summary">
     <p><strong>Hetzner raised cloud prices twice in 2026.</strong> Dedicated-server memory add-ons rose in February. Setup fees changed on ${HETZNER_SETUP_FEE_STATEMENTS.map(({ day }) => day).join(" and ")}. Server prices rose on 1 April. New-order prices rose on 15 June. Since 10 November, Helsinki CPX and CCX prices have fallen 15% for new orders and rescales; existing servers keep their price. (<a href="${helsinkiReductionSource}" target="_blank" rel="noopener">Hetzner press release</a>.) The April 1 adjustment applied to all regions and all customers, new and existing. The June 15 adjustment applies only to new orders and rescales — existing server contracts keep their terms. Its standardization renamed dedicated servers with "-1", "-2", and "-3" designations. (From <a href="https://www.hetzner.com/pressroom/standardization-and-price-adjustment-of-our-server-products/" target="_blank" rel="noopener" style="overflow-wrap:anywhere">https://www.hetzner.com/pressroom/standardization-and-price-adjustment-of-our-server-products/</a>, read 2026-10-20.) Cloud server names did not change on June 15. Hetzner added the current cloud types such as cx23 and cpx22 on 16 October 2025. (From <a href="https://docs.hetzner.cloud/changelog" target="_blank" rel="noopener">https://docs.hetzner.cloud/changelog</a>, read 2026-10-20.) The June 15 adjustment raised Regular Performance (CPX) plans 144-175%, General Purpose (CCX) plans 113-173%, and Cost-Optimized (CX, CAX) plans 30-38% in Germany and Finland.</p>
     <p>Hetzner stopped selling cx22, cx32, cx42 and cx52 on 1 January 2026. These server types no longer work by name in the API. cpx11, cpx21, cpx31, cpx41 and cpx51 are no longer sold in Falkenstein, Nuremberg, Helsinki and Singapore. Existing servers keep working. (From <a href="https://docs.hetzner.cloud/changelog" target="_blank" rel="noopener">https://docs.hetzner.cloud/changelog</a>, read 2026-10-20.)</p>
-    ${lineNobodyCanOrder ? `<p><strong>Cost-Optimized plans are currently unavailable.</strong> ${escHtmlServer(joinWithAnd(lineNobodyCanOrder.plans.map(p => p.sku)))} are labeled "not available" on <a href="${HETZNER_COST_OPTIMIZED_PAGE}" target="_blank" rel="noopener">hetzner.com</a>. The Create button says "This product is currently unavailable. Please check back later." The page notes "the number of available servers is limited." (From <a href="${HETZNER_COST_OPTIMIZED_PAGE}" target="_blank" rel="noopener">${HETZNER_COST_OPTIMIZED_PAGE}</a>, read ${HETZNER_AVAILABILITY_READ}.) ${escHtmlServer(lineNobodyCanOrder.cheapestInTheLine.sku)} is ${eur(lineNobodyCanOrder.cheapestInTheLineEurWithoutIpv4)} a month without IPv4 on Hetzner's <a href="${HETZNER_PRICE_ADJUSTMENT_PAGE}" target="_blank" rel="noopener">price-adjustment page</a>. ${escHtmlServer(lineNobodyCanOrder.cheapestOrderableEu.sku)}, at ${eur(helsinkiEntry.eur)} a month in Helsinki (${eur(lineNobodyCanOrder.cheapestOrderableEu.eur)} in Falkenstein and Nuremberg) with IPv4, is the cheapest EU plan without that notice. Hetzner’s status page (<a href="https://status.hetzner.com/incident/0a75c7ae-3377-41dc-aabe-601063724d24" target="_blank" rel="noopener">status.hetzner.com</a>) notes “restrict the creation of new cloud servers for both new customers and some of our existing customers” starting June 26, 2026. Affected customers cannot create or rescale cloud servers at the affected location, per Hetzner’s FAQ.</p>` : ""}
+    ${lineNobodyCanOrder ? `<p><strong>Cost-Optimized plans are currently unavailable.</strong> ${escHtmlServer(joinWithAnd(lineNobodyCanOrder.plans.map(p => p.sku)))} are labeled "not available" on <a href="${HETZNER_COST_OPTIMIZED_PAGE}" target="_blank" rel="noopener">hetzner.com</a>. The Create button says "This product is currently unavailable. Please check back later." The page notes "the number of available servers is limited." (From <a href="${HETZNER_COST_OPTIMIZED_PAGE}" target="_blank" rel="noopener">${HETZNER_COST_OPTIMIZED_PAGE}</a>, read ${HETZNER_AVAILABILITY_READ}.) ${escHtmlServer(lineNobodyCanOrder.cheapestInTheLine.sku)} is ${eur(lineNobodyCanOrder.cheapestInTheLineEurWithoutIpv4)} a month without IPv4 on Hetzner's <a href="${HETZNER_PRICE_ADJUSTMENT_PAGE}" target="_blank" rel="noopener">price-adjustment page</a>. ${escHtmlServer(lineNobodyCanOrder.cheapestOrderableEu.sku)}, at ${eur(helsinkiEntry.eur)} a month in Helsinki (${eur(lineNobodyCanOrder.cheapestOrderableEu.eur)} in Falkenstein and Nuremberg) with IPv4, is the cheapest EU plan without that notice. From June 26 to November 27, 2026, Hetzner restricted the creation of new cloud servers for new customers and some existing customers. <a href="https://status.hetzner.com/incident/0a75c7ae-3377-41dc-aabe-601063724d24" target="_blank" rel="noopener">Hetzner marked the notice resolved</a> on November 27, 2026.</p>` : ""}
     <p><strong>Hardware costs increased.</strong> Hetzner cited increased costs to operate infrastructure and buy new hardware.</p>
   </div>
 
@@ -19601,13 +19611,13 @@ ${globalNavCss()}
       </tbody>
     </table>
   </div>
-  <p class="section-intro" style="margin-top:0"><strong>Read this table by availability first.</strong> The first row marked orderable is ${escHtmlServer(cheapestOrderable.sku)} at ${eur(helsinkiEntry.eur)} in Helsinki (${eur(cheapestOrderable.eur)} in Falkenstein and Nuremberg) for ${cheapestOrderable.vcpu} vCPU and ${cheapestOrderable.ram} GB. "Orderable" means hetzner.com shows the plan without its "not available" notice. Hetzner’s status page (<a href="https://status.hetzner.com/incident/0a75c7ae-3377-41dc-aabe-601063724d24" target="_blank" rel="noopener">status.hetzner.com</a>) states: “we are currently required to restrict the creation of new cloud servers for both new customers and some of our existing customers.” A plan marked orderable may still be one a new customer cannot create.</p>
+  <p class="section-intro" style="margin-top:0"><strong>Read this table by availability first.</strong> The first row marked orderable is ${escHtmlServer(cheapestOrderable.sku)} at ${eur(helsinkiEntry.eur)} in Helsinki (${eur(cheapestOrderable.eur)} in Falkenstein and Nuremberg) for ${cheapestOrderable.vcpu} vCPU and ${cheapestOrderable.ram} GB. "Orderable" means hetzner.com shows the plan without its "not available" notice.</p>
   ${cheapestForEachMemorySize === "" ? "" : `<p class="section-intro">${escHtmlServer(cheapestForEachMemorySize.replace("EU plan", "plan in Falkenstein and Nuremberg"))}</p>`}
   ${cheaperVpsInGermany === "" ? "" : `<p class="section-intro">${escHtmlServer(cheaperVpsInGermany)}</p>`}
   <p class="section-intro">Every cloud price in this table includes the primary IPv4 address. Cloud servers include at least 20 TB of outgoing traffic a month in the EU, 1 TB in the US and 0.5 TB in Singapore; incoming traffic is free.</p>
   <p class="section-intro">A new AX42 dedicated server in Germany costs ${eur(HETZNER_AX42_GERMANY.newOrder)} a month and a new AX102 ${eur(HETZNER_AX102_GERMANY.newOrder)}, excluding IPv4. The one-off setup fee is €${HETZNER_AX42_GERMANY.setupFee} for an AX42 and €${HETZNER_AX102_GERMANY.setupFee} for an AX102. These prices were read from Hetzner's price API on ${HETZNER_PRICES_READ}.</p>
   <p class="section-intro">New accounts can get €50 of credit with Hetzner's sign-up code, valid only for the billing period in which it is redeemed.</p>
-  ${vendorPageConditionsHtml("Hetzner", true)}
+  ${conditionsHtml(conditions, escHtmlServer)}
 
   <h2 id="april">2. What the April 1 Adjustment Did</h2>
   <p class="section-intro">The April 1, 2026 round is the one this page was first written about. It applied to all regions and all customers, new and existing, with no grandfathering. These are historical figures for that event, not current prices — for what a plan costs now, use the table above.</p>
@@ -19710,7 +19720,7 @@ ${globalNavCss()}
     </div>
     <div class="impact-card" style="border-left-color:#3fb950">
       <h3>Sign-up credit for new customers</h3>
-      <p class="impact-desc">New customers without an active Hetzner account can get €50 in credit for all Hetzner products. The code must be redeemed within 14 days of account creation. The credit is valid only for the billing period in which it is redeemed. Redeeming on the 20th leaves about ten days of it. Redeem on the 1st for full benefit. The code is at <a href="${HETZNER_PROMO_CODE_PAGE}" target="_blank" rel="noopener">hetzner.com/promo-code</a>. It cannot be combined with a referral code.</p>
+      <p class="impact-desc">New customers without an active Hetzner account can get €50 in credit for all Hetzner products. The code must be redeemed within 14 days of account creation. The credit is valid only for the billing period in which it is redeemed. Redeeming on the 20th leaves about ten days of it. Redeem on the 1st for full benefit. The code is at <a href="${HETZNER_PROMO_CODE_PAGE}" target="_blank" rel="noopener">hetzner.com/promo-code</a>. Hetzner has discontinued its referral program.</p>
     </div>
   </div>
 

@@ -80,8 +80,8 @@ const visible = (body: string) =>
 
 
 const HETZNER_CUSTOMER_STATUS_URL = "https://status.hetzner.com/incident/0a75c7ae-3377-41dc-aabe-601063724d24";
-const HETZNER_CUSTOMER_AVAILABILITY_NOTE = "Hetzner’s status page (status.hetzner.com) notes “restrict the creation of new cloud servers for both new customers and some of our existing customers” starting June 26, 2026. Affected customers cannot create or rescale cloud servers at the affected location, per Hetzner’s FAQ.";
-const HETZNER_ORDERABLE_MEANING = '"Orderable" means hetzner.com shows the plan without its "not available" notice. Hetzner’s status page (status.hetzner.com) states: “we are currently required to restrict the creation of new cloud servers for both new customers and some of our existing customers.” A plan marked orderable may still be one a new customer cannot create.';
+const HETZNER_CUSTOMER_AVAILABILITY_NOTE = "From June 26 to November 27, 2026, Hetzner restricted the creation of new cloud servers for new customers and some existing customers. Hetzner marked the notice resolved on November 27, 2026.";
+const HETZNER_ORDERABLE_MEANING = '"Orderable" means hetzner.com shows the plan without its "not available" notice.';
 
 const CATALOGUE_OFFERS = JSON.parse(readFileSync(path.join(REPO, "data", "index.json"), "utf8")).offers as { vendor: string; conditions?: ListingCondition[] }[];
 
@@ -421,8 +421,8 @@ describe("the paragraph on /hetzner-pricing-2026 that says every Cost-Optimized 
     assert.deepEqual([...paragraph.matchAll(/<a href="([^"]+)"[^>]*>([^<]+)<\/a>/g)].map(([, href, text]) => `${text} -> ${href}`), [
       "hetzner.com -> https://www.hetzner.com/cloud/cost-optimized/",
       "https://www.hetzner.com/cloud/cost-optimized/ -> https://www.hetzner.com/cloud/cost-optimized/",
-      "price-adjustment page -> https://docs.hetzner.com/general/infrastructure-and-availability/price-adjustment/",
-      `status.hetzner.com -> ${HETZNER_CUSTOMER_STATUS_URL}`,
+      "price-adjustment page -> https://web.archive.org/web/20261022142746/https://docs.hetzner.com/general/infrastructure-and-availability/price-adjustment/",
+      `Hetzner marked the notice resolved -> ${HETZNER_CUSTOMER_STATUS_URL}`,
     ]);
   });
 });
@@ -431,6 +431,7 @@ describe("the pricing page prices what Hetzner sells today", () => {
   it("renders, so the assertions below are about a real page", async () => {
     const res = await get("/hetzner-pricing-2026");
     assert.equal(res.status, 200);
+    assert.doesNotMatch(res.body, /href=["']https:\/\/docs\.hetzner\.com\/general\/infrastructure-and-availability\/price-adjustment\//i);
   });
 
   it("names the date its prices were read, and where from", async () => {
@@ -1113,7 +1114,7 @@ describe("what Volumes and Storage Boxes cost, as Hetzner's listing states it", 
 describe("the sign-up credit /hetzner-pricing-2026 tells new customers about", () => {
   const PROMO_CODE_PAGE = "https://www.hetzner.com/promo-code/";
   const SIGN_UP_CREDIT_SENTENCE = "New accounts can get €50 of credit with Hetzner's sign-up code, valid only for the billing period in which it is redeemed.";
-  const SIGN_UP_CREDIT_SUBSECTION = "New customers without an active Hetzner account can get €50 in credit for all Hetzner products. The code must be redeemed within 14 days of account creation. The credit is valid only for the billing period in which it is redeemed. Redeeming on the 20th leaves about ten days of it. Redeem on the 1st for full benefit. The code is at hetzner.com/promo-code. It cannot be combined with a referral code.";
+  const SIGN_UP_CREDIT_SUBSECTION = "New customers without an active Hetzner account can get €50 in credit for all Hetzner products. The code must be redeemed within 14 days of account creation. The credit is valid only for the billing period in which it is redeemed. Redeeming on the 20th leaves about ten days of it. Redeem on the 1st for full benefit. The code is at hetzner.com/promo-code. Hetzner has discontinued its referral program.";
 
   it("is stated in section 1 right after the dedicated-server prices, ahead of the listing's conditions", async () => {
     const { body } = await get("/hetzner-pricing-2026");
@@ -1348,7 +1349,7 @@ describe("Hetzner's restrictions on customers creating cloud servers", () => {
     const text = noteText(paragraph).trim();
     assert.ok(text.endsWith(`is the cheapest EU plan without that notice. ${HETZNER_CUSTOMER_AVAILABILITY_NOTE}`), text);
     assert.equal(noteText(body).split(HETZNER_CUSTOMER_AVAILABILITY_NOTE).length - 1, 1);
-    assert.ok(paragraph.includes(`<a href="${HETZNER_CUSTOMER_STATUS_URL}" target="_blank" rel="noopener">status.hetzner.com</a>`));
+    assert.ok(paragraph.includes(`<a href="${HETZNER_CUSTOMER_STATUS_URL}" target="_blank" rel="noopener">Hetzner marked the notice resolved</a>`));
   });
 
   it("defines orderable once in the note directly following the price table", async () => {
@@ -1359,6 +1360,17 @@ describe("Hetzner's restrictions on customers creating cloud servers", () => {
     assert.ok(text.startsWith("Read this table by availability first."), text);
     assert.ok(text.endsWith(`. ${HETZNER_ORDERABLE_MEANING}`), text);
     assert.equal(noteText(body).split(HETZNER_ORDERABLE_MEANING).length - 1, 1);
-    assert.ok(paragraph.includes(`<a href="${HETZNER_CUSTOMER_STATUS_URL}" target="_blank" rel="noopener">status.hetzner.com</a>`));
+  });
+});
+
+
+describe("Hetzner guide corrections", () => {
+  it("prints the sourced Volumes limitation after the backup condition and excludes outdated claims", async () => {
+    const { status, body } = await get("/hetzner-pricing-2026");
+    assert.equal(status, 200);
+    const text = visible(body);
+    for (const old of ["we are currently required to restrict", "Affected customers cannot create or rescale", "A plan marked orderable may still be one a new customer cannot create", "combined with a referral code"]) assert.ok(!text.includes(old));
+    const list = body.match(/<ul class="listing-conditions"[\s\S]*?<\/ul>/)?.[0] ?? "";
+    assert.match(list, /Backups are deleted with the server\.[\s\S]*?<\/li><li>Server backups and snapshots do not include attached Volumes\. Hetzner does not offer backups or snapshots for Volumes\.[\s\S]*?href="https:\/\/docs\.hetzner\.com\/cloud\/volumes\/overview\/"[\s\S]*?read 2026-11-29/);
   });
 });
