@@ -1,5 +1,6 @@
 import { FREE_TIER_TRACKER_META_DESCRIPTION } from "./free-tier-tracker.js";
 import { STARTUP_PROGRAMS } from "./startup-programmes.js";
+import { pricingGuideDescription } from "./pricing-guide-title.js";
 
 const WRITTEN_BLURBS: Readonly<Record<string, string>> = {
   "localstack-alternatives": "In March 2026, LocalStack merged Community and Pro images, requiring an auth token for the latest image — compare 9 free open-source AWS emulators",
@@ -105,5 +106,5 @@ const WRITTEN_BLURBS: Readonly<Record<string, string>> = {
 export function guideBlurb(slug: string): string {
   const written = WRITTEN_BLURBS[slug];
   if (written === undefined) throw new Error(`No blurb is written for the guide ${slug}`);
-  return written;
+  return slug === "shutdowns" || slug === "free-tier-tracker" ? pricingGuideDescription(slug, written) : written;
 }

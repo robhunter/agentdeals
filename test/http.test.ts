@@ -11,6 +11,7 @@ import { API_ENDPOINTS } from "../dist/api-inventory.js";
 import { PATHS_OUTSIDE_THE_ENDPOINT_INVENTORY } from "../dist/openapi.js";
 import { entryDay, isDailyEntry, readPageLastmod } from "../dist/page-lastmod.js";
 import { cheapestOrderableHetznerPlan } from "../dist/hetzner-pricing.js";
+import { currentYearLabel } from "../dist/pricing-guide-title.js";
 import { isoWeekOf, isoWeekWindow } from "../dist/change-dates.js";
 import { freshnessSegmentFor, getPageReview, utcToday } from "../dist/page-reviews.js";
 
@@ -3017,7 +3018,7 @@ describe("HTTP transport", () => {
     assert.strictEqual(response.status, 200);
     assert.ok(response.headers.get("content-type")?.includes("text/html"));
     const html = await response.text();
-    assert.ok(html.includes("Hetzner Cloud Pricing After the April and June 2026 Adjustments"), "Should have title");
+    assert.ok(html.includes(`Hetzner Cloud Pricing ${currentYearLabel()}: After the April and June 2026 Adjustments`), "Should have title");
     assert.ok(html.includes("application/ld+json"), "Should have JSON-LD");
     assert.ok(html.includes('"Article"'), "Should use Article schema");
     assert.ok(html.includes("canonical"), "Should have canonical link");
