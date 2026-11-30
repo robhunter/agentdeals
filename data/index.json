@@ -4054,6 +4054,13 @@
           "read_on": "2026-11-29"
         },
         {
+          "text": "Since July 9, 2026, a Cloudflare account with no key-value backed Durable Object namespace cannot create one. New namespaces must use SQLite. Accounts with an existing key-value namespace can still create more. Workers Free has only ever supported SQLite.",
+          "quote": "If your account does not already have a key-value (KV) backed Durable Object namespace, you can no longer create new ones.",
+          "url": "https://developers.cloudflare.com/changelog/post/2026-07-09-restrict-new-kv-backed-namespaces/",
+          "read_on": "2026-11-30",
+          "operating_detail": true
+        },
+        {
           "text": "On the Free plan, exceeding any free limit causes further operations of that type to fail with an error. Daily free limits reset at 00:00 UTC.",
           "quote": "If you exceed any one of the free tier limits, further operations of that type will fail with an error.",
           "url": "https://developers.cloudflare.com/durable-objects/platform/pricing/",
@@ -8145,7 +8152,7 @@
     {
       "vendor": "Mapbox",
       "category": "Maps/Geolocation",
-      "description": "Maps, navigation and search APIs with monthly free tiers: 50,000 web map loads (GL JS), 25,000 mobile MAUs (Maps SDKs), 100,000 requests each for Temporary Geocoding, Directions and Tilequery, 200,000 vector tile requests, 50,000 Static Images requests; Navigation SDK v3.x up to 100 MAUs and 1,000 trips, then $0.30 per MAU and $0.08 per trip. Permanent Geocoding API is paid only.",
+      "description": "Maps, navigation and search APIs with monthly free tiers: 50,000 web map loads (GL JS), 25,000 mobile MAUs (Maps SDKs), 100,000 requests each for Temporary Geocoding, Directions and Tilequery, 200,000 vector tile requests, 50,000 Static Images requests; Navigation SDK v3.x with metered trips: up to 100 MAUs and 1,000 trips free, then $0.30 per MAU and $0.08 per trip; with unlimited trips: up to 10 MAUs free, then contact sales. Permanent Geocoding API is paid only.",
       "tier": "Free",
       "url": "https://www.mapbox.com/pricing",
       "tags": [
@@ -8562,7 +8569,21 @@
         "text": "Hobbyist $0 / month Monitor 20 jobs 100 log entries per job",
         "url": "https://healthchecks.io/pricing/",
         "read_on": "2026-11-29"
-      }
+      },
+      "conditions": [
+        {
+          "text": "Healthchecks.io sends weekly emails to a free Hobbyist account exceeding its limits, asking to reduce checks or upgrade. Without action, Healthchecks.io eventually deletes the account.",
+          "quote": "In case of no action, eventually, Healthchecks.io will delete the account.",
+          "url": "https://healthchecks.io/faq/",
+          "read_on": "2026-11-30"
+        },
+        {
+          "text": "Healthchecks.io's Hobbyist plan is for individuals monitoring personal infrastructure. Commercial use is tolerated but companies are expected to upgrade eventually to Business or Business Plus.",
+          "quote": "We do tolerate companies using it commercially but expect them to eventually upgrade to the Business or Business Plus plan.",
+          "url": "https://healthchecks.io/faq/",
+          "read_on": "2026-11-30"
+        }
+      ]
     },
     {
       "vendor": "ImageKit",
@@ -9173,10 +9194,10 @@
       },
       "conditions": [
         {
-          "text": "Forms keep working for visitors, but Formspree stops processing new submissions when the monthly limit is reached. It saves them to the Over Limit folder without sending notification emails or running plugins. They can be reprocessed from the dashboard once the account has room in its limit again.",
-          "quote": "When your account reaches it, your forms keep working for visitors, but Formspree stops processing new submissions. It saves them to your account without sending notification emails or running plugins, and emails you when this starts happening. Formspree holds those submissions in the Over Limit folder. Once you have room in your limit again, you can reprocess them from the dashboard.",
+          "text": "Forms keep working for visitors, but Formspree stops processing new submissions when the monthly limit is reached. It saves them to the Over Limit folder without per-submission notification emails or plugins, and emails the account owner when this starts. They can be reprocessed from the dashboard once the account has room in its limit again.",
+          "quote": "It saves them to your account without sending notification emails or running plugins, and emails you when this starts happening.",
           "url": "https://help.formspree.io/articles/form-and-project-settings/over-limit-submissions",
-          "read_on": "2026-10-10"
+          "read_on": "2026-11-30"
         },
         {
           "text": "An AI agent can set up a Formspree form using Formspree's published instructions. It builds a claim URL with the form's fields. The user opens the claim link and signs in or signs up, which creates the form. The user then gives the agent the form's endpoint URL. No password or API key is needed. This also works from a chat with no project files.",
@@ -34373,7 +34394,21 @@
         "text": "Use RevenueCat’s full suite of features free until you reach $2,500 in monthly tracked revenue.",
         "url": "https://www.revenuecat.com/",
         "read_on": "2026-11-14"
-      }
+      },
+      "conditions": [
+        {
+          "text": "RevenueCat charges 1% of monthly tracked revenue (MTR) once it reaches $2,500 in a month ($25 at $2,500, $100 at $10,000). Months under $2,500 cost nothing. MTR is revenue tracked in USD before the platform cut, including subscriptions, renewals and one-time purchases.",
+          "quote": "Once you reach $2.5K MTR, you'll be charged 1%. For $2.5K, we'll charge you $25.",
+          "url": "https://www.revenuecat.com/pricing/",
+          "read_on": "2026-11-30"
+        },
+        {
+          "text": "RevenueCat asks for credit card details on sign-up, but they are optional. Without a card, parts of the product become unavailable once the app reaches $2,500 MTR.",
+          "quote": "You will be asked for credit card details on sign-up but they are optional.",
+          "url": "https://www.revenuecat.com/pricing/",
+          "read_on": "2026-11-30"
+        }
+      ]
     },
     {
       "vendor": "vatlayer",
@@ -40634,7 +40669,7 @@
     {
       "vendor": "Together AI",
       "category": "AI / ML",
-      "description": "Inference API for open-source models, billed per token. Together AI does not currently offer free trials; access requires a minimum $15 credit purchase for an organization's first purchase ($5 for later purchases), and the platform is fully prepaid. openai/gpt-oss-120b costs $0.15/$0.60 per 1M tokens until Together removes it from serverless inference on 2026-12-09. Together deprecated Llama 3.3 70B (meta-llama/Llama-3.3-70B-Instruct-Turbo) and removed it from serverless inference on 2026-10-22; Together's deprecations page (docs.together.ai/docs/deprecations) recommends meta-models/Muse-Glimmer-30B ($0.35/$1.50) or a dedicated endpoint instead. Together also removed deepseek-ai/DeepSeek-V4-Flash-0731 from serverless on 2026-10-22; its recommended replacement, deepseek-ai/DeepSeek-V4.1-Flash, costs $0.30/$1.20. Together removes deepseek-ai/DeepSeek-V4-Pro-0813 ($1.32/$3.96) from serverless inference on 2026-12-09; its deprecations page recommends deepseek-ai/DeepSeek-V4.1-Flash-1017 ($0.30/$1.20). The earlier ID deepseek-ai/DeepSeek-V4-Pro was removed on 2026-08-27. Together AI serverless serves Kimi K3 (moonshotai/Kimi-K3) at $3.00/$15.00 and Kimi K3.1 Pro (moonshotai/Kimi-K3.1-Pro) at $2.00/$10.00; moonshotai/Kimi-K2.7-Code was removed on 2026-08-27, moonshotai/Kimi-K2.6 on 2026-08-19 and moonshotai/Kimi-K2.5 on 2026-05-21. Together removed MiniMaxAI/MiniMax-M3 from serverless inference on 2026-11-06; its deprecations page recommends MiniMaxAI/MiniMax-M3.1-Flash ($0.15/$0.60). Together now lists thinkingmachines/Inkling for removal on 2026-12-09; its page had listed 2026-11-06. The replacement is thinkingmachines/Inkling-2-Small ($0.30/$1.00). It removed Qwen/Qwen3.8-2.4T-A95B on 2026-11-04 and recommends Qwen/Qwen3.7-Max ($2.50/$7.50); the old model is not offered on dedicated endpoints. Together also removed these models from serverless inference in 2026, so requests for them fail: openai/gpt-oss-20b on 2026-09-15 (Together recommends Qwen/Qwen3.5-9B); google/gemma-4-31B-it on 2026-09-15 (recommended: zai-org/GLM-5.3-Flash); zai-org/GLM-5.1 on 2026-07-10; Qwen/Qwen3-Coder-480B-A35B-Instruct-FP8 on 2026-06-04; deepseek-ai/DeepSeek-R1 on 2026-05-14; deepseek-ai/DeepSeek-V3.1 on 2026-05-14; meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8 on 2026-03-31; meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo on 2026-03-06; meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo on 2026-02-25; meta-llama/Meta-Llama-3.1-405B-Instruct-Turbo on 2026-02-06; meta-llama/Llama-4-Scout-17B-16E-Instruct on 2026-02-06. Together's deprecations page says a model can still appear in catalog listings during a transition, and that the runtime API and that page are the source of truth.",
+      "description": "Inference API for open-source models, billed per token. Together AI does not currently offer free trials; access requires a minimum $15 credit purchase for an organization's first purchase ($5 for later purchases), and the platform is fully prepaid. openai/gpt-oss-120b costs $0.15/$0.60 per 1M tokens until Together removes it from serverless inference on 2026-12-09. Together deprecated Llama 3.3 70B (meta-llama/Llama-3.3-70B-Instruct-Turbo) and removed it from serverless inference on 2026-10-22; Together's deprecations page (docs.together.ai/docs/deprecations) recommends meta-models/Muse-Glimmer-30B ($0.35/$1.50) or a dedicated endpoint instead. Together also removed deepseek-ai/DeepSeek-V4-Flash-0731 from serverless on 2026-10-22; its recommended replacement, deepseek-ai/DeepSeek-V4.1-Flash, costs $0.30/$1.20. Together removes deepseek-ai/DeepSeek-V4-Pro-0813 ($1.32/$3.96) from serverless inference on 2026-12-09; its deprecations page recommends deepseek-ai/DeepSeek-V4.1-Flash-1017 ($0.30/$1.20). The earlier ID deepseek-ai/DeepSeek-V4-Pro was removed on 2026-08-27. Together AI serverless serves Kimi K3 (moonshotai/Kimi-K3) at $3.00/$15.00 and Kimi K3.1 Pro (moonshotai/Kimi-K3.1-Pro) at $2.00/$10.00; moonshotai/Kimi-K2.7-Code was removed on 2026-08-27, moonshotai/Kimi-K2.6 on 2026-08-19 and moonshotai/Kimi-K2.5 on 2026-05-21. Together removed MiniMaxAI/MiniMax-M3 from serverless inference on 2026-11-06; its deprecations page recommends MiniMaxAI/MiniMax-M3.1-Flash ($0.15/$0.60). Together now lists thinkingmachines/Inkling for removal on 2026-12-09; its page had listed 2026-11-06. The replacement is thinkingmachines/Inkling-2-Small ($0.30/$1.00). It removed Qwen/Qwen3.8-2.4T-A95B on 2026-11-04 and recommends Qwen/Qwen3.7-Max ($2.50/$7.50); the old model is not offered on dedicated endpoints. Together also removed these models from serverless inference in 2026, so requests for them fail: openai/gpt-oss-20b on 2026-09-15 (Together recommends Qwen/Qwen3.5-9B); google/gemma-4-31B-it on 2026-09-15 (recommended: zai-org/GLM-5.3-Flash); thinkingmachines/Inkling-Small on 2026-09-15 (recommended: zai-org/GLM-5.3-Flash); intfloat/multilingual-e5-large-instruct on 2026-09-15 (no replacement named); zai-org/GLM-5.1 on 2026-07-10; Qwen/Qwen3-Coder-480B-A35B-Instruct-FP8 on 2026-06-04; deepseek-ai/DeepSeek-R1 on 2026-05-14; deepseek-ai/DeepSeek-V3.1 on 2026-05-14; meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8 on 2026-03-31; meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo on 2026-03-06; meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo on 2026-02-25; meta-llama/Meta-Llama-3.1-405B-Instruct-Turbo on 2026-02-06; meta-llama/Llama-4-Scout-17B-16E-Instruct on 2026-02-06. Together's deprecations page says a model can still appear in catalog listings during a transition, and that the runtime API and that page are the source of truth.",
       "conditions": [
         {
           "text": "Together starts new organizations with zero data retention and prompt storage off. When prompt storage is on, Together stores prompts and responses and may use them for product improvements. As late as November 20, 2026, Together's docs said prompt storage was on by default, so an older organization may still have it on; an admin can turn it off in the Privacy section of Organization Settings. Passthrough models work only while prompt storage is on.",
