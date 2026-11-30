@@ -9026,7 +9026,7 @@
       "category": "Status Pages",
       "description": "Free OSS (MIT). Static status page generator built on Hugo. Deploy to Netlify, GitHub Pages, or any static host. Fast, minimal, no server required",
       "tier": "Free OSS",
-      "url": "https://cstate.netlify.app",
+      "url": "https://github.com/cstate/cstate",
       "tags": [
         "status page",
         "static site",
@@ -21229,14 +21229,14 @@
     {
       "vendor": "moss.sh",
       "category": "Server Management",
-      "description": "Help developers deploy and manage their web apps and servers. Free up to 25 git deployments per month",
-      "tier": "Free",
+      "description": "There is no free tier: moss.sh no longer serves the product. Checked 2026-11-30, moss.sh and www.moss.sh do not resolve in DNS. The Internet Archive's last capture of moss.sh that loads is from 2026-03-07. The former offer was deploying and managing web apps and servers, free up to 25 Git deployments a month.",
+      "tier": "Retired",
       "url": "https://moss.sh",
       "tags": [
         "developer-tools",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-04-13",
+      "verifiedDate": "2026-11-30",
       "source_check": {
         "checked": "2026-11-24",
         "outcome": "unreadable",
@@ -23354,26 +23354,23 @@
     {
       "vendor": "Whitespace",
       "category": "Error Tracking",
-      "description": "One-click bug reports straight in your browser — The Personal plan is $0/month and includes unlimited recordings that are never deleted, time travel (60 second limit), public recordings, and basic privacy filters. It does not include team members or projects.",
-      "tier": "Free",
+      "description": "There is no free tier: whitespace.dev no longer serves the product. Checked 2026-11-30, whitespace.dev and www.whitespace.dev do not resolve in DNS. The Internet Archive's last capture of the site is from 2026-08-28. The former offer was one-click bug reports recorded in the browser, with a $0 Personal plan of unlimited recordings.",
+      "tier": "Retired",
       "url": "https://whitespace.dev",
       "tags": [
         "error-tracking",
         "crash-reporting",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-08-06",
+      "verifiedDate": "2026-11-30",
       "source_check": {
         "checked": "2026-11-25",
         "outcome": "unreadable",
         "detail": "fetch failed"
       },
-      "restated_from": {
-        "reading_date": "2026-09-01",
-        "source_url": "https://whitespace.dev",
+      "restatement_reverted": {
         "record_date": "2026-09-01",
-        "change_type": "limits_reduced",
-        "restated_on": "2026-09-20"
+        "reverted_on": "2026-11-30"
       }
     },
     {
@@ -25484,16 +25481,16 @@
     {
       "vendor": "Langtrace",
       "category": "AI / ML",
-      "description": "enables developers to trace, evaluate, manage prompts and datasets, and debug issues related to an LLM application’s performance. It creates open telemetry standard traces for any LLM which helps with observability and works with any observability client. Free plan offers 50K traces/month.",
+      "description": "Langtrace is open-source LLM observability, collecting OpenTelemetry traces and showing them in a dashboard. The Starter plan is free forever: 1 user a month, up to 10K spans a month, prompt management and evaluations. The Growth plan is $39 per user per month, plus $0.005 per additional span ingested a month above 50K spans. The Self-Hosted plan is free to get started. Checked 2026-11-30, langtrace.ai answers HTTP 404 with a \"Site Not Found\" page; its documentation at docs.langtrace.ai and its hosted app at app.langtrace.ai still answer.",
       "tier": "Free",
-      "url": "https://langtrace.ai",
+      "url": "https://docs.langtrace.ai/introduction",
       "tags": [
         "ai",
         "ml",
         "generative-ai",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-05-07",
+      "verifiedDate": "2026-11-30",
       "source_check": {
         "checked": "2026-11-25",
         "outcome": "unreadable",
@@ -26667,15 +26664,15 @@
     {
       "vendor": "bismuth.cloud",
       "category": "Cloud Hosting",
-      "description": "AI-powered code review and PR analysis tool (formerly Python API hosting). Free trial: 300 PR reviews, 20 full scans, 200 tasks for 1 month. Now at bismuth.sh.",
-      "tier": "Free",
+      "description": "There is no free tier: bismuth.cloud no longer serves the product. Checked 2026-11-30, bismuth.cloud and www.bismuth.cloud do not resolve in DNS. The Internet Archive's only capture of www.bismuth.cloud, from 2026-03-12, redirects to bismuth.sh, which now offers the domain for sale. The former offer was an AI code review and pull request analysis tool with a one-month free trial of 300 pull request reviews, 20 full scans and 200 tasks.",
+      "tier": "Retired",
       "url": "https://www.bismuth.cloud/",
       "tags": [
         "hosting",
         "paas",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-07-08",
+      "verifiedDate": "2026-11-30",
       "source_check": {
         "checked": "2026-11-25",
         "outcome": "unreadable",
@@ -26731,15 +26728,15 @@
     {
       "vendor": "ETLR",
       "category": "Cloud Hosting",
-      "description": "Define, version, and deploy automation scripts using YAML. A developer-first alternative to drag-and-drop tools. Can be used for scheduled tasks, AI agents, and infrastructure monitoring. Free tier includes 100 credits/month.",
-      "tier": "Free",
+      "description": "There is no free tier: etlr.io no longer serves the product. Checked 2026-11-30, etlr.io and www.etlr.io do not resolve in DNS. The Internet Archive's last capture of etlr.io is from 2026-08-28. That page is titled \"etlr has shut down\" and says ETLR stopped running in July 2026. The former offer was automation scripts defined in YAML, with 100 free credits a month.",
+      "tier": "Retired",
       "url": "https://etlr.io",
       "tags": [
         "hosting",
         "paas",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-07-15",
+      "verifiedDate": "2026-11-30",
       "source_check": {
         "checked": "2026-11-28",
         "outcome": "unreadable",
@@ -27917,15 +27914,15 @@
     {
       "vendor": "VolaryDDNS",
       "category": "DNS & Domain Management",
-      "description": "Free high-performant DDNS with no subscriptions or advertisements",
-      "tier": "Free",
+      "description": "There is no free tier: volaryddns.net no longer serves the product. Checked 2026-11-30, volaryddns.net and www.volaryddns.net do not resolve in DNS. The Internet Archive's last capture of the site is from 2026-05-13. The former offer was free dynamic DNS with no subscriptions or advertisements.",
+      "tier": "Retired",
       "url": "https://volaryddns.net",
       "tags": [
         "dns",
         "domain",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-07-12",
+      "verifiedDate": "2026-11-30",
       "source_check": {
         "checked": "2026-11-25",
         "outcome": "unreadable",
@@ -29422,14 +29419,14 @@
     {
       "vendor": "Teaminal",
       "category": "Project Management",
-      "description": "Standup, retro, and sprint planning tool for remote teams. Free for up to 15 users.",
-      "tier": "Free",
+      "description": "There is no free tier: teaminal.com no longer serves the product. Checked 2026-11-30, www.teaminal.com, teaminal.com and app.teaminal.com do not resolve in DNS. Teaminal's blog is still served at www-22ri.onrender.com, where a post titled \"Shutting Down\" says Teaminal will be shutting down and that new signups are closed. The Internet Archive's last capture of www.teaminal.com is from 2026-08-28. The former offer was standup, retro and sprint planning for remote teams, free for up to 15 users.",
+      "tier": "Retired",
       "url": "https://www.teaminal.com",
       "tags": [
         "developer-tools",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-10-04",
+      "verifiedDate": "2026-11-30",
       "source_check": {
         "checked": "2026-11-17",
         "outcome": "unreadable",
@@ -32178,7 +32175,7 @@
       "category": "Design",
       "description": "Black and White Free SVG Cut files.",
       "tier": "Free",
-      "url": "https://wdrfree.com/free-svg",
+      "url": "https://wdrfree.com/",
       "tags": [
         "design",
         "ui",
@@ -35135,14 +35132,14 @@
     {
       "vendor": "Hosting Checker",
       "category": "Dev Utilities",
-      "description": "Check hosting information such as ASN, ISP, location and more for any domain, website or IP address. Also includes multiple hosting and DNS-related tools.",
-      "tier": "Free",
+      "description": "There is no free tier: hostingchecker.co no longer serves the product. Checked 2026-11-30, hostingchecker.co and www.hostingchecker.co do not resolve in DNS. The Internet Archive's last capture of the site that loads is from 2026-08-14. The former offer was a free web tool that looks up the hosting provider, ASN, ISP and location of a domain or IP address.",
+      "tier": "Retired",
       "url": "https://hostingchecker.co",
       "tags": [
         "developer-tools",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-09-20",
+      "verifiedDate": "2026-11-30",
       "source_check": {
         "checked": "2026-11-27",
         "outcome": "unreadable",
@@ -39074,16 +39071,16 @@
     {
       "vendor": "Evernote",
       "category": "Productivity & Notes",
-      "description": "Up to 50 notes total. 1 notebook. 60 MB monthly upload limit. 25 MB max note size. Single device sync plus web. Basic search and Web Clipper included. No offline notebooks, PDF annotation, or email forwarding on free.",
+      "description": "Evernote's Free plan includes 50 notes, 1 notebook, 5 spaces, 20 tags, 200 attachments, sync across 1 device, 1GB of storage and 1 external calendar. The Starter plan allows 1000 notes, 20 notebooks, 3 devices and 5GB.",
       "tier": "Free",
-      "url": "https://evernote.com/free",
+      "url": "https://evernote.com/compare-plans",
       "tags": [
         "notes",
         "productivity",
         "consumer",
         "free-tier"
       ],
-      "verifiedDate": "2026-04-23",
+      "verifiedDate": "2026-11-30",
       "source_check": {
         "checked": "2026-11-28",
         "outcome": "unreadable",
@@ -40551,9 +40548,9 @@
     {
       "vendor": "Google Vertex AI Agent Engine",
       "category": "AI / ML",
-      "description": "Vertex AI Agent Builder with sessions and memory now GA. Build, deploy, and manage AI agents with persistent memory, multi-turn sessions, and tool governance. Part of the Vertex AI platform.",
+      "description": "Vertex AI Agent Engine is now Agent Runtime, part of Gemini Enterprise Agent Platform. Google's SDK migration guide says the agent_engines module was renamed to separate modules including runtimes, sessions, sandboxes and memory_banks. Pricing is pay-as-you-go. It builds, deploys and manages AI agents with sessions and memory.",
       "tier": "Pay-as-you-go",
-      "url": "https://cloud.google.com/vertex-ai/docs/agent-builder",
+      "url": "https://docs.cloud.google.com/agent-builder",
       "tags": [
         "ai",
         "agents",
@@ -40561,7 +40558,7 @@
         "vertex-ai",
         "agentic"
       ],
-      "verifiedDate": "2026-04-15",
+      "verifiedDate": "2026-11-30",
       "source_check": {
         "checked": "2026-11-25",
         "outcome": "unreadable",
