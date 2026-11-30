@@ -21693,7 +21693,7 @@
       "change_type": "limits_reduced",
       "date": "2026-09-22",
       "date_source": "hand_written",
-      "summary": "By September 22, 2026, alwaysdata's Free plan can no longer run services, the background programs alwaysdata restarts automatically when they stop; services need a paid plan. Before, alwaysdata's docs set no such limit on the Free plan. The Free plan's disk, memory and CPU did not change.",
+      "summary": "By September 22, 2026, alwaysdata's Free plan can no longer run services, the background programs alwaysdata restarts automatically; services need a paid plan. Before, alwaysdata's docs set no such limit on the Free plan. The Free plan's disk, memory and CPU did not change.",
       "tier": "Free",
       "tier_direction": "narrowed",
       "previous_state": "\"The Free plan cannot be used for profit purposes and the creation of websites on this plan is limited to the alwaysdata.net account's address.\" (help.alwaysdata.com price docs, Internet Archive capture of 2026-08-06 21:44 UTC)",
