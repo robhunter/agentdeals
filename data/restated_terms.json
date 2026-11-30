@@ -2799,7 +2799,8 @@
       "source_url": "https://uptimerobot.com/pricing/",
       "record_date": "2026-10-02",
       "change_type": "limits_increased",
-      "summary": "The free tier now includes dependency monitoring, HTTP, port & ping monitor, keyword monitor, API monitoring, UDP monitoring, location-specific monitoring, slow response alerts, DNS monitoring, SSL & Domain exp. monitor, and basic status pages. It also includes a 3-month log retention."
+      "summary": "The free tier now includes dependency monitoring, HTTP, port & ping monitor, keyword monitor, API monitoring, UDP monitoring, location-specific monitoring, slow response alerts, DNS monitoring, SSL & Domain exp. monitor, and basic status pages. It also includes a 3-month log retention.",
+      "reverted_on": "2026-11-30"
     },
     {
       "vendor": "Supabase",

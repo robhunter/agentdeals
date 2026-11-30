@@ -983,6 +983,18 @@
           "read_on": "2026-11-23"
         },
         {
+          "text": "Fly.io's fly deploy creates 2 Machines per app by default. Use fly deploy --ha=false for 1 Machine per app to run up to 3 apps on the Free plan.",
+          "quote": "Use fly deploy --ha=false to run 1 Machine per app, so you can run up to 3 apps.",
+          "url": "https://docs.fly.io/about/free-plan",
+          "read_on": "2026-11-30"
+        },
+        {
+          "text": "Fly.io's Free plan allows up to 3 Sprites.",
+          "quote": "Sprites: up to 3.",
+          "url": "https://docs.fly.io/about/free-plan",
+          "read_on": "2026-11-30"
+        },
+        {
           "text": "When usage passes $5, the organization moves to Pay As You Go automatically and keeps running. The whole month is billed at standard rates from the first cent, not only the usage above $5.",
           "quote": "The month’s $5 is removed, and the whole month’s usage is billed at standard rates from the first cent, not just the usage above $5.",
           "url": "https://docs.fly.io/about/free-plan",
@@ -1384,7 +1396,7 @@
     {
       "vendor": "Oracle Cloud",
       "category": "Cloud IaaS",
-      "description": "Always Free includes 2 AMD VMs (1/8 OCPU, 1 GB each), Arm Ampere A1 at 2 OCPUs and 12 GB total across 1-2 VMs, 200 GB block volumes, 20 GB object storage, 2 Autonomous Databases, Load Balancer",
+      "description": "Always Free includes 2 AMD VMs (1/8 OCPU, 1 GB each), Arm Ampere A1 at 2 OCPUs and 12 GB total across 1-2 VMs, 200 GB block volumes, 20 GB object storage, 2 Autonomous Databases, Load Balancer, 10 TB of outbound data transfer a month",
       "tier": "Always Free",
       "url": "https://www.oracle.com/cloud/free/",
       "tags": [
@@ -1426,6 +1438,12 @@
           "quote": "Any credits that are unused at the end of the 30-day period will automatically expire. The Always Free services will continue to be available for unlimited time as long as you use the services.",
           "url": "https://www.oracle.com/cloud/free/faq/",
           "read_on": "2026-11-29"
+        },
+        {
+          "text": "Oracle Cloud deletes all objects if you use more than the 20-GB limit when your Free Trial ends.",
+          "quote": "If you are using more than the 20-GB limit when your Free Trial ends, all of your objects will be deleted.",
+          "url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm",
+          "read_on": "2026-11-30"
         },
         {
           "text": "Always Free compute instances must be created in the tenancy's home region.",
@@ -1941,6 +1959,12 @@
           "quote": "Databases get archived after 10 days of inactivity for users on a free plan. … You can unarchive inactive databases by running the following command: … turso group unarchive <group-name>",
           "url": "https://docs.turso.tech/cli/group/unarchive",
           "read_on": "2026-10-29"
+        },
+        {
+          "text": "Turso does not guarantee restoring databases deleted while on the Free plan. Only databases deleted on paid plans are guaranteed restorable. Upgrading afterwards does not guarantee restoration.",
+          "quote": "If a database was deleted while you were on the Free plan, upgrading afterwards does not guarantee it can be brought back.",
+          "url": "https://turso.tech/pricing.md",
+          "read_on": "2026-11-30"
         }
       ]
     },
@@ -3167,7 +3191,7 @@
     {
       "vendor": "UptimeRobot",
       "category": "Monitoring",
-      "description": "Free $ 0 /month. 50 monitors, 5 min. monitoring interval, Dependency monitoring, HTTP, port & ping monitor, Keyword monitor, API monitoring, UDP monitoring, Location-specific monitoring, Slow response alerts, DNS monitoring, SSL & Domain exp. monitor, Only 5 integrations, Basic status pages",
+      "description": "Uptime monitoring — 50 monitors, 5-minute check interval. HTTP, port, ping, and keyword monitoring. 1 status page, no customization. 5 integrations. 3-month data retention. Platform API access included. No API monitoring, UDP monitoring, multi-location checks, slow-response alerts, DNS monitoring, SSL/domain expiry monitoring, heartbeat monitoring, custom headers/statuses, maintenance windows, or third-party service monitoring.",
       "tier": "Free",
       "url": "https://uptimerobot.com/pricing/",
       "tags": [
@@ -3196,17 +3220,14 @@
         ],
         "reviewed": "2026-09-01"
       },
-      "restated_from": {
-        "reading_date": "2026-10-02",
-        "source_url": "https://uptimerobot.com/pricing/",
-        "record_date": "2026-10-02",
-        "change_type": "limits_increased",
-        "restated_on": "2026-10-02"
-      },
       "free_plan_excerpt": {
         "text": "Free $ 0 /month Good for personal and commercial projects. No credit card required! Register now 50 monitors 5 min. monitoring interval",
         "url": "https://uptimerobot.com/pricing/",
         "read_on": "2026-11-14"
+      },
+      "restatement_reverted": {
+        "record_date": "2026-10-02",
+        "reverted_on": "2026-11-30"
       }
     },
     {
@@ -5094,7 +5115,7 @@
     {
       "vendor": "Groq",
       "category": "AI / ML",
-      "description": "Fast LLM inference on Groq's LPU hardware. Free plan: gpt-oss-20b, gpt-oss-120b and Qwen3.8 27B, each at 30 requests a minute, 1,000 requests and 200,000 tokens a day, plus Whisper speech-to-text at 2,000 requests a day. Each of the three free models is also limited to 8,000 tokens a minute, and Groq applies whichever limit is reached first. Whisper is also limited to 20 requests a minute, 7,200 audio seconds an hour and 28,800 audio seconds (8 hours of audio) a day. On the free plan, gpt-oss-safeguard-20b is limited to 3 requests a minute, 1,000 requests a day, 2,000 tokens a minute and 200,000 tokens a day. Llama Prompt Guard 2 22M and 86M (meta-llama/llama-prompt-guard-2-22m and meta-llama/llama-prompt-guard-2-86m) are also on the free plan, each at 30 requests and 15,000 tokens a minute and 14,400 requests and 500,000 tokens a day. Qwen3.8 27B, gpt-oss-safeguard-20b, Orpheus Arabic Saudi and Orpheus V1 English are Preview models. Groq says Preview models \"are intended for evaluation purposes only and should not be used in production environments as they may be discontinued at short notice\". Llama 3.3 70B and Llama 3.1 8B left the free and developer plans on 2026-08-16 and are Enterprise-only. Orpheus text-to-speech (English and Saudi Arabic) is also on the free plan, at 10 requests and 1,200 tokens a minute and 100 requests and 3,600 tokens a day. Developer plan prices per 1M tokens: gpt-oss-120b $0.15/$0.60; gpt-oss-20b $0.075/$0.30; Qwen3.8 27B $0.80/$4.00. The Batch API costs 50% less and returns results within 24 hours to 7 days, without impacting standard rate limits. When requests to gpt-oss-20b, gpt-oss-120b or gpt-oss-safeguard-20b start with the same text as a recent request, Groq caches that part automatically and bills those input tokens 50% less. The batch discount does not stack with prompt caching discounts; all batch tokens are billed at the batch rate regardless of cache status. Orpheus text-to-speech costs $22 per 1M characters in English and $40 in Saudi Arabic. Groq's API is OpenAI-compatible at the base URL https://api.groq.com/openai/v1. The free models' API model IDs are openai/gpt-oss-120b, openai/gpt-oss-20b and qwen/qwen3.8-27b.",
+      "description": "Fast LLM inference on Groq's LPU hardware. Free plan: gpt-oss-20b, gpt-oss-120b and Qwen3.8 27B, each at 30 requests a minute, 1,000 requests and 200,000 tokens a day, plus Whisper speech-to-text at 2,000 requests a day. Each of the three free models is also limited to 8,000 tokens a minute, and Groq applies whichever limit is reached first. Whisper is also limited to 20 requests a minute, 7,200 audio seconds an hour and 28,800 audio seconds (8 hours of audio) a day. On the free plan, gpt-oss-safeguard-20b is limited to 3 requests a minute, 1,000 requests a day, 2,000 tokens a minute and 200,000 tokens a day. Llama Prompt Guard 2 22M and 86M (meta-llama/llama-prompt-guard-2-22m and meta-llama/llama-prompt-guard-2-86m) are also on the free plan, each at 30 requests and 15,000 tokens a minute and 14,400 requests and 500,000 tokens a day. Qwen3.8 27B, gpt-oss-safeguard-20b, Llama Prompt Guard 2 22M and 86M, Orpheus Arabic Saudi and Orpheus V1 English are Preview models. Groq says Preview models \"are intended for evaluation purposes only and should not be used in production environments as they may be discontinued at short notice\". Llama 3.3 70B and Llama 3.1 8B left the free and developer plans on 2026-08-16 and are Enterprise-only. Orpheus text-to-speech (English and Saudi Arabic) is also on the free plan, at 10 requests and 1,200 tokens a minute and 100 requests and 3,600 tokens a day. Developer plan prices per 1M tokens: gpt-oss-120b $0.15/$0.60; gpt-oss-20b $0.075/$0.30; Qwen3.8 27B $0.80/$4.00. The Batch API costs 50% less and returns results within 24 hours to 7 days, without impacting standard rate limits. When requests to gpt-oss-20b, gpt-oss-120b or gpt-oss-safeguard-20b start with the same text as a recent request, Groq caches that part automatically and bills those input tokens 50% less. The batch discount does not stack with prompt caching discounts; all batch tokens are billed at the batch rate regardless of cache status. Orpheus text-to-speech costs $22 per 1M characters in English and $40 in Saudi Arabic. Groq's API is OpenAI-compatible at the base URL https://api.groq.com/openai/v1. The free models' API model IDs are openai/gpt-oss-120b, openai/gpt-oss-20b and qwen/qwen3.8-27b.",
       "tier": "Free",
       "url": "https://console.groq.com/docs/rate-limits",
       "tags": [
@@ -12161,7 +12182,7 @@
     {
       "vendor": "Kaggle",
       "category": "AI / ML",
-      "description": "Google's data science platform with free notebooks, datasets and competitions. Notebooks get a weekly GPU quota of 30 hours, sometimes more depending on demand (one NVIDIA Tesla P100 or two Tesla T4s), and a TPU v3-8 for up to 20 hours per week. Sessions run up to 12 hours on CPU or GPU and 9 hours on TPU, with 20 GB of auto-saved disk in /kaggle/working. A CPU session has 4 CPU cores and 30 GB of RAM. A GPU session, with one P100 or two T4s, has 4 CPU cores and 29 GB of RAM. A TPU v3-8 session has 96 CPU cores and 330 GB of RAM. Free GPUs and TPUs may queue at busy times. Datasets are capped at 200 GB each and 200 GB of private datasets in total. Kaggle's one paid service is hosting a competition. The tools of Kaggle's MCP server include save_notebook (run with GPU or TPU), get_notebook_session_status and download_notebook_output. The Kaggle API also pushes a notebook version without the web editor. (From https://www.kaggle.com/docs/efficient-gpu-usage, read 2026-10-23.)",
+      "description": "Google's data science platform with free notebooks, datasets and competitions. Notebooks get a weekly GPU quota of 30 hours, sometimes more depending on demand (one NVIDIA Tesla P100 or two Tesla T4s), and a TPU v3-8 for up to 20 hours per week. Sessions run up to 12 hours on CPU or GPU and 9 hours on TPU, with 20 GB of auto-saved disk in /kaggle/working. A CPU session has 4 CPU cores and 30 GB of RAM. A GPU session, with one P100 or two T4s, has 4 CPU cores and 29 GB of RAM. A TPU v3-8 session has 96 CPU cores and 330 GB of RAM. Free GPUs and TPUs may queue at busy times. Datasets are capped at 200 GB each and 200 GB of private datasets in total. Kaggle lets anyone host a Community Competition or Community Hackathon for free. Hosts and participants pay nothing. Featured Competitions are designed and run with the Kaggle team. The tools of Kaggle's MCP server include save_notebook (run with GPU or TPU), get_notebook_session_status and download_notebook_output. The Kaggle API also pushes a notebook version without the web editor. (From https://www.kaggle.com/docs/efficient-gpu-usage, read 2026-10-23.)",
       "tier": "Free",
       "url": "https://www.kaggle.com/docs/efficient-gpu-usage",
       "tags": [
@@ -25669,7 +25690,7 @@
     {
       "vendor": "Pollinations.AI",
       "category": "AI / ML",
-      "description": "Keyless Classic API: one image model and GPT-6 Luna text, free, no sign-up, rate-limited per IP, 100 text replies a day. Every other model needs an API key and credit. Free credit comes only from Quests, into the Quest balance. No credit card is required. Pollinations no longer calls its credit Pollen. Prices and balances are now in dollars at the same rates, and 1 Pollen was $1. On 2026-10-11, the nine setup Quests paid 3 Pollen in total, worth $3. The documented API for text, image, audio and video requires a GitHub sign-in and an API key. A regular model uses the Quest balance when it covers the estimated charge, otherwise the paid balance. A paid-only model, such as Claude models, DeepSeek V4 Pro and Gemini 4 Argon, requires the paid balance. Quest availability and amounts can change. Gemini 3.8 Flash (google/gemini-3.8-flash) is paid-only on Pollinations, so the Quest balance cannot pay for it. Kimi K3 (moonshotai/kimi-k3) is not paid-only. Kimi K3.1 Pro (moonshotai/kimi-k3.1-pro) was paid-only until 2026-11-09, when Pollinations made it Quest-accessible; the Quest balance can now pay for it. To run Claude Code on the free Quest balance, run \"polli harness claude-code on\", start Claude Code with \"claude --settings ~/.pollinations/claude-code.json\", and use a model that is not paid-only. The Quest balance pays for any model that Pollinations' live catalog (enter.pollinations.ai/models) does not mark paid-only. On 2026-10-18, more than 30 text models were not paid-only, among them GPT-6 Sol, GPT-6.1 Sol, GPT-6 Luna, GLM 5.3, Kimi K3, DeepSeek V4 Flash and DeepSeek V4.1 Flash. The command \"polli harness claude-code on\" connects Claude Code to Pollinations and uses openai/gpt-6-sol unless you specify another model. Pollinations' harness documentation says the command writes \"a Claude Code settings file\" and: \"Claude Code reads the file only when launched with --settings; plain claude keeps your native login and ~/.claude settings.\" (From https://github.com/pollinations/pollinations/blob/main/CODING_HARNESSES.md, read 2026-10-20.) GPT-6 Sol costs $1.50 per million input tokens and $7.50 per million output tokens. For requests over 272,000 prompt tokens, GPT-6 Sol costs $3 per million input tokens and $11.25 per million output tokens, and these rates apply to the whole request. GPT-5 Nano costs $0.0375 and $0.30. GPT-OSS 20B costs $0.05 and $0.18. NVIDIA Nemotron 3.5 Lightning costs $0.045 and $0.165. Adding --model <id> to \"polli harness claude-code on\" picks another model. The documented API is OpenAI-compatible at the base URL https://gen.pollinations.ai/v1, with an API key from https://enter.pollinations.ai/keys. Pollinations' MCP documentation gives this Claude Code command: \"claude mcp add --transport http pollinations https://gen.pollinations.ai/mcp/pollinations --header 'Authorization: Bearer YOUR_KEY'\". Its tools include generateImage, generateText, generateVideo, generateAudio, listModels and getBalance. \"Calls use the same wallet as the Pollinations API.\" The \"polli harness claude-code on\" command runs Claude Code itself on a Pollinations model; the MCP server gives an agent Pollinations tools. Model IDs of some of the models the Quest balance can pay for: openai/gpt-6-sol, openai/gpt-6.1-sol, openai/gpt-6-luna, z-ai/glm-5.3, moonshotai/kimi-k3, deepseek/deepseek-v4-flash, deepseek/deepseek-v4.1-flash, openai/gpt-5-nano, openai/gpt-oss-20b, nvidia/nemotron-3.5-lightning, moonshotai/kimi-k3.1-pro.",
+      "description": "Keyless Classic API: one image model and GPT-6 Luna text, free, no sign-up, rate-limited per IP, 100 text replies a day. Every other model needs an API key and credit. Free credit comes only from Quests, into the Quest balance. No credit card is required. Pollinations no longer calls its credit Pollen. Prices and balances are now in dollars at the same rates, and 1 Pollen was $1. On 2026-10-11, the nine setup Quests paid 3 Pollen in total, worth $3. The documented API for text, image, audio and video requires a GitHub sign-in and an API key. A regular model uses the Quest balance when it covers the estimated charge, otherwise the paid balance. A paid-only model, such as Claude models, DeepSeek V4 Pro and Gemini 4 Argon, requires the paid balance. Quest availability and amounts can change. Gemini 3.8 Flash (google/gemini-3.8-flash) is paid-only on Pollinations, so the Quest balance cannot pay for it. Kimi K3 (moonshotai/kimi-k3) is not paid-only. Kimi K3.1 Pro (moonshotai/kimi-k3.1-pro) was paid-only until 2026-11-09, when Pollinations made it Quest-accessible; the Quest balance can now pay for it. To run Claude Code on the free Quest balance, run \"polli harness claude-code on\", start Claude Code with \"claude --settings ~/.pollinations/claude-code.json\", and use a model that is not paid-only. The Quest balance pays for any model that Pollinations' live catalog (enter.pollinations.ai/models) does not mark paid-only. On 2026-10-18, more than 30 text models were not paid-only, among them GPT-6 Sol, GPT-6.1 Sol, GPT-6 Luna, GLM 5.3, Kimi K3, DeepSeek V4 Flash and DeepSeek V4.1 Flash. The command \"polli harness claude-code on\" connects Claude Code to Pollinations and uses openai/gpt-6-sol unless you specify another model. Pollinations' harness documentation says the command writes \"a Claude Code settings file\" and: \"Claude Code reads the file only when launched with --settings; plain claude keeps your native login and ~/.claude settings.\" (From https://github.com/pollinations/pollinations/blob/main/CODING_HARNESSES.md, read 2026-10-20.) GPT-6 Sol costs $1.50 per million input tokens and $7.50 per million output tokens. For requests over 272,000 prompt tokens, GPT-6 Sol costs $3 per million input tokens and $11.25 per million output tokens, and these rates apply to the whole request. GPT-5 Nano costs $0.0375 and $0.30. GPT-OSS 20B costs $0.03 and $0.14. NVIDIA Nemotron 3.5 Lightning costs $0.045 and $0.165. Adding --model <id> to \"polli harness claude-code on\" picks another model. The documented API is OpenAI-compatible at the base URL https://gen.pollinations.ai/v1, with an API key from https://enter.pollinations.ai/keys. Pollinations' MCP documentation gives this Claude Code command: \"claude mcp add --transport http pollinations https://gen.pollinations.ai/mcp/pollinations --header 'Authorization: Bearer YOUR_KEY'\". Its tools include generateImage, generateText, generateVideo, generateAudio, listModels and getBalance. \"MCP calls use the same account balance as other Pollinations API requests.\" The \"polli harness claude-code on\" command runs Claude Code itself on a Pollinations model; the MCP server gives an agent Pollinations tools. Model IDs of some of the models the Quest balance can pay for: openai/gpt-6-sol, openai/gpt-6.1-sol, openai/gpt-6-luna, z-ai/glm-5.3, moonshotai/kimi-k3, deepseek/deepseek-v4-flash, deepseek/deepseek-v4.1-flash, openai/gpt-5-nano, openai/gpt-oss-20b, nvidia/nemotron-3.5-lightning, moonshotai/kimi-k3.1-pro.",
       "tier": "Free",
       "url": "https://github.com/pollinations/pollinations/blob/master/APIDOCS.md",
       "tags": [
@@ -25745,6 +25766,12 @@
           "quote": "Model licences vary; verify before commercial use.",
           "url": "https://pollinations.ai/terms",
           "read_on": "2026-11-23"
+        },
+        {
+          "text": "Pollinations account balances expire after 12 consecutive months of inactivity. This rule took effect on June 1, 2026, and applies to both Quest and paid balances. Signing in, making API requests, or topping up resets the inactivity clock.",
+          "quote": "if your account remains inactive for 12 consecutive months, any remaining Quest balance and paid balance will expire.",
+          "url": "https://pollinations.ai/legal/TERMS_OF_SERVICE.md",
+          "read_on": "2026-11-30"
         },
         {
           "text": "Pollinations does not use prompts or outputs to train or fine-tune models without explicit opt-in. Prompts and outputs are processed transiently and not retained beyond what is needed to run the service, except saved configuration and short-lived response caches. A request to a community-hosted model is sent to that provider, whose own terms govern storage and training; Pollinations does not verify those practices.",
