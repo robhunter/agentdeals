@@ -21490,6 +21490,21 @@
       "date_source": "vendor_page"
     },
     {
+      "vendor": "Pollinations.AI",
+      "change_type": "pricing_restructured",
+      "date": "2026-11-27",
+      "summary": "On November 27, 2026, Pollinations cut GPT-OSS 20B's price per million tokens from $0.05 input and $0.18 output to $0.03 input and $0.14 output. It added a cached input price of $0.015 per million tokens.",
+      "tier_direction": "unchanged",
+      "previous_state": "Before November 27, 2026, GPT-OSS 20B cost $0.05 per million input tokens and $0.18 per million output tokens, with no cached input price.",
+      "current_state": "GPT-OSS 20B costs $0.03 per million input tokens, $0.015 per million cached input tokens and $0.14 per million output tokens, payable from a Quest balance or a paid balance. Pull request 20648 (merged 2026-11-27 00:37:57 UTC) changed shared/registry/text.ts: \"promptTextTokens: perMillion(0.03)\", \"promptCachedTokens: perMillion(0.015)\", \"completionTextTokens: perMillion(0.14)\" (was 0.05 and 0.18). gen.pollinations.ai/v1/models (read 2026-11-30): openai/gpt-oss-20b promptTextTokens 0.00000003, completionTextTokens 0.00000014.",
+      "source_url": "https://github.com/pollinations/pollinations/pull/20648",
+      "impact": "low",
+      "category": "AI / ML",
+      "alternatives": [],
+      "recorded_date": "2026-11-30",
+      "date_source": "vendor_page"
+    },
+    {
       "vendor": "Supabase",
       "change_type": "record_corrected",
       "date": "2026-11-27",
