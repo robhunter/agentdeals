@@ -843,8 +843,8 @@
       "changed": "2026-11-29"
     },
     "/backblaze-b2-vs-cloudflare-r2": {
-      "hash": "a53ae0bb735b5c08",
-      "changed": "2026-11-16"
+      "hash": "eb96840321179f18",
+      "changed": "2026-11-30"
     },
     "/badges": {
       "daily": true
@@ -1110,7 +1110,7 @@
       "changed": "2026-11-29"
     },
     "/category/ai-ml": {
-      "hash": "be5ee5f6ad17cede",
+      "hash": "1522c3da4bb91199",
       "changed": "2026-11-30"
     },
     "/category/analytics": {
@@ -1314,8 +1314,8 @@
       "changed": "2026-11-29"
     },
     "/category/storage": {
-      "hash": "e4b467afdd003495",
-      "changed": "2026-11-29"
+      "hash": "c74d151d5e77ec27",
+      "changed": "2026-11-30"
     },
     "/category/team-collaboration": {
       "hash": "79571cb964d9d4a8",
@@ -2087,12 +2087,12 @@
       "changed": "2026-11-26"
     },
     "/compare/google-colab-vs-jina-ai": {
-      "hash": "2f602a06f2f7d899",
-      "changed": "2026-11-13"
+      "hash": "b270670757480331",
+      "changed": "2026-11-30"
     },
     "/compare/google-colab-vs-maxim-ai": {
-      "hash": "c8d5130e9762cba9",
-      "changed": "2026-11-17"
+      "hash": "1f4f4099baa24cf2",
+      "changed": "2026-11-30"
     },
     "/compare/google-keep-vs-todoist": {
       "hash": "4b78bf5cd39c1b7e",
@@ -2123,8 +2123,8 @@
       "changed": "2026-11-29"
     },
     "/compare/gpu-bridge-vs-google-colab": {
-      "hash": "1605464b399ec663",
-      "changed": "2026-11-23"
+      "hash": "2ff8b895893ce3c5",
+      "changed": "2026-11-30"
     },
     "/compare/gpu-bridge-vs-jina-ai": {
       "hash": "55bcf867d63b18b8",
@@ -3017,8 +3017,8 @@
       "changed": "2026-11-16"
     },
     "/digest/2026-w25": {
-      "hash": "b705aea5235fa31c",
-      "changed": "2026-11-16"
+      "hash": "224d4a13bc425e31",
+      "changed": "2026-11-30"
     },
     "/digest/2026-w26": {
       "hash": "2185e573992ff88a",
@@ -3276,8 +3276,8 @@
       "changed": "2026-10-11"
     },
     "/estimate": {
-      "hash": "2d36d336a6a46f37",
-      "changed": "2026-11-29"
+      "hash": "351a6aedaf84a9b7",
+      "changed": "2026-11-30"
     },
     "/events": {
       "hash": "10c036e7bfb60e32",
@@ -3417,8 +3417,8 @@
       "changed": "2026-11-29"
     },
     "/hosting-alternatives": {
-      "hash": "83662feca8de1f14",
-      "changed": "2026-11-29"
+      "hash": "6bcef1e5f667e0fb",
+      "changed": "2026-11-30"
     },
     "/hosting-free-tier-comparison-2026": {
       "hash": "5c5c70d15fbd2686",
@@ -3503,8 +3503,8 @@
       "changed": "2026-11-29"
     },
     "/q2-pricing-preview-2026": {
-      "hash": "1a87319897457740",
-      "changed": "2026-11-29"
+      "hash": "37a6e60686c9f1c4",
+      "changed": "2026-11-30"
     },
     "/railway-vs-render": {
       "hash": "698ebde6b0034b05",
@@ -3630,8 +3630,8 @@
       "changed": "2026-11-16"
     },
     "/reports/2026-06": {
-      "hash": "c96cbd439b4a84b2",
-      "changed": "2026-11-16"
+      "hash": "e59e8b29c91b0594",
+      "changed": "2026-11-30"
     },
     "/reports/2026-07": {
       "hash": "1ca891924c3618e4",
@@ -4265,8 +4265,8 @@
       "daily": true
     },
     "/storage-comparison-2026": {
-      "hash": "5d5478bf323991b4",
-      "changed": "2026-11-29"
+      "hash": "79359b6256699a74",
+      "changed": "2026-11-30"
     },
     "/supabase-vs-firebase": {
       "daily": true
@@ -5408,8 +5408,8 @@
       "changed": "2026-11-29"
     },
     "/vendor/cloudflare-r2": {
-      "hash": "47bf94c4f55c4dcf",
-      "changed": "2026-11-29"
+      "hash": "aa3ed3221dbe88e2",
+      "changed": "2026-11-30"
     },
     "/vendor/cloudflare-sandboxes": {
       "daily": true
