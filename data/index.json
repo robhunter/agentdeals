@@ -6850,7 +6850,7 @@
       "source_check": {
         "checked": "2026-11-14",
         "outcome": "ok",
-        "detail": "the page names Postman as \"postman\" and states \"$19\" and \"$0.04\" and \"50 credits / month\""
+        "detail": "the page names Postman as \"postman\" and states \"$19\" and \"$0.04\""
       },
       "free_plan_excerpt": {
         "text": "Free For individuals building and testing APIs $0 per month Get Started 100 AI credits API client & core tools Specs & mock servers Native Git Collection Runner & Performance Testing runs Manual Flows",
