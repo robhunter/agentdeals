@@ -23368,12 +23368,9 @@
         "outcome": "unreadable",
         "detail": "fetch failed"
       },
-      "restated_from": {
-        "reading_date": "2026-09-01",
-        "source_url": "https://whitespace.dev",
+      "restatement_reverted": {
         "record_date": "2026-09-01",
-        "change_type": "limits_reduced",
-        "restated_on": "2026-09-20"
+        "reverted_on": "2026-11-30"
       }
     },
     {
