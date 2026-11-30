@@ -3163,25 +3163,25 @@
       "vendors_tabulated": [],
       "badge_subjects_unresolved": [],
       "stat_card_subjects_unresolved": [],
-      "reviewed_at": "2026-11-01",
+      "reviewed_at": "2026-11-30",
       "reviewer": "pm",
-      "review_outcome": "pass",
-      "review_note": "Checked between 2026-10-31 and 2026-11-01 against each of the 16 programmes' own pages; SVB's offers catalogue was read in a browser after accepting its terms. Two rows were wrong, and both are corrected and read right on production: Microsoft had cut the first credit for startups without an investor from $1,000 to $200 for 90 days, then $4,800 after business verification (https://github.com/robhunter/agentdeals/issues/3144), and First Citizens now offers up to $15K of MongoDB Atlas and Voyage AI credits where the row said $5K for 12 months (https://github.com/robhunter/agentdeals/issues/3146). The methodology line now gives this read range. Stripe Atlas's 'over $50K in partner discounts' is one of the two figures Stripe's page states; its perks section says over $200K.",
+      "review_outcome": "fail",
+      "review_note": "Checked on 2026-11-30, claim by claim, against each programme's own pages (141 claims). Three hand-typed lines are wrong, and test readers repeat each one (production 0/2): Since November 23 Cloudflare has capped R2 at $2,500 for Tier 3 and $5,000 for Tier 2, where the page still says up to $10K at every tier (https://github.com/robhunter/agentdeals/issues/3576); Stripe Atlas now states more than $200K in partner offers, where the page says over $50K in partner discounts; and Microsoft for Startups' eligibility criteria set no B2B condition, where the page says B2B software, AI or tech startups (both https://github.com/robhunter/agentdeals/issues/3630). On copies of the page with the corrected lines, readers went to 8/8, 8/8 and 3/8.",
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": false,
-      "table_figures": 45,
-      "table_figures_from_records": 45,
+      "table_figures": 49,
+      "table_figures_from_records": 49,
       "tables": [
         {
           "label": "Recent Changes",
-          "figures": 42,
-          "from_records": 42
+          "figures": 45,
+          "from_records": 45
         },
         {
           "label": "Upcoming Changes",
-          "figures": 3,
-          "from_records": 3
+          "figures": 4,
+          "from_records": 4
         }
       ],
       "reads_changes": true,
