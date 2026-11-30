@@ -21730,6 +21730,22 @@
           }
         ]
       }
+    },
+    {
+      "vendor": "AssemblyAI",
+      "change_type": "product_deprecated",
+      "date": "2027-02-01",
+      "date_source": "vendor_page",
+      "summary": "AssemblyAI's API keeps running. On AssemblyAI's streaming API, universal-streaming-english, universal-streaming-multilingual and universal-3-5-pro can be called until February 1, 2027, but pre-recorded transcription with universal-3-5-pro has no retirement date yet. After that date, streaming requests to universal-streaming-english and universal-streaming-multilingual go to assemblyai-stt-3-7-realtime and streaming requests to universal-3-5-pro go to assemblyai-stt-3-7-realtime-agent. Universal-Streaming is $0.15 an hour and assemblyai-stt-3-7-realtime is $0.30 an hour. AssemblyAI does not say which rate applies to a routed request.",
+      "what_ends": "Universal-Streaming and real-time universal-3-5-pro",
+      "listing_effect": "none",
+      "previous_state": "The three models were callable on AssemblyAI's streaming API with no retirement date (Universal-Streaming at $0.15 an hour).",
+      "current_state": "AssemblyAI's deprecations table (read 2026-11-30) marks the three real-time models deprecated on November 17, 2026 with a tentative retirement date of February 1, 2027, and names their replacements.",
+      "impact": "medium",
+      "source_url": "https://www.assemblyai.com/docs/getting-started/model-versions-and-deprecations",
+      "category": "AI / ML",
+      "alternatives": [],
+      "recorded_date": "2026-11-30"
     }
   ]
 }
