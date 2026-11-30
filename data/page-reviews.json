@@ -2081,8 +2081,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 91,
-      "table_figures_from_records": 51,
+      "table_figures": 92,
+      "table_figures_from_records": 52,
       "tables": [
         {
           "label": "2. Price Comparison Table",
@@ -2091,8 +2091,8 @@
         },
         {
           "label": "5. Free Cloud Credit Alternatives",
-          "figures": 45,
-          "from_records": 26
+          "figures": 46,
+          "from_records": 27
         },
         {
           "label": "6. Free AI/LLM API Alternatives",
@@ -2138,8 +2138,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 181,
-      "table_figures_from_records": 33,
+      "table_figures": 182,
+      "table_figures_from_records": 34,
       "tables": [
         {
           "label": "1. Every Cloud Plan, Priced Today",
@@ -2153,8 +2153,8 @@
         },
         {
           "label": "6. Alternatives Comparison",
-          "figures": 67,
-          "from_records": 33
+          "figures": 68,
+          "from_records": 34
         }
       ],
       "reads_changes": true,
@@ -3273,12 +3273,12 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 97,
-      "table_figures_from_records": 36,
+      "table_figures": 98,
+      "table_figures_from_records": 37,
       "tables": [
         {
           "label": "Main Comparison Table",
-          "figures": 52,
+          "figures": 53,
           "from_records": 18
         },
         {
@@ -3289,7 +3289,7 @@
         {
           "label": "Growth Cost Trap: Scaling from Free to Enterprise",
           "figures": 24,
-          "from_records": 2
+          "from_records": 3
         },
         {
           "label": "Pricing Change Timeline",
