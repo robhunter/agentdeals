@@ -18,7 +18,7 @@
       "changed": "2026-11-29"
     },
     "/ai-coding-tools-pricing": {
-      "hash": "74116c288acf0066",
+      "hash": "bc406ad72be477d9",
       "changed": "2026-11-30"
     },
     "/ai-free-tiers": {
@@ -796,7 +796,7 @@
       "changed": "2026-11-29"
     },
     "/analytics-alternatives": {
-      "hash": "95c5291dbb93bf59",
+      "hash": "6b780d467f67223f",
       "changed": "2026-11-30"
     },
     "/analytics-free-tier-comparison-2026": {
@@ -804,11 +804,11 @@
       "changed": "2026-11-30"
     },
     "/api-development-alternatives": {
-      "hash": "a8bb761d0c490331",
+      "hash": "40bb9785ed1be082",
       "changed": "2026-11-30"
     },
     "/api-development-free-tier-comparison-2026": {
-      "hash": "9e449bfb96211636",
+      "hash": "09c7450ab8698597",
       "changed": "2026-11-30"
     },
     "/api/docs": {
@@ -835,11 +835,11 @@
       "changed": "2026-11-30"
     },
     "/aws-free-tier-2026": {
-      "hash": "8719a954e6d27904",
+      "hash": "1af87382f57716be",
       "changed": "2026-11-30"
     },
     "/azure-free-tier-2026": {
-      "hash": "ff5d076743af58ca",
+      "hash": "cf8887a1e4155fde",
       "changed": "2026-11-30"
     },
     "/backblaze-b2-vs-cloudflare-r2": {
@@ -1094,7 +1094,7 @@
       "changed": "2026-11-27"
     },
     "/budget-builder": {
-      "hash": "089258ffff8c39e6",
+      "hash": "c7a0d5394f069a2d",
       "changed": "2026-11-30"
     },
     "/business-bank-account-fees-2026": {
@@ -1110,7 +1110,7 @@
       "changed": "2026-11-29"
     },
     "/category/ai-ml": {
-      "hash": "f0e7316d2b3d22e6",
+      "hash": "085f38069e6c4ccf",
       "changed": "2026-11-30"
     },
     "/category/analytics": {
@@ -1146,7 +1146,7 @@
       "changed": "2026-11-30"
     },
     "/category/cloud-hosting": {
-      "hash": "68187434af1875e2",
+      "hash": "a0900e3c358fff51",
       "changed": "2026-11-30"
     },
     "/category/cloud-iaas": {
@@ -1322,7 +1322,7 @@
       "changed": "2026-11-28"
     },
     "/category/testing": {
-      "hash": "0a583e8cdd34bb76",
+      "hash": "cf694844fde73f30",
       "changed": "2026-11-30"
     },
     "/category/tunneling-networking": {
@@ -1349,15 +1349,15 @@
       "daily": true
     },
     "/ci-cd-alternatives": {
-      "hash": "e30f705a52bf1e9f",
+      "hash": "65c143cb139946cf",
       "changed": "2026-11-30"
     },
     "/ci-cd-pricing": {
-      "hash": "1c0bfb90426f82e9",
+      "hash": "1719bf1b6880da25",
       "changed": "2026-11-30"
     },
     "/cicd-free-tier-comparison-2026": {
-      "hash": "a1a395de86ed4ac7",
+      "hash": "84121b466e3af055",
       "changed": "2026-11-30"
     },
     "/circleci-vs-github-actions": {
@@ -1365,7 +1365,7 @@
       "changed": "2026-11-20"
     },
     "/cloud-free-tier-comparison-2026": {
-      "hash": "4d00f976bd78fa44",
+      "hash": "630bbb0a1eb8a824",
       "changed": "2026-11-30"
     },
     "/cloudflare-pages-vs-vercel": {
@@ -2299,12 +2299,12 @@
       "changed": "2026-11-16"
     },
     "/compare/koyeb-vs-gigalixir-com": {
-      "hash": "9850d8aeaf2be5a1",
-      "changed": "2026-11-24"
+      "hash": "8ea9b348f89ecb57",
+      "changed": "2026-11-30"
     },
     "/compare/koyeb-vs-versoly": {
-      "hash": "f45b1e8ad1c2ec26",
-      "changed": "2026-11-28"
+      "hash": "b716ffd7ee67401d",
+      "changed": "2026-11-30"
     },
     "/compare/kumu-io-vs-gleek-io": {
       "hash": "50be245408bbb09a",
@@ -2726,7 +2726,7 @@
       "changed": "2026-11-30"
     },
     "/datadog-vs-new-relic": {
-      "hash": "d79995c124326718",
+      "hash": "1414769aff3bfd27",
       "changed": "2026-11-30"
     },
     "/datadog-vs-sentry": {
@@ -2741,7 +2741,7 @@
       "changed": "2026-11-30"
     },
     "/developers": {
-      "hash": "63ac52958a708320",
+      "hash": "857376a028eceffb",
       "changed": "2026-11-30"
     },
     "/digest/2022-w48": {
@@ -3073,8 +3073,8 @@
       "changed": "2026-11-30"
     },
     "/digest/2026-w39": {
-      "hash": "93dd59bc5f9548ab",
-      "changed": "2026-11-17"
+      "hash": "20e59efdb3872c50",
+      "changed": "2026-11-30"
     },
     "/digest/2026-w40": {
       "hash": "bc0ac79cdf57a559",
@@ -3248,11 +3248,11 @@
       "changed": "2026-11-16"
     },
     "/digest/archive": {
-      "hash": "fed2deaf32043148",
+      "hash": "ff4dbd2f90adfc3a",
       "changed": "2026-11-30"
     },
     "/digitalocean-free-tier-2026": {
-      "hash": "6c0c0792e7ae791c",
+      "hash": "3244f84c185e4ac2",
       "changed": "2026-11-30"
     },
     "/disclosure": {
@@ -3260,7 +3260,7 @@
       "changed": "2026-11-25"
     },
     "/email-alternatives": {
-      "hash": "639acbf94558d1d7",
+      "hash": "399615373a76f6c2",
       "changed": "2026-11-30"
     },
     "/email-comparison-2026": {
@@ -3310,33 +3310,33 @@
       "daily": true
     },
     "/free-devops-stack": {
-      "hash": "a3de6a2f462a1e8b",
+      "hash": "2e08130bd806c165",
       "changed": "2026-11-30"
     },
     "/free-django-stack": {
-      "hash": "6b018da6dc32b585",
+      "hash": "0da505c5c79aff46",
       "changed": "2026-11-30"
     },
     "/free-fastapi-stack": {
-      "hash": "74ed789f92d94b37",
+      "hash": "8efe3376ecdedeb2",
       "changed": "2026-11-30"
     },
     "/free-frontend-stack": {
       "daily": true
     },
     "/free-go-stack": {
-      "hash": "ebd25ff8fcb6347b",
+      "hash": "d5ef3b4523f64571",
       "changed": "2026-11-30"
     },
     "/free-llm-apis": {
       "daily": true
     },
     "/free-nextjs-stack": {
-      "hash": "499a0eaeb2b1f53e",
+      "hash": "bc262f157368892d",
       "changed": "2026-11-30"
     },
     "/free-saas-stack": {
-      "hash": "f8c84efe1c45e6d9",
+      "hash": "b99b4af5a6e878a6",
       "changed": "2026-11-30"
     },
     "/free-startup-stack": {
@@ -3405,7 +3405,7 @@
       "changed": "2026-11-25"
     },
     "/heroku-alternatives": {
-      "hash": "1f0fe3af8bd55eb8",
+      "hash": "ad0895a9ebb49169",
       "changed": "2026-11-30"
     },
     "/hetzner-alternatives": {
@@ -3413,19 +3413,19 @@
       "changed": "2026-11-30"
     },
     "/hetzner-pricing-2026": {
-      "hash": "6ab46c79a35f9c88",
+      "hash": "8e014fdf29517754",
       "changed": "2026-11-30"
     },
     "/hosting-alternatives": {
-      "hash": "fc2ca9bac72b5974",
+      "hash": "75a96c5358d8f70c",
       "changed": "2026-11-30"
     },
     "/hosting-free-tier-comparison-2026": {
-      "hash": "f9435c0b81759064",
+      "hash": "6e49c8e37e25dcf4",
       "changed": "2026-11-30"
     },
     "/hosting-pricing": {
-      "hash": "55dc9a1d526e86ab",
+      "hash": "7023cdbbe55db7ea",
       "changed": "2026-11-30"
     },
     "/ide-code-editors-alternatives": {
@@ -3447,7 +3447,7 @@
       "changed": "2026-11-30"
     },
     "/monitoring-alternatives": {
-      "hash": "809869e0ae103065",
+      "hash": "60dcadbe700c88d9",
       "changed": "2026-11-30"
     },
     "/monitoring-comparison-2026": {
@@ -3455,7 +3455,7 @@
       "changed": "2026-11-30"
     },
     "/neon-vs-supabase": {
-      "hash": "e35c91799338d560",
+      "hash": "cef9a5f6d91d0d56",
       "changed": "2026-11-30"
     },
     "/neon-vs-turso": {
@@ -3495,19 +3495,19 @@
       "changed": "2026-10-09"
     },
     "/project-management-alternatives": {
-      "hash": "b0c2c298be3a244e",
+      "hash": "da0f778316e287e1",
       "changed": "2026-11-30"
     },
     "/q1-2026-developer-pricing-report": {
-      "hash": "96071d35e693d437",
+      "hash": "5e7903a88c495529",
       "changed": "2026-11-30"
     },
     "/q2-pricing-preview-2026": {
-      "hash": "d2af57dc0b718de0",
+      "hash": "140ed5f92733ea84",
       "changed": "2026-11-30"
     },
     "/railway-vs-render": {
-      "hash": "ad279876c95719dc",
+      "hash": "589ae27a89ada67b",
       "changed": "2026-11-30"
     },
     "/redis-alternatives": {
@@ -3642,11 +3642,11 @@
       "changed": "2026-11-26"
     },
     "/reports/2026-09": {
-      "hash": "89ad274adc773400",
-      "changed": "2026-11-16"
+      "hash": "0ccb4ddbef6211f4",
+      "changed": "2026-11-30"
     },
     "/reports/2026-10": {
-      "hash": "088f1018336a6e6d",
+      "hash": "9e110d9cae9f783b",
       "changed": "2026-11-30"
     },
     "/reports/2026-11": {
@@ -3712,7 +3712,7 @@
       "changed": "2026-11-16"
     },
     "/security-alternatives": {
-      "hash": "f2ea7963464668bd",
+      "hash": "0f96f2648dea20d0",
       "changed": "2026-11-30"
     },
     "/security-free-tier-comparison-2026": {
@@ -3720,7 +3720,7 @@
       "changed": "2026-11-30"
     },
     "/serverless-free-tier-comparison-2026": {
-      "hash": "ed038c3b59db8d53",
+      "hash": "126f3813c484c622",
       "changed": "2026-11-30"
     },
     "/setup": {
@@ -4284,18 +4284,18 @@
       "changed": "2026-11-30"
     },
     "/testing-alternatives": {
-      "hash": "b2b88d4ebf8b7fef",
+      "hash": "88820026dbf1058e",
       "changed": "2026-11-30"
     },
     "/testing-free-tier-comparison-2026": {
-      "hash": "0609b55f73ed0bd5",
+      "hash": "d710f50613fdf476",
       "changed": "2026-11-30"
     },
     "/this-week": {
       "daily": true
     },
     "/trends": {
-      "hash": "1ce03343fe7b3b5f",
+      "hash": "e9b1a96e8ab15290",
       "changed": "2026-11-30"
     },
     "/trends/ai-coding": {
@@ -4514,7 +4514,7 @@
       "changed": "2026-11-16"
     },
     "/vector-database-pricing": {
-      "hash": "0522f4cc9b950ff9",
+      "hash": "412c2db34762d149",
       "changed": "2026-11-30"
     },
     "/vendor": {
@@ -4522,107 +4522,107 @@
       "changed": "2026-11-30"
     },
     "/vendor/10minutemail": {
-      "hash": "5788259e94cc2358",
+      "hash": "0c42ea48226dbcf3",
       "changed": "2026-11-30"
     },
     "/vendor/1984-is": {
-      "hash": "2b148cd358609316",
+      "hash": "71da40a1f8171907",
       "changed": "2026-11-30"
     },
     "/vendor/1password": {
-      "hash": "abbce0a4af5ad9cb",
+      "hash": "d2152095bad4b1c9",
       "changed": "2026-11-30"
     },
     "/vendor/360-monitoring": {
       "daily": true
     },
     "/vendor/360username": {
-      "hash": "47ea6e89689284e1",
+      "hash": "d28217faa171f5da",
       "changed": "2026-11-30"
     },
     "/vendor/3cols": {
-      "hash": "2634432a5fc16d96",
+      "hash": "11763e0e09bdaf6f",
       "changed": "2026-11-30"
     },
     "/vendor/4everland": {
-      "hash": "f6f843201ad88758",
+      "hash": "2d67c96c9f180284",
       "changed": "2026-11-30"
     },
     "/vendor/8base-com": {
       "daily": true
     },
     "/vendor/abby": {
-      "hash": "8f90c02829190e85",
+      "hash": "6091d67b33ce27c6",
       "changed": "2026-11-30"
     },
     "/vendor/ably": {
-      "hash": "305ff7ba61139b22",
+      "hash": "7aa1eb0e6f67239c",
       "changed": "2026-11-30"
     },
     "/vendor/abstractapi": {
-      "hash": "4ab2009f72ebb36c",
+      "hash": "2d493d852e0766ce",
       "changed": "2026-11-30"
     },
     "/vendor/activepieces": {
-      "hash": "cc863c913c7159e7",
+      "hash": "462066a6e3b59558",
       "changed": "2026-11-30"
     },
     "/vendor/acunote-com": {
-      "hash": "7adf2f222c4434d6",
+      "hash": "e9c8fb7967664d72",
       "changed": "2026-11-30"
     },
     "/vendor/adapty-io": {
-      "hash": "676665c9147169af",
+      "hash": "b909b01650b6adaf",
       "changed": "2026-11-30"
     },
     "/vendor/addy-io": {
-      "hash": "3d3f4ba78791ce0c",
+      "hash": "1b20886607ef4b04",
       "changed": "2026-11-30"
     },
     "/vendor/ahasend": {
-      "hash": "c6a823afa80b4c3e",
+      "hash": "a00ded54f3485cb0",
       "changed": "2026-11-30"
     },
     "/vendor/aider": {
-      "hash": "d38c9daaad6c1cef",
+      "hash": "5e1803faa1a988ad",
       "changed": "2026-11-30"
     },
     "/vendor/aikido-dev": {
-      "hash": "ffe6ba00788c7130",
+      "hash": "f193e9516ba4ce78",
       "changed": "2026-11-30"
     },
     "/vendor/aionda-mail": {
-      "hash": "980569a38cac5843",
+      "hash": "1198f68b7ba8427d",
       "changed": "2026-11-30"
     },
     "/vendor/airtable": {
-      "hash": "8d513e3c6d7b7769",
+      "hash": "9b7a90e3a98f4625",
       "changed": "2026-11-30"
     },
     "/vendor/airtop": {
-      "hash": "e2237c300f6d85f9",
+      "hash": "00aaf4dd2438e329",
       "changed": "2026-11-30"
     },
     "/vendor/aiven": {
       "daily": true
     },
     "/vendor/akamai-cloud": {
-      "hash": "51ba02cf6320d7f8",
+      "hash": "3dae778e2c2ddbd1",
       "changed": "2026-11-30"
     },
     "/vendor/algolia": {
-      "hash": "e2f56395ede9c53e",
+      "hash": "4210104c372f4ca5",
       "changed": "2026-11-30"
     },
     "/vendor/alias-email": {
-      "hash": "e2ac048f0494034f",
+      "hash": "361c493da1f13113",
       "changed": "2026-11-30"
     },
     "/vendor/alibaba-cloud-qwen-code": {
       "daily": true
     },
     "/vendor/allthefreestock": {
-      "hash": "e21836a0ecac48b3",
+      "hash": "ca24c755c421d6c9",
       "changed": "2026-11-30"
     },
     "/vendor/alwaysdata": {
@@ -4632,15 +4632,15 @@
       "daily": true
     },
     "/vendor/amazon-cloudfront": {
-      "hash": "e5e555ffad8f8471",
+      "hash": "051bf3071514dbc3",
       "changed": "2026-11-30"
     },
     "/vendor/amazon-cognito": {
-      "hash": "810dfa1d34568b93",
+      "hash": "055626114f799d77",
       "changed": "2026-11-30"
     },
     "/vendor/amazon-ecr-public": {
-      "hash": "fed6b0da0fc96329",
+      "hash": "3c1c867818355cd9",
       "changed": "2026-11-30"
     },
     "/vendor/amazon-kiro": {
@@ -4650,7 +4650,7 @@
       "daily": true
     },
     "/vendor/amazon-lightsail": {
-      "hash": "41afffab1907b27e",
+      "hash": "077312caf7995ed3",
       "changed": "2026-11-30"
     },
     "/vendor/amazon-q-developer": {
@@ -4660,104 +4660,104 @@
       "daily": true
     },
     "/vendor/amazon-sp-api": {
-      "hash": "05a8becdcc5f69b3",
+      "hash": "0a75f42fe760738d",
       "changed": "2026-11-30"
     },
     "/vendor/amplitude": {
-      "hash": "8b5de6f75c7b645a",
+      "hash": "fbb038159353e280",
       "changed": "2026-11-30"
     },
     "/vendor/ampt-dev": {
       "daily": true
     },
     "/vendor/anchor-browser": {
-      "hash": "4a7ec9cc7409c915",
+      "hash": "e2491290841cdf32",
       "changed": "2026-11-30"
     },
     "/vendor/android-studio": {
-      "hash": "6e30d706164c6aa9",
+      "hash": "4c6e266f073851e8",
       "changed": "2026-11-30"
     },
     "/vendor/androidide": {
-      "hash": "30065dbc554ef3a3",
+      "hash": "2f9abde519de1659",
       "changed": "2026-11-30"
     },
     "/vendor/ant-design-landing-page": {
-      "hash": "efa8ccddc58ebcaf",
+      "hash": "8ebe7357841a1a25",
       "changed": "2026-11-30"
     },
     "/vendor/anthropic-api": {
       "daily": true
     },
     "/vendor/antideo": {
-      "hash": "8aada4a8f98c8d7f",
+      "hash": "fcaf3bfaf977574d",
       "changed": "2026-11-30"
     },
     "/vendor/anvil-works": {
       "daily": true
     },
     "/vendor/apache-netbeans": {
-      "hash": "ceb4e0eb7a49a83c",
+      "hash": "a259626dd77d326f",
       "changed": "2026-11-30"
     },
     "/vendor/apiary-io": {
-      "hash": "cf14e3285ba9fdb2",
+      "hash": "82fdbc59db0d47de",
       "changed": "2026-11-30"
     },
     "/vendor/apidog": {
-      "hash": "1f7556a79e31df94",
+      "hash": "7960a564f6a26a71",
       "changed": "2026-11-30"
     },
     "/vendor/apiflash": {
-      "hash": "b7ce3a3be5b35948",
+      "hash": "e93a47d9a2318681",
       "changed": "2026-11-30"
     },
     "/vendor/apify": {
-      "hash": "c3215a45ed8cca0f",
+      "hash": "27434504cf58bf2a",
       "changed": "2026-11-30"
     },
     "/vendor/apilayer": {
-      "hash": "2e81a6d0e3e5b1a6",
+      "hash": "4714971041ff7e9f",
       "changed": "2026-11-30"
     },
     "/vendor/apitemplate-io": {
-      "hash": "8f43f184bf3c5d0d",
+      "hash": "c44c71fd5c6c661f",
       "changed": "2026-11-30"
     },
     "/vendor/apiverve": {
-      "hash": "0f63ec59219eb3df",
+      "hash": "498521c77a41fd5b",
       "changed": "2026-11-30"
     },
     "/vendor/apollo-graphos": {
-      "hash": "b0540ae0b865d959",
+      "hash": "ad683c6a18f559ea",
       "changed": "2026-11-30"
     },
     "/vendor/appcircle": {
-      "hash": "0b75cc8d53a289e6",
+      "hash": "d0307e52879c9324",
       "changed": "2026-11-30"
     },
     "/vendor/appetize": {
-      "hash": "f23479089aa582bc",
+      "hash": "8979d5b3b2e6e962",
       "changed": "2026-11-30"
     },
     "/vendor/appfit": {
-      "hash": "cc2fbd1add11adbf",
+      "hash": "49667576bd254e45",
       "changed": "2026-11-30"
     },
     "/vendor/appho-st": {
-      "hash": "d4b4f73787739f61",
+      "hash": "4fe94a84824b3f22",
       "changed": "2026-11-30"
     },
     "/vendor/appinvento": {
-      "hash": "19606a78861680a0",
+      "hash": "0e69ba8b7614a1bb",
       "changed": "2026-11-30"
     },
     "/vendor/apple-notes": {
-      "hash": "7cbfddb2be89db91",
+      "hash": "a18f6dad12680ac0",
       "changed": "2026-11-30"
     },
     "/vendor/apple-passwords": {
-      "hash": "8bcc171f3328090d",
+      "hash": "94930880e27b2367",
       "changed": "2026-11-30"
     },
     "/vendor/applitools-eyes": {
@@ -4770,45 +4770,45 @@
       "daily": true
     },
     "/vendor/appsmith": {
-      "hash": "8aa31802f5be65f3",
+      "hash": "022741f05a62484c",
       "changed": "2026-11-30"
     },
     "/vendor/appveyor-com": {
-      "hash": "a60bf022fcee0477",
+      "hash": "08e6ac456632942f",
       "changed": "2026-11-30"
     },
     "/vendor/appwrite-cloud": {
       "daily": true
     },
     "/vendor/aptabase": {
-      "hash": "11203e52ab6b4577",
+      "hash": "1a139c4cf46f413b",
       "changed": "2026-11-30"
     },
     "/vendor/argo-cd": {
-      "hash": "9e46a67d72ea100b",
+      "hash": "0841daa7d5830d9c",
       "changed": "2026-11-30"
     },
     "/vendor/argos": {
-      "hash": "4def9b3a79f4834c",
+      "hash": "ea77bf9b073d2878",
       "changed": "2026-11-30"
     },
     "/vendor/arize-ax": {
       "daily": true
     },
     "/vendor/artillery": {
-      "hash": "f1b911be5051a7b5",
+      "hash": "0d1448e7b33976e7",
       "changed": "2026-11-30"
     },
     "/vendor/asana-com": {
-      "hash": "2e5c6f6d677f1870",
+      "hash": "584b8cee665189f9",
       "changed": "2026-11-30"
     },
     "/vendor/aserto": {
-      "hash": "13642acce8a9eba4",
+      "hash": "596110bf3807fb40",
       "changed": "2026-11-30"
     },
     "/vendor/asgardeo-io": {
-      "hash": "761ca65270117a64",
+      "hash": "82c4a166a5801303",
       "changed": "2026-11-30"
     },
     "/vendor/assemblyai": {
@@ -4818,15 +4818,15 @@
       "daily": true
     },
     "/vendor/atlassian-for-startups": {
-      "hash": "ffccad51707d7876",
+      "hash": "11298b00d663d411",
       "changed": "2026-11-30"
     },
     "/vendor/atlassian-statuspage": {
-      "hash": "bf74423382d6f656",
+      "hash": "8bf85e6ff15b7a9c",
       "changed": "2026-11-30"
     },
     "/vendor/audio-enhancer": {
-      "hash": "ae1c357bd605fba2",
+      "hash": "be0c7ce9d85e290b",
       "changed": "2026-11-30"
     },
     "/vendor/augment-code": {
@@ -4836,35 +4836,35 @@
       "daily": true
     },
     "/vendor/authentik": {
-      "hash": "f62e606a3de5503f",
+      "hash": "6d13fdcaf502e14e",
       "changed": "2026-11-30"
     },
     "/vendor/authgear": {
-      "hash": "490ea318bd096d19",
+      "hash": "17e1225df233627b",
       "changed": "2026-11-30"
     },
     "/vendor/authress": {
-      "hash": "df7ea323256eb6e8",
+      "hash": "2a320424d33c8b93",
       "changed": "2026-11-30"
     },
     "/vendor/authy": {
-      "hash": "afcfae77215c6fa4",
+      "hash": "f73d3174dcb40cdf",
       "changed": "2026-11-30"
     },
     "/vendor/autodesk-fusion-360-for-startups": {
-      "hash": "102d26aed5ac9aab",
+      "hash": "a3fca2d82c150411",
       "changed": "2026-11-30"
     },
     "/vendor/autolocalise-com": {
-      "hash": "478441d6fd31bfb7",
+      "hash": "9a4cb219f5a12736",
       "changed": "2026-11-30"
     },
     "/vendor/automatisch": {
-      "hash": "da9971bf2d820d5a",
+      "hash": "2427e25b3a1662ed",
       "changed": "2026-11-30"
     },
     "/vendor/avo": {
-      "hash": "6658e62ecced8489",
+      "hash": "57ff163751af9a57",
       "changed": "2026-11-30"
     },
     "/vendor/awardspace-com": {
@@ -4874,181 +4874,181 @@
       "daily": true
     },
     "/vendor/aws-activate": {
-      "hash": "aef66ebe695f1b12",
+      "hash": "f2d17919931afcec",
       "changed": "2026-11-30"
     },
     "/vendor/aws-sam-cli": {
-      "hash": "4fe34e3ca48ed0ae",
+      "hash": "c8ef799cb4b2f82c",
       "changed": "2026-11-30"
     },
     "/vendor/axiom": {
       "daily": true
     },
     "/vendor/azure": {
-      "hash": "17f0f8ec5ac810b1",
+      "hash": "382378dd7f306691",
       "changed": "2026-11-30"
     },
     "/vendor/back4app": {
       "daily": true
     },
     "/vendor/backblaze": {
-      "hash": "585632e4ff4eea97",
+      "hash": "8fe8742c4a5780ca",
       "changed": "2026-11-30"
     },
     "/vendor/backblaze-b2": {
-      "hash": "3d37aa0a152dbad4",
+      "hash": "d1eb847d44e162aa",
       "changed": "2026-11-30"
     },
     "/vendor/backgroundstyler-com": {
-      "hash": "beb76e9b0e959365",
+      "hash": "3e8a720a3b487163",
       "changed": "2026-11-30"
     },
     "/vendor/backlog": {
-      "hash": "035db95453a57bd3",
+      "hash": "9ebdd51abfd900e4",
       "changed": "2026-11-30"
     },
     "/vendor/base64-decoder-encoder": {
-      "hash": "9ef3d79cac354fd9",
+      "hash": "d1f16695acc1856c",
       "changed": "2026-11-30"
     },
     "/vendor/basecamp": {
-      "hash": "b767cadab4b215e1",
+      "hash": "92fdf55b4200fd97",
       "changed": "2026-11-30"
     },
     "/vendor/baselime": {
-      "hash": "352135f232cf1424",
+      "hash": "aa8c5921cb4d41ba",
       "changed": "2026-11-30"
     },
     "/vendor/baseten": {
       "daily": true
     },
     "/vendor/bbedit": {
-      "hash": "240d1ee1f885b181",
+      "hash": "ffb0f2df6ece9230",
       "changed": "2026-11-30"
     },
     "/vendor/beampipe-io": {
-      "hash": "375a9c57affa2a65",
+      "hash": "0f0628625e83adad",
       "changed": "2026-11-30"
     },
     "/vendor/beanstalkapp-com": {
-      "hash": "e6a12521d7b24a44",
+      "hash": "48cc0f819fe51cd3",
       "changed": "2026-11-30"
     },
     "/vendor/bearer": {
-      "hash": "1d6bf1137e8b6d1b",
+      "hash": "5f6767511729a762",
       "changed": "2026-11-30"
     },
     "/vendor/beeceptor": {
-      "hash": "0c44da6afa398f69",
+      "hash": "7f635429bb5d88e8",
       "changed": "2026-11-30"
     },
     "/vendor/bench": {
-      "hash": "70be6a1afa224bd0",
+      "hash": "5ce439dcd42413f7",
       "changed": "2026-11-30"
     },
     "/vendor/bencher": {
-      "hash": "1b4c7d594369a661",
+      "hash": "7afd27f96e24a76c",
       "changed": "2026-11-30"
     },
     "/vendor/better-stack-logs": {
-      "hash": "708f9659f3b1e95b",
+      "hash": "2745912dad0205b9",
       "changed": "2026-11-30"
     },
     "/vendor/betterstack": {
       "daily": true
     },
     "/vendor/bigdatacloud": {
-      "hash": "537e3f4ecefac33c",
+      "hash": "8007b576ecfa928b",
       "changed": "2026-11-30"
     },
     "/vendor/binder": {
-      "hash": "bb3e8e19a3d99b4d",
+      "hash": "a4de1c1fb10cd282",
       "changed": "2026-11-30"
     },
     "/vendor/binshare-net": {
-      "hash": "1e3abc0df5f85db8",
+      "hash": "a0e6f8f132d8968d",
       "changed": "2026-11-30"
     },
     "/vendor/bismuth-cloud": {
-      "hash": "11bc874523437deb",
+      "hash": "3cacf7fa1919fbb8",
       "changed": "2026-11-30"
     },
     "/vendor/bitbucket-pipelines": {
-      "hash": "d684e34a1c9e662e",
+      "hash": "7857c9b027e2eda3",
       "changed": "2026-11-30"
     },
     "/vendor/bitnami-com": {
-      "hash": "046e7e66cef5b132",
+      "hash": "6890be18205a1467",
       "changed": "2026-11-30"
     },
     "/vendor/bitrise": {
-      "hash": "5a8850b7d76ad11a",
+      "hash": "c1ec4aeb47f62f13",
       "changed": "2026-11-30"
     },
     "/vendor/bitrix24-com": {
-      "hash": "3d43f6909cd05bf8",
+      "hash": "f52ae9cb3da61d8f",
       "changed": "2026-11-30"
     },
     "/vendor/bitwarden": {
-      "hash": "84925091bcdea162",
+      "hash": "e38e63f4c1f6ea74",
       "changed": "2026-11-30"
     },
     "/vendor/blaxel": {
       "daily": true
     },
     "/vendor/blazemeter": {
-      "hash": "6fa4b695daeefdc4",
+      "hash": "2e51374342facb5e",
       "changed": "2026-11-30"
     },
     "/vendor/bleemeo-com": {
       "daily": true
     },
     "/vendor/blender": {
-      "hash": "87fd2d694653b504",
+      "hash": "7aba677a501db4cf",
       "changed": "2026-11-30"
     },
     "/vendor/bluej": {
-      "hash": "0a1c53f7872052eb",
+      "hash": "a59c2edd8b0f1288",
       "changed": "2026-11-30"
     },
     "/vendor/blynk": {
-      "hash": "8f623709d6e0800d",
+      "hash": "abb8d24b246f4487",
       "changed": "2026-11-30"
     },
     "/vendor/bolt-new": {
-      "hash": "8c23c9b542ec1a0b",
+      "hash": "2c3bc63c5ee317b3",
       "changed": "2026-11-30"
     },
     "/vendor/bonsai-io": {
-      "hash": "07d2d4e2624fba15",
+      "hash": "a42b09563b2f1081",
       "changed": "2026-11-30"
     },
     "/vendor/bookmarkos-com": {
-      "hash": "55ddd4b4e8a440fd",
+      "hash": "938293b355a85465",
       "changed": "2026-11-30"
     },
     "/vendor/bootify-io": {
-      "hash": "85899ba4038f0419",
+      "hash": "f1a31b3dae55eb8b",
       "changed": "2026-11-30"
     },
     "/vendor/bootstrapcdn-com": {
-      "hash": "85d65adf45dcad19",
+      "hash": "668dff9550c67fef",
       "changed": "2026-11-30"
     },
     "/vendor/borgbase-com": {
-      "hash": "2dabf6bfb166aa4b",
+      "hash": "35f28e8318244468",
       "changed": "2026-11-30"
     },
     "/vendor/brackets": {
-      "hash": "362f9d5ec9ac25e8",
+      "hash": "bb9ad9fc754f12f7",
       "changed": "2026-11-30"
     },
     "/vendor/braid": {
-      "hash": "04fe56bd286fe048",
+      "hash": "bb36c7bd031e16bd",
       "changed": "2026-11-30"
     },
     "/vendor/brainboard": {
-      "hash": "793f9cee1a12d316",
+      "hash": "f8f77bc644da771b",
       "changed": "2026-11-30"
     },
     "/vendor/braintrust": {
@@ -5058,213 +5058,213 @@
       "daily": true
     },
     "/vendor/brevo": {
-      "hash": "72940866e936f6cf",
+      "hash": "ceada67d3797300d",
       "changed": "2026-11-30"
     },
     "/vendor/brex-partner-perks": {
-      "hash": "e7326ffbb2704e84",
+      "hash": "12c0f8217d9e5aeb",
       "changed": "2026-11-30"
     },
     "/vendor/bricks-note-calculator": {
-      "hash": "c8604fab62db0f4b",
+      "hash": "ded1a842717b8219",
       "changed": "2026-11-30"
     },
     "/vendor/bright-data-mcp-server": {
-      "hash": "365c3c120dda6a8d",
+      "hash": "afc125bd494d05b9",
       "changed": "2026-11-30"
     },
     "/vendor/browse-ai": {
-      "hash": "be4c32d384c5e82d",
+      "hash": "b00593bed96a53fa",
       "changed": "2026-11-30"
     },
     "/vendor/browser-use": {
-      "hash": "58871e377e24dea7",
+      "hash": "cea37c0bf67c3c57",
       "changed": "2026-11-30"
     },
     "/vendor/browserbase": {
-      "hash": "ff9f1456b3e422ee",
+      "hash": "c1d38249e4c00211",
       "changed": "2026-11-30"
     },
     "/vendor/browsercat": {
-      "hash": "66f3aa7edcccd6a9",
+      "hash": "e82f4a347965557b",
       "changed": "2026-11-30"
     },
     "/vendor/browserless": {
-      "hash": "4a76651c4d57e77c",
+      "hash": "a5a0f3da6e46c73f",
       "changed": "2026-11-30"
     },
     "/vendor/browserstack": {
-      "hash": "d6adb25540f413f6",
+      "hash": "542c8b23932a459a",
       "changed": "2026-11-30"
     },
     "/vendor/browserstack-percy": {
-      "hash": "01332b9c4a0ca590",
+      "hash": "c21b51ca1237221a",
       "changed": "2026-11-30"
     },
     "/vendor/bruno": {
-      "hash": "6d110a601fed4903",
+      "hash": "bd45d78ff2c83f27",
       "changed": "2026-11-30"
     },
     "/vendor/btunnel": {
-      "hash": "5b4c87ef9428e263",
+      "hash": "1bd00c7729d4c10f",
       "changed": "2026-11-30"
     },
     "/vendor/bubble": {
       "daily": true
     },
     "/vendor/buddy": {
-      "hash": "cd1ecfce238d57fb",
+      "hash": "e75670a6af827f11",
       "changed": "2026-11-30"
     },
     "/vendor/buddyns": {
-      "hash": "254817afa9599fd0",
+      "hash": "37176499161aa9bf",
       "changed": "2026-11-30"
     },
     "/vendor/budibase": {
-      "hash": "77692366fe3c570b",
+      "hash": "ea3036ebaa95c2df",
       "changed": "2026-11-30"
     },
     "/vendor/bugbug": {
-      "hash": "3314e6aa7b2dbe1a",
+      "hash": "3842fbb7bb6f7db1",
       "changed": "2026-11-30"
     },
     "/vendor/bugfender-com": {
-      "hash": "ac4865919f60d9e6",
+      "hash": "e206073e493c9f59",
       "changed": "2026-11-30"
     },
     "/vendor/bugsink": {
-      "hash": "3be0f84fa8d9819d",
+      "hash": "34f984814aef0326",
       "changed": "2026-11-30"
     },
     "/vendor/bugsnag": {
-      "hash": "af2136f0babc161a",
+      "hash": "102a9e69bfd95541",
       "changed": "2026-11-30"
     },
     "/vendor/build-opensuse-org": {
-      "hash": "66a70aa24517133d",
+      "hash": "43d46a5943c94806",
       "changed": "2026-11-30"
     },
     "/vendor/buildkite": {
-      "hash": "50e5c54c45e59d75",
+      "hash": "ca0b5c2c7804cc71",
       "changed": "2026-11-30"
     },
     "/vendor/bullmq": {
-      "hash": "44a1a8663295867b",
+      "hash": "afaa1684388695bb",
       "changed": "2026-11-30"
     },
     "/vendor/burnermail": {
-      "hash": "8fb3f3d657bb281d",
+      "hash": "3348697616d2a964",
       "changed": "2026-11-30"
     },
     "/vendor/buttondown": {
-      "hash": "e87c58039095bd79",
+      "hash": "e3bdee01b6b8ea8c",
       "changed": "2026-11-30"
     },
     "/vendor/bytebase-com": {
-      "hash": "e4b7be6a91c59cf2",
+      "hash": "877579bf5d6e7676",
       "changed": "2026-11-30"
     },
     "/vendor/c2-object-storage": {
-      "hash": "22908dcc7c94c066",
+      "hash": "c7bf3b016f46369b",
       "changed": "2026-11-30"
     },
     "/vendor/cachefly": {
-      "hash": "0f7322fed17cac39",
+      "hash": "a3b3c04b629863f2",
       "changed": "2026-11-30"
     },
     "/vendor/cacher-io": {
-      "hash": "750223d33b4ebe56",
+      "hash": "87e2efd4eb319062",
       "changed": "2026-11-30"
     },
     "/vendor/cachet": {
-      "hash": "05ddba442d8dbe1b",
+      "hash": "e622e90f28e086e1",
       "changed": "2026-11-30"
     },
     "/vendor/cacoo-com": {
-      "hash": "5c91ca404a8afd2c",
+      "hash": "296ea3167d34c390",
       "changed": "2026-11-30"
     },
     "/vendor/cal-com": {
-      "hash": "ffce4751bd21e405",
+      "hash": "fc99f9e31eeb8533",
       "changed": "2026-11-30"
     },
     "/vendor/calendar-icons-generator": {
-      "hash": "b45fd7824065c941",
+      "hash": "1323dfe6ae17c786",
       "changed": "2026-11-30"
     },
     "/vendor/calendarific": {
-      "hash": "96c8059e779ce2e0",
+      "hash": "6baac1d6fcf79045",
       "changed": "2026-11-30"
     },
     "/vendor/calendly": {
-      "hash": "94e4f26d467a841c",
+      "hash": "bfc65967d25164ef",
       "changed": "2026-11-30"
     },
     "/vendor/cally-com": {
-      "hash": "ef3836823988f5af",
+      "hash": "6fda21ba53233afe",
       "changed": "2026-11-30"
     },
     "/vendor/canopy": {
-      "hash": "03d936a72809fc2e",
+      "hash": "13f73718411f54d6",
       "changed": "2026-11-30"
     },
     "/vendor/canva": {
-      "hash": "0cc7afd364dad965",
+      "hash": "1e08f2e31bdb589c",
       "changed": "2026-11-30"
     },
     "/vendor/carapi-dev": {
-      "hash": "80410e60b08a1a79",
+      "hash": "93e5872842c863c1",
       "changed": "2026-11-30"
     },
     "/vendor/carbon-now-sh": {
-      "hash": "6f12ce61682f4207",
+      "hash": "aef416d8f0942f3f",
       "changed": "2026-11-30"
     },
     "/vendor/carousel-hero": {
-      "hash": "bc7d178206841b76",
+      "hash": "cba9d9c8d25998a7",
       "changed": "2026-11-30"
     },
     "/vendor/catchjs-com": {
-      "hash": "760ed7bf8ba14778",
+      "hash": "32a186482a6a6ff1",
       "changed": "2026-11-30"
     },
     "/vendor/cdnjs-com": {
-      "hash": "6cbc3e06900cc64e",
+      "hash": "0084a3deb3a6afbf",
       "changed": "2026-11-30"
     },
     "/vendor/cdox": {
-      "hash": "ec90b23fa720894b",
+      "hash": "b69f4835fe3f192e",
       "changed": "2026-11-30"
     },
     "/vendor/cerbos-hub": {
-      "hash": "75ff4a01a8186609",
+      "hash": "d57b0e45ba1287e9",
       "changed": "2026-11-30"
     },
     "/vendor/cerebras": {
       "daily": true
     },
     "/vendor/certkit": {
-      "hash": "2c6593c00ddaadb1",
+      "hash": "74697efbcc938996",
       "changed": "2026-11-30"
     },
     "/vendor/chanty-com": {
-      "hash": "addce579b5e24633",
+      "hash": "85ab13335c2fda2f",
       "changed": "2026-11-30"
     },
     "/vendor/chargebee-launch-programme": {
-      "hash": "60f76719146c7241",
+      "hash": "7dfc8609dd7bc9f5",
       "changed": "2026-11-30"
     },
     "/vendor/checkbot-io": {
-      "hash": "6b2e2cfd58bbdb27",
+      "hash": "bc8e126c0c3def80",
       "changed": "2026-11-30"
     },
     "/vendor/checkly": {
-      "hash": "73570425ca839b62",
+      "hash": "1751293efb693fc9",
       "changed": "2026-11-30"
     },
     "/vendor/checkov": {
-      "hash": "6df37b9085ee7ba6",
+      "hash": "822c2d0ad9d71838",
       "changed": "2026-11-30"
     },
     "/vendor/choreo": {
@@ -5274,105 +5274,105 @@
       "daily": true
     },
     "/vendor/chromatic": {
-      "hash": "1f16e5cf457b8872",
+      "hash": "ff6d88eb8edfe38b",
       "changed": "2026-11-30"
     },
     "/vendor/circleci": {
-      "hash": "c0e12473d58e8061",
+      "hash": "a0200f2bad7e546b",
       "changed": "2026-11-30"
     },
     "/vendor/circum-icons": {
-      "hash": "83d3426478e3bb8c",
+      "hash": "c6d3a2f68fd116d3",
       "changed": "2026-11-30"
     },
     "/vendor/cirrus-ci-org": {
-      "hash": "c678bec6b5555303",
+      "hash": "5d53922f8eb5f5ec",
       "changed": "2026-11-30"
     },
     "/vendor/cirun-io": {
-      "hash": "a1b0314dce77b650",
+      "hash": "89238ffbc4c6d482",
       "changed": "2026-11-30"
     },
     "/vendor/clair": {
-      "hash": "e019b7e081e756c9",
+      "hash": "21c61b7b73133dfc",
       "changed": "2026-11-30"
     },
     "/vendor/clappia": {
-      "hash": "5711e6ef1a4d97dd",
+      "hash": "0dfb93d122c1e152",
       "changed": "2026-11-30"
     },
     "/vendor/clarifai": {
-      "hash": "d560433681d97d8d",
+      "hash": "91f77aa161ed3fcb",
       "changed": "2026-11-30"
     },
     "/vendor/claude-code": {
       "daily": true
     },
     "/vendor/claw-cloud": {
-      "hash": "f8102157d2a117ac",
+      "hash": "d003b67ec3df8a67",
       "changed": "2026-11-30"
     },
     "/vendor/clerk": {
-      "hash": "ce81bcfd82edcb48",
+      "hash": "748547b6ef062d02",
       "changed": "2026-11-30"
     },
     "/vendor/clevebrush-com": {
-      "hash": "0243cff6c7e2fa83",
+      "hash": "3469fc662af4d581",
       "changed": "2026-11-30"
     },
     "/vendor/clever-bootstrap-program": {
-      "hash": "2a724fd98b141b55",
+      "hash": "0a0633ef0bb23630",
       "changed": "2026-11-30"
     },
     "/vendor/clever-cloud": {
       "daily": true
     },
     "/vendor/clickup": {
-      "hash": "a73708e49296b555",
+      "hash": "0c6766ff6d28c5c3",
       "changed": "2026-11-30"
     },
     "/vendor/clickup-com": {
-      "hash": "1ffdbbb7ca630b9a",
+      "hash": "e1362c761c4e1e32",
       "changed": "2026-11-30"
     },
     "/vendor/clicky": {
-      "hash": "a913206035881d5a",
+      "hash": "763dd1fa1ffb9f82",
       "changed": "2026-11-30"
     },
     "/vendor/cline": {
-      "hash": "1c503b9eeb11be63",
+      "hash": "6159186c522efad4",
       "changed": "2026-11-30"
     },
     "/vendor/clockify": {
-      "hash": "1f913071193f00dc",
+      "hash": "607663fb60761bef",
       "changed": "2026-11-30"
     },
     "/vendor/clockwork-micro": {
-      "hash": "22de731c267971ba",
+      "hash": "1b9bbcf7a0adc64e",
       "changed": "2026-11-30"
     },
     "/vendor/cloud-66": {
-      "hash": "db394913a73e1257",
+      "hash": "01dbe58584a6278f",
       "changed": "2026-11-30"
     },
     "/vendor/cloud-iam": {
-      "hash": "a6ecde8bc4f2d414",
+      "hash": "dd5b80f3804f7c70",
       "changed": "2026-11-30"
     },
     "/vendor/cloudamqp": {
-      "hash": "e085580bcdcfcb2f",
+      "hash": "be538fb8f40a9772",
       "changed": "2026-11-30"
     },
     "/vendor/cloudconvert-com": {
-      "hash": "d2179f4749df8471",
+      "hash": "0103ccfa6fd80c2f",
       "changed": "2026-11-30"
     },
     "/vendor/cloudcraft": {
-      "hash": "ae7cee1ff569040c",
+      "hash": "f074e8500caf69db",
       "changed": "2026-11-30"
     },
     "/vendor/clouddev": {
-      "hash": "562c5daf52e6ba30",
+      "hash": "cc415cb51e6dfd96",
       "changed": "2026-11-30"
     },
     "/vendor/cloudflare-ai-search": {
@@ -5397,18 +5397,18 @@
       "daily": true
     },
     "/vendor/cloudflare-mesh": {
-      "hash": "7cbfe176b6e79e3d",
+      "hash": "4d96969ce3ad90a5",
       "changed": "2026-11-30"
     },
     "/vendor/cloudflare-pages": {
       "daily": true
     },
     "/vendor/cloudflare-queues": {
-      "hash": "981a5e3e368c19f6",
+      "hash": "73cb0ad43dd55271",
       "changed": "2026-11-30"
     },
     "/vendor/cloudflare-r2": {
-      "hash": "8b94ccd4bee72de5",
+      "hash": "1f8c5bcf5986619c",
       "changed": "2026-11-30"
     },
     "/vendor/cloudflare-sandboxes": {
@@ -5418,7 +5418,7 @@
       "daily": true
     },
     "/vendor/cloudflare-warp": {
-      "hash": "4d06845b281bdf3e",
+      "hash": "b011cd28c3f0fbdc",
       "changed": "2026-11-30"
     },
     "/vendor/cloudflare-workers": {
@@ -5428,125 +5428,125 @@
       "daily": true
     },
     "/vendor/cloudinary": {
-      "hash": "5e649523bb9e4451",
+      "hash": "7c51a05c4b39b0a9",
       "changed": "2026-11-30"
     },
     "/vendor/cloudmersive": {
-      "hash": "00121b154c39e04a",
+      "hash": "aa219456aa165748",
       "changed": "2026-11-30"
     },
     "/vendor/cloudns": {
-      "hash": "3a1d761992d3dee1",
+      "hash": "84348486941d3295",
       "changed": "2026-11-30"
     },
     "/vendor/cmyk-pantone": {
-      "hash": "f23046a213a2f148",
+      "hash": "a09192fdf1d80f06",
       "changed": "2026-11-30"
     },
     "/vendor/cname-dev": {
-      "hash": "53acf16fa398498f",
+      "hash": "ea19dd309c72a951",
       "changed": "2026-11-30"
     },
     "/vendor/cocalc-com": {
-      "hash": "6f671643d884698d",
+      "hash": "5a93e04612f303b0",
       "changed": "2026-11-30"
     },
     "/vendor/cockroachdb": {
       "daily": true
     },
     "/vendor/coda": {
-      "hash": "5091ee442bd7cd5d",
+      "hash": "c67fd09d26fc56e7",
       "changed": "2026-11-30"
     },
     "/vendor/codacy-com": {
-      "hash": "dacb346786f2a2a1",
+      "hash": "f07ab9e31bb2bae8",
       "changed": "2026-11-30"
     },
     "/vendor/code-blocks": {
-      "hash": "65544497c1ae3345",
+      "hash": "0eee42d0aeb4d0ed",
       "changed": "2026-11-30"
     },
     "/vendor/code-cs50-io": {
-      "hash": "d9e821cbd121c7f6",
+      "hash": "162666bf50ddfb52",
       "changed": "2026-11-30"
     },
     "/vendor/code-time": {
-      "hash": "5f297ca12689aa63",
+      "hash": "23e3f558a2312248",
       "changed": "2026-11-30"
     },
     "/vendor/codeac-io": {
-      "hash": "67f5fe13720df11d",
+      "hash": "bab3eb62d811916c",
       "changed": "2026-11-30"
     },
     "/vendor/codeberg": {
-      "hash": "7d6bb32e9bf65e75",
+      "hash": "0315570e173737d0",
       "changed": "2026-11-30"
     },
     "/vendor/codecov": {
-      "hash": "a41d0983289c504c",
+      "hash": "9681f8cdad5f09f5",
       "changed": "2026-11-30"
     },
     "/vendor/codedthemes": {
-      "hash": "033d61fa163ba2e4",
+      "hash": "3b050831a69c401f",
       "changed": "2026-11-30"
     },
     "/vendor/codefactor": {
-      "hash": "141394f3c0601a3f",
+      "hash": "ceb646113f48c129",
       "changed": "2026-11-30"
     },
     "/vendor/codefresh": {
-      "hash": "fa50beaa1b55c330",
+      "hash": "64949625d6506b00",
       "changed": "2026-11-30"
     },
     "/vendor/codehooks-io": {
       "daily": true
     },
     "/vendor/codekeep": {
-      "hash": "49939e0bd622adc6",
+      "hash": "bdaf88f2ce95618c",
       "changed": "2026-11-30"
     },
     "/vendor/codemagic": {
-      "hash": "62823500e60595ec",
+      "hash": "3331b21927649507",
       "changed": "2026-11-30"
     },
     "/vendor/codemyui": {
-      "hash": "dfe264af9a910a22",
+      "hash": "681ef9f780d43107",
       "changed": "2026-11-30"
     },
     "/vendor/codenameone-com": {
-      "hash": "8b7457abdaec3c48",
+      "hash": "991914da5218010b",
       "changed": "2026-11-30"
     },
     "/vendor/codepen-io": {
-      "hash": "d8f248d2895b3dfa",
+      "hash": "61c868cdb234d29c",
       "changed": "2026-11-30"
     },
     "/vendor/codepng": {
-      "hash": "c66dab41e01ce237",
+      "hash": "9d13d4c4ce1a586d",
       "changed": "2026-11-30"
     },
     "/vendor/codeql": {
-      "hash": "2127252510d7dc7a",
+      "hash": "e3c4334e9df377bd",
       "changed": "2026-11-30"
     },
     "/vendor/coder": {
-      "hash": "a9d7830e666cea8f",
+      "hash": "318cbf5e1f1bbd19",
       "changed": "2026-11-30"
     },
     "/vendor/coderabbit-ai": {
-      "hash": "709d2c107ed4bc6b",
+      "hash": "c9843f3741606e5c",
       "changed": "2026-11-30"
     },
     "/vendor/codesandbox-io": {
-      "hash": "7014a1728fe090b4",
+      "hash": "2040575955c978aa",
       "changed": "2026-11-30"
     },
     "/vendor/codetoimage": {
-      "hash": "35256c7f5bd09687",
+      "hash": "b8ea2fa156d91597",
       "changed": "2026-11-30"
     },
     "/vendor/codspeed": {
-      "hash": "791b6c63f77b7f6b",
+      "hash": "dfb16a53753c5ce5",
       "changed": "2026-11-30"
     },
     "/vendor/cognee": {
@@ -5556,261 +5556,261 @@
       "daily": true
     },
     "/vendor/coinmarketcap": {
-      "hash": "4702d9fb783bb592",
+      "hash": "87f69289f6d9496a",
       "changed": "2026-11-30"
     },
     "/vendor/colorkit": {
-      "hash": "55da16a0f49322c1",
+      "hash": "683cf3459e99cd92",
       "changed": "2026-11-30"
     },
     "/vendor/comet-ml": {
       "daily": true
     },
     "/vendor/compare-json": {
-      "hash": "72cc6d25a93e22a7",
+      "hash": "4a00c7ffb1bdda70",
       "changed": "2026-11-30"
     },
     "/vendor/composio": {
-      "hash": "f06afce2f195eb87",
+      "hash": "c64e24abfd265c09",
       "changed": "2026-11-30"
     },
     "/vendor/configcat": {
-      "hash": "4560b5e1f5bd9a74",
+      "hash": "b1fc37d31405b342",
       "changed": "2026-11-30"
     },
     "/vendor/connectycube-com": {
-      "hash": "a704909d24e1afdb",
+      "hash": "9ca439cd0cb1fb25",
       "changed": "2026-11-30"
     },
     "/vendor/container-registry-service": {
-      "hash": "8159f87e5654d0b6",
+      "hash": "e81a240af260aae9",
       "changed": "2026-11-30"
     },
     "/vendor/contentful": {
-      "hash": "449e3151c39c4de5",
+      "hash": "7d76d6adfef20743",
       "changed": "2026-11-30"
     },
     "/vendor/conversion-tools": {
-      "hash": "5ceee42f2751bd0a",
+      "hash": "756c61a4579fe154",
       "changed": "2026-11-30"
     },
     "/vendor/convex": {
       "daily": true
     },
     "/vendor/conveyor-cloud": {
-      "hash": "d39c774107b6d247",
+      "hash": "8a3bc188ff4c65b6",
       "changed": "2026-11-30"
     },
     "/vendor/coolify": {
-      "hash": "b265faec998e03bd",
+      "hash": "2cf78b8e229eb13b",
       "changed": "2026-11-30"
     },
     "/vendor/coolors": {
-      "hash": "0d265460d14f6c45",
+      "hash": "e03eeac57c33900f",
       "changed": "2026-11-30"
     },
     "/vendor/copr-fedorainfracloud-org": {
-      "hash": "6c9d63c6d3e2f666",
+      "hash": "d9e9ab714f08b889",
       "changed": "2026-11-30"
     },
     "/vendor/core-web-vitals-history": {
-      "hash": "9455e5b1c0351762",
+      "hash": "7b6541924b3b4e6d",
       "changed": "2026-11-30"
     },
     "/vendor/corgea": {
-      "hash": "5bcbfea784cbc38f",
+      "hash": "86193679ec5d2284",
       "changed": "2026-11-30"
     },
     "/vendor/cors-tester": {
-      "hash": "1b5eb5584cff11e7",
+      "hash": "342e4549cc3f37d1",
       "changed": "2026-11-30"
     },
     "/vendor/cosmic": {
-      "hash": "247a079970b75470",
+      "hash": "fc9d77256af7e475",
       "changed": "2026-11-30"
     },
     "/vendor/couchbase-capella": {
       "daily": true
     },
     "/vendor/counter-dev": {
-      "hash": "66d4fc350874fc21",
+      "hash": "171dd1507216d797",
       "changed": "2026-11-30"
     },
     "/vendor/country-state-city-microservice-api": {
-      "hash": "1cb86cc1d5d6168d",
+      "hash": "be42c06fddc1befb",
       "changed": "2026-11-30"
     },
     "/vendor/coupler": {
-      "hash": "6576f21d6100a343",
+      "hash": "94621fe107ba3e05",
       "changed": "2026-11-30"
     },
     "/vendor/courier-com": {
-      "hash": "313e1e66dda76f0f",
+      "hash": "c616e38302657a6d",
       "changed": "2026-11-30"
     },
     "/vendor/coursera": {
-      "hash": "603b31c6ba24d99a",
+      "hash": "faca968ed8fa1082",
       "changed": "2026-11-30"
     },
     "/vendor/coveralls-io": {
-      "hash": "693e4dfaa5c0f3ed",
+      "hash": "dffbc27fb6825692",
       "changed": "2026-11-30"
     },
     "/vendor/craftmypdf": {
-      "hash": "72a6df00344cfc3d",
+      "hash": "982d78e6a9ebd567",
       "changed": "2026-11-30"
     },
     "/vendor/cratedb": {
       "daily": true
     },
     "/vendor/crisp": {
-      "hash": "cbef0171cc66887e",
+      "hash": "62920bf810f89f1a",
       "changed": "2026-11-30"
     },
     "/vendor/cron-job-org": {
-      "hash": "d724885699452569",
+      "hash": "7c46367319a26c5d",
       "changed": "2026-11-30"
     },
     "/vendor/cronhooks": {
-      "hash": "922e0a57f38949c4",
+      "hash": "22b379b70133ddff",
       "changed": "2026-11-30"
     },
     "/vendor/cronitor": {
       "daily": true
     },
     "/vendor/crosswork": {
-      "hash": "a6b367b3b78b2358",
+      "hash": "432269e3e9b9f887",
       "changed": "2026-11-30"
     },
     "/vendor/crowdin": {
-      "hash": "9962cc545e8d3cab",
+      "hash": "e58b41b5a2fd46d9",
       "changed": "2026-11-30"
     },
     "/vendor/crypteron-com": {
-      "hash": "1926b938c60a937a",
+      "hash": "97d80c082f386b47",
       "changed": "2026-11-30"
     },
     "/vendor/crystallize": {
-      "hash": "6121d0b471d15733",
+      "hash": "21ef11a3adfd5c1d",
       "changed": "2026-11-30"
     },
     "/vendor/css-glass": {
-      "hash": "ae1adda283c04b2c",
+      "hash": "1d4d772e8597db75",
       "changed": "2026-11-30"
     },
     "/vendor/css-gradient-com": {
-      "hash": "76629904f2568956",
+      "hash": "bd5e917f8ff88c2d",
       "changed": "2026-11-30"
     },
     "/vendor/cstate": {
-      "hash": "450cb92e3d3714c7",
+      "hash": "625e79d8212aa74f",
       "changed": "2026-11-30"
     },
     "/vendor/cube": {
-      "hash": "d9591723146d70f8",
+      "hash": "e053cecdcc3f7a46",
       "changed": "2026-11-30"
     },
     "/vendor/curlhub": {
-      "hash": "da2b252cd0de7905",
+      "hash": "9ac2c9c9babab328",
       "changed": "2026-11-30"
     },
     "/vendor/currencyapi": {
-      "hash": "fad94e43fdcdd215",
+      "hash": "9a4f57f69a11162e",
       "changed": "2026-11-30"
     },
     "/vendor/currencyfreaks": {
-      "hash": "952f2338030cf489",
+      "hash": "af17081a075a4083",
       "changed": "2026-11-30"
     },
     "/vendor/currencylayer": {
-      "hash": "4f80b4de3ee4ac6a",
+      "hash": "3467add9a80f7303",
       "changed": "2026-11-30"
     },
     "/vendor/currencyscoop": {
-      "hash": "80d4f6a2014a0b06",
+      "hash": "c62a0a1abc899ca6",
       "changed": "2026-11-30"
     },
     "/vendor/cursor": {
       "daily": true
     },
     "/vendor/customjs": {
-      "hash": "13061e39a6159656",
+      "hash": "0152f32d8fddec8c",
       "changed": "2026-11-30"
     },
     "/vendor/cyberchef": {
-      "hash": "e1ee23560be2044c",
+      "hash": "1232e6681dc176d3",
       "changed": "2026-11-30"
     },
     "/vendor/cypress-cloud": {
-      "hash": "d7393e46fd3ee68b",
+      "hash": "87ba58a6cd63af87",
       "changed": "2026-11-30"
     },
     "/vendor/dadroit-v-web": {
-      "hash": "9d1ced34959b5c23",
+      "hash": "e42c53b1a3ad8843",
       "changed": "2026-11-30"
     },
     "/vendor/daestro": {
       "daily": true
     },
     "/vendor/daily-co": {
-      "hash": "652878768e4d076c",
+      "hash": "0320b642fc094d84",
       "changed": "2026-11-30"
     },
     "/vendor/daisyui": {
-      "hash": "baa2dc88dc427096",
+      "hash": "a113396b922ce3c7",
       "changed": "2026-11-30"
     },
     "/vendor/dappling-network": {
       "daily": true
     },
     "/vendor/data-fetcher": {
-      "hash": "49809fe6efac773b",
+      "hash": "7f10d20c1172f074",
       "changed": "2026-11-30"
     },
     "/vendor/data-miner": {
-      "hash": "570f86b78cfaf83a",
+      "hash": "955ff22ff6b37805",
       "changed": "2026-11-30"
     },
     "/vendor/databricks-lakeflow-connect": {
-      "hash": "a2b7f830c7c09dac",
+      "hash": "32a7d47490b5d0f6",
       "changed": "2026-11-30"
     },
     "/vendor/datadog": {
       "daily": true
     },
     "/vendor/dataimporter-io": {
-      "hash": "88eb3c3c591a9ac7",
+      "hash": "8ac3d278306c3374",
       "changed": "2026-11-30"
     },
     "/vendor/datalore": {
-      "hash": "78e48e303223c3c1",
+      "hash": "cd849cee84b15fda",
       "changed": "2026-11-30"
     },
     "/vendor/datelist-io": {
-      "hash": "84d0c51942c6712f",
+      "hash": "df705501baf06a66",
       "changed": "2026-11-30"
     },
     "/vendor/datocms": {
-      "hash": "c965be428e9b1c6c",
+      "hash": "0df6cd40f1984015",
       "changed": "2026-11-30"
     },
     "/vendor/datree": {
-      "hash": "c85f248f8099cf87",
+      "hash": "d1e3ed434d2b2b02",
       "changed": "2026-11-30"
     },
     "/vendor/davinci-resolve": {
-      "hash": "11376cf581d92190",
+      "hash": "6bcc05ab007ac0f4",
       "changed": "2026-11-30"
     },
     "/vendor/daytona": {
       "daily": true
     },
     "/vendor/db-designer": {
-      "hash": "73082a167f8705f8",
+      "hash": "12514e62c96d0a18",
       "changed": "2026-11-30"
     },
     "/vendor/db-ip": {
-      "hash": "6a057513306b2718",
+      "hash": "2ba42cec0761a454",
       "changed": "2026-11-30"
     },
     "/vendor/dbos": {
@@ -5820,316 +5820,316 @@
       "daily": true
     },
     "/vendor/debugmail-io": {
-      "hash": "9337358ebbf8471a",
+      "hash": "e5cf63b6d3aafb55",
       "changed": "2026-11-30"
     },
     "/vendor/deepar": {
-      "hash": "1b2dc7cfedf72d25",
+      "hash": "585033adf4854f2a",
       "changed": "2026-11-30"
     },
     "/vendor/deepgram": {
       "daily": true
     },
     "/vendor/deepnote": {
-      "hash": "fc7142b55a8fd892",
+      "hash": "cbb4ef8b58aa2dc9",
       "changed": "2026-11-30"
     },
     "/vendor/deepscan-io": {
-      "hash": "fa91912247dcff3d",
+      "hash": "8123d8c8c4b9bcb2",
       "changed": "2026-11-30"
     },
     "/vendor/deepseek-api": {
       "daily": true
     },
     "/vendor/deepsource": {
-      "hash": "ab799b834fd32bfc",
+      "hash": "df61720c4dbe7ceb",
       "changed": "2026-11-30"
     },
     "/vendor/degoo-com": {
-      "hash": "7b45ea2a97f2a99a",
+      "hash": "84236f3cc7514fdf",
       "changed": "2026-11-30"
     },
     "/vendor/deno-deploy": {
       "daily": true
     },
     "/vendor/dependabot": {
-      "hash": "1af63f82c3060548",
+      "hash": "28e5ae7fe2e17d15",
       "changed": "2026-11-30"
     },
     "/vendor/deployhq-com": {
-      "hash": "bf0f393b018269ab",
+      "hash": "f40f29de8d4c1b19",
       "changed": "2026-11-30"
     },
     "/vendor/deployment-io": {
-      "hash": "a0d7fbe257c693bf",
+      "hash": "a7bb4dcd0112cd0c",
       "changed": "2026-11-30"
     },
     "/vendor/descope": {
-      "hash": "0570703806832e8a",
+      "hash": "4e89e7e57bdf1696",
       "changed": "2026-11-30"
     },
     "/vendor/desec": {
-      "hash": "2b6abe154ecc31ba",
+      "hash": "206d937d74f3ecfb",
       "changed": "2026-11-30"
     },
     "/vendor/developers-google-com": {
-      "hash": "4418f75eba88081c",
+      "hash": "c6bcf7f6dbe33ad4",
       "changed": "2026-11-30"
     },
     "/vendor/devin": {
       "daily": true
     },
     "/vendor/devtoollab": {
-      "hash": "208cdcf3fb04df29",
+      "hash": "007995e50c073675",
       "changed": "2026-11-30"
     },
     "/vendor/dhiwise": {
-      "hash": "e3ed12820c5a23dd",
+      "hash": "37674b1acb06feb5",
       "changed": "2026-11-30"
     },
     "/vendor/diagrams-net": {
-      "hash": "c71238a1e1de5c74",
+      "hash": "381fb274288885d9",
       "changed": "2026-11-30"
     },
     "/vendor/diawi": {
-      "hash": "67847ff56b384fcb",
+      "hash": "28e29dba81e2dc0b",
       "changed": "2026-11-30"
     },
     "/vendor/difftext": {
-      "hash": "e655e6741acc061e",
+      "hash": "3bcbd60d6e15aeb5",
       "changed": "2026-11-30"
     },
     "/vendor/digitalocean": {
       "daily": true
     },
     "/vendor/digitalocean-dns": {
-      "hash": "85202649c41c4654",
+      "hash": "070ca84ade3f9eee",
       "changed": "2026-11-30"
     },
     "/vendor/digitalplat": {
-      "hash": "2856ede7769e8c05",
+      "hash": "eb9a2742035f3799",
       "changed": "2026-11-30"
     },
     "/vendor/directus": {
-      "hash": "bfe9b77da06e4983",
+      "hash": "6924cfc8d7ba61c1",
       "changed": "2026-11-30"
     },
     "/vendor/discord": {
-      "hash": "8f72b824754c0c8c",
+      "hash": "e885ea9338a8a1e4",
       "changed": "2026-11-30"
     },
     "/vendor/discord-api": {
-      "hash": "59c504f775952371",
+      "hash": "0eeb3ef12465c62c",
       "changed": "2026-11-30"
     },
     "/vendor/disease-sh": {
-      "hash": "6eb593b1e400b85a",
+      "hash": "87fb60c905a5f8ed",
       "changed": "2026-11-30"
     },
     "/vendor/dj-checkup": {
-      "hash": "06c4b8d57fba9c5a",
+      "hash": "f1fa893dd1891c57",
       "changed": "2026-11-30"
     },
     "/vendor/dkimvalidator-com": {
-      "hash": "7d22b237f9804235",
+      "hash": "d8cfb15b36e9341a",
       "changed": "2026-11-30"
     },
     "/vendor/dnsexit": {
-      "hash": "8d540f5221129c97",
+      "hash": "71909e043743363c",
       "changed": "2026-11-30"
     },
     "/vendor/dnspod-com": {
-      "hash": "d4950bb4eccd4bdc",
+      "hash": "baff93903734c28b",
       "changed": "2026-11-30"
     },
     "/vendor/docbeacon": {
-      "hash": "615acd1ca4106312",
+      "hash": "80090d064269acef",
       "changed": "2026-11-30"
     },
     "/vendor/docker-hub": {
       "daily": true
     },
     "/vendor/docusaurus": {
-      "hash": "91fce8626baf4923",
+      "hash": "77f891640c8d4ad9",
       "changed": "2026-11-30"
     },
     "/vendor/doczilla": {
-      "hash": "62d6b9ef94206820",
+      "hash": "b62ecd570a5a2946",
       "changed": "2026-11-30"
     },
     "/vendor/domain-forward": {
-      "hash": "93f0131c3da44dd7",
+      "hash": "46fffd0b81c50098",
       "changed": "2026-11-30"
     },
     "/vendor/domcloud-co": {
       "daily": true
     },
     "/vendor/doppio": {
-      "hash": "ddcea935370cce7e",
+      "hash": "1f9c89bb88958875",
       "changed": "2026-11-30"
     },
     "/vendor/doppler": {
-      "hash": "bf92ce5a66bde6f7",
+      "hash": "41e3674277b47fb0",
       "changed": "2026-11-30"
     },
     "/vendor/dotenv": {
-      "hash": "6bf37adf059a9b61",
+      "hash": "8fdad0db4d6ab07d",
       "changed": "2026-11-30"
     },
     "/vendor/downtimemonkey-com": {
       "daily": true
     },
     "/vendor/drawdb": {
-      "hash": "b3839a5f0786bf38",
+      "hash": "77aaa90014e40c5b",
       "changed": "2026-11-30"
     },
     "/vendor/drift-for-early-stage-startups": {
-      "hash": "ca4e518543d09630",
+      "hash": "30ea874a493326bc",
       "changed": "2026-11-30"
     },
     "/vendor/drone-ci": {
-      "hash": "9f45412961831555",
+      "hash": "eaf618f8f044ffd6",
       "changed": "2026-11-30"
     },
     "/vendor/dropbox": {
-      "hash": "500b861db8ddd7e0",
+      "hash": "6ce93387e6488696",
       "changed": "2026-11-30"
     },
     "/vendor/dropshare": {
-      "hash": "86cfa82ec094028c",
+      "hash": "34ae7b9c557ed3a8",
       "changed": "2026-11-30"
     },
     "/vendor/dub-co": {
-      "hash": "93c447b5cfe2d834",
+      "hash": "31145caa34c73960",
       "changed": "2026-11-30"
     },
     "/vendor/duckdns-org": {
-      "hash": "ec6dfa98d555f4b2",
+      "hash": "09bfb657e6261393",
       "changed": "2026-11-30"
     },
     "/vendor/duckly": {
-      "hash": "9700dbc8fc251126",
+      "hash": "e3f77fba8f9ee57d",
       "changed": "2026-11-30"
     },
     "/vendor/duo-com": {
-      "hash": "ac06fd481517fd33",
+      "hash": "62f15cb2a3184965",
       "changed": "2026-11-30"
     },
     "/vendor/duolingo": {
-      "hash": "e6f4e79d56c76870",
+      "hash": "f1015fb38b86f42d",
       "changed": "2026-11-30"
     },
     "/vendor/dwh-dev": {
-      "hash": "29ee062745e7692f",
+      "hash": "12bda1220f3b63bb",
       "changed": "2026-11-30"
     },
     "/vendor/dynamicdocs": {
-      "hash": "5ad472e991a0a0f2",
+      "hash": "53a0266b6e42ef62",
       "changed": "2026-11-30"
     },
     "/vendor/dynamodb-local": {
-      "hash": "c2dcb83ca7ff609f",
+      "hash": "65b9325eebe03263",
       "changed": "2026-11-30"
     },
     "/vendor/dynv6-com": {
-      "hash": "1aaa4c2a4302a5a7",
+      "hash": "e52bddb9356b4b00",
       "changed": "2026-11-30"
     },
     "/vendor/e2b": {
       "daily": true
     },
     "/vendor/easyretro-io": {
-      "hash": "fdb2355c28084ca3",
+      "hash": "cad327ca435094af",
       "changed": "2026-11-30"
     },
     "/vendor/eclipse-che": {
-      "hash": "cb1e233a6628a026",
+      "hash": "a70fa25f477a9319",
       "changed": "2026-11-30"
     },
     "/vendor/economize-cloud": {
-      "hash": "c6ee76ae4aea4451",
+      "hash": "d97286797e39ae91",
       "changed": "2026-11-30"
     },
     "/vendor/edx": {
-      "hash": "3d6b59b46388859f",
+      "hash": "616cbfac373308d7",
       "changed": "2026-11-30"
     },
     "/vendor/elastic": {
       "daily": true
     },
     "/vendor/elasticmq": {
-      "hash": "f260c507f81548e6",
+      "hash": "3cc5651df06536e7",
       "changed": "2026-11-30"
     },
     "/vendor/element-io": {
-      "hash": "3ad3eb4bdd6d500a",
+      "hash": "2ac77726d34e29f9",
       "changed": "2026-11-30"
     },
     "/vendor/elevenlabs": {
-      "hash": "73efc9a88430f00b",
+      "hash": "674cedf99f6f4785",
       "changed": "2026-11-30"
     },
     "/vendor/elmah-io": {
-      "hash": "801b8919b188cdff",
+      "hash": "44088df17111deb9",
       "changed": "2026-11-30"
     },
     "/vendor/emailjs": {
-      "hash": "bd4747a7fc5dcda3",
+      "hash": "a828655604334d07",
       "changed": "2026-11-30"
     },
     "/vendor/emaillabs-io": {
-      "hash": "1a2e96b9ec2b8e0e",
+      "hash": "816cf1d0d4874769",
       "changed": "2026-11-30"
     },
     "/vendor/emailoctopus": {
-      "hash": "a012223ec26d1010",
+      "hash": "48819aef759d504f",
       "changed": "2026-11-30"
     },
     "/vendor/emailvalidation-io": {
-      "hash": "93a9dda1e6274f38",
+      "hash": "4625ef43347ca465",
       "changed": "2026-11-30"
     },
     "/vendor/embed-ly": {
-      "hash": "30f02e8cbf304fab",
+      "hash": "4e50f7c547382d21",
       "changed": "2026-11-30"
     },
     "/vendor/embrace": {
-      "hash": "5a39e7c82390f501",
+      "hash": "70a8b89900406f92",
       "changed": "2026-11-30"
     },
     "/vendor/emqx-serverless": {
-      "hash": "e047c5cad27fb0b7",
+      "hash": "26b0a81e1ce10afa",
       "changed": "2026-11-30"
     },
     "/vendor/encore-dev": {
       "daily": true
     },
     "/vendor/engage": {
-      "hash": "16e1bd0b90770d34",
+      "hash": "629872b812b0df83",
       "changed": "2026-11-30"
     },
     "/vendor/engagespot-co": {
-      "hash": "bd37ea893cbdb0b9",
+      "hash": "4d1a7d4e97f1f5bc",
       "changed": "2026-11-30"
     },
     "/vendor/ente": {
-      "hash": "8f835b24c250faa5",
+      "hash": "cd3668bb00afa7c7",
       "changed": "2026-11-30"
     },
     "/vendor/esm-sh": {
-      "hash": "da579038a4acf87f",
+      "hash": "50ed8b274575e55e",
       "changed": "2026-11-30"
     },
     "/vendor/etherealmail": {
-      "hash": "7deeafe3f1728079",
+      "hash": "3dcddc60f0a87593",
       "changed": "2026-11-30"
     },
     "/vendor/etlr": {
-      "hash": "acc64c85457e69eb",
+      "hash": "ca0ed1c0f5b5c102",
       "changed": "2026-11-30"
     },
     "/vendor/evernote": {
-      "hash": "45334c53832c3447",
+      "hash": "f9ebe23295c2e520",
       "changed": "2026-11-30"
     },
     "/vendor/everystep-automation-com": {
@@ -6139,105 +6139,105 @@
       "daily": true
     },
     "/vendor/exa-for-startups": {
-      "hash": "b25587295a911329",
+      "hash": "94da7a669b05d878",
       "changed": "2026-11-30"
     },
     "/vendor/excalidraw": {
-      "hash": "411cdbfab4dfc726",
+      "hash": "09a6ae122b8b3f0f",
       "changed": "2026-11-30"
     },
     "/vendor/exceptionless": {
-      "hash": "9778bf65c8e3d365",
+      "hash": "1b340e2ec10a6afa",
       "changed": "2026-11-30"
     },
     "/vendor/exchangerate-api-com": {
-      "hash": "4203d7f954b47abe",
+      "hash": "07884ea3b805b870",
       "changed": "2026-11-30"
     },
     "/vendor/exif-editor": {
-      "hash": "1c676d60e5738ea6",
+      "hash": "d5e0cfae6327edf6",
       "changed": "2026-11-30"
     },
     "/vendor/expensify": {
-      "hash": "644bdc09f46e8a59",
+      "hash": "60c575372c6296d1",
       "changed": "2026-11-30"
     },
     "/vendor/expo": {
-      "hash": "85850ef121400785",
+      "hash": "a587b8cd3f432739",
       "changed": "2026-11-30"
     },
     "/vendor/export-sdk": {
-      "hash": "90652f15606ba47f",
+      "hash": "e086038704c8376f",
       "changed": "2026-11-30"
     },
     "/vendor/expose": {
-      "hash": "b68045ab04032df8",
+      "hash": "7f48332779a1f849",
       "changed": "2026-11-30"
     },
     "/vendor/extendsclass": {
-      "hash": "dea39260a5ec58bb",
+      "hash": "e5ef7148926f4a08",
       "changed": "2026-11-30"
     },
     "/vendor/fabform": {
-      "hash": "d56385676cb85807",
+      "hash": "0dee340141fed99c",
       "changed": "2026-11-30"
     },
     "/vendor/falco": {
-      "hash": "4ea266c34f5f2f41",
+      "hash": "383b012bd14d640d",
       "changed": "2026-11-30"
     },
     "/vendor/fastly": {
-      "hash": "53712309bc86cdca",
+      "hash": "16656c2afe30be7f",
       "changed": "2026-11-30"
     },
     "/vendor/feathery": {
-      "hash": "5b57ebea57e235ed",
+      "hash": "1127c96a754a780f",
       "changed": "2026-11-30"
     },
     "/vendor/feedback-fish": {
-      "hash": "a11d7ee977ff62d1",
+      "hash": "a67730a950397fba",
       "changed": "2026-11-30"
     },
     "/vendor/feedbear": {
-      "hash": "750655c15b4007fe",
+      "hash": "f2551b19eaa415a8",
       "changed": "2026-11-30"
     },
     "/vendor/fibery": {
-      "hash": "d2002fb254577c5d",
+      "hash": "55de51a84780100c",
       "changed": "2026-11-30"
     },
     "/vendor/fibo": {
-      "hash": "4ed5250636f10755",
+      "hash": "ec3b1e50725347fa",
       "changed": "2026-11-30"
     },
     "/vendor/figma": {
-      "hash": "feaf5f41c8210b39",
+      "hash": "1e1726cc8858658b",
       "changed": "2026-11-30"
     },
     "/vendor/file-io": {
-      "hash": "e1ab69b4199ce317",
+      "hash": "1fa838569ddc83f3",
       "changed": "2026-11-30"
     },
     "/vendor/filebase": {
-      "hash": "c86a4860904f97f7",
+      "hash": "6d48611a53ed2b5b",
       "changed": "2026-11-30"
     },
     "/vendor/filess-io": {
       "daily": true
     },
     "/vendor/financial-data": {
-      "hash": "ab606d9326e93d40",
+      "hash": "46713328bef59e02",
       "changed": "2026-11-30"
     },
     "/vendor/fingerprint": {
-      "hash": "eab049f4f41d8fd5",
+      "hash": "d50bbee10cd0e634",
       "changed": "2026-11-30"
     },
     "/vendor/firebase": {
       "daily": true
     },
     "/vendor/firecrawl": {
-      "hash": "1b010572a8e59c4d",
+      "hash": "7f9daef60c9cd958",
       "changed": "2026-11-30"
     },
     "/vendor/fireworks-ai": {
@@ -6247,47 +6247,47 @@
       "daily": true
     },
     "/vendor/fivetran-activations": {
-      "hash": "6f36914d653acc29",
+      "hash": "dd50b137c241edde",
       "changed": "2026-11-30"
     },
     "/vendor/fizzy": {
-      "hash": "23329fa9567b3f7b",
+      "hash": "aaeb0d69db9738fb",
       "changed": "2026-11-30"
     },
     "/vendor/flagsmith": {
-      "hash": "bce71bb305203e86",
+      "hash": "50fca2673db7b7db",
       "changed": "2026-11-30"
     },
     "/vendor/flat-social": {
-      "hash": "93fe037a45f69e1b",
+      "hash": "11c3be70354ff716",
       "changed": "2026-11-30"
     },
     "/vendor/flickr": {
-      "hash": "f1cd612e02da8153",
+      "hash": "6616c7999d9db4ee",
       "changed": "2026-11-30"
     },
     "/vendor/float-ui": {
-      "hash": "47aa012a77a368e0",
+      "hash": "3782a2ab0a951a3e",
       "changed": "2026-11-30"
     },
     "/vendor/floci": {
-      "hash": "138e4905e4623e2a",
+      "hash": "048af6176cb4ca6b",
       "changed": "2026-11-30"
     },
     "/vendor/flock-com": {
-      "hash": "d8a6b0d736dec922",
+      "hash": "509bdb1e1a50dcf2",
       "changed": "2026-11-30"
     },
     "/vendor/flows": {
-      "hash": "98160ff792ab3f25",
+      "hash": "32967072aa1af419",
       "changed": "2026-11-30"
     },
     "/vendor/flutlab": {
-      "hash": "cf79bc4976121b9f",
+      "hash": "685e38c832888827",
       "changed": "2026-11-30"
     },
     "/vendor/flutter-flow": {
-      "hash": "ca3961687f260bed",
+      "hash": "8d749fd51b50d004",
       "changed": "2026-11-30"
     },
     "/vendor/fly-io": {
@@ -6297,236 +6297,236 @@
       "daily": true
     },
     "/vendor/flyon-ui": {
-      "hash": "56d072c7434efb20",
+      "hash": "5521278cf6065323",
       "changed": "2026-11-30"
     },
     "/vendor/forgecode": {
-      "hash": "3ff54261a34b970f",
+      "hash": "8afa43f0c995a240",
       "changed": "2026-11-30"
     },
     "/vendor/form-taxi": {
-      "hash": "c9c9284ee6148d2b",
+      "hash": "fb225a31e9a15185",
       "changed": "2026-11-30"
     },
     "/vendor/format-express": {
-      "hash": "5b2b164c5eaf6602",
+      "hash": "563a017eda851b64",
       "changed": "2026-11-30"
     },
     "/vendor/formatjsononline-com": {
-      "hash": "7434697946ff6ccc",
+      "hash": "dc87eed2a92967e6",
       "changed": "2026-11-30"
     },
     "/vendor/formbricks": {
-      "hash": "5b85d94c9c734cc4",
+      "hash": "e391d1e1e6c64ac3",
       "changed": "2026-11-30"
     },
     "/vendor/formcarry-com": {
-      "hash": "281352367ca1e2ce",
+      "hash": "8ce3abe672694c56",
       "changed": "2026-11-30"
     },
     "/vendor/formester-com": {
-      "hash": "e3f43dd73dd6423c",
+      "hash": "384ac2328312a4eb",
       "changed": "2026-11-30"
     },
     "/vendor/formkeep-com": {
-      "hash": "ad02e21e51e07177",
+      "hash": "fd0bcf47c2745701",
       "changed": "2026-11-30"
     },
     "/vendor/formlets-com": {
-      "hash": "07c58f995a03bab2",
+      "hash": "173b90e682d1a859",
       "changed": "2026-11-30"
     },
     "/vendor/formspark-io": {
-      "hash": "72a1e4fa98b74c8d",
+      "hash": "bd19c29876795e12",
       "changed": "2026-11-30"
     },
     "/vendor/formspree": {
-      "hash": "d5fc8f6d6a0e4936",
+      "hash": "d743004000fb83f8",
       "changed": "2026-11-30"
     },
     "/vendor/formsubmit-co": {
-      "hash": "c7482d2cca324c19",
+      "hash": "b0b4baeecc94ca2a",
       "changed": "2026-11-30"
     },
     "/vendor/formware-io": {
-      "hash": "615d776a3ad66bc1",
+      "hash": "feba87602e85a597",
       "changed": "2026-11-30"
     },
     "/vendor/forwardemail-net": {
-      "hash": "245137b2453410bb",
+      "hash": "b69c718034314793",
       "changed": "2026-11-30"
     },
     "/vendor/fossa": {
-      "hash": "29a183abd08a4350",
+      "hash": "31b08bf6824dcdb6",
       "changed": "2026-11-30"
     },
     "/vendor/foursquare": {
-      "hash": "c23edfe9ae037b66",
+      "hash": "5a17b987a25c4411",
       "changed": "2026-11-30"
     },
     "/vendor/framagit-org": {
-      "hash": "0bd6401b312e42ad",
+      "hash": "55ca03b12085074f",
       "changed": "2026-11-30"
     },
     "/vendor/framer-com": {
-      "hash": "9a0b73bee5f8cf4e",
+      "hash": "08a4e95790a7b9c5",
       "changed": "2026-11-30"
     },
     "/vendor/fraudlabs-pro": {
-      "hash": "89bc1ba987efb915",
+      "hash": "e6e22ee8cf87aa3e",
       "changed": "2026-11-30"
     },
     "/vendor/free-po-editor": {
-      "hash": "6cca787610312cda",
+      "hash": "e330d5f17d1e924a",
       "changed": "2026-11-30"
     },
     "/vendor/freedcamp-com": {
-      "hash": "93455ede8d92de54",
+      "hash": "f4c60cfb806d88a1",
       "changed": "2026-11-30"
     },
     "/vendor/freedns-afraid-org": {
-      "hash": "c8ff0c9320f53388",
+      "hash": "349ef14579ef48ca",
       "changed": "2026-11-30"
     },
     "/vendor/freeflarum": {
       "daily": true
     },
     "/vendor/freeipapi": {
-      "hash": "0316e05af6a76654",
+      "hash": "437d5ce66a4f3476",
       "changed": "2026-11-30"
     },
     "/vendor/freetools-site": {
-      "hash": "41ea645dd1f54ce2",
+      "hash": "661e084170ba4c44",
       "changed": "2026-11-30"
     },
     "/vendor/freshworks-for-startups": {
-      "hash": "1fc0dfb515a87fcb",
+      "hash": "24b56ec23ca08e1d",
       "changed": "2026-11-30"
     },
     "/vendor/fullstory-com": {
-      "hash": "2a2889b9d5c0fef3",
+      "hash": "68e9bc702813d72c",
       "changed": "2026-11-30"
     },
     "/vendor/fusionauth": {
-      "hash": "ce2385ae316439d1",
+      "hash": "9540dc4d3a2b35e5",
       "changed": "2026-11-30"
     },
     "/vendor/fxratesapi": {
-      "hash": "1f54d65b87adcc75",
+      "hash": "4f52abea199fb794",
       "changed": "2026-11-30"
     },
     "/vendor/gatling": {
-      "hash": "572334cf0a3bb1ed",
+      "hash": "e58dc10167f0ae9c",
       "changed": "2026-11-30"
     },
     "/vendor/gcore-dns": {
-      "hash": "837b08a3ea5f7c5f",
+      "hash": "650a0a59190f5da2",
       "changed": "2026-11-30"
     },
     "/vendor/geekflare-api": {
-      "hash": "d53ab60e791622b2",
+      "hash": "db869ba1d83153b7",
       "changed": "2026-11-30"
     },
     "/vendor/gel": {
-      "hash": "b6a3b8f5782023cf",
+      "hash": "120fedebfce5e88e",
       "changed": "2026-11-30"
     },
     "/vendor/gemfury": {
-      "hash": "84f080c81bbe60c4",
+      "hash": "b8af980e937c75e6",
       "changed": "2026-11-30"
     },
     "/vendor/gemini-cli": {
-      "hash": "9c3a76910350bdfb",
+      "hash": "3cc5c6ec92f26a95",
       "changed": "2026-11-30"
     },
     "/vendor/geoapify-com": {
-      "hash": "2052f794b8f6dc27",
+      "hash": "4752e8ceab7a0df1",
       "changed": "2026-11-30"
     },
     "/vendor/geocodify-com": {
-      "hash": "4b89c97cee5b1625",
+      "hash": "a124d63892187189",
       "changed": "2026-11-30"
     },
     "/vendor/geocodio": {
-      "hash": "17967230633d91b3",
+      "hash": "e55a74f40a38d61d",
       "changed": "2026-11-30"
     },
     "/vendor/geojs-io": {
-      "hash": "8c9866f4360ec253",
+      "hash": "f000600c4aa65c50",
       "changed": "2026-11-30"
     },
     "/vendor/geokeo-api": {
-      "hash": "75e9e31645c73ae7",
+      "hash": "61e5c920b19bf16c",
       "changed": "2026-11-30"
     },
     "/vendor/geolocated-io": {
-      "hash": "dff2e08073b8d31a",
+      "hash": "dbff52d25ae5db52",
       "changed": "2026-11-30"
     },
     "/vendor/gerrithub-io": {
-      "hash": "f00567d4f764d815",
+      "hash": "ebd1d8fcca1fe584",
       "changed": "2026-11-30"
     },
     "/vendor/getinsights-io": {
-      "hash": "d504d39d08758382",
+      "hash": "2583ed2304eafc61",
       "changed": "2026-11-30"
     },
     "/vendor/getpantry-cloud": {
-      "hash": "3a020cf78edf41d1",
+      "hash": "2feda86321c3606f",
       "changed": "2026-11-30"
     },
     "/vendor/getupdraft": {
-      "hash": "3b16407c48904776",
+      "hash": "5efd13fc04850428",
       "changed": "2026-11-30"
     },
     "/vendor/getvm": {
-      "hash": "990478918b3bad39",
+      "hash": "29167792c348f250",
       "changed": "2026-11-30"
     },
     "/vendor/gforge": {
-      "hash": "df53e7955de47208",
+      "hash": "c34cea77b73e22fb",
       "changed": "2026-11-30"
     },
     "/vendor/gigalixir-com": {
       "daily": true
     },
     "/vendor/gimp": {
-      "hash": "dcf6b9a21e936e1e",
+      "hash": "d49445666fbc521a",
       "changed": "2026-11-30"
     },
     "/vendor/gitbook": {
-      "hash": "e7b64d6890d94186",
+      "hash": "68766fb843254f18",
       "changed": "2026-11-30"
     },
     "/vendor/gitdailies": {
-      "hash": "8896a29f4321dbe0",
+      "hash": "ebe5ca34c10db2cf",
       "changed": "2026-11-30"
     },
     "/vendor/gitea": {
-      "hash": "57466ebe92b12201",
+      "hash": "fe91121fbb3614e6",
       "changed": "2026-11-30"
     },
     "/vendor/gitguardian": {
-      "hash": "7733ecbd99c182cd",
+      "hash": "47a9270ae6ebe2f3",
       "changed": "2026-11-30"
     },
     "/vendor/gitgud": {
-      "hash": "3bcb7c6b608b4d94",
+      "hash": "a55c49d8bfa2606a",
       "changed": "2026-11-30"
     },
     "/vendor/github": {
-      "hash": "d2638de4b17104d7",
+      "hash": "a1f015c1cada2ced",
       "changed": "2026-11-30"
     },
     "/vendor/github-actions": {
       "daily": true
     },
     "/vendor/github-codespaces": {
-      "hash": "0aa9e7c5306b4df8",
+      "hash": "b7ac55938fee224d",
       "changed": "2026-11-30"
     },
     "/vendor/github-container-registry": {
-      "hash": "095043fcf2950764",
+      "hash": "9ef1ae3b6250b70d",
       "changed": "2026-11-30"
     },
     "/vendor/github-copilot": {
@@ -6539,107 +6539,107 @@
       "daily": true
     },
     "/vendor/gitlab-ci": {
-      "hash": "125a81e1a47c0f76",
+      "hash": "04b33dccdc842367",
       "changed": "2026-11-30"
     },
     "/vendor/gitleaks": {
-      "hash": "9eac85a8a754bb3f",
+      "hash": "d28a046dce4c0f36",
       "changed": "2026-11-30"
     },
     "/vendor/gitter-im": {
-      "hash": "f3caaa2008a83a8b",
+      "hash": "2f7e34ba7b0b8ad1",
       "changed": "2026-11-30"
     },
     "/vendor/glauca": {
-      "hash": "fe1e91393ac2ee3e",
+      "hash": "58c77456852ef0f5",
       "changed": "2026-11-30"
     },
     "/vendor/gleek-io": {
-      "hash": "e5a111f8ba68a591",
+      "hash": "ec66f6f3806734fd",
       "changed": "2026-11-30"
     },
     "/vendor/glitchtip": {
-      "hash": "db179c75238fa699",
+      "hash": "4012b9a1206af349",
       "changed": "2026-11-30"
     },
     "/vendor/glyphs": {
-      "hash": "c975ccc439b05077",
+      "hash": "775f1d6fce28e20e",
       "changed": "2026-11-30"
     },
     "/vendor/gmail": {
-      "hash": "6e84340aa1db24a3",
+      "hash": "4b30940e47cfb89d",
       "changed": "2026-11-30"
     },
     "/vendor/goatcounter": {
-      "hash": "b7f56585ea9bbdd1",
+      "hash": "92b85b44f9e5b685",
       "changed": "2026-11-30"
     },
     "/vendor/gofile-io": {
-      "hash": "04caaffa3f6953d1",
+      "hash": "0f005ee19a8a3540",
       "changed": "2026-11-30"
     },
     "/vendor/gokanban-io": {
-      "hash": "b0697e5caa727a8c",
+      "hash": "20c0aa02414df4b5",
       "changed": "2026-11-30"
     },
     "/vendor/google-ai-pro-ultra": {
-      "hash": "a5ca38fc690d49d7",
+      "hash": "3b0f5c6494feaa34",
       "changed": "2026-11-30"
     },
     "/vendor/google-analytics": {
-      "hash": "c0ac4ea14cea7abe",
+      "hash": "124471436acf96a6",
       "changed": "2026-11-30"
     },
     "/vendor/google-antigravity": {
-      "hash": "3f20d63ce8761595",
+      "hash": "9767689e970a2118",
       "changed": "2026-11-30"
     },
     "/vendor/google-artifact-registry": {
-      "hash": "1299eb7513cd613f",
+      "hash": "4119daf0d747867b",
       "changed": "2026-11-30"
     },
     "/vendor/google-cloud-bigquery": {
       "daily": true
     },
     "/vendor/google-cloud-build": {
-      "hash": "14fcda148f9f44db",
+      "hash": "bd86d6a76e1a6ac4",
       "changed": "2026-11-30"
     },
     "/vendor/google-cloud-logging": {
-      "hash": "a5fde4e6c2b4d857",
+      "hash": "7b74a9257f636b6e",
       "changed": "2026-11-30"
     },
     "/vendor/google-cloud-monitoring": {
       "daily": true
     },
     "/vendor/google-cloud-pub-sub": {
-      "hash": "913066d00e85f80a",
+      "hash": "ead15c003c997d01",
       "changed": "2026-11-30"
     },
     "/vendor/google-cloud-run": {
       "daily": true
     },
     "/vendor/google-cloud-shell": {
-      "hash": "cda9a8d747614946",
+      "hash": "6ba2744b433e6c65",
       "changed": "2026-11-30"
     },
     "/vendor/google-cloud-storage": {
-      "hash": "1a55d92a46fabfe4",
+      "hash": "794e3f76058c328c",
       "changed": "2026-11-30"
     },
     "/vendor/google-colab": {
       "daily": true
     },
     "/vendor/google-compute-engine": {
-      "hash": "bfcc3a5665722e7c",
+      "hash": "6c21c950eec05c52",
       "changed": "2026-11-30"
     },
     "/vendor/google-content-api-for-shopping": {
-      "hash": "0151d60d522ed627",
+      "hash": "deb2626bb0d3847e",
       "changed": "2026-11-30"
     },
     "/vendor/google-drive": {
-      "hash": "976b5f790c6bb029",
+      "hash": "2849fd7153454d9c",
       "changed": "2026-11-30"
     },
     "/vendor/google-for-startups-cloud-program": {
@@ -6655,42 +6655,42 @@
       "daily": true
     },
     "/vendor/google-keep": {
-      "hash": "3578fbcc9ec3a6fb",
+      "hash": "afbaac7da6379670",
       "changed": "2026-11-30"
     },
     "/vendor/google-maps-platform": {
-      "hash": "fd08b38f100b781a",
+      "hash": "e9e3c1b1d11beb4a",
       "changed": "2026-11-30"
     },
     "/vendor/google-meet": {
-      "hash": "f30a87a48e297457",
+      "hash": "5cd894eb4761a96d",
       "changed": "2026-11-30"
     },
     "/vendor/google-photos": {
-      "hash": "e04eafd8e9e18310",
+      "hash": "333f5aea9c701309",
       "changed": "2026-11-30"
     },
     "/vendor/google-secret-manager": {
-      "hash": "29dd04a224542056",
+      "hash": "e4faa2b1802a3c80",
       "changed": "2026-11-30"
     },
     "/vendor/google-vector-search-2-0": {
       "daily": true
     },
     "/vendor/google-vertex-ai-agent-engine": {
-      "hash": "d5b3db5adccba783",
+      "hash": "1b7d3121b4c15edb",
       "changed": "2026-11-30"
     },
     "/vendor/goreportcard-com": {
-      "hash": "e5b29b87c203a6ca",
+      "hash": "ff856ea3090a0125",
       "changed": "2026-11-30"
     },
     "/vendor/gpu-bridge": {
-      "hash": "fb738d59788dd5c6",
+      "hash": "b1e711f859b44f6e",
       "changed": "2026-11-30"
     },
     "/vendor/gradientos": {
-      "hash": "c5bf4d8f72724a00",
+      "hash": "5a6921b0830956ca",
       "changed": "2026-11-30"
     },
     "/vendor/grafana": {
@@ -6700,82 +6700,82 @@
       "daily": true
     },
     "/vendor/grafana-k6-cloud": {
-      "hash": "0bdd51a3c39b7c7b",
+      "hash": "f836657f2e0e7900",
       "changed": "2026-11-30"
     },
     "/vendor/grafana-loki": {
-      "hash": "ae5bd2fde797e6ce",
+      "hash": "abb67bdf33328dae",
       "changed": "2026-11-30"
     },
     "/vendor/grapedrop": {
-      "hash": "d1be3aa28fb42c6b",
+      "hash": "cd25a9afb256aaad",
       "changed": "2026-11-30"
     },
     "/vendor/graphcomment": {
-      "hash": "38186e17be8db564",
+      "hash": "e888f5296e38b09a",
       "changed": "2026-11-30"
     },
     "/vendor/gridlastic-com": {
-      "hash": "e624d5519dc4e4af",
+      "hash": "5974678b24f00f4f",
       "changed": "2026-11-30"
     },
     "/vendor/groq": {
       "daily": true
     },
     "/vendor/growthbook": {
-      "hash": "eb0538c8b5451034",
+      "hash": "71a4c4c8d2286fa0",
       "changed": "2026-11-30"
     },
     "/vendor/grype": {
-      "hash": "2a101a774b674b1e",
+      "hash": "4c0078c88d0fc7b5",
       "changed": "2026-11-30"
     },
     "/vendor/gtmetrix-com": {
-      "hash": "3d977f026f3f17c5",
+      "hash": "6240fccea12addd7",
       "changed": "2026-11-30"
     },
     "/vendor/gumlet-com": {
-      "hash": "55b9677dc9fbe990",
+      "hash": "efe1f93fb5ece23a",
       "changed": "2026-11-30"
     },
     "/vendor/hackmd-io": {
-      "hash": "f5628b2cf7a52ad0",
+      "hash": "994279e96a62e27e",
       "changed": "2026-11-30"
     },
     "/vendor/haikei-app": {
-      "hash": "fe92ab01861e4804",
+      "hash": "cf08790fe8dc791f",
       "changed": "2026-11-30"
     },
     "/vendor/hamachi": {
-      "hash": "cee1daff05b27b5f",
+      "hash": "8df2f667649ec3fb",
       "changed": "2026-11-30"
     },
     "/vendor/hanko": {
-      "hash": "4010c2ef53b786f6",
+      "hash": "631a11a36f327863",
       "changed": "2026-11-30"
     },
     "/vendor/harbor": {
-      "hash": "9824ee9ca41c81ba",
+      "hash": "ab3bf1c9ece02459",
       "changed": "2026-11-30"
     },
     "/vendor/harness-ci": {
-      "hash": "bcd48a9d10c4f215",
+      "hash": "d48d43312eb5021e",
       "changed": "2026-11-30"
     },
     "/vendor/harness-feature-flags": {
-      "hash": "2adb250972114c0c",
+      "hash": "2948b4395df58336",
       "changed": "2026-11-30"
     },
     "/vendor/hashicorp-vault": {
-      "hash": "ebb8bcf91b6a9e25",
+      "hash": "91114238dce91d18",
       "changed": "2026-11-30"
     },
     "/vendor/hasura": {
-      "hash": "6515ebd37c5d0077",
+      "hash": "8415c1f5e8dc836d",
       "changed": "2026-11-30"
     },
     "/vendor/have-i-been-pwned": {
-      "hash": "f6f5f902a6ccf9b1",
+      "hash": "027c08edd0096d5d",
       "changed": "2026-11-30"
     },
     "/vendor/hcp-terraform": {
@@ -6785,222 +6785,222 @@
       "daily": true
     },
     "/vendor/heap-io": {
-      "hash": "bb09c9d2e0fb448e",
+      "hash": "85056ce4c8092fcd",
       "changed": "2026-11-30"
     },
     "/vendor/help-scout-for-startups": {
-      "hash": "9ef6248c7faeeebd",
+      "hash": "e84178e95e0d13ef",
       "changed": "2026-11-30"
     },
     "/vendor/helploom": {
-      "hash": "69a9a50d1e08641c",
+      "hash": "f5528ddd92e7f9fd",
       "changed": "2026-11-30"
     },
     "/vendor/heptapod-net": {
-      "hash": "b8d0db07542e3b45",
+      "hash": "5b0acd6a58b8c46f",
       "changed": "2026-11-30"
     },
     "/vendor/heroku-for-startups-program": {
-      "hash": "095b2256579bb60d",
+      "hash": "e1311b2f2f331d7f",
       "changed": "2026-11-30"
     },
     "/vendor/herotofu-com": {
-      "hash": "671e22340c2c7a0d",
+      "hash": "aa68e5f314a908dd",
       "changed": "2026-11-30"
     },
     "/vendor/heroui": {
-      "hash": "005d0c8b9b02b6db",
+      "hash": "e96ada5c7d2ec80c",
       "changed": "2026-11-30"
     },
     "/vendor/hetzner": {
       "daily": true
     },
     "/vendor/hetzner-dns": {
-      "hash": "487cb24d4059f053",
+      "hash": "450abd69c0560580",
       "changed": "2026-11-30"
     },
     "/vendor/hetzner-inference-api": {
       "daily": true
     },
     "/vendor/hex": {
-      "hash": "a18a31d98b6eba1f",
+      "hash": "fecad6a0cd2f645c",
       "changed": "2026-11-30"
     },
     "/vendor/hexclave": {
-      "hash": "f4aa7e1e2dbd810c",
+      "hash": "d5e637e73c88c6d0",
       "changed": "2026-11-30"
     },
     "/vendor/highlight-io": {
-      "hash": "3c19564c396d6eac",
+      "hash": "078ad3447082a018",
       "changed": "2026-11-30"
     },
     "/vendor/hightouch": {
-      "hash": "692795368b76a4a0",
+      "hash": "906f7d8ee95486cb",
       "changed": "2026-11-30"
     },
     "/vendor/hivemq": {
-      "hash": "3b5127a05a0edb69",
+      "hash": "f5da9686fcbb9fe3",
       "changed": "2026-11-30"
     },
     "/vendor/holistic-dev": {
-      "hash": "b283d47725b4d6ca",
+      "hash": "99ce34f29d4831a4",
       "changed": "2026-11-30"
     },
     "/vendor/honeybadger-io": {
-      "hash": "a0b4e8d92f250889",
+      "hash": "e576613d0c566b3f",
       "changed": "2026-11-30"
     },
     "/vendor/hook-relay": {
-      "hash": "add73ac09eee733c",
+      "hash": "24d1e203642d74e1",
       "changed": "2026-11-30"
     },
     "/vendor/hook0": {
-      "hash": "2c8ab4a65fe4dbb7",
+      "hash": "d35394e627b5d8af",
       "changed": "2026-11-30"
     },
     "/vendor/hookdeck": {
-      "hash": "8bfaa93738aef1c7",
+      "hash": "4857cf241ea2619a",
       "changed": "2026-11-30"
     },
     "/vendor/hoppscotch": {
-      "hash": "cf4b014db2bddee9",
+      "hash": "88e9f394a25528bd",
       "changed": "2026-11-30"
     },
     "/vendor/hosting-checker": {
-      "hash": "b66bce21cbfeddc2",
+      "hash": "7f2f0b149705b044",
       "changed": "2026-11-30"
     },
     "/vendor/hotjar": {
-      "hash": "9a4f22202193b882",
+      "hash": "3d3af67e2be54f38",
       "changed": "2026-11-30"
     },
     "/vendor/houndci-com": {
-      "hash": "05dca6fcd9121f9d",
+      "hash": "b02e8c0e148f5d33",
       "changed": "2026-11-30"
     },
     "/vendor/howuku-com": {
-      "hash": "cdbc9490d607b3c9",
+      "hash": "a649b702f16b63b6",
       "changed": "2026-11-30"
     },
     "/vendor/httpsms": {
-      "hash": "b150289b277b70d6",
+      "hash": "110210c1b10e0e0a",
       "changed": "2026-11-30"
     },
     "/vendor/hubspot-for-startups": {
-      "hash": "805c0740acc9d139",
+      "hash": "b448c3c29cc49111",
       "changed": "2026-11-30"
     },
     "/vendor/hugging-face": {
       "daily": true
     },
     "/vendor/huly": {
-      "hash": "271e1d1f985ce541",
+      "hash": "1722bd19cd151b1d",
       "changed": "2026-11-30"
     },
     "/vendor/hunter-io": {
-      "hash": "45753a7b60c771e5",
+      "hash": "dc35dc0614293c97",
       "changed": "2026-11-30"
     },
     "/vendor/hurricane-electric-dns": {
-      "hash": "a80770eb127aadf0",
+      "hash": "6e106b3ad39bc4fc",
       "changed": "2026-11-30"
     },
     "/vendor/hygger": {
-      "hash": "b46d1887a3805f61",
+      "hash": "f8f9ffcf04e7980e",
       "changed": "2026-11-30"
     },
     "/vendor/hygraph": {
-      "hash": "4261c04d859cc3e5",
+      "hash": "adab3394d4a39d67",
       "changed": "2026-11-30"
     },
     "/vendor/hyperbrowser": {
-      "hash": "60a769b1f1997bfd",
+      "hash": "78bfbf6b71a76de1",
       "changed": "2026-11-30"
     },
     "/vendor/hypercolor-dev": {
-      "hash": "2c406612e6954b79",
+      "hash": "07c09fc53c56ac1a",
       "changed": "2026-11-30"
     },
     "/vendor/hyperping": {
       "daily": true
     },
     "/vendor/hypertune": {
-      "hash": "fe131bfd2c8e5595",
+      "hash": "be91cb6336ed936d",
       "changed": "2026-11-30"
     },
     "/vendor/hyperui": {
-      "hash": "0a2faf1cb2a27a84",
+      "hash": "c5b1b00a16168131",
       "changed": "2026-11-30"
     },
     "/vendor/icedrive-net": {
-      "hash": "7518d73825e78ec7",
+      "hash": "20b04e43aca0f8cf",
       "changed": "2026-11-30"
     },
     "/vendor/icloud": {
-      "hash": "2d7b4de079d6571f",
+      "hash": "602498d35d2f29ec",
       "changed": "2026-11-30"
     },
     "/vendor/icon-horse": {
-      "hash": "43af67ecfaa52b80",
+      "hash": "23d2fe23fd02aa44",
       "changed": "2026-11-30"
     },
     "/vendor/iconify-design": {
-      "hash": "18af277906ce98dc",
+      "hash": "28525eaae192c564",
       "changed": "2026-11-30"
     },
     "/vendor/iconoir": {
-      "hash": "c081a0fcf5347cb0",
+      "hash": "a1b35bd5a830a1e3",
       "changed": "2026-11-30"
     },
     "/vendor/ifttt": {
-      "hash": "0cffac636dcec4fd",
+      "hash": "e25bac40545729f4",
       "changed": "2026-11-30"
     },
     "/vendor/ilograph": {
-      "hash": "1c999361c261a60d",
+      "hash": "87f8600cfa626a8b",
       "changed": "2026-11-30"
     },
     "/vendor/image-bg-blurer": {
-      "hash": "c507c21f8b80e923",
+      "hash": "b1278efbfe6d6f83",
       "changed": "2026-11-30"
     },
     "/vendor/image-charts-com": {
-      "hash": "372af51951790228",
+      "hash": "7f793a78c9e2808f",
       "changed": "2026-11-30"
     },
     "/vendor/imageengine": {
       "daily": true
     },
     "/vendor/imagekit": {
-      "hash": "30f508060651a0d6",
+      "hash": "53de6bd0aba4732e",
       "changed": "2026-11-30"
     },
     "/vendor/imgbb": {
-      "hash": "f7aef1eede4a6a21",
+      "hash": "7de8e7187b907d96",
       "changed": "2026-11-30"
     },
     "/vendor/imgen": {
-      "hash": "e5f701899a24cad9",
+      "hash": "0f4b4a33d61a7b6c",
       "changed": "2026-11-30"
     },
     "/vendor/imgix": {
-      "hash": "a6e070c3a331c94c",
+      "hash": "fd9fdf44b1056b30",
       "changed": "2026-11-30"
     },
     "/vendor/imitate-email": {
-      "hash": "ebb151d8e8045d9e",
+      "hash": "7c3f530f12fd3a93",
       "changed": "2026-11-30"
     },
     "/vendor/improvmx": {
-      "hash": "bc667c0a1095174f",
+      "hash": "52462ee2e556a0dd",
       "changed": "2026-11-30"
     },
     "/vendor/inboxes-app": {
-      "hash": "d9e4e4c46284e5bc",
+      "hash": "2dcbde77980ef301",
       "changed": "2026-11-30"
     },
     "/vendor/inboxkitten-com": {
-      "hash": "85b629ec584e0070",
+      "hash": "6c88c84b70c8b9b1",
       "changed": "2026-11-30"
     },
     "/vendor/incident-io": {
@@ -7010,292 +7010,292 @@
       "daily": true
     },
     "/vendor/infisical": {
-      "hash": "20d62a5a7eb7e633",
+      "hash": "0443c72e969e1370",
       "changed": "2026-11-30"
     },
     "/vendor/influxdb-cloud": {
-      "hash": "25f6a63ad015c304",
+      "hash": "c073db4822edadff",
       "changed": "2026-11-30"
     },
     "/vendor/inkscape": {
-      "hash": "a436b5a23bd1b529",
+      "hash": "7822195799f22eb8",
       "changed": "2026-11-30"
     },
     "/vendor/inngest": {
-      "hash": "bba2316d22c1048e",
+      "hash": "b4f3060c2cfa5220",
       "changed": "2026-11-30"
     },
     "/vendor/insomnia": {
-      "hash": "a5b1ab56dc150e7e",
+      "hash": "3662111e641397a9",
       "changed": "2026-11-30"
     },
     "/vendor/inspectlet-com": {
-      "hash": "60ebfbc52f970f29",
+      "hash": "42258ee60ce869eb",
       "changed": "2026-11-30"
     },
     "/vendor/inspector-dev": {
       "daily": true
     },
     "/vendor/instabug-for-startups": {
-      "hash": "328f1421424ebdfb",
+      "hash": "22e64bbc05f7a6d4",
       "changed": "2026-11-30"
     },
     "/vendor/installonair": {
-      "hash": "7e2b6db46791f6be",
+      "hash": "a17543f183cb3133",
       "changed": "2026-11-30"
     },
     "/vendor/instatus": {
-      "hash": "d1af841a7f34554a",
+      "hash": "09708fa67b711f32",
       "changed": "2026-11-30"
     },
     "/vendor/integrately": {
-      "hash": "d14b13949bcffdf5",
+      "hash": "ea6339710f1764ae",
       "changed": "2026-11-30"
     },
     "/vendor/intensedebate": {
-      "hash": "967a5be4ca3b1001",
+      "hash": "55cfb242f1a9023c",
       "changed": "2026-11-30"
     },
     "/vendor/internet-nl": {
-      "hash": "061c512777597bf3",
+      "hash": "76abb8dc40899584",
       "changed": "2026-11-30"
     },
     "/vendor/internxt": {
-      "hash": "48e8351b07b43e8c",
+      "hash": "609f9d16b8940ea9",
       "changed": "2026-11-30"
     },
     "/vendor/invantive-cloud": {
-      "hash": "a37e63e24da41e04",
+      "hash": "b11a1d256776a24e",
       "changed": "2026-11-30"
     },
     "/vendor/ip-city": {
-      "hash": "8a44dbf5332cd8ef",
+      "hash": "fa4c37f5b8a754f0",
       "changed": "2026-11-30"
     },
     "/vendor/ip-geolocation": {
-      "hash": "e085950d82110bc2",
+      "hash": "15d6363f76479fa6",
       "changed": "2026-11-30"
     },
     "/vendor/ip-geolocation-api-by-ipwho-org": {
-      "hash": "623b245b71cff780",
+      "hash": "3ae7e85eccd87370",
       "changed": "2026-11-30"
     },
     "/vendor/ip2location-io": {
-      "hash": "9a2da45532bfce56",
+      "hash": "4840528031a9693f",
       "changed": "2026-11-30"
     },
     "/vendor/ipaddress-sh": {
-      "hash": "d82791cc096c93fd",
+      "hash": "56a93b3423c08be8",
       "changed": "2026-11-30"
     },
     "/vendor/ipapi": {
-      "hash": "ddc3dc84a62c60cf",
+      "hash": "270bd48917f3de06",
       "changed": "2026-11-30"
     },
     "/vendor/ipapi-is": {
-      "hash": "ea0a17343826b8a9",
+      "hash": "f03cfcdec74b6538",
       "changed": "2026-11-30"
     },
     "/vendor/ipbase-com": {
-      "hash": "bf39c45c171cdd63",
+      "hash": "c5828be4566e813a",
       "changed": "2026-11-30"
     },
     "/vendor/ipinfo-io": {
-      "hash": "4f0cec5720bd818a",
+      "hash": "c7c56748184a709c",
       "changed": "2026-11-30"
     },
     "/vendor/iplocate": {
-      "hash": "027cd35ee97af019",
+      "hash": "759c8948e04f3f27",
       "changed": "2026-11-30"
     },
     "/vendor/ipstack": {
-      "hash": "c8135ffe7fdf8120",
+      "hash": "403de5967b0a4abf",
       "changed": "2026-11-30"
     },
     "/vendor/iptrace": {
-      "hash": "4efc0b5fef8221ea",
+      "hash": "27e59132340ccd12",
       "changed": "2026-11-30"
     },
     "/vendor/isroot-in": {
-      "hash": "90bac28cd6ed1c18",
+      "hash": "722ab6521effa10d",
       "changed": "2026-11-30"
     },
     "/vendor/iubenda": {
-      "hash": "f385c1996cf398de",
+      "hash": "b80c4a41231a6eef",
       "changed": "2026-11-30"
     },
     "/vendor/jaeger": {
       "daily": true
     },
     "/vendor/jam": {
-      "hash": "3c7f7d286b0e76f1",
+      "hash": "cf0f9a3cf1b1d632",
       "changed": "2026-11-30"
     },
     "/vendor/jamf-com": {
-      "hash": "09f93e3dc50151db",
+      "hash": "8ae41bf63febaabb",
       "changed": "2026-11-30"
     },
     "/vendor/jdoodle": {
-      "hash": "596d9a5a751a42ad",
+      "hash": "a9384d6540a847fd",
       "changed": "2026-11-30"
     },
     "/vendor/jenkins": {
-      "hash": "f10bbf5af15d1f8c",
+      "hash": "5d77db6e94381841",
       "changed": "2026-11-30"
     },
     "/vendor/jetbrains": {
-      "hash": "c8b382263428797b",
+      "hash": "5972bbb7b506cd9d",
       "changed": "2026-11-30"
     },
     "/vendor/jetbrains-ai": {
-      "hash": "3d516c4ae2fcedcc",
+      "hash": "3ca3d8683e7259ee",
       "changed": "2026-11-30"
     },
     "/vendor/jina-ai": {
       "daily": true
     },
     "/vendor/jitpack-io": {
-      "hash": "3f8619a091de97ca",
+      "hash": "63178018cc545a14",
       "changed": "2026-11-30"
     },
     "/vendor/jotform": {
-      "hash": "bb7a8a9146e26ed7",
+      "hash": "862773f55bdc6636",
       "changed": "2026-11-30"
     },
     "/vendor/jsdelivr": {
-      "hash": "2b579692bb820817",
+      "hash": "87d9d3eda8c15b75",
       "changed": "2026-11-30"
     },
     "/vendor/json-ip": {
-      "hash": "6850bae397b1558f",
+      "hash": "71c0d4720780e317",
       "changed": "2026-11-30"
     },
     "/vendor/json-to-table": {
-      "hash": "63fcfeeab55e8823",
+      "hash": "4c1884af0450cc06",
       "changed": "2026-11-30"
     },
     "/vendor/json2video": {
-      "hash": "9a0254f989f278bf",
+      "hash": "3c63dca782841a13",
       "changed": "2026-11-30"
     },
     "/vendor/jsongrid": {
-      "hash": "d907aefc3395d805",
+      "hash": "3f250699035f0ddd",
       "changed": "2026-11-30"
     },
     "/vendor/jsoning": {
-      "hash": "2a47c3934ae44524",
+      "hash": "ca54d832f17b7c3a",
       "changed": "2026-11-30"
     },
     "/vendor/jsonswiss": {
-      "hash": "2489874af2e90582",
+      "hash": "2bea7e37904cde59",
       "changed": "2026-11-30"
     },
     "/vendor/kaggle": {
       "daily": true
     },
     "/vendor/kan-bn": {
-      "hash": "853c2c08daafe3d4",
+      "hash": "17e706d08d7282c6",
       "changed": "2026-11-30"
     },
     "/vendor/kanbanflow-com": {
-      "hash": "7119ab248a92ddd1",
+      "hash": "2bf609de66dc69a3",
       "changed": "2026-11-30"
     },
     "/vendor/kanbantool-com": {
-      "hash": "5d8e55ac08cf0167",
+      "hash": "011469000e95293e",
       "changed": "2026-11-30"
     },
     "/vendor/karbon-sites": {
-      "hash": "9d361b43317aa8da",
+      "hash": "86c85b7fb2707574",
       "changed": "2026-11-30"
     },
     "/vendor/katalon-com": {
-      "hash": "79c745c4c1d26f0b",
+      "hash": "4cfefa2dedde06dc",
       "changed": "2026-11-30"
     },
     "/vendor/keepassxc": {
-      "hash": "92ca449ee98ee59b",
+      "hash": "08322c6358028fd7",
       "changed": "2026-11-30"
     },
     "/vendor/keploy": {
-      "hash": "d240cbd1aa739a43",
+      "hash": "81c3643aa5baa77b",
       "changed": "2026-11-30"
     },
     "/vendor/kernel": {
-      "hash": "8dd33b3ecda48a70",
+      "hash": "f40b4fb4a644f047",
       "changed": "2026-11-30"
     },
     "/vendor/ketch": {
-      "hash": "badb44eb78160050",
+      "hash": "d34308ba56668653",
       "changed": "2026-11-30"
     },
     "/vendor/keybase": {
-      "hash": "9a9e4e4e55ec199e",
+      "hash": "7a1549126ff394cb",
       "changed": "2026-11-30"
     },
     "/vendor/keycloak": {
-      "hash": "4b87bde555d0f472",
+      "hash": "d0f3aabb8e028be1",
       "changed": "2026-11-30"
     },
     "/vendor/keywords-ai": {
       "daily": true
     },
     "/vendor/khan-academy": {
-      "hash": "938111814d5fcaac",
+      "hash": "dcb71b8fb17a1d20",
       "changed": "2026-11-30"
     },
     "/vendor/killbait-api": {
-      "hash": "1875bb78fe6d0c7f",
+      "hash": "d9f7dfed39e4bc94",
       "changed": "2026-11-30"
     },
     "/vendor/kinde": {
-      "hash": "fbfe82d401d85881",
+      "hash": "72420d3525a27fa3",
       "changed": "2026-11-30"
     },
     "/vendor/knock": {
-      "hash": "b1cbd11284eea8cf",
+      "hash": "ea243e9207ad9bbd",
       "changed": "2026-11-30"
     },
     "/vendor/knowlarity-for-startups": {
-      "hash": "f6738af91deb4df5",
+      "hash": "03f3a5ec91d2ce24",
       "changed": "2026-11-30"
     },
     "/vendor/kogiqa": {
-      "hash": "73fe1bd3058418bd",
+      "hash": "540d9827a3c312f5",
       "changed": "2026-11-30"
     },
     "/vendor/kong": {
-      "hash": "0af84de05c159b65",
+      "hash": "3bbc691f594d632e",
       "changed": "2026-11-30"
     },
     "/vendor/koyeb": {
       "daily": true
     },
     "/vendor/kraken-io": {
-      "hash": "fd34152b4549534f",
+      "hash": "4d475ce624317d2d",
       "changed": "2026-11-30"
     },
     "/vendor/kreya": {
-      "hash": "03bcad928d567089",
+      "hash": "597e533a67848657",
       "changed": "2026-11-30"
     },
     "/vendor/krita": {
-      "hash": "a6d484c1e1053822",
+      "hash": "b48c89b29cf2f6f9",
       "changed": "2026-11-30"
     },
     "/vendor/kumu-io": {
-      "hash": "4a387ae3ad257475",
+      "hash": "8627fc2149127666",
       "changed": "2026-11-30"
     },
     "/vendor/kwes-io": {
-      "hash": "82319b875b9cf5b5",
+      "hash": "52dfa805f31fcdbd",
       "changed": "2026-11-30"
     },
     "/vendor/labelbox": {
       "daily": true
     },
     "/vendor/lambdatest": {
-      "hash": "05bb7e371ab0704b",
+      "hash": "755bfeb5aea5ec03",
       "changed": "2026-11-30"
     },
     "/vendor/lancedb": {
@@ -7308,18 +7308,18 @@
       "daily": true
     },
     "/vendor/langtrace": {
-      "hash": "094c05ab8a9a47b0",
+      "hash": "f730c8aa37cf7c64",
       "changed": "2026-11-30"
     },
     "/vendor/langwatch": {
       "daily": true
     },
     "/vendor/lastpass": {
-      "hash": "aca82924d8d40e16",
+      "hash": "b60cdad431474d5a",
       "changed": "2026-11-30"
     },
     "/vendor/launchdarkly": {
-      "hash": "cb352d476de3f488",
+      "hash": "87ef7986a291652a",
       "changed": "2026-11-30"
     },
     "/vendor/leancloud": {
@@ -7329,491 +7329,491 @@
       "daily": true
     },
     "/vendor/leiga-com": {
-      "hash": "20714bf3863b28cd",
+      "hash": "6aa5d97e528dab8a",
       "changed": "2026-11-30"
     },
     "/vendor/lemon-squeezy": {
-      "hash": "5dfb66c1af3d8d84",
+      "hash": "1455ed533aaae3a3",
       "changed": "2026-11-30"
     },
     "/vendor/lensdump-com": {
-      "hash": "2cd7d8082d74da60",
+      "hash": "5c8f29ce591d4ef2",
       "changed": "2026-11-30"
     },
     "/vendor/letsencrypt-org": {
-      "hash": "9359db695f9d244b",
+      "hash": "cc6e86909f0c21dc",
       "changed": "2026-11-30"
     },
     "/vendor/letta": {
-      "hash": "c335fbbb7ceae8b1",
+      "hash": "ae12a95204b679e2",
       "changed": "2026-11-30"
     },
     "/vendor/libraries-io": {
-      "hash": "2d58ea372bee47fa",
+      "hash": "9c0eab6bc6605b09",
       "changed": "2026-11-30"
     },
     "/vendor/lil-bots": {
-      "hash": "713b1e49e242149c",
+      "hash": "ee560b9dfe40955a",
       "changed": "2026-11-30"
     },
     "/vendor/linear": {
-      "hash": "c824b73e4e01f782",
+      "hash": "0cb53b6358cc3fdd",
       "changed": "2026-11-30"
     },
     "/vendor/lingohub-com": {
-      "hash": "12867a5de6228269",
+      "hash": "03fa7627cbbdbd50",
       "changed": "2026-11-30"
     },
     "/vendor/linkinize": {
-      "hash": "27d0761380fec2bc",
+      "hash": "aeeec6c3e7183300",
       "changed": "2026-11-30"
     },
     "/vendor/linkok-com": {
-      "hash": "570d0c2a5d18c5d1",
+      "hash": "152888ac76fb07b4",
       "changed": "2026-11-30"
     },
     "/vendor/linkup": {
       "daily": true
     },
     "/vendor/liveblocks": {
-      "hash": "41395920a1ca37e0",
+      "hash": "f600de8b24fdba04",
       "changed": "2026-11-30"
     },
     "/vendor/livekit": {
-      "hash": "ac249306def5f960",
+      "hash": "1d02c51eec148ef2",
       "changed": "2026-11-30"
     },
     "/vendor/llm7-io": {
       "daily": true
     },
     "/vendor/loader-io": {
-      "hash": "f426e30f05524246",
+      "hash": "d92576267ab65f48",
       "changed": "2026-11-30"
     },
     "/vendor/loadly": {
-      "hash": "6b468bf859cd3e2a",
+      "hash": "7d0b34ed2649adcc",
       "changed": "2026-11-30"
     },
     "/vendor/loadmill-com": {
-      "hash": "9ecfc14693ad2408",
+      "hash": "3dc33bf38c5d9bf1",
       "changed": "2026-11-30"
     },
     "/vendor/localazy-com": {
-      "hash": "ee2bae6025fc4e0c",
+      "hash": "a81d961690105600",
       "changed": "2026-11-30"
     },
     "/vendor/localcert": {
-      "hash": "fdf26dc948e16978",
+      "hash": "d042dd6b4278c3c4",
       "changed": "2026-11-30"
     },
     "/vendor/localhost-run": {
-      "hash": "978e34d2fd662df0",
+      "hash": "b6775c265c2d643a",
       "changed": "2026-11-30"
     },
     "/vendor/localit": {
-      "hash": "c70c1a043485a050",
+      "hash": "593a03633440bc75",
       "changed": "2026-11-30"
     },
     "/vendor/localizely-com": {
-      "hash": "380262f964d1f759",
+      "hash": "b339e18a67fcb445",
       "changed": "2026-11-30"
     },
     "/vendor/localops": {
-      "hash": "881915f773950918",
+      "hash": "be99eccb2cd64671",
       "changed": "2026-11-30"
     },
     "/vendor/localstack": {
       "daily": true
     },
     "/vendor/localtunnel": {
-      "hash": "768137d40bf8e085",
+      "hash": "94163b95135cc126",
       "changed": "2026-11-30"
     },
     "/vendor/localxpose": {
-      "hash": "04843f4ece3be0c4",
+      "hash": "28677ce9f333815a",
       "changed": "2026-11-30"
     },
     "/vendor/locationiq": {
-      "hash": "56c2f06137a59719",
+      "hash": "4ab2a3817c296149",
       "changed": "2026-11-30"
     },
     "/vendor/lockitbot": {
-      "hash": "97f5e812778e4b82",
+      "hash": "2a14fd8eb261e891",
       "changed": "2026-11-30"
     },
     "/vendor/loco": {
-      "hash": "86b5dd7d9c49998d",
+      "hash": "6a05e186bb04e1c5",
       "changed": "2026-11-30"
     },
     "/vendor/locust": {
-      "hash": "098daee9a80bba63",
+      "hash": "69d725417bb51934",
       "changed": "2026-11-30"
     },
     "/vendor/log-dog": {
-      "hash": "c5854c7743e1fe97",
+      "hash": "a94760a21b53e2ef",
       "changed": "2026-11-30"
     },
     "/vendor/logflare-app": {
-      "hash": "14864bad53371a47",
+      "hash": "7671787fbfa4b5e6",
       "changed": "2026-11-30"
     },
     "/vendor/loginllama": {
-      "hash": "6c06e1d877fa431b",
+      "hash": "c9be24f59f0071ac",
       "changed": "2026-11-30"
     },
     "/vendor/logintc-com": {
-      "hash": "cd40a78023cfe675",
+      "hash": "eb2879a2b9c616d5",
       "changed": "2026-11-30"
     },
     "/vendor/logo-dev": {
-      "hash": "aa634e67a26af9cf",
+      "hash": "29f7a404a8732b82",
       "changed": "2026-11-30"
     },
     "/vendor/logrocket": {
-      "hash": "36ea171283ca82f2",
+      "hash": "48d7eca3ea1f374e",
       "changed": "2026-11-30"
     },
     "/vendor/logspot": {
-      "hash": "4d896dba39b78b5a",
+      "hash": "1e6139af84601e51",
       "changed": "2026-11-30"
     },
     "/vendor/logto": {
-      "hash": "3aa6c6ca41fc14c5",
+      "hash": "126854594203cabc",
       "changed": "2026-11-30"
     },
     "/vendor/logz-io": {
       "daily": true
     },
     "/vendor/logzab-com": {
-      "hash": "7f0c4b625be5b8bd",
+      "hash": "928d7aaf41404ca2",
       "changed": "2026-11-30"
     },
     "/vendor/lokalise": {
-      "hash": "5dc4d06c87766f7c",
+      "hash": "c91abf24d186123d",
       "changed": "2026-11-30"
     },
     "/vendor/loops": {
-      "hash": "45addc5e855ef641",
+      "hash": "a15083b8cddf92ed",
       "changed": "2026-11-30"
     },
     "/vendor/lorem-picsum": {
-      "hash": "7d063ad2cf4cdce5",
+      "hash": "961dc918bd954fd8",
       "changed": "2026-11-30"
     },
     "/vendor/lost-pixel-com": {
-      "hash": "3d2878bf33e4fcdc",
+      "hash": "941faeb24ea339b8",
       "changed": "2026-11-30"
     },
     "/vendor/lottiefiles": {
-      "hash": "95b5a38f4209c2e2",
+      "hash": "b49f862fe78d6e78",
       "changed": "2026-11-30"
     },
     "/vendor/lovable": {
-      "hash": "915bddfbc193f27a",
+      "hash": "a0b9e8737433d183",
       "changed": "2026-11-30"
     },
     "/vendor/luadns-com": {
-      "hash": "c27b7a2bafbbd476",
+      "hash": "6b99e90ac329db06",
       "changed": "2026-11-30"
     },
     "/vendor/lucidchart": {
-      "hash": "5617400f939a2637",
+      "hash": "829897a7ac188cba",
       "changed": "2026-11-30"
     },
     "/vendor/lucide": {
-      "hash": "3a0e6966a99b261b",
+      "hash": "2d26ffa53baa61d4",
       "changed": "2026-11-30"
     },
     "/vendor/lumenfall-ai": {
       "daily": true
     },
     "/vendor/lunacy": {
-      "hash": "2ac583a0f4eeaff8",
+      "hash": "0534868c21c1e781",
       "changed": "2026-11-30"
     },
     "/vendor/lyssna": {
-      "hash": "cadb12dcb379af82",
+      "hash": "276cf9a69804be45",
       "changed": "2026-11-30"
     },
     "/vendor/magicpattern": {
-      "hash": "0f53818213dd840a",
+      "hash": "eae8f3c64fefeefe",
       "changed": "2026-11-30"
     },
     "/vendor/mail-tester-com": {
-      "hash": "7f7d11dd54f7654c",
+      "hash": "414aa1c4a40f2f3a",
       "changed": "2026-11-30"
     },
     "/vendor/mailboxvalidator": {
-      "hash": "749d20fb2f189ca3",
+      "hash": "778ae612f86bc1d8",
       "changed": "2026-11-30"
     },
     "/vendor/mailcatcher-me": {
-      "hash": "456e10b4b447eff0",
+      "hash": "fa5a727bb5c57431",
       "changed": "2026-11-30"
     },
     "/vendor/mailchannels-com": {
-      "hash": "ca9867b17eff0823",
+      "hash": "786a65147fadde02",
       "changed": "2026-11-30"
     },
     "/vendor/mailchimp": {
-      "hash": "4c31fa114795f2b6",
+      "hash": "ef0983c24a8f6cd6",
       "changed": "2026-11-30"
     },
     "/vendor/maildroppa": {
-      "hash": "b4b63797c27d7398",
+      "hash": "286a97aa6f1be8dc",
       "changed": "2026-11-30"
     },
     "/vendor/mailerlite-com": {
-      "hash": "4db011552504c977",
+      "hash": "938b071c6f891379",
       "changed": "2026-11-30"
     },
     "/vendor/maileroo": {
-      "hash": "74a67ff90293502a",
+      "hash": "02ce116d17c1a9b3",
       "changed": "2026-11-30"
     },
     "/vendor/mailersend-com": {
-      "hash": "4a0fdc7cc93de1c5",
+      "hash": "79081882f31cf263",
       "changed": "2026-11-30"
     },
     "/vendor/mailinator-com": {
-      "hash": "5c97b1bf46a916a2",
+      "hash": "bff88cbfc255d396",
       "changed": "2026-11-30"
     },
     "/vendor/mailjet": {
-      "hash": "d92c79622e434876",
+      "hash": "292a37d2613acd82",
       "changed": "2026-11-30"
     },
     "/vendor/mailsac-com": {
-      "hash": "d147bf116cbae51c",
+      "hash": "d6d0a975f8220658",
       "changed": "2026-11-30"
     },
     "/vendor/mailtrap-io": {
-      "hash": "76962271250c1434",
+      "hash": "180e13e731b4503d",
       "changed": "2026-11-30"
     },
     "/vendor/make": {
-      "hash": "9caea0a843b85998",
+      "hash": "40bde8299ea5c24e",
       "changed": "2026-11-30"
     },
     "/vendor/manageengine-log360-cloud": {
-      "hash": "93a0ffa7569d37d9",
+      "hash": "6e67d9b23c5ad78f",
       "changed": "2026-11-30"
     },
     "/vendor/mantledb": {
-      "hash": "b7330960a6b96eeb",
+      "hash": "c0e072a646c9fe09",
       "changed": "2026-11-30"
     },
     "/vendor/manubes": {
-      "hash": "b66eaa38ebbbe128",
+      "hash": "e61d13f0af4f4d24",
       "changed": "2026-11-30"
     },
     "/vendor/mapbox": {
-      "hash": "cb2696ff13d89171",
+      "hash": "eff56f24824fe2ca",
       "changed": "2026-11-30"
     },
     "/vendor/maps-stamen-com": {
-      "hash": "eac23f0da32ad2a6",
+      "hash": "2d073dcba2f1014a",
       "changed": "2026-11-30"
     },
     "/vendor/maptiler-com": {
-      "hash": "8b7aa7f454058024",
+      "hash": "e6ccc8dc1a5b1209",
       "changed": "2026-11-30"
     },
     "/vendor/market-data-api": {
-      "hash": "9c7fc5fb815494d3",
+      "hash": "664eec253043f980",
       "changed": "2026-11-30"
     },
     "/vendor/marscode": {
-      "hash": "873796d3204b08a0",
+      "hash": "a61b8f20a5dcc0b4",
       "changed": "2026-11-30"
     },
     "/vendor/marvelapp-com": {
-      "hash": "ad59a6515c63c103",
+      "hash": "786760e95af089aa",
       "changed": "2026-11-30"
     },
     "/vendor/mastershot": {
-      "hash": "90819b2072665b7a",
+      "hash": "23d83eebd94b0c8d",
       "changed": "2026-11-30"
     },
     "/vendor/matlab-and-simulink-for-startups": {
-      "hash": "0907d69dd8e1542e",
+      "hash": "ffa8886c36b8f6a2",
       "changed": "2026-11-30"
     },
     "/vendor/maxim-ai": {
       "daily": true
     },
     "/vendor/mconverter": {
-      "hash": "c021541f5d327b29",
+      "hash": "4fe7467f095a4e68",
       "changed": "2026-11-30"
     },
     "/vendor/mdb-go": {
       "daily": true
     },
     "/vendor/mdbootstrap": {
-      "hash": "cbc0b8689f8fcc8e",
+      "hash": "1a894613c9c64115",
       "changed": "2026-11-30"
     },
     "/vendor/mediaworkbench-ai": {
-      "hash": "252bb686fd46089a",
+      "hash": "e6b5117f65b985eb",
       "changed": "2026-11-30"
     },
     "/vendor/meet-jit-si": {
-      "hash": "fa4a0033f80686af",
+      "hash": "c609179fb6262a52",
       "changed": "2026-11-30"
     },
     "/vendor/mega": {
-      "hash": "2de62abafe1873b2",
+      "hash": "6fcb6d8a6011f39f",
       "changed": "2026-11-30"
     },
     "/vendor/meilisearch": {
-      "hash": "79e3b2a072c0f425",
+      "hash": "67fd06377577627a",
       "changed": "2026-11-30"
     },
     "/vendor/meistertask": {
-      "hash": "7edf33422b8d79bb",
+      "hash": "91bf057bfe516ade",
       "changed": "2026-11-30"
     },
     "/vendor/mem0": {
       "daily": true
     },
     "/vendor/memfault-com": {
-      "hash": "2b06dda6d6715882",
+      "hash": "086f2b64eb3b049f",
       "changed": "2026-11-30"
     },
     "/vendor/mendix": {
-      "hash": "451ff7fff32bce91",
+      "hash": "cc2db538bc604e41",
       "changed": "2026-11-30"
     },
     "/vendor/mercury-perks": {
-      "hash": "42698c9cf708bb78",
+      "hash": "f083fe97ef2a3bd8",
       "changed": "2026-11-30"
     },
     "/vendor/mergify": {
-      "hash": "493183f31f706c75",
+      "hash": "dc158694c310372d",
       "changed": "2026-11-30"
     },
     "/vendor/metalama": {
-      "hash": "63823bcb91d367c8",
+      "hash": "59f421ec8f24811e",
       "changed": "2026-11-30"
     },
     "/vendor/meterian-io": {
-      "hash": "d5194c3491e048a8",
+      "hash": "21fb2657a53e2420",
       "changed": "2026-11-30"
     },
     "/vendor/metricswave": {
-      "hash": "b8b9fd9c5a93261a",
+      "hash": "6f755bc0e771a2f9",
       "changed": "2026-11-30"
     },
     "/vendor/microlink-io": {
-      "hash": "f19bb58510cfe373",
+      "hash": "26107bada024d9d9",
       "changed": "2026-11-30"
     },
     "/vendor/microsoft-ajax": {
-      "hash": "ac47703c2508e641",
+      "hash": "0182ff37bfc4471f",
       "changed": "2026-11-30"
     },
     "/vendor/microsoft-clarity": {
-      "hash": "de9511dc5ae13651",
+      "hash": "dbe1be50423bbc2a",
       "changed": "2026-11-30"
     },
     "/vendor/microsoft-for-startups": {
-      "hash": "4fe64ace9a9bb21f",
+      "hash": "39f957e4a6f8c887",
       "changed": "2026-11-30"
     },
     "/vendor/microsoft-teams": {
-      "hash": "d6c025dfce59b5a7",
+      "hash": "563b67b5e4dd7688",
       "changed": "2026-11-30"
     },
     "/vendor/microsoft-to-do": {
-      "hash": "b5886bcf054e675e",
+      "hash": "cfd7e72874de00a6",
       "changed": "2026-11-30"
     },
     "/vendor/middleware-io": {
       "daily": true
     },
     "/vendor/mindmup-com": {
-      "hash": "b8c9bd24b7e2a3e0",
+      "hash": "5038081f61b915bb",
       "changed": "2026-11-30"
     },
     "/vendor/minimax": {
       "daily": true
     },
     "/vendor/minio": {
-      "hash": "b1fbe6e77f0f8b51",
+      "hash": "cb684726c402cccf",
       "changed": "2026-11-30"
     },
     "/vendor/mintlify": {
-      "hash": "fbba776d6bbecc36",
+      "hash": "848009431a71e835",
       "changed": "2026-11-30"
     },
     "/vendor/miradore": {
-      "hash": "a99a105a4168dc09",
+      "hash": "10202370d1b80ee1",
       "changed": "2026-11-30"
     },
     "/vendor/miro": {
-      "hash": "b1e8876b56d7fe80",
+      "hash": "788af34739625d14",
       "changed": "2026-11-30"
     },
     "/vendor/mistral-ai": {
       "daily": true
     },
     "/vendor/mit-opencourseware": {
-      "hash": "763cffdf7c8f1e0b",
+      "hash": "b332aaa1cfaea1d2",
       "changed": "2026-11-30"
     },
     "/vendor/mixpanel": {
-      "hash": "5df923b458677202",
+      "hash": "0491bf92df952774",
       "changed": "2026-11-30"
     },
     "/vendor/mockapi": {
-      "hash": "fcbf17f79e804cc7",
+      "hash": "3c5f82f7f0d3b752",
       "changed": "2026-11-30"
     },
     "/vendor/mockaroo": {
-      "hash": "3ba175df68a498e6",
+      "hash": "2fbf65653d113e82",
       "changed": "2026-11-30"
     },
     "/vendor/mockerito": {
-      "hash": "24b69390b994ff57",
+      "hash": "c84088e1f85cdde5",
       "changed": "2026-11-30"
     },
     "/vendor/mockfly": {
-      "hash": "364737f6f24f1028",
+      "hash": "eea21c4ceeee05ea",
       "changed": "2026-11-30"
     },
     "/vendor/mocklets": {
-      "hash": "2907cee34fd6a363",
+      "hash": "847e348a14af7dae",
       "changed": "2026-11-30"
     },
     "/vendor/mocko-dev": {
-      "hash": "fce6f994f0bef8f1",
+      "hash": "82fdbea71ca37a2e",
       "changed": "2026-11-30"
     },
     "/vendor/mockoon": {
-      "hash": "cbadd2a18b795c3e",
+      "hash": "e7e3c4553034f9b3",
       "changed": "2026-11-30"
     },
     "/vendor/mockplus-idoc": {
-      "hash": "5d0c71fcda818b3b",
+      "hash": "1692a5570dfa9c52",
       "changed": "2026-11-30"
     },
     "/vendor/mockupmark-com": {
-      "hash": "67f4daa69ab88c3b",
+      "hash": "ebf074d189f03d13",
       "changed": "2026-11-30"
     },
     "/vendor/modal": {
       "daily": true
     },
     "/vendor/moesif": {
-      "hash": "71464ebba3572d93",
+      "hash": "ad8193687fa8736f",
       "changed": "2026-11-30"
     },
     "/vendor/moesif-api-monetization": {
-      "hash": "00d1210660eaaa95",
+      "hash": "784ab8e65e22bfda",
       "changed": "2026-11-30"
     },
     "/vendor/mojoauth": {
-      "hash": "587df51e45487132",
+      "hash": "ba9bd49fe4c5daa8",
       "changed": "2026-11-30"
     },
     "/vendor/momento": {
@@ -7826,58 +7826,58 @@
       "daily": true
     },
     "/vendor/moss-sh": {
-      "hash": "404d204b444cfc07",
+      "hash": "e38ad4c319968977",
       "changed": "2026-11-30"
     },
     "/vendor/mossaik": {
-      "hash": "966a9236507e4c99",
+      "hash": "e56ae3663249b854",
       "changed": "2026-11-30"
     },
     "/vendor/moto": {
-      "hash": "7b97bcad9ba13edb",
+      "hash": "6fd7cd1f8503447a",
       "changed": "2026-11-30"
     },
     "/vendor/mouseflow-com": {
-      "hash": "e845626b1fc109b3",
+      "hash": "bc7dabfeda10f74e",
       "changed": "2026-11-30"
     },
     "/vendor/mozilla-observatory": {
-      "hash": "d1ee6ad2e0248294",
+      "hash": "d72d99b3177087e1",
       "changed": "2026-11-30"
     },
     "/vendor/multi-exit-ip-address-checker": {
-      "hash": "85dff55db3910965",
+      "hash": "4a7171b82967a5a4",
       "changed": "2026-11-30"
     },
     "/vendor/mutant-mail": {
-      "hash": "41e3eaaf1c7fe44d",
+      "hash": "d1f44e092fc86c7b",
       "changed": "2026-11-30"
     },
     "/vendor/mux": {
-      "hash": "98986c00baadfbf6",
+      "hash": "70694506d2cec282",
       "changed": "2026-11-30"
     },
     "/vendor/n8n": {
       "daily": true
     },
     "/vendor/namae": {
-      "hash": "297dded4ff26281d",
+      "hash": "ab51502272b49179",
       "changed": "2026-11-30"
     },
     "/vendor/namecheap-com": {
-      "hash": "c8bf50458286ee32",
+      "hash": "574e72d5b33b00f6",
       "changed": "2026-11-30"
     },
     "/vendor/namecheap-supersonic": {
-      "hash": "5d8289ff11fbee85",
+      "hash": "00ae2111e2835afa",
       "changed": "2026-11-30"
     },
     "/vendor/nango": {
-      "hash": "01698f33d9a91b56",
+      "hash": "96e2e1cfdcd898e6",
       "changed": "2026-11-30"
     },
     "/vendor/nappy": {
-      "hash": "cbacf787e25f4818",
+      "hash": "36c0426c25959e66",
       "changed": "2026-11-30"
     },
     "/vendor/neo4j-auradb": {
@@ -7902,23 +7902,23 @@
       "daily": true
     },
     "/vendor/newreleases-io": {
-      "hash": "d7add055c2d02d04",
+      "hash": "2e56e8b8395161a2",
       "changed": "2026-11-30"
     },
     "/vendor/news-api": {
-      "hash": "fc19d54665dca1d0",
+      "hash": "8b3aec95831a288f",
       "changed": "2026-11-30"
     },
     "/vendor/nextdns-io": {
-      "hash": "9f68daf9d72a26f8",
+      "hash": "dc2521a13c7f5f08",
       "changed": "2026-11-30"
     },
     "/vendor/nextra": {
-      "hash": "1b8eb900770d0490",
+      "hash": "ed346aa0e080695e",
       "changed": "2026-11-30"
     },
     "/vendor/ngrok": {
-      "hash": "4ba2e81a97135765",
+      "hash": "cd1565dedeb267b6",
       "changed": "2026-11-30"
     },
     "/vendor/nhost": {
@@ -7928,141 +7928,141 @@
       "daily": true
     },
     "/vendor/ninja-outreach": {
-      "hash": "f2672b17b7030418",
+      "hash": "bc68493126e3b3d1",
       "changed": "2026-11-30"
     },
     "/vendor/nitropack-io": {
-      "hash": "9c105164688a5084",
+      "hash": "19b50c891cd6ec7d",
       "changed": "2026-11-30"
     },
     "/vendor/noip": {
-      "hash": "7702d5f4e9a5f5ce",
+      "hash": "f6898d89036bbba8",
       "changed": "2026-11-30"
     },
     "/vendor/nominatim-org": {
-      "hash": "1c6e7475da4c5f2c",
+      "hash": "94f9bce78cb2f208",
       "changed": "2026-11-30"
     },
     "/vendor/nordpass": {
-      "hash": "9eeb3ef0bfae6a80",
+      "hash": "95ac2912b25b157a",
       "changed": "2026-11-30"
     },
     "/vendor/northflank": {
       "daily": true
     },
     "/vendor/notion": {
-      "hash": "4f9038118afd11a6",
+      "hash": "b39b886ba75bca87",
       "changed": "2026-11-30"
     },
     "/vendor/novita-sandbox": {
       "daily": true
     },
     "/vendor/novu": {
-      "hash": "462cb71df46230fc",
+      "hash": "3a28133ec38a0214",
       "changed": "2026-11-30"
     },
     "/vendor/npoint-io": {
-      "hash": "bbaa18c0674a3598",
+      "hash": "102349eea044fefa",
       "changed": "2026-11-30"
     },
     "/vendor/ns1-connect": {
-      "hash": "6240d11baf7519c3",
+      "hash": "de0d667c1a737d15",
       "changed": "2026-11-30"
     },
     "/vendor/nspolygon": {
-      "hash": "5af55a9b328d978a",
+      "hash": "951bf9df13f4dba7",
       "changed": "2026-11-30"
     },
     "/vendor/ntask": {
-      "hash": "2ccc8f06e51c5b1a",
+      "hash": "c8ed636d7ca91cfd",
       "changed": "2026-11-30"
     },
     "/vendor/nuclei": {
-      "hash": "c812d13f13c46e5d",
+      "hash": "5697d0416bf83559",
       "changed": "2026-11-30"
     },
     "/vendor/nuclino": {
-      "hash": "2fd3fd00b1db55f7",
+      "hash": "6b95e2b6e7f59b68",
       "changed": "2026-11-30"
     },
     "/vendor/numlookupapi-com": {
-      "hash": "8f5bddd4a6a9e3b4",
+      "hash": "dcb1699d433f4a3a",
       "changed": "2026-11-30"
     },
     "/vendor/numverify": {
-      "hash": "56beafd2a837f60c",
+      "hash": "b46916256c136d8b",
       "changed": "2026-11-30"
     },
     "/vendor/nvidia-nim": {
       "daily": true
     },
     "/vendor/nx-cloud": {
-      "hash": "eb1eeb9061ef6cac",
+      "hash": "0e49dfd307e7a8c7",
       "changed": "2026-11-30"
     },
     "/vendor/oaysus": {
-      "hash": "db657602d20cae4e",
+      "hash": "6d67aea97ce5bf7f",
       "changed": "2026-11-30"
     },
     "/vendor/obsidian": {
-      "hash": "cfe68d2cdf988ada",
+      "hash": "ccd0710f816c0777",
       "changed": "2026-11-30"
     },
     "/vendor/ocr-space": {
       "daily": true
     },
     "/vendor/octopus-do": {
-      "hash": "e5e462f8a471c9a9",
+      "hash": "85191e4d9fdaee8e",
       "changed": "2026-11-30"
     },
     "/vendor/odrive": {
-      "hash": "cc764ed42db702dc",
+      "hash": "280d2039a5f74e9c",
       "changed": "2026-11-30"
     },
     "/vendor/oklch": {
-      "hash": "edaf30a7d6eacbda",
+      "hash": "33532c2b4d97c06a",
       "changed": "2026-11-30"
     },
     "/vendor/okso-app": {
-      "hash": "2fcba98d1b0b6c24",
+      "hash": "d4db240fb1b104f0",
       "changed": "2026-11-30"
     },
     "/vendor/okta": {
-      "hash": "4ed7f127b1779cf8",
+      "hash": "d79dfd1b641253f5",
       "changed": "2026-11-30"
     },
     "/vendor/ollama-cloud": {
       "daily": true
     },
     "/vendor/ona": {
-      "hash": "a8feb2b23f9e8ba0",
+      "hash": "a96600bc3ede2597",
       "changed": "2026-11-30"
     },
     "/vendor/onecompiler": {
-      "hash": "ebdc7acabc52185c",
+      "hash": "1b47a62c5a6d675d",
       "changed": "2026-11-30"
     },
     "/vendor/onedrive": {
-      "hash": "d177b105a0f0f65a",
+      "hash": "a008a680dec5c790",
       "changed": "2026-11-30"
     },
     "/vendor/onesignal": {
-      "hash": "2961d27f63ac5a18",
+      "hash": "92df20b8e60118d2",
       "changed": "2026-11-30"
     },
     "/vendor/onlineexifviewer": {
-      "hash": "eb2c76accd30b2b7",
+      "hash": "97fdf798171ec4cf",
       "changed": "2026-11-30"
     },
     "/vendor/onlineinterview-io": {
-      "hash": "e3c3dff12dda829d",
+      "hash": "6fc375ef02d74f3f",
       "changed": "2026-11-30"
     },
     "/vendor/onlineornot": {
       "daily": true
     },
     "/vendor/ontarionet-ca-cn-test": {
-      "hash": "50d582118deb1c99",
+      "hash": "43cae3021b8008f7",
       "changed": "2026-11-30"
     },
     "/vendor/openai": {
@@ -8072,88 +8072,88 @@
       "daily": true
     },
     "/vendor/openapi3-designer": {
-      "hash": "c96e8b522dc2db1a",
+      "hash": "e612624234daba33",
       "changed": "2026-11-30"
     },
     "/vendor/opencagedata-com": {
-      "hash": "0ec4e35e581321e3",
+      "hash": "9ebe0adc2527af01",
       "changed": "2026-11-30"
     },
     "/vendor/openobserve-ai": {
-      "hash": "6031f0211716b33a",
+      "hash": "4a60b2cfb47c6e8f",
       "changed": "2026-11-30"
     },
     "/vendor/openreplay-com": {
-      "hash": "32b111da75c06142",
+      "hash": "666cfddb8b306a1c",
       "changed": "2026-11-30"
     },
     "/vendor/openrouter": {
       "daily": true
     },
     "/vendor/openstatus": {
-      "hash": "4dce405e10219519",
+      "hash": "16eb8b1fc8b88795",
       "changed": "2026-11-30"
     },
     "/vendor/openvps": {
-      "hash": "be893ae405015df7",
+      "hash": "d5a9554309bee983",
       "changed": "2026-11-30"
     },
     "/vendor/openweathermap": {
-      "hash": "4313115996a454db",
+      "hash": "f3faca635f9e853b",
       "changed": "2026-11-30"
     },
     "/vendor/oracle-cloud": {
-      "hash": "f848a68700b7081d",
+      "hash": "17fb406719b3d086",
       "changed": "2026-11-30"
     },
     "/vendor/orama": {
-      "hash": "663d30f20d04feb9",
+      "hash": "9f124901ae3d40df",
       "changed": "2026-11-30"
     },
     "/vendor/ory": {
-      "hash": "67c14a62ab1081b4",
+      "hash": "32273ab37eca6b3c",
       "changed": "2026-11-30"
     },
     "/vendor/osmnames": {
-      "hash": "f0bb5fe85d2515d9",
+      "hash": "ea61e6b4d2f8ea79",
       "changed": "2026-11-30"
     },
     "/vendor/othor-ai": {
-      "hash": "d1e83b88d28dac1e",
+      "hash": "28385f35d926e062",
       "changed": "2026-11-30"
     },
     "/vendor/outlook-com": {
-      "hash": "1718e3f0e8222eba",
+      "hash": "306683e2f29cd705",
       "changed": "2026-11-30"
     },
     "/vendor/outsystems-com": {
-      "hash": "b5ea747c76898f7d",
+      "hash": "c4476c18f9dc15da",
       "changed": "2026-11-30"
     },
     "/vendor/ovhcloud": {
       "daily": true
     },
     "/vendor/owasp-zap": {
-      "hash": "de4c15a887056ead",
+      "hash": "62ad76eb12fa2447",
       "changed": "2026-11-30"
     },
     "/vendor/packagecloud-io": {
-      "hash": "3e922701fa419d93",
+      "hash": "67c6c48dc0269d00",
       "changed": "2026-11-30"
     },
     "/vendor/paddle": {
-      "hash": "d00886a253e13580",
+      "hash": "4d486c943e5b1240",
       "changed": "2026-11-30"
     },
     "/vendor/pageclip": {
-      "hash": "ec51734940faf9f6",
+      "hash": "e9ff7f13497add76",
       "changed": "2026-11-30"
     },
     "/vendor/pagecrawl-io": {
       "daily": true
     },
     "/vendor/pagegym-com": {
-      "hash": "6aa41dc37097c91a",
+      "hash": "3ae688ab7f563aa9",
       "changed": "2026-11-30"
     },
     "/vendor/pagerduty": {
@@ -8163,11 +8163,11 @@
       "daily": true
     },
     "/vendor/pagure-io": {
-      "hash": "46edfe5b7eb66ae0",
+      "hash": "ce39b15c9574d304",
       "changed": "2026-11-30"
     },
     "/vendor/paiza": {
-      "hash": "ee76d6b88c738c86",
+      "hash": "06dc49d512715ff4",
       "changed": "2026-11-30"
     },
     "/vendor/pandastack": {
@@ -8186,58 +8186,58 @@
       "daily": true
     },
     "/vendor/pareto-security": {
-      "hash": "04e517bfc70ff770",
+      "hash": "7e7ab0e32b1b9d44",
       "changed": "2026-11-30"
     },
     "/vendor/parityvend": {
-      "hash": "034e4acfe1c750b5",
+      "hash": "2bbad019e821afca",
       "changed": "2026-11-30"
     },
     "/vendor/parseur": {
       "daily": true
     },
     "/vendor/payload-cms": {
-      "hash": "ff0cf53f3f011bd0",
+      "hash": "643ad8e8cbe01461",
       "changed": "2026-11-30"
     },
     "/vendor/pcloud": {
-      "hash": "7d1fcbc421d8343c",
+      "hash": "4c5cb50dcd9e33e0",
       "changed": "2026-11-30"
     },
     "/vendor/pdf-api-io": {
-      "hash": "f53437f4b9264f92",
+      "hash": "d3fa679fe3ef5493",
       "changed": "2026-11-30"
     },
     "/vendor/pdfbolt": {
-      "hash": "017e648aa41b4cb1",
+      "hash": "c8ab66f9636c4590",
       "changed": "2026-11-30"
     },
     "/vendor/pdfendpoint-com": {
-      "hash": "980b7adb8eea8ced",
+      "hash": "118badf5bc245433",
       "changed": "2026-11-30"
     },
     "/vendor/pdfmonkey": {
-      "hash": "ce3f2b2edd7afda2",
+      "hash": "84872e05c06dfbe0",
       "changed": "2026-11-30"
     },
     "/vendor/pendulums": {
-      "hash": "e0aa975d8d3a83c7",
+      "hash": "d9ce6151bcb8fd6f",
       "changed": "2026-11-30"
     },
     "/vendor/penpot": {
-      "hash": "f93d5051514e4e74",
+      "hash": "e0777093f7603cdb",
       "changed": "2026-11-30"
     },
     "/vendor/permit-io": {
-      "hash": "e3a2da40b8f2c808",
+      "hash": "32893973c9a8f1dc",
       "changed": "2026-11-30"
     },
     "/vendor/pexels-com": {
-      "hash": "f85510a388d76899",
+      "hash": "e3cac0bc945748a2",
       "changed": "2026-11-30"
     },
     "/vendor/phantomjscloud": {
-      "hash": "8d5ff3bf407da7f6",
+      "hash": "c29536e05f4400ff",
       "changed": "2026-11-30"
     },
     "/vendor/phare-io": {
@@ -8247,23 +8247,23 @@
       "daily": true
     },
     "/vendor/photopea": {
-      "hash": "11d046591802a650",
+      "hash": "833a31650487b3b0",
       "changed": "2026-11-30"
     },
     "/vendor/phpsandbox": {
-      "hash": "da413bd9cc80060e",
+      "hash": "6f77570130f20b94",
       "changed": "2026-11-30"
     },
     "/vendor/pijul-com": {
-      "hash": "897da60ed298ab07",
+      "hash": "322e761a9c5df809",
       "changed": "2026-11-30"
     },
     "/vendor/pika-code-screenshots": {
-      "hash": "e210c47a280e0b86",
+      "hash": "02268d9f45e7b8ce",
       "changed": "2026-11-30"
     },
     "/vendor/pinata-ipfs": {
-      "hash": "60f2c7bd7b1b1109",
+      "hash": "340eaa58dc1af9e4",
       "changed": "2026-11-30"
     },
     "/vendor/pinecone": {
@@ -8273,7 +8273,7 @@
       "daily": true
     },
     "/vendor/pinggy": {
-      "hash": "553528cd362d679e",
+      "hash": "017b37278c2a061c",
       "changed": "2026-11-30"
     },
     "/vendor/pingmeter-com": {
@@ -8283,85 +8283,85 @@
       "daily": true
     },
     "/vendor/pingram-io": {
-      "hash": "2742ce8c8c6465bd",
+      "hash": "572954302e4576ed",
       "changed": "2026-11-30"
     },
     "/vendor/pipedream": {
-      "hash": "0cf2edfee1bb63d7",
+      "hash": "eb0ba4fd98a37893",
       "changed": "2026-11-30"
     },
     "/vendor/pixela": {
-      "hash": "b3409149fcdc68b2",
+      "hash": "f77fa8cfacade52c",
       "changed": "2026-11-30"
     },
     "/vendor/pixlr": {
-      "hash": "cbe01048446c6423",
+      "hash": "0c8a0993d29a3ee1",
       "changed": "2026-11-30"
     },
     "/vendor/plane": {
-      "hash": "3e17b2b085bb0e1b",
+      "hash": "908aa48cfc0babdf",
       "changed": "2026-11-30"
     },
     "/vendor/planetscale": {
       "daily": true
     },
     "/vendor/planitpoker-com": {
-      "hash": "34a357cd64c13ad7",
+      "hash": "44a09ae464bcafe0",
       "changed": "2026-11-30"
     },
     "/vendor/plasmic": {
-      "hash": "1e5d04d7716ed3d1",
+      "hash": "a009520e01d1acc8",
       "changed": "2026-11-30"
     },
     "/vendor/plausible-analytics": {
-      "hash": "f276a486295092f8",
+      "hash": "899e2e86c02ac0c2",
       "changed": "2026-11-30"
     },
     "/vendor/play-with-docker": {
-      "hash": "5fd5e585d0101272",
+      "hash": "0d3927fc999003e1",
       "changed": "2026-11-30"
     },
     "/vendor/playwright": {
-      "hash": "7d4f89a1dc2b66ea",
+      "hash": "53d6f9c86cc56bb3",
       "changed": "2026-11-30"
     },
     "/vendor/ploi-io": {
-      "hash": "1e8ac92d1b814051",
+      "hash": "1f7abce6fafde074",
       "changed": "2026-11-30"
     },
     "/vendor/plot-ly": {
-      "hash": "e34ed9b2b6688973",
+      "hash": "5569d2558d28a31b",
       "changed": "2026-11-30"
     },
     "/vendor/plunk": {
-      "hash": "fa59b2add5319be5",
+      "hash": "e9657fe0cf089eb8",
       "changed": "2026-11-30"
     },
     "/vendor/png-to-webp-converter": {
-      "hash": "b1efb7b790bdbf77",
+      "hash": "480062082e7c4734",
       "changed": "2026-11-30"
     },
     "/vendor/pocket-alert": {
-      "hash": "b18cfe37ff1da83e",
+      "hash": "a26f999ec7683394",
       "changed": "2026-11-30"
     },
     "/vendor/pocketbase": {
       "daily": true
     },
     "/vendor/podio-com": {
-      "hash": "2715dd37be55b277",
+      "hash": "32a74f318eeb9ae2",
       "changed": "2026-11-30"
     },
     "/vendor/poeditor": {
-      "hash": "31adfd7ffbfce366",
+      "hash": "4e8b24e4bcdb1096",
       "changed": "2026-11-30"
     },
     "/vendor/point-poker": {
-      "hash": "439b1fe5bf9623f8",
+      "hash": "c2bca8366592bd45",
       "changed": "2026-11-30"
     },
     "/vendor/polar": {
-      "hash": "49bb259c110dc923",
+      "hash": "5c351f57e4dce4f8",
       "changed": "2026-11-30"
     },
     "/vendor/pollinations-ai": {
@@ -8371,127 +8371,127 @@
       "daily": true
     },
     "/vendor/positionstack": {
-      "hash": "57ec6f2f0e3f3c79",
+      "hash": "2214fe2b16ac6a3e",
       "changed": "2026-11-30"
     },
     "/vendor/postal": {
-      "hash": "7abfac0416e84281",
+      "hash": "dc8d9182d9148a39",
       "changed": "2026-11-30"
     },
     "/vendor/posthog": {
-      "hash": "fc86b4ff6197554a",
+      "hash": "3ae83d8d1f2f7269",
       "changed": "2026-11-30"
     },
     "/vendor/postman": {
       "daily": true
     },
     "/vendor/postmark": {
-      "hash": "379012386cb25fb1",
+      "hash": "dc98570ca3ca1fe0",
       "changed": "2026-11-30"
     },
     "/vendor/pp-ua": {
-      "hash": "6b4a437c69b73c25",
+      "hash": "c33228af3fd9a255",
       "changed": "2026-11-30"
     },
     "/vendor/pravatar": {
-      "hash": "b851476bc241513b",
+      "hash": "8259c31c79c6ace9",
       "changed": "2026-11-30"
     },
     "/vendor/prefectcloud": {
-      "hash": "a14162f3ed1d97ff",
+      "hash": "2c0fc570aed81738",
       "changed": "2026-11-30"
     },
     "/vendor/preset-cloud": {
-      "hash": "300bce9c9f6b677e",
+      "hash": "df23ec0aa8d86dcc",
       "changed": "2026-11-30"
     },
     "/vendor/prisma-accelerate": {
-      "hash": "e087b306d0a1af97",
+      "hash": "f0bbd83467d50a4c",
       "changed": "2026-11-30"
     },
     "/vendor/prismic": {
-      "hash": "c2e240e53bbca258",
+      "hash": "40faf0b386cf07d1",
       "changed": "2026-11-30"
     },
     "/vendor/probely": {
-      "hash": "d6f7c780628a7354",
+      "hash": "002090af1fb7d093",
       "changed": "2026-11-30"
     },
     "/vendor/prometheus": {
       "daily": true
     },
     "/vendor/promoproxy": {
-      "hash": "0d8e1e05be210a18",
+      "hash": "cb9397a2c05e4738",
       "changed": "2026-11-30"
     },
     "/vendor/propelauth": {
-      "hash": "2118eab857448b84",
+      "hash": "48577867a6bc2b57",
       "changed": "2026-11-30"
     },
     "/vendor/proto-io": {
-      "hash": "2fb4cc9186b424fa",
+      "hash": "251fac635bdf9931",
       "changed": "2026-11-30"
     },
     "/vendor/proton-drive": {
-      "hash": "f7cbefcd84c71880",
+      "hash": "377ee24187c06885",
       "changed": "2026-11-30"
     },
     "/vendor/proton-mail": {
-      "hash": "11ab661bdd2a5370",
+      "hash": "202be04215e7df5c",
       "changed": "2026-11-30"
     },
     "/vendor/proton-pass": {
-      "hash": "81558390ab0ee826",
+      "hash": "a58f192febecd048",
       "changed": "2026-11-30"
     },
     "/vendor/proton-vpn": {
-      "hash": "1f761cc61da5a967",
+      "hash": "b77a6a7449eeb592",
       "changed": "2026-11-30"
     },
     "/vendor/proxysentry": {
-      "hash": "3052366049c85e3b",
+      "hash": "ea13fb7955f80999",
       "changed": "2026-11-30"
     },
     "/vendor/public-cloud-threat-intelligence": {
-      "hash": "24461bb76675e93f",
+      "hash": "c0ed7a581256da84",
       "changed": "2026-11-30"
     },
     "/vendor/pubnub-com": {
-      "hash": "14e6a0bf9fe097bb",
+      "hash": "e0bede660a0c5239",
       "changed": "2026-11-30"
     },
     "/vendor/pullflow": {
-      "hash": "9296a00515b03c27",
+      "hash": "eff11ba782af4e9a",
       "changed": "2026-11-30"
     },
     "/vendor/pulse-red": {
-      "hash": "cdddcceb2af1cacf",
+      "hash": "fe4d2768e24970a2",
       "changed": "2026-11-30"
     },
     "/vendor/pulsetic": {
       "daily": true
     },
     "/vendor/pulumi": {
-      "hash": "f0f36da7c9d25d33",
+      "hash": "555cc70825276f93",
       "changed": "2026-11-30"
     },
     "/vendor/pumble": {
-      "hash": "ec4552d04d949e29",
+      "hash": "10c3e8ac68213f82",
       "changed": "2026-11-30"
     },
     "/vendor/puppeteer": {
-      "hash": "98e08982f4c0651e",
+      "hash": "2ec2f3e35513ae14",
       "changed": "2026-11-30"
     },
     "/vendor/pusher": {
-      "hash": "a2c49ba9cc7cbbf1",
+      "hash": "fd98bd3e1384ee68",
       "changed": "2026-11-30"
     },
     "/vendor/pythonanywhere": {
       "daily": true
     },
     "/vendor/qase-io": {
-      "hash": "cf04eba0b852a670",
+      "hash": "e1ebda4012f288b1",
       "changed": "2026-11-30"
     },
     "/vendor/qdrant": {
@@ -8501,43 +8501,43 @@
       "daily": true
     },
     "/vendor/qonversion": {
-      "hash": "949471bf6538abc2",
+      "hash": "2c899c699452fa21",
       "changed": "2026-11-30"
     },
     "/vendor/qrme-sh": {
-      "hash": "1b5f987b69dfef99",
+      "hash": "a7de1e07457ffd7a",
       "changed": "2026-11-30"
     },
     "/vendor/qrtracer": {
-      "hash": "86517e9bd76e1abd",
+      "hash": "3dce87bdb0650d0d",
       "changed": "2026-11-30"
     },
     "/vendor/qstash": {
-      "hash": "ce93290b8dab8201",
+      "hash": "484c4e7fa7ff2812",
       "changed": "2026-11-30"
     },
     "/vendor/qualys-com": {
-      "hash": "249658399c45a791",
+      "hash": "ec5827c2ded0f35c",
       "changed": "2026-11-30"
     },
     "/vendor/quant-ux": {
-      "hash": "c65f7c079d70c0aa",
+      "hash": "3c7ec15a72c969a6",
       "changed": "2026-11-30"
     },
     "/vendor/quay-io": {
-      "hash": "8441e161d7162cd9",
+      "hash": "47b2cef08a7af5cd",
       "changed": "2026-11-30"
     },
     "/vendor/quickchart": {
-      "hash": "f9cf8bd632d628d5",
+      "hash": "60a643d8a73c4742",
       "changed": "2026-11-30"
     },
     "/vendor/quicktype-io": {
-      "hash": "644134b5e6c3c34e",
+      "hash": "e7934f20a1bd7627",
       "changed": "2026-11-30"
     },
     "/vendor/radmin-vpn": {
-      "hash": "f78f5f1923d5243e",
+      "hash": "0691446894d6dad1",
       "changed": "2026-11-30"
     },
     "/vendor/railway": {
@@ -8547,45 +8547,45 @@
       "daily": true
     },
     "/vendor/raindrop-io": {
-      "hash": "fab2e31ea4f9e01d",
+      "hash": "5292f6f18d1d6561",
       "changed": "2026-11-30"
     },
     "/vendor/ramp-partner-rewards": {
-      "hash": "62681a951cf4b7d7",
+      "hash": "11f04360ce676524",
       "changed": "2026-11-30"
     },
     "/vendor/randomkeygen": {
-      "hash": "55ce6c395f53af06",
+      "hash": "755680e9eeadb309",
       "changed": "2026-11-30"
     },
     "/vendor/rapidapi": {
-      "hash": "7cc13e9c3a652061",
+      "hash": "18fc8c2f9663d85c",
       "changed": "2026-11-30"
     },
     "/vendor/ravion": {
       "daily": true
     },
     "/vendor/raw-githack-com": {
-      "hash": "6ef99ea401b9095f",
+      "hash": "49394116c4b2eb0b",
       "changed": "2026-11-30"
     },
     "/vendor/ray-so": {
-      "hash": "94fae4d8267cb699",
+      "hash": "172046f5c4b25bae",
       "changed": "2026-11-30"
     },
     "/vendor/readme": {
-      "hash": "cc5758f813765cc8",
+      "hash": "1bf0d92c569487b4",
       "changed": "2026-11-30"
     },
     "/vendor/readthedocs-org": {
       "daily": true
     },
     "/vendor/redirect-pizza": {
-      "hash": "9c6b7722ade33fed",
+      "hash": "c1d4c72c5198f7fc",
       "changed": "2026-11-30"
     },
     "/vendor/redirection-io": {
-      "hash": "ec353acc820c88f9",
+      "hash": "514db61b5740d10a",
       "changed": "2026-11-30"
     },
     "/vendor/redis-cloud": {
@@ -8595,30 +8595,30 @@
       "daily": true
     },
     "/vendor/remarkbox": {
-      "hash": "1e75f9a9a7dabc0e",
+      "hash": "8b26907f60e1802b",
       "changed": "2026-11-30"
     },
     "/vendor/remote-for-startups": {
-      "hash": "b5f13c9188ca59bf",
+      "hash": "43fee97b767655f0",
       "changed": "2026-11-30"
     },
     "/vendor/renamer-ai": {
-      "hash": "8e7c6fdfc7dc7c79",
+      "hash": "b1977e4aa8be5836",
       "changed": "2026-11-30"
     },
     "/vendor/render": {
       "daily": true
     },
     "/vendor/render-for-startups": {
-      "hash": "a9bb3125d3eb1136",
+      "hash": "8a00fb1145d2aaca",
       "changed": "2026-11-30"
     },
     "/vendor/rendi": {
-      "hash": "c12712270dd810ec",
+      "hash": "228b9f39a367da62",
       "changed": "2026-11-30"
     },
     "/vendor/renovate": {
-      "hash": "d69b47634631726a",
+      "hash": "3d6fb0e7b7612aaf",
       "changed": "2026-11-30"
     },
     "/vendor/replicate": {
@@ -8628,261 +8628,261 @@
       "daily": true
     },
     "/vendor/repoflow": {
-      "hash": "99aa9f98cefba03c",
+      "hash": "c85754f5d16b2ee7",
       "changed": "2026-11-30"
     },
     "/vendor/repoforge": {
-      "hash": "6282c991bd966394",
+      "hash": "b3771772b7213807",
       "changed": "2026-11-30"
     },
     "/vendor/repohistory": {
-      "hash": "ab520b6bc5311bd2",
+      "hash": "67e55d4d84202bba",
       "changed": "2026-11-30"
     },
     "/vendor/reportgpt": {
-      "hash": "c9094b5fd7714842",
+      "hash": "57fc1cca6bf1c42c",
       "changed": "2026-11-30"
     },
     "/vendor/repsy-io": {
-      "hash": "c8d01e6ed25632e1",
+      "hash": "030bfef0feaecc2a",
       "changed": "2026-11-30"
     },
     "/vendor/reqbin": {
-      "hash": "a41f7ecb2101dcf9",
+      "hash": "7ae5471a275f8512",
       "changed": "2026-11-30"
     },
     "/vendor/requestbin-com": {
-      "hash": "f483f41da0b23a68",
+      "hash": "e2fe5308cb6e1021",
       "changed": "2026-11-30"
     },
     "/vendor/resend": {
-      "hash": "726168622b4ae22c",
+      "hash": "8a7c01e2629f270f",
       "changed": "2026-11-30"
     },
     "/vendor/resizeappicon-com": {
-      "hash": "6664ca1871d894a4",
+      "hash": "3a6da9f9e11b9fb9",
       "changed": "2026-11-30"
     },
     "/vendor/resmush-it": {
-      "hash": "92b42e78563bf9d5",
+      "hash": "70a2aadb978e5f10",
       "changed": "2026-11-30"
     },
     "/vendor/responsively-app": {
-      "hash": "97cd0ef3656fb3d8",
+      "hash": "987d24e753fbda91",
       "changed": "2026-11-30"
     },
     "/vendor/restdb-io": {
       "daily": true
     },
     "/vendor/retool": {
-      "hash": "a4cc9389a5adcd84",
+      "hash": "ff0dc69d5885e1b8",
       "changed": "2026-11-30"
     },
     "/vendor/revenuecat": {
-      "hash": "9fadf551399141ac",
+      "hash": "5620074fd236037a",
       "changed": "2026-11-30"
     },
     "/vendor/reviewable-io": {
-      "hash": "908e79576efe7fb0",
+      "hash": "7bc67797339ce958",
       "changed": "2026-11-30"
     },
     "/vendor/revolt-chat": {
-      "hash": "439ef35d5402aa33",
+      "hash": "0f146f5f33ee6f3c",
       "changed": "2026-11-30"
     },
     "/vendor/rightfeature": {
-      "hash": "7be6347dbeb97c51",
+      "hash": "85c3ce0a110d5261",
       "changed": "2026-11-30"
     },
     "/vendor/rive": {
-      "hash": "7e80863cb63e4fb8",
+      "hash": "67416dadfb45f3c2",
       "changed": "2026-11-30"
     },
     "/vendor/roboflow": {
       "daily": true
     },
     "/vendor/robohash": {
-      "hash": "f113da56e6814471",
+      "hash": "c9e12f79482b8a8f",
       "changed": "2026-11-30"
     },
     "/vendor/robusta-dev": {
-      "hash": "27d0f207845efb61",
+      "hash": "6fe0c8534715beb2",
       "changed": "2026-11-30"
     },
     "/vendor/rocket-chat": {
-      "hash": "25b291fa05697ba2",
+      "hash": "11f6d3d11004d72a",
       "changed": "2026-11-30"
     },
     "/vendor/rocketgit": {
-      "hash": "74fdea64702ac863",
+      "hash": "0c94dfc5721ed1ec",
       "changed": "2026-11-30"
     },
     "/vendor/rollbar": {
-      "hash": "5c7ecee929520907",
+      "hash": "7fff2e73211ed111",
       "changed": "2026-11-30"
     },
     "/vendor/row-zero": {
-      "hash": "c7261cf7687d8292",
+      "hash": "cce443f3e15c5b67",
       "changed": "2026-11-30"
     },
     "/vendor/runcloud-io": {
-      "hash": "8fc2a9162949c473",
+      "hash": "e757559cf3b76862",
       "changed": "2026-11-30"
     },
     "/vendor/runloop": {
       "daily": true
     },
     "/vendor/runmyjob": {
-      "hash": "e76ef7b414cab0e8",
+      "hash": "ad1e2713b8d0c109",
       "changed": "2026-11-30"
     },
     "/vendor/ruttl-com": {
-      "hash": "b8c749e13aa97dfa",
+      "hash": "c1c03e14ab792740",
       "changed": "2026-11-30"
     },
     "/vendor/rybbit": {
-      "hash": "7236885ad3481c4d",
+      "hash": "defa73e91b04bd2c",
       "changed": "2026-11-30"
     },
     "/vendor/safety": {
-      "hash": "97231eed14e96711",
+      "hash": "400078b802a2752f",
       "changed": "2026-11-30"
     },
     "/vendor/sanity": {
-      "hash": "7341fad86cbf4305",
+      "hash": "809e20b51d87ca36",
       "changed": "2026-11-30"
     },
     "/vendor/sauce-labs": {
-      "hash": "85117b8e07aca23f",
+      "hash": "79334ecc2077ed48",
       "changed": "2026-11-30"
     },
     "/vendor/savannah-gnu-org": {
-      "hash": "f8e43dead0d015d6",
+      "hash": "c18e88cfe66df959",
       "changed": "2026-11-30"
     },
     "/vendor/savannah-nongnu-org": {
-      "hash": "8269b8b5beacd246",
+      "hash": "5b6d6e716a9f83b6",
       "changed": "2026-11-30"
     },
     "/vendor/scale-ai": {
       "daily": true
     },
     "/vendor/scaledrone-com": {
-      "hash": "e7de2280a5ac76e9",
+      "hash": "cfcbb6c7a79eaa54",
       "changed": "2026-11-30"
     },
     "/vendor/scalegrid-startup-program": {
-      "hash": "253fb83480ca270e",
+      "hash": "3cc33f6a13975d80",
       "changed": "2026-11-30"
     },
     "/vendor/scaleway-startup-program": {
-      "hash": "38a6b747449d0ebb",
+      "hash": "6d41b71d9a57a56e",
       "changed": "2026-11-30"
     },
     "/vendor/scalr": {
-      "hash": "fbec9683fbf2e3b7",
+      "hash": "5cf521f68f2f3f1d",
       "changed": "2026-11-30"
     },
     "/vendor/scan-coverity-com": {
-      "hash": "19aaa069a58d8eb6",
+      "hash": "8a7cd75b1f433e5d",
       "changed": "2026-11-30"
     },
     "/vendor/scraper-s-proxy": {
-      "hash": "da91749e681fc272",
+      "hash": "26bd2695dd842d19",
       "changed": "2026-11-30"
     },
     "/vendor/scraperapi": {
-      "hash": "77688b9f3dd58341",
+      "hash": "be36f6aa2c0463ad",
       "changed": "2026-11-30"
     },
     "/vendor/scrapingant": {
-      "hash": "b754eb35d9de85ec",
+      "hash": "34acca8c8b2a0043",
       "changed": "2026-11-30"
     },
     "/vendor/screen-sharing-via-browser": {
-      "hash": "78283fe284943fa6",
+      "hash": "ccbe0edffe11734f",
       "changed": "2026-11-30"
     },
     "/vendor/screenshot-scout": {
-      "hash": "413eca5c192a9f4b",
+      "hash": "850a382c9220b150",
       "changed": "2026-11-30"
     },
     "/vendor/screenshotbase-com": {
-      "hash": "18f55fa84a689d5c",
+      "hash": "8a948c1f813e621d",
       "changed": "2026-11-30"
     },
     "/vendor/screenshotlayer": {
-      "hash": "8c86008e7504eb01",
+      "hash": "7cb1973d92e6b3c8",
       "changed": "2026-11-30"
     },
     "/vendor/screenshotmachine-com": {
-      "hash": "42b991461cd61d29",
+      "hash": "eaad80fc7d8d4035",
       "changed": "2026-11-30"
     },
     "/vendor/scrollbar-app": {
-      "hash": "ab00ef67e229486d",
+      "hash": "688d30fe258ebccd",
       "changed": "2026-11-30"
     },
     "/vendor/scrumfast": {
-      "hash": "2d79f127fff91e44",
+      "hash": "35a4b16ac977d686",
       "changed": "2026-11-30"
     },
     "/vendor/scrutinizer-ci-com": {
-      "hash": "2a9083289d675c32",
+      "hash": "d06db12cd6bee1a2",
       "changed": "2026-11-30"
     },
     "/vendor/seafile-com": {
-      "hash": "bef2533bfa8ff55c",
+      "hash": "2abf172d2f344c0e",
       "changed": "2026-11-30"
     },
     "/vendor/seatable": {
-      "hash": "11ea2d4a594dc178",
+      "hash": "91a98bec1fb11aa9",
       "changed": "2026-11-30"
     },
     "/vendor/segment-startup-program": {
-      "hash": "8d0d522c54d15126",
+      "hash": "a7b63aaedf399e26",
       "changed": "2026-11-30"
     },
     "/vendor/selenium-grid": {
-      "hash": "72ad54656ee46711",
+      "hash": "4ef5b767d07e7c88",
       "changed": "2026-11-30"
     },
     "/vendor/semanticdiff-com": {
-      "hash": "e4456878dfdfe961",
+      "hash": "db9e6b8ff2b0c08a",
       "changed": "2026-11-30"
     },
     "/vendor/semaphore-ci": {
-      "hash": "d8820f12b6cd87b3",
+      "hash": "e4fb725265e756d9",
       "changed": "2026-11-30"
     },
     "/vendor/semaphr": {
-      "hash": "eee0e9ec8c754a1e",
+      "hash": "5b996e414ac143d1",
       "changed": "2026-11-30"
     },
     "/vendor/sematext": {
       "daily": true
     },
     "/vendor/semgrep": {
-      "hash": "93602c29bd9bbdad",
+      "hash": "f8b116591d0d3b97",
       "changed": "2026-11-30"
     },
     "/vendor/sendbird": {
-      "hash": "43b7201712f913b7",
+      "hash": "cc796f3a49a890b9",
       "changed": "2026-11-30"
     },
     "/vendor/sendpulse": {
-      "hash": "3fa5b54e1bbea3bc",
+      "hash": "bf7a11f9ec830a43",
       "changed": "2026-11-30"
     },
     "/vendor/sendstreak": {
-      "hash": "d5215eed05a20de1",
+      "hash": "d3a34089db9938e7",
       "changed": "2026-11-30"
     },
     "/vendor/sentry": {
       "daily": true
     },
     "/vendor/seotest-me": {
-      "hash": "d3bfcdd0936ed4f9",
+      "hash": "4ef189575de5b7b8",
       "changed": "2026-11-30"
     },
     "/vendor/serpapi": {
@@ -8895,11 +8895,11 @@
       "daily": true
     },
     "/vendor/serveo": {
-      "hash": "d568c820a99f814e",
+      "hash": "2764cd125d0c5f13",
       "changed": "2026-11-30"
     },
     "/vendor/serveravatar-com": {
-      "hash": "5693ededefe8f9bb",
+      "hash": "8940fffe8649d15f",
       "changed": "2026-11-30"
     },
     "/vendor/servervana": {
@@ -8909,39 +8909,39 @@
       "daily": true
     },
     "/vendor/shadcn-space": {
-      "hash": "c822741c02eb12a5",
+      "hash": "0f215559b4084133",
       "changed": "2026-11-30"
     },
     "/vendor/shadcn-studio": {
-      "hash": "c82ef2cb06f5118e",
+      "hash": "366779aa861a9ea9",
       "changed": "2026-11-30"
     },
     "/vendor/shadcnui": {
-      "hash": "217aa738837c04e3",
+      "hash": "5c30236b1fa7b1c1",
       "changed": "2026-11-30"
     },
     "/vendor/shake": {
-      "hash": "4b6ea0c26cf63f72",
+      "hash": "85eb0dfc3e7ff415",
       "changed": "2026-11-30"
     },
     "/vendor/shields-io": {
-      "hash": "86c1aae0250e94e9",
+      "hash": "1ae22bcf537d33c8",
       "changed": "2026-11-30"
     },
     "/vendor/shipfox": {
-      "hash": "e97b3bb19bc5e9e6",
+      "hash": "06571689a6630c51",
       "changed": "2026-11-30"
     },
     "/vendor/shortcut": {
-      "hash": "5d5117dade0bd8d7",
+      "hash": "417208a366ab7f98",
       "changed": "2026-11-30"
     },
     "/vendor/shotstack-startup-program": {
-      "hash": "b3ea085defc18b01",
+      "hash": "354f73680b565cd4",
       "changed": "2026-11-30"
     },
     "/vendor/signal": {
-      "hash": "24593296fbf50567",
+      "hash": "9b094edb7b9b807d",
       "changed": "2026-11-30"
     },
     "/vendor/signoz": {
@@ -8957,31 +8957,31 @@
       "daily": true
     },
     "/vendor/simplelocalize": {
-      "hash": "96a5cead0a4c2eef",
+      "hash": "671e76649b29eb4a",
       "changed": "2026-11-30"
     },
     "/vendor/simplelogin": {
-      "hash": "c94d373652a396c9",
+      "hash": "0fdf890b11a0a015",
       "changed": "2026-11-30"
     },
     "/vendor/simplenote": {
-      "hash": "ee8153cf633d70ca",
+      "hash": "57e850879a343b22",
       "changed": "2026-11-30"
     },
     "/vendor/simplepdf-eu": {
-      "hash": "749cbc0380cc5f61",
+      "hash": "a2c3fa7623910e5c",
       "changed": "2026-11-30"
     },
     "/vendor/simplescraper": {
-      "hash": "538efa1fdcbeb926",
+      "hash": "3932b825e65dade2",
       "changed": "2026-11-30"
     },
     "/vendor/sirv-com": {
-      "hash": "6e18c9e8a9c189f0",
+      "hash": "1238907ba3d69730",
       "changed": "2026-11-30"
     },
     "/vendor/sitedots": {
-      "hash": "ac209b8eb377bedc",
+      "hash": "b0d1b24f6d89d47c",
       "changed": "2026-11-30"
     },
     "/vendor/sitesure-net": {
@@ -8991,178 +8991,178 @@
       "daily": true
     },
     "/vendor/skypack": {
-      "hash": "164dc567de6724f0",
+      "hash": "69df6c3b6e847e0a",
       "changed": "2026-11-30"
     },
     "/vendor/skyvia-com": {
-      "hash": "1277d57374a57951",
+      "hash": "ecf70ebdaa462186",
       "changed": "2026-11-30"
     },
     "/vendor/slab": {
-      "hash": "072c48ccf5c2569c",
+      "hash": "f774602c96a64bab",
       "changed": "2026-11-30"
     },
     "/vendor/slack": {
-      "hash": "5f10d10d6440e54f",
+      "hash": "57d68836112074dc",
       "changed": "2026-11-30"
     },
     "/vendor/slingsite": {
-      "hash": "7bba93ac17d6acb0",
+      "hash": "148357dce30bdfad",
       "changed": "2026-11-30"
     },
     "/vendor/smart-grow-logs": {
-      "hash": "29c923f383bce46b",
+      "hash": "902e19267ea707ac",
       "changed": "2026-11-30"
     },
     "/vendor/smart-grow-vault": {
-      "hash": "c597d07c3212492d",
+      "hash": "e60c4104ccbf6689",
       "changed": "2026-11-30"
     },
     "/vendor/smartcar-api": {
-      "hash": "7d5c215157f66bf3",
+      "hash": "f20086bbdde1aced",
       "changed": "2026-11-30"
     },
     "/vendor/smartforms-dev": {
-      "hash": "836ed4053d2814df",
+      "hash": "d8291d0d653a7774",
       "changed": "2026-11-30"
     },
     "/vendor/smartlook-com": {
-      "hash": "7518c1d32b00a978",
+      "hash": "4b6c8039f9851908",
       "changed": "2026-11-30"
     },
     "/vendor/smartmockups-com": {
-      "hash": "6c2c658c3d3cc436",
+      "hash": "cffad26e0e975327",
       "changed": "2026-11-30"
     },
     "/vendor/smartparse": {
-      "hash": "5ed0c292f1e046f1",
+      "hash": "aa7e8191ae9c2953",
       "changed": "2026-11-30"
     },
     "/vendor/smsgate": {
-      "hash": "23e5a9c9ac26f2ac",
+      "hash": "c5cf2414ae118ba1",
       "changed": "2026-11-30"
     },
     "/vendor/snapapi": {
-      "hash": "4a7b252920b01401",
+      "hash": "c46aa677e73c97d0",
       "changed": "2026-11-30"
     },
     "/vendor/snappify": {
-      "hash": "71777f190bceb4c4",
+      "hash": "819d4990ae476322",
       "changed": "2026-11-30"
     },
     "/vendor/snippets-uilicious-com": {
-      "hash": "ecf643a6dbed7275",
+      "hash": "cc56051095c43306",
       "changed": "2026-11-30"
     },
     "/vendor/snyk": {
-      "hash": "63f160c058eac383",
+      "hash": "a781619fa0d66e2c",
       "changed": "2026-11-30"
     },
     "/vendor/socket-dev": {
-      "hash": "f20c3161175e9c7d",
+      "hash": "43f1d4b492d4824f",
       "changed": "2026-11-30"
     },
     "/vendor/sofodata": {
-      "hash": "2d0d4694e1b2a206",
+      "hash": "fe797a3a900a96b7",
       "changed": "2026-11-30"
     },
     "/vendor/solo": {
-      "hash": "9ac72661e1b47927",
+      "hash": "0415a9b8c9097672",
       "changed": "2026-11-30"
     },
     "/vendor/sololearn": {
-      "hash": "b554e376605b45d7",
+      "hash": "537b4c1fe51e6175",
       "changed": "2026-11-30"
     },
     "/vendor/sonarqube-cloud": {
       "daily": true
     },
     "/vendor/soos": {
-      "hash": "37383efea28e2423",
+      "hash": "ab1e29caf49cef55",
       "changed": "2026-11-30"
     },
     "/vendor/sourceforge": {
-      "hash": "70a921d7545d0870",
+      "hash": "483bd1855dc66a44",
       "changed": "2026-11-30"
     },
     "/vendor/spacelift": {
-      "hash": "33fa48b3b15f561f",
+      "hash": "a524fdc51d1b4945",
       "changed": "2026-11-30"
     },
     "/vendor/sphinx": {
-      "hash": "c0a5f5520c7b76a2",
+      "hash": "8aeb41988e8e8f99",
       "changed": "2026-11-30"
     },
     "/vendor/sqlable": {
-      "hash": "2c07c23c7a10f5ba",
+      "hash": "962039f5c5d4c08a",
       "changed": "2026-11-30"
     },
     "/vendor/squash-labs": {
-      "hash": "876ce0759f8bae7d",
+      "hash": "02563338a2f55210",
       "changed": "2026-11-30"
     },
     "/vendor/squidex": {
-      "hash": "0ddf0fc6590d9b53",
+      "hash": "9e4373d68a1e24b6",
       "changed": "2026-11-30"
     },
     "/vendor/sslip-io": {
-      "hash": "3581b1ec43d2b385",
+      "hash": "81ce0a1c30202b7c",
       "changed": "2026-11-30"
     },
     "/vendor/ssllabs-com": {
-      "hash": "0ed249bfa04f01b9",
+      "hash": "e60e4c02005d20f3",
       "changed": "2026-11-30"
     },
     "/vendor/ssr-server-side-rendering-checker": {
-      "hash": "11d7abd95b9bde15",
+      "hash": "d7ef5bb38b841ee9",
       "changed": "2026-11-30"
     },
     "/vendor/stability-ai": {
-      "hash": "1bb7302739a88591",
+      "hash": "58ee31c6fe07f86c",
       "changed": "2026-11-30"
     },
     "/vendor/stackblitz-com": {
-      "hash": "d30f0a91a492b256",
+      "hash": "21140ad51f5d6a68",
       "changed": "2026-11-30"
     },
     "/vendor/stackby": {
-      "hash": "7c94a4ca0ac92e8c",
+      "hash": "0ed4dc9378612946",
       "changed": "2026-11-30"
     },
     "/vendor/stackhawk": {
-      "hash": "06183c6e34f8be0b",
+      "hash": "6abcdecd12229319",
       "changed": "2026-11-30"
     },
     "/vendor/stadiamaps-com": {
-      "hash": "002d0fac64790057",
+      "hash": "b6406198e9b78db2",
       "changed": "2026-11-30"
     },
     "/vendor/standard-notes": {
-      "hash": "b95178f137e15292",
+      "hash": "c5df41b7dcb11350",
       "changed": "2026-11-30"
     },
     "/vendor/startup-with-ibm": {
-      "hash": "a302895807c49ca2",
+      "hash": "bcf507037eb11750",
       "changed": "2026-11-30"
     },
     "/vendor/statcounter": {
-      "hash": "9cccf5298823a930",
+      "hash": "3bcc1cedd4ec49d2",
       "changed": "2026-11-30"
     },
     "/vendor/stategraph": {
-      "hash": "60a112be112c922b",
+      "hash": "3e0da3ac38981fc0",
       "changed": "2026-11-30"
     },
     "/vendor/statically": {
-      "hash": "3ce69f62adc8be28",
+      "hash": "16fedaa8d302e84c",
       "changed": "2026-11-30"
     },
     "/vendor/staticforms-xyz": {
-      "hash": "69970a3f3f3a2d6c",
+      "hash": "18cabd13921354c7",
       "changed": "2026-11-30"
     },
     "/vendor/statsig": {
-      "hash": "325e6dbd851263b7",
+      "hash": "20e3f80c0c1ef7c7",
       "changed": "2026-11-30"
     },
     "/vendor/statuscake": {
@@ -9175,19 +9175,19 @@
       "daily": true
     },
     "/vendor/steel": {
-      "hash": "daf75edf7d19b874",
+      "hash": "ccce3138f7054726",
       "changed": "2026-11-30"
     },
     "/vendor/stellate": {
-      "hash": "3376b3f0ac3cbc6c",
+      "hash": "e4c28e7464af82c9",
       "changed": "2026-11-30"
     },
     "/vendor/stickies": {
-      "hash": "adbcab90a1fef033",
+      "hash": "56f780fe83fa10a8",
       "changed": "2026-11-30"
     },
     "/vendor/stoplight": {
-      "hash": "84c6240f5fea6a16",
+      "hash": "9d8252a8725e5cb2",
       "changed": "2026-11-30"
     },
     "/vendor/storj": {
@@ -9197,80 +9197,80 @@
       "daily": true
     },
     "/vendor/storyset-com": {
-      "hash": "37a3d0a2304c60e0",
+      "hash": "1f292081b41eb3ab",
       "changed": "2026-11-30"
     },
     "/vendor/strale": {
-      "hash": "a2c510407c471794",
+      "hash": "078d5d052d27a389",
       "changed": "2026-11-30"
     },
     "/vendor/strapi": {
-      "hash": "59e552679ab425c9",
+      "hash": "26e6d17b8fdaccb8",
       "changed": "2026-11-30"
     },
     "/vendor/stream": {
-      "hash": "240a9bc6912f2833",
+      "hash": "bb5cdcb17bc80240",
       "changed": "2026-11-30"
     },
     "/vendor/streambackdrops": {
-      "hash": "7215436690e7e86f",
+      "hash": "c90ccc078cf7cf2a",
       "changed": "2026-11-30"
     },
     "/vendor/stripe": {
       "daily": true
     },
     "/vendor/stripe-atlas": {
-      "hash": "43d51455147d6a95",
+      "hash": "e60969c95d0258af",
       "changed": "2026-11-30"
     },
     "/vendor/stytch": {
-      "hash": "0224e44305fc263a",
+      "hash": "a9690fee6f0b0b51",
       "changed": "2026-11-30"
     },
     "/vendor/sublime-text": {
-      "hash": "ffce3eff76bd0638",
+      "hash": "2a7237787b42a4e2",
       "changed": "2026-11-30"
     },
     "/vendor/substack": {
-      "hash": "707b55922f1d44e4",
+      "hash": "47e5609dbe7c9bae",
       "changed": "2026-11-30"
     },
     "/vendor/sucuri-sitecheck": {
-      "hash": "26b27b4fe55a433f",
+      "hash": "56b9bd8aa86b5dd5",
       "changed": "2026-11-30"
     },
     "/vendor/sunrise-and-sunset": {
-      "hash": "5e94b5dd83936233",
+      "hash": "abb94670603d0190",
       "changed": "2026-11-30"
     },
     "/vendor/supabase": {
       "daily": true
     },
     "/vendor/superdesigner": {
-      "hash": "5a9712afb607b07a",
+      "hash": "5b76e8779dacd070",
       "changed": "2026-11-30"
     },
     "/vendor/superfeedr-com": {
-      "hash": "6445bfb22de00b98",
+      "hash": "e95e213ba0e3a70c",
       "changed": "2026-11-30"
     },
     "/vendor/supermaven": {
-      "hash": "26f4a70bfc127bed",
+      "hash": "80fef208a5f1233d",
       "changed": "2026-11-30"
     },
     "/vendor/supermemory": {
       "daily": true
     },
     "/vendor/supertokens": {
-      "hash": "9e128402c6bcc220",
+      "hash": "2b8801dbd0453427",
       "changed": "2026-11-30"
     },
     "/vendor/supportivekoala": {
-      "hash": "fec63eb2e83fab95",
+      "hash": "764d302aaffb13ab",
       "changed": "2026-11-30"
     },
     "/vendor/suprsend": {
-      "hash": "24a4270269df397d",
+      "hash": "c19425c8597a32b5",
       "changed": "2026-11-30"
     },
     "/vendor/surge-sh": {
@@ -9280,35 +9280,35 @@
       "daily": true
     },
     "/vendor/surveymonkey-com": {
-      "hash": "33f3fa1c7f1e6537",
+      "hash": "745786d9f8759305",
       "changed": "2026-11-30"
     },
     "/vendor/survicate": {
-      "hash": "893c73cc1964841d",
+      "hash": "601aba1a6cd02a73",
       "changed": "2026-11-30"
     },
     "/vendor/svb-startup-banking-offers": {
-      "hash": "4348c92fa5a00c6c",
+      "hash": "3c88d68ba8f63d41",
       "changed": "2026-11-30"
     },
     "/vendor/svg-converter": {
-      "hash": "6e1436a1db33f779",
+      "hash": "8a30184a18e2c214",
       "changed": "2026-11-30"
     },
     "/vendor/svix": {
-      "hash": "6e70e1b7e9a5f4e9",
+      "hash": "67e00eb01c3ce922",
       "changed": "2026-11-30"
     },
     "/vendor/swaggerhub": {
-      "hash": "735fbf8ad4e678ca",
+      "hash": "e2dcc90049f5fa28",
       "changed": "2026-11-30"
     },
     "/vendor/swaggo-swag": {
-      "hash": "ee6b250186931a04",
+      "hash": "19dad9a29f1e0a6a",
       "changed": "2026-11-30"
     },
     "/vendor/sweego": {
-      "hash": "ee0293db51b7d04a",
+      "hash": "12582a6fff25d64c",
       "changed": "2026-11-30"
     },
     "/vendor/sweetuptime": {
@@ -9318,287 +9318,287 @@
       "daily": true
     },
     "/vendor/synadia-com": {
-      "hash": "f751831ff949571c",
+      "hash": "ca33289bccca2c1c",
       "changed": "2026-11-30"
     },
     "/vendor/sync-com": {
-      "hash": "821586da8b344559",
+      "hash": "5624e1bbcca03749",
       "changed": "2026-11-30"
     },
     "/vendor/tabler-icons-io": {
-      "hash": "d434874760f45da1",
+      "hash": "51323098de27a758",
       "changed": "2026-11-30"
     },
     "/vendor/taiga-io": {
-      "hash": "250339faf55c6d16",
+      "hash": "5048d7056714177e",
       "changed": "2026-11-30"
     },
     "/vendor/tailark": {
-      "hash": "aa8e4cdf83dd9bba",
+      "hash": "f036483a9f70cf5b",
       "changed": "2026-11-30"
     },
     "/vendor/tailcolors": {
-      "hash": "1afac07522545c0a",
+      "hash": "bb568228fe1868a6",
       "changed": "2026-11-30"
     },
     "/vendor/tailkits": {
-      "hash": "86af158e8a67024f",
+      "hash": "3653d824ed0720ae",
       "changed": "2026-11-30"
     },
     "/vendor/tailscale": {
-      "hash": "84a35ecc1873e18c",
+      "hash": "2d2b423a91f1763b",
       "changed": "2026-11-30"
     },
     "/vendor/tailwindadmin": {
-      "hash": "88379797a5c4884a",
+      "hash": "552d64b2bc8352a6",
       "changed": "2026-11-30"
     },
     "/vendor/talky-io": {
-      "hash": "d2ba7d65f7613ea7",
+      "hash": "51daf6fdc47b6706",
       "changed": "2026-11-30"
     },
     "/vendor/tally": {
-      "hash": "cfee93b01aa5ec4e",
+      "hash": "a4265fd1a16962ca",
       "changed": "2026-11-30"
     },
     "/vendor/taskade-com": {
-      "hash": "b8b95947367603b3",
+      "hash": "5cfbf84075ceb64d",
       "changed": "2026-11-30"
     },
     "/vendor/tavily-ai": {
       "daily": true
     },
     "/vendor/tawk-to": {
-      "hash": "7bb881bca54b6819",
+      "hash": "4405957bd2ddbf78",
       "changed": "2026-11-30"
     },
     "/vendor/teamcamp": {
-      "hash": "07ca3868517953c0",
+      "hash": "f850b467116d186b",
       "changed": "2026-11-30"
     },
     "/vendor/teaminal": {
-      "hash": "e9a3678c66a45605",
+      "hash": "eb19282c649a0b84",
       "changed": "2026-11-30"
     },
     "/vendor/teamplify": {
-      "hash": "9e199d44518fd988",
+      "hash": "03c139b04c22ff29",
       "changed": "2026-11-30"
     },
     "/vendor/teamwork-com": {
-      "hash": "f63fb75e1759a6a7",
+      "hash": "96b5d4a495707fee",
       "changed": "2026-11-30"
     },
     "/vendor/telegram": {
-      "hash": "47bfeac0c9b3cce1",
+      "hash": "d48686af5d8a6623",
       "changed": "2026-11-30"
     },
     "/vendor/teleporthq": {
-      "hash": "0a8daf1cd97a0c8a",
+      "hash": "cd2fda13e0f498c2",
       "changed": "2026-11-30"
     },
     "/vendor/teleretro-com": {
-      "hash": "4f622c398208de5c",
+      "hash": "b4e8e2371ed60b2d",
       "changed": "2026-11-30"
     },
     "/vendor/temp-mail-io": {
-      "hash": "3a84d733a5182f92",
+      "hash": "2d8dd62fb5836523",
       "changed": "2026-11-30"
     },
     "/vendor/tempmaildetector-com": {
-      "hash": "c87c41c97547584b",
+      "hash": "a275daa0cc07c6d1",
       "changed": "2026-11-30"
     },
     "/vendor/tencent-rtc": {
-      "hash": "9b0d7359163b6e9c",
+      "hash": "874f955db52ca112",
       "changed": "2026-11-30"
     },
     "/vendor/tenzu": {
-      "hash": "ca6f607a8ffad069",
+      "hash": "a8734b645e8f111e",
       "changed": "2026-11-30"
     },
     "/vendor/terragrunt-scale": {
       "daily": true
     },
     "/vendor/terramate": {
-      "hash": "181bf54a97e27052",
+      "hash": "b5bf0ee7cbd35899",
       "changed": "2026-11-30"
     },
     "/vendor/testcontainers": {
-      "hash": "ccbc71815a84214f",
+      "hash": "fddda258c419fa40",
       "changed": "2026-11-30"
     },
     "/vendor/testingbot-com": {
-      "hash": "e186cbe58c6b32f2",
+      "hash": "8d03779e725aaf26",
       "changed": "2026-11-30"
     },
     "/vendor/testspace-com": {
-      "hash": "b1710c5a06fc3a21",
+      "hash": "5636cca7194afd46",
       "changed": "2026-11-30"
     },
     "/vendor/testtls-com": {
-      "hash": "0e017be2bfd23a48",
+      "hash": "0fc4e3acbf9836f5",
       "changed": "2026-11-30"
     },
     "/vendor/tesults-com": {
-      "hash": "39f5b625dbc15bdd",
+      "hash": "f777b138205d6121",
       "changed": "2026-11-30"
     },
     "/vendor/texterify": {
-      "hash": "16d8379f4955a938",
+      "hash": "dc42e283b49c6d13",
       "changed": "2026-11-30"
     },
     "/vendor/the-gosquared-early-stage-plan": {
-      "hash": "376b807033e0af32",
+      "hash": "b3c0235a26b1db76",
       "changed": "2026-11-30"
     },
     "/vendor/the-intercom-early-stage-program": {
-      "hash": "50f4ddec180ba9b1",
+      "hash": "f4573e226b6699c3",
       "changed": "2026-11-30"
     },
     "/vendor/the-ip-api": {
-      "hash": "e460d85a709f6604",
+      "hash": "f77d81db67466ee9",
       "changed": "2026-11-30"
     },
     "/vendor/thumbnail-ws": {
-      "hash": "cd751e46034df645",
+      "hash": "9614de5d9ddc4c71",
       "changed": "2026-11-30"
     },
     "/vendor/thunder-client": {
-      "hash": "84f87874238e1c5d",
+      "hash": "0caa2885590b4c1c",
       "changed": "2026-11-30"
     },
     "/vendor/tickgit-com": {
-      "hash": "014ce1b72c421ef7",
+      "hash": "4ea0dd896e41e1d2",
       "changed": "2026-11-30"
     },
     "/vendor/ticktick": {
-      "hash": "a833150ac33dce6e",
+      "hash": "b7d5eee8e7cc5861",
       "changed": "2026-11-30"
     },
     "/vendor/tigris": {
-      "hash": "1f81d204185bba03",
+      "hash": "f4e6cc351e7989b8",
       "changed": "2026-11-30"
     },
     "/vendor/tilda-cc": {
       "daily": true
     },
     "/vendor/timecamp": {
-      "hash": "1968b4e9902ba088",
+      "hash": "8b2e96a899816df1",
       "changed": "2026-11-30"
     },
     "/vendor/tinacms": {
-      "hash": "a736b5db193094c5",
+      "hash": "6bc4f12371962d09",
       "changed": "2026-11-30"
     },
     "/vendor/tinybird": {
-      "hash": "c3d78a0551b41548",
+      "hash": "2f1010d8094ee4bb",
       "changed": "2026-11-30"
     },
     "/vendor/tinymce": {
-      "hash": "4fda797c0a34f292",
+      "hash": "8c1a58a959d491bd",
       "changed": "2026-11-30"
     },
     "/vendor/tinypng-com": {
-      "hash": "cabaccc286dfaf32",
+      "hash": "706e6dc16b8553ab",
       "changed": "2026-11-30"
     },
     "/vendor/titanapps-io": {
-      "hash": "072a464530208874",
+      "hash": "5246edb8a723447a",
       "changed": "2026-11-30"
     },
     "/vendor/tldraw-com": {
-      "hash": "000a2cb40860e633",
+      "hash": "accc797e81c6924b",
       "changed": "2026-11-30"
     },
     "/vendor/todoist": {
-      "hash": "1a914abd4b89f052",
+      "hash": "92b0d7694995248d",
       "changed": "2026-11-30"
     },
     "/vendor/together-ai": {
       "daily": true
     },
     "/vendor/toggl": {
-      "hash": "cffeab23dc1e80e3",
+      "hash": "f3614963cce6db6e",
       "changed": "2026-11-30"
     },
     "/vendor/toggled-dev": {
-      "hash": "8d9e0f8feb6ac96f",
+      "hash": "5855cec5d6820bcf",
       "changed": "2026-11-30"
     },
     "/vendor/tolgee": {
-      "hash": "e59029d5857661c0",
+      "hash": "f04bee92ca367fb9",
       "changed": "2026-11-30"
     },
     "/vendor/tollbooth": {
-      "hash": "eca5b149543516c5",
+      "hash": "79171b45a2a2255c",
       "changed": "2026-11-30"
     },
     "/vendor/tomorrow-io-weather-api": {
-      "hash": "2c0c67693255c93f",
+      "hash": "ce56477294a123a5",
       "changed": "2026-11-30"
     },
     "/vendor/tooljet": {
-      "hash": "f365f7e4ec87ac53",
+      "hash": "8513d298734d3492",
       "changed": "2026-11-30"
     },
     "/vendor/toranproxy-com": {
-      "hash": "5585bf7f9a0d2bf7",
+      "hash": "b01b05659e3a403d",
       "changed": "2026-11-30"
     },
     "/vendor/tracelog": {
-      "hash": "6fcc582835f79fa9",
+      "hash": "7bc436ee317a4765",
       "changed": "2026-11-30"
     },
     "/vendor/trackingplan": {
-      "hash": "f6d7a5a2031cc237",
+      "hash": "350f9da6a0d72b3e",
       "changed": "2026-11-30"
     },
     "/vendor/trackwith-dicloud": {
-      "hash": "a450bb4ea9bfde46",
+      "hash": "21848e01afa2499f",
       "changed": "2026-11-30"
     },
     "/vendor/traefik": {
-      "hash": "60bbbc25607dfcc6",
+      "hash": "6d2885c7f88d9bce",
       "changed": "2026-11-30"
     },
     "/vendor/transfernow": {
-      "hash": "cc69cd2f6e65eae7",
+      "hash": "1083821e285ccb1d",
       "changed": "2026-11-30"
     },
     "/vendor/transifex-com": {
-      "hash": "075750af44e5360a",
+      "hash": "a31f56f3b4a95185",
       "changed": "2026-11-30"
     },
     "/vendor/transloadit-com": {
-      "hash": "6db76d5dd394bd07",
+      "hash": "3963a41e366cda32",
       "changed": "2026-11-30"
     },
     "/vendor/treblle": {
-      "hash": "7a5ae752fa0c4286",
+      "hash": "c84d79bb048b7fa7",
       "changed": "2026-11-30"
     },
     "/vendor/trello": {
-      "hash": "56e9bd9c67f59d56",
+      "hash": "b38307e9ecc43dcc",
       "changed": "2026-11-30"
     },
     "/vendor/trigger-dev": {
-      "hash": "a92dfad31a585492",
+      "hash": "1c7e6b75f7974fb4",
       "changed": "2026-11-30"
     },
     "/vendor/trivy": {
-      "hash": "1921efea0dd143e6",
+      "hash": "eb689c05e6bfda05",
       "changed": "2026-11-30"
     },
     "/vendor/trufflehog": {
-      "hash": "d5c3518ce4fad841",
+      "hash": "7985c06d67d53036",
       "changed": "2026-11-30"
     },
     "/vendor/ttl-sh": {
-      "hash": "40b8132d4fed10bf",
+      "hash": "34d1c716039e259e",
       "changed": "2026-11-30"
     },
     "/vendor/tugboat": {
-      "hash": "9639241ec76e34f2",
+      "hash": "4bd2d0dca4da44cc",
       "changed": "2026-11-30"
     },
     "/vendor/turbopuffer": {
@@ -9608,106 +9608,106 @@
       "daily": true
     },
     "/vendor/tuta": {
-      "hash": "a4ae44c760893942",
+      "hash": "df597deeeb9e77f5",
       "changed": "2026-11-30"
     },
     "/vendor/tutanota": {
-      "hash": "00ab5ec37795c683",
+      "hash": "3949abf1fba9664e",
       "changed": "2026-11-30"
     },
     "/vendor/tw-elements": {
-      "hash": "533b1af2b27c208d",
+      "hash": "40a80c9a5f23e4be",
       "changed": "2026-11-30"
     },
     "/vendor/tweakcn": {
-      "hash": "703ef9cdff38fd4d",
+      "hash": "7460b710d9428ad7",
       "changed": "2026-11-30"
     },
     "/vendor/tweek": {
-      "hash": "7899350ef9b4eba5",
+      "hash": "48e31311bc038245",
       "changed": "2026-11-30"
     },
     "/vendor/twicpics-com": {
-      "hash": "1d3788dfb4820ccb",
+      "hash": "c7092b844ee26302",
       "changed": "2026-11-30"
     },
     "/vendor/twilio-startups-program": {
-      "hash": "c329942c92efae04",
+      "hash": "fea94a6fbd3c827d",
       "changed": "2026-11-30"
     },
     "/vendor/twingate": {
-      "hash": "8ed37d06cb2347e9",
+      "hash": "212092abc2868989",
       "changed": "2026-11-30"
     },
     "/vendor/twist-com": {
-      "hash": "2dac2bafb178d3c1",
+      "hash": "bfe50959374b62c1",
       "changed": "2026-11-30"
     },
     "/vendor/tyk": {
-      "hash": "bf5487c3b3b07d96",
+      "hash": "e21b10e86027fe86",
       "changed": "2026-11-30"
     },
     "/vendor/typeform-com": {
-      "hash": "de66d8589a898400",
+      "hash": "fec841555f2fe1e2",
       "changed": "2026-11-30"
     },
     "/vendor/typesense-cloud": {
-      "hash": "8a2ba062bb48e277",
+      "hash": "308c8727c3864b74",
       "changed": "2026-11-30"
     },
     "/vendor/ui-avatars": {
-      "hash": "57ee6ee7948f7ad0",
+      "hash": "c305f545130ad549",
       "changed": "2026-11-30"
     },
     "/vendor/ui-bakery": {
-      "hash": "4bbb8d6f2cc67cfe",
+      "hash": "3a66287e982df508",
       "changed": "2026-11-30"
     },
     "/vendor/umami": {
-      "hash": "dcd93fbbe9f0a021",
+      "hash": "f9cf6288106f7903",
       "changed": "2026-11-30"
     },
     "/vendor/umso": {
-      "hash": "15d3dbba51747469",
+      "hash": "508dfa9c5d892b3e",
       "changed": "2026-11-30"
     },
     "/vendor/undraw": {
-      "hash": "aad220353ef250cd",
+      "hash": "f47dfe0ace2ff8b5",
       "changed": "2026-11-30"
     },
     "/vendor/unicorn-platform": {
-      "hash": "79b105a46c02d3cc",
+      "hash": "e38dfb3517ec0a06",
       "changed": "2026-11-30"
     },
     "/vendor/unirateapi": {
-      "hash": "23737793b3e6d1b5",
+      "hash": "c0841ca774a8978f",
       "changed": "2026-11-30"
     },
     "/vendor/unity-devops": {
       "daily": true
     },
     "/vendor/unkey": {
-      "hash": "6c7abea6dd176248",
+      "hash": "3767bf8241d558e8",
       "changed": "2026-11-30"
     },
     "/vendor/unpkg": {
-      "hash": "de2729581008b04c",
+      "hash": "3e955a1fb9a5933b",
       "changed": "2026-11-30"
     },
     "/vendor/unsplash-com": {
-      "hash": "03007c0af511599c",
+      "hash": "6d901fce70306a16",
       "changed": "2026-11-30"
     },
     "/vendor/updrafts-app": {
-      "hash": "22cdbbb8db5c37a5",
+      "hash": "c73e0a3faaa3ad02",
       "changed": "2026-11-30"
     },
     "/vendor/uploadcare": {
-      "hash": "51917d83aade8c3a",
+      "hash": "3333a558cde441bc",
       "changed": "2026-11-30"
     },
     "/vendor/upptime": {
-      "hash": "5a6ea3bd3763a200",
+      "hash": "73ab061858a7c4ad",
       "changed": "2026-11-30"
     },
     "/vendor/upstash": {
@@ -9729,39 +9729,39 @@
       "daily": true
     },
     "/vendor/urlscan-io": {
-      "hash": "b5b4a7e2d54aa856",
+      "hash": "cb09f4fd19a0d1b1",
       "changed": "2026-11-30"
     },
     "/vendor/usercheck": {
-      "hash": "0efaa0eef2eafc8f",
+      "hash": "ec55ae48c4e073b4",
       "changed": "2026-11-30"
     },
     "/vendor/userforge-com": {
-      "hash": "fb5dda2461ee0f56",
+      "hash": "fc45a187df1d7e63",
       "changed": "2026-11-30"
     },
     "/vendor/usewebhook-com": {
-      "hash": "12b55cf73981207f",
+      "hash": "6b3e1db68a6976e6",
       "changed": "2026-11-30"
     },
     "/vendor/utterances": {
-      "hash": "299b97663e1314f8",
+      "hash": "9d8dc49b5296719a",
       "changed": "2026-11-30"
     },
     "/vendor/uuid-generator": {
-      "hash": "c7db3ebff76414dc",
+      "hash": "c7e34835c8f7e97f",
       "changed": "2026-11-30"
     },
     "/vendor/uxtweak-com": {
-      "hash": "cd47b6be1cf6b719",
+      "hash": "b3eb8f6a1cda1d3a",
       "changed": "2026-11-30"
     },
     "/vendor/v0-dev": {
-      "hash": "d2b4c5b80b7f6699",
+      "hash": "4f15cef9a32a62cd",
       "changed": "2026-11-30"
     },
     "/vendor/vaadin": {
-      "hash": "cfd499dfe8cfb31f",
+      "hash": "5a0a08590a0b5d31",
       "changed": "2026-11-30"
     },
     "/vendor/val-town": {
@@ -9771,31 +9771,31 @@
       "daily": true
     },
     "/vendor/vaocherapp-qr-code-generator": {
-      "hash": "305222676ef5e6fa",
+      "hash": "d2a5bec7db1b5763",
       "changed": "2026-11-30"
     },
     "/vendor/vast-ai": {
-      "hash": "a3a0a0ba1fc38a79",
+      "hash": "3c47f7445c18d15b",
       "changed": "2026-11-30"
     },
     "/vendor/vatcheckapi-com": {
-      "hash": "ef047301113a608c",
+      "hash": "afe00e016a0c01b1",
       "changed": "2026-11-30"
     },
     "/vendor/vatlayer": {
-      "hash": "66c64e7de7b18c17",
+      "hash": "f8f9013cec4a21f8",
       "changed": "2026-11-30"
     },
     "/vendor/vector-express": {
-      "hash": "3158de2f4c5d8445",
+      "hash": "84dc75038f2c369c",
       "changed": "2026-11-30"
     },
     "/vendor/vectr-com": {
-      "hash": "adb2008807065044",
+      "hash": "01243519653c82bf",
       "changed": "2026-11-30"
     },
     "/vendor/vera-aws": {
-      "hash": "ac0a64d08e8ae633",
+      "hash": "20b3249aa3ab73be",
       "changed": "2026-11-30"
     },
     "/vendor/vercel": {
@@ -9805,250 +9805,250 @@
       "daily": true
     },
     "/vendor/verifalia": {
-      "hash": "6c91fabe933a0a6a",
+      "hash": "3d302763f5904500",
       "changed": "2026-11-30"
     },
     "/vendor/verimail-io": {
-      "hash": "88a71c29fff6daa5",
+      "hash": "60d6e9f78850b634",
       "changed": "2026-11-30"
     },
     "/vendor/veriphone": {
-      "hash": "4c27266a1c7a0dc1",
+      "hash": "6cdbbe14052e6381",
       "changed": "2026-11-30"
     },
     "/vendor/versionfeeds": {
-      "hash": "3c2d585758012ac8",
+      "hash": "372c2743db9b21bc",
       "changed": "2026-11-30"
     },
     "/vendor/versoly": {
       "daily": true
     },
     "/vendor/vertopal": {
-      "hash": "be85b3cbfe122b1b",
+      "hash": "7e669c1b1609f7bc",
       "changed": "2026-11-30"
     },
     "/vendor/videoinu": {
-      "hash": "ac41cce1ecafaac4",
+      "hash": "6d8da30772378e29",
       "changed": "2026-11-30"
     },
     "/vendor/vidhook": {
-      "hash": "4aeeb4594193b447",
+      "hash": "3e82c309630fe85d",
       "changed": "2026-11-30"
     },
     "/vendor/virgil-security": {
-      "hash": "6148be6dbbba0a68",
+      "hash": "379fdcee1c7d7ff3",
       "changed": "2026-11-30"
     },
     "/vendor/virustotal": {
-      "hash": "db40313df3d46d8a",
+      "hash": "12ab77d88939cfb8",
       "changed": "2026-11-30"
     },
     "/vendor/visual-debug": {
-      "hash": "c15c0373e88cd5b0",
+      "hash": "b8bb13e47b1033a4",
       "changed": "2026-11-30"
     },
     "/vendor/visual-studio-code": {
-      "hash": "dbc3bee1376acb51",
+      "hash": "134d0b2a6e8b36a1",
       "changed": "2026-11-30"
     },
     "/vendor/visual-studio-community": {
-      "hash": "72bd7a610f4636b4",
+      "hash": "45c473fc3114d703",
       "changed": "2026-11-30"
     },
     "/vendor/vitepress": {
-      "hash": "29018f1cc59f03e1",
+      "hash": "e5c8223a0dbfa205",
       "changed": "2026-11-30"
     },
     "/vendor/volaryddns": {
-      "hash": "fb9d0874b4039846",
+      "hash": "845ef45b4c3283b8",
       "changed": "2026-11-30"
     },
     "/vendor/volume": {
-      "hash": "75e00e3791b14908",
+      "hash": "e025068d66c63b96",
       "changed": "2026-11-30"
     },
     "/vendor/volume-shader-bm": {
-      "hash": "cf3e76631fbc9f24",
+      "hash": "e4d8c49e201444a8",
       "changed": "2026-11-30"
     },
     "/vendor/vscodium": {
-      "hash": "c5f8fcfac15c4343",
+      "hash": "ef207e678f132042",
       "changed": "2026-11-30"
     },
     "/vendor/vultr": {
-      "hash": "1329bc4028eed062",
+      "hash": "716f6513091850fe",
       "changed": "2026-11-30"
     },
     "/vendor/vultr-dns": {
-      "hash": "880cb2acdb8017b4",
+      "hash": "00ad7179b4b6c58b",
       "changed": "2026-11-30"
     },
     "/vendor/wachete": {
       "daily": true
     },
     "/vendor/waitlio": {
-      "hash": "e3abe7c2d2e9accb",
+      "hash": "2d6cf55329dd7746",
       "changed": "2026-11-30"
     },
     "/vendor/waiverstevie-com": {
-      "hash": "424051e043eb357a",
+      "hash": "2567721ca287a077",
       "changed": "2026-11-30"
     },
     "/vendor/wakatime-com": {
-      "hash": "c595a2d59e0625e2",
+      "hash": "8853fe4238fa9490",
       "changed": "2026-11-30"
     },
     "/vendor/wave-terminal": {
-      "hash": "5c7b1681301f5295",
+      "hash": "a69804e044bfa767",
       "changed": "2026-11-30"
     },
     "/vendor/wdrfree-svg": {
-      "hash": "48aa5d3207dad86e",
+      "hash": "657be6cff0e3f5ee",
       "changed": "2026-11-30"
     },
     "/vendor/we-team": {
-      "hash": "ff849a9648deb664",
+      "hash": "f760af8ed002aed0",
       "changed": "2026-11-30"
     },
     "/vendor/weatherxu": {
-      "hash": "1d57e9defc409d79",
+      "hash": "33f5ab5420f100de",
       "changed": "2026-11-30"
     },
     "/vendor/weaviate": {
       "daily": true
     },
     "/vendor/web3forms": {
-      "hash": "baf0815b0d947bfb",
+      "hash": "0057424b0e53daaf",
       "changed": "2026-11-30"
     },
     "/vendor/webacus": {
-      "hash": "2d32134e6bc1fb43",
+      "hash": "de2f95ef67871604",
       "changed": "2026-11-30"
     },
     "/vendor/webcomponents-dev": {
-      "hash": "41c206dff6477dd4",
+      "hash": "e57ffde662074cfd",
       "changed": "2026-11-30"
     },
     "/vendor/webex": {
-      "hash": "a0c7c20072e85ab5",
+      "hash": "fe3a683024ea3ba7",
       "changed": "2026-11-30"
     },
     "/vendor/webflow": {
-      "hash": "b9589693b84ee9b5",
+      "hash": "c477f8f0859523c0",
       "changed": "2026-11-30"
     },
     "/vendor/webhook-site": {
-      "hash": "062df4f7b29a46e7",
+      "hash": "1bc049b66e466b5a",
       "changed": "2026-11-30"
     },
     "/vendor/webhookrelay-com": {
-      "hash": "6963ea64ad314cb2",
+      "hash": "dc8b474f35bab0c2",
       "changed": "2026-11-30"
     },
     "/vendor/webpushr": {
-      "hash": "6027ad76aec9f16b",
+      "hash": "00b92225d7513fed",
       "changed": "2026-11-30"
     },
     "/vendor/webscraping-ai": {
-      "hash": "ede01af635f63ffd",
+      "hash": "dba9f4c5a49d64e9",
       "changed": "2026-11-30"
     },
     "/vendor/websitepulse-com": {
-      "hash": "9668eebcfde5d420",
+      "hash": "a22488c3a2f51e70",
       "changed": "2026-11-30"
     },
     "/vendor/webstudio": {
-      "hash": "432545c1715fe5e7",
+      "hash": "52f09d0b956a746c",
       "changed": "2026-11-30"
     },
     "/vendor/webvizio": {
-      "hash": "57af6e493ea0d3a3",
+      "hash": "39446426225f43e1",
       "changed": "2026-11-30"
     },
     "/vendor/weights-biases": {
       "daily": true
     },
     "/vendor/weserv": {
-      "hash": "35cf6d58e4a48c1f",
+      "hash": "3f41c5afb3ee659d",
       "changed": "2026-11-30"
     },
     "/vendor/what-the-diff": {
-      "hash": "5d8d5e13d716d16f",
+      "hash": "94f7c5f5ca00a670",
       "changed": "2026-11-30"
     },
     "/vendor/whatsapp": {
-      "hash": "d9d82c419bd3e456",
+      "hash": "fa8c2088ca4ff687",
       "changed": "2026-11-30"
     },
     "/vendor/whatsapp-business-platform": {
-      "hash": "448a34aa086880f0",
+      "hash": "b88e94c4538b2f91",
       "changed": "2026-11-30"
     },
     "/vendor/whereby": {
-      "hash": "6a81dc69facc29db",
+      "hash": "6b8b35a6c23280f3",
       "changed": "2026-11-30"
     },
     "/vendor/whimsical-com": {
-      "hash": "44fb9ecc348ca24c",
+      "hash": "c8e0087f23d1f58e",
       "changed": "2026-11-30"
     },
     "/vendor/whitespace": {
-      "hash": "401af0fbb45d4fd0",
+      "hash": "f72857bdf8bcb771",
       "changed": "2026-11-30"
     },
     "/vendor/windmill-dev": {
-      "hash": "a96d53fec3890f98",
+      "hash": "f8a4deb22c3a0251",
       "changed": "2026-11-30"
     },
     "/vendor/windscribe": {
-      "hash": "57e138081f517819",
+      "hash": "5ef93abfc537d728",
       "changed": "2026-11-30"
     },
     "/vendor/windsurf": {
       "daily": true
     },
     "/vendor/wistia-com": {
-      "hash": "1ea7891126e4860d",
+      "hash": "a40767b3e96aa0f4",
       "changed": "2026-11-30"
     },
     "/vendor/woodpecker-ci": {
-      "hash": "050151bf5b4e8335",
+      "hash": "2f6c660c89a12a89",
       "changed": "2026-11-30"
     },
     "/vendor/workos": {
-      "hash": "8a61d1f0c939e03c",
+      "hash": "91641e98e690226c",
       "changed": "2026-11-30"
     },
     "/vendor/wormhol-org": {
-      "hash": "db37da9887b27e23",
+      "hash": "de12a06e22aeb7f0",
       "changed": "2026-11-30"
     },
     "/vendor/wormhole": {
-      "hash": "6dbd212c6f1419db",
+      "hash": "c5360df24a75646d",
       "changed": "2026-11-30"
     },
     "/vendor/wpjack": {
-      "hash": "18e975279d050ed3",
+      "hash": "08fd962fbfae417f",
       "changed": "2026-11-30"
     },
     "/vendor/wrapapi-com": {
-      "hash": "60ee8eb82b1f6e2c",
+      "hash": "b615d411fc003bb8",
       "changed": "2026-11-30"
     },
     "/vendor/wraps": {
-      "hash": "aac7e7d9fa02cdfd",
+      "hash": "70053137db7e2645",
       "changed": "2026-11-30"
     },
     "/vendor/wufoo": {
-      "hash": "8861450e563cefd7",
+      "hash": "27646252a11a76c9",
       "changed": "2026-11-30"
     },
     "/vendor/wundergraph": {
-      "hash": "759e0930c2a1841f",
+      "hash": "2413b2bd7abaace8",
       "changed": "2026-11-30"
     },
     "/vendor/x-twitter": {
-      "hash": "f4e315499143fced",
+      "hash": "f3929c32015ef2ee",
       "changed": "2026-11-30"
     },
     "/vendor/xai": {
@@ -10058,64 +10058,64 @@
       "daily": true
     },
     "/vendor/xcloud-host": {
-      "hash": "aafadb5746df8653",
+      "hash": "e0751aa1fb6dd707",
       "changed": "2026-11-30"
     },
     "/vendor/xirsys": {
-      "hash": "a5b155b1dbd90d90",
+      "hash": "33e8b612f09dd40b",
       "changed": "2026-11-30"
     },
     "/vendor/xitoring-com": {
       "daily": true
     },
     "/vendor/xkit": {
-      "hash": "b766d2cfa5421c4c",
+      "hash": "7fd497230b5120b3",
       "changed": "2026-11-30"
     },
     "/vendor/yepcode": {
-      "hash": "670819c7f294c63c",
+      "hash": "75d0b2fca6c7b044",
       "changed": "2026-11-30"
     },
     "/vendor/yodiz": {
-      "hash": "0c4d74bbffb0780d",
+      "hash": "2beddea3fe0a8685",
       "changed": "2026-11-30"
     },
     "/vendor/you-com": {
       "daily": true
     },
     "/vendor/zapier": {
-      "hash": "aef86cfae2e4201c",
+      "hash": "c53cbed46f21f533",
       "changed": "2026-11-30"
     },
     "/vendor/zed": {
-      "hash": "139c6124821142c4",
+      "hash": "ead557edf644e117",
       "changed": "2026-11-30"
     },
     "/vendor/zenable": {
-      "hash": "5724d4f6a4598550",
+      "hash": "4994e9b870e73909",
       "changed": "2026-11-30"
     },
     "/vendor/zendesk-for-startups": {
-      "hash": "c9c820c849e30407",
+      "hash": "99291098165509b2",
       "changed": "2026-11-30"
     },
     "/vendor/zenhub-com": {
-      "hash": "962a8769cb0468e1",
+      "hash": "6c4897ebdfc7d09b",
       "changed": "2026-11-30"
     },
     "/vendor/zenscrape": {
-      "hash": "7b4f879fd363e67a",
+      "hash": "dd1e59aed85cd59f",
       "changed": "2026-11-30"
     },
     "/vendor/zep": {
       "daily": true
     },
     "/vendor/zeplin": {
-      "hash": "b9865da472c10cd9",
+      "hash": "8b14374d8016e804",
       "changed": "2026-11-30"
     },
     "/vendor/zerotier": {
-      "hash": "1d40939b7a2c65d2",
+      "hash": "427b119b4f1a02c3",
       "changed": "2026-11-30"
     },
     "/vendor/zhipu-ai": {
@@ -10125,127 +10125,127 @@
       "daily": true
     },
     "/vendor/zilore-com": {
-      "hash": "18e438c91885f0d5",
+      "hash": "f71b87187ab930b9",
       "changed": "2026-11-30"
     },
     "/vendor/zipcodebase": {
-      "hash": "8470dfce5752fec7",
+      "hash": "ba690c5a6e1714b8",
       "changed": "2026-11-30"
     },
     "/vendor/zipcodestack": {
-      "hash": "679f6bd95b820b91",
+      "hash": "71a6761d04398885",
       "changed": "2026-11-30"
     },
     "/vendor/zitadel-cloud": {
-      "hash": "3bee188de1901356",
+      "hash": "72f77bc787552552",
       "changed": "2026-11-30"
     },
     "/vendor/zoho": {
-      "hash": "80e1dad046c7c6ea",
+      "hash": "107fe9cee01849d4",
       "changed": "2026-11-30"
     },
     "/vendor/zoho-assist": {
-      "hash": "7e6178c8abe7939c",
+      "hash": "c5a2188811fc6c84",
       "changed": "2026-11-30"
     },
     "/vendor/zoho-bookings": {
-      "hash": "60358ac8547d2b16",
+      "hash": "36a2adcfc5967955",
       "changed": "2026-11-30"
     },
     "/vendor/zoho-campaigns": {
-      "hash": "a11e6586da22ff64",
+      "hash": "44942fe6d851b8f3",
       "changed": "2026-11-30"
     },
     "/vendor/zoho-checkout": {
-      "hash": "f2060df824e91380",
+      "hash": "6c72cd07572dcfbc",
       "changed": "2026-11-30"
     },
     "/vendor/zoho-cliq": {
-      "hash": "2b8ceef7038d0e99",
+      "hash": "08472ec21624ccb6",
       "changed": "2026-11-30"
     },
     "/vendor/zoho-connect": {
-      "hash": "c19107a0ef08a4ca",
+      "hash": "44458d168c718633",
       "changed": "2026-11-30"
     },
     "/vendor/zoho-desk": {
-      "hash": "0e3a54d58bfd5a1a",
+      "hash": "326659baf67dbc66",
       "changed": "2026-11-30"
     },
     "/vendor/zoho-docs": {
-      "hash": "09cbecbfee90a5e9",
+      "hash": "7b709c11b1ee8179",
       "changed": "2026-11-30"
     },
     "/vendor/zoho-forms": {
-      "hash": "55c069ca94a0bfbe",
+      "hash": "63e5b99788e0e519",
       "changed": "2026-11-30"
     },
     "/vendor/zoho-meeting": {
-      "hash": "f25f4c8f3b02d01f",
+      "hash": "79c2f94b77006914",
       "changed": "2026-11-30"
     },
     "/vendor/zoho-notebook": {
-      "hash": "ba677f216c227ea8",
+      "hash": "e137ca2f87fde9d6",
       "changed": "2026-11-30"
     },
     "/vendor/zoho-projects": {
-      "hash": "a81333538d9b409a",
+      "hash": "d1944ade62f4c2ac",
       "changed": "2026-11-30"
     },
     "/vendor/zoho-showtime": {
-      "hash": "da175b74f02d70da",
+      "hash": "939ad361f308265a",
       "changed": "2026-11-30"
     },
     "/vendor/zoho-sign": {
-      "hash": "c7f79527537ac5a4",
+      "hash": "8e1d5d53e98d303d",
       "changed": "2026-11-30"
     },
     "/vendor/zoho-survey": {
-      "hash": "7766188f81f935ad",
+      "hash": "9735821da76e67c6",
       "changed": "2026-11-30"
     },
     "/vendor/zoho-vault": {
-      "hash": "0d460492e7f810fe",
+      "hash": "514b984f074887c5",
       "changed": "2026-11-30"
     },
     "/vendor/zoho-wiki": {
-      "hash": "a77f59dd33076b36",
+      "hash": "2ccabcfe6491c940",
       "changed": "2026-11-30"
     },
     "/vendor/zoneedit-com": {
-      "hash": "0e779c744ca41755",
+      "hash": "0452b7d56213d68a",
       "changed": "2026-11-30"
     },
     "/vendor/zonomi": {
-      "hash": "f299302a134d505c",
+      "hash": "8fa735998e7217e6",
       "changed": "2026-11-30"
     },
     "/vendor/zoom": {
-      "hash": "c0074a84c2d3f8a7",
+      "hash": "f92cb4033aea1fc6",
       "changed": "2026-11-30"
     },
     "/vendor/zoom-us": {
-      "hash": "e6df8cba63777edb",
+      "hash": "f4f8a762c0b9250a",
       "changed": "2026-11-30"
     },
     "/vendor/zube": {
-      "hash": "276f8da3f898f09a",
+      "hash": "587e05f359f55339",
       "changed": "2026-11-30"
     },
     "/vendor/zulip": {
-      "hash": "cd3b2292d990de77",
+      "hash": "68c4d6f0e0f009b0",
       "changed": "2026-11-30"
     },
     "/vendor/zuplo": {
-      "hash": "9f2cbb4d8b62a7f5",
+      "hash": "44a56b25b6d92310",
       "changed": "2026-11-30"
     },
     "/vercel-alternatives": {
-      "hash": "ed3d2b9bc7d3a116",
+      "hash": "cd391213a5569bcc",
       "changed": "2026-11-30"
     },
     "/vercel-vs-netlify": {
-      "hash": "36ecbfe0d11b5bac",
+      "hash": "955deab51d955399",
       "changed": "2026-11-30"
     },
     "/whatsapp-business-api-pricing-2026": {
