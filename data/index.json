@@ -12619,7 +12619,7 @@
     {
       "vendor": "AssemblyAI",
       "category": "AI / ML",
-      "description": "Speech-to-text and Speech Understanding API. New accounts get $50 in free credits with no credit card required; the credits do not expire and cover pre-recorded and streaming speech-to-text, the Voice Agent API, Speech Understanding and Guardrails, but not LLM Gateway. Free accounts can run 5 pre-recorded transcriptions in parallel and open 5 new streaming sessions per minute. Pay-as-you-go rates: Universal-3.5 Pro $0.21/hr; Universal-2 $0.15/hr; Universal-Streaming $0.15/hr; Universal-3.5 Pro Realtime $0.45/hr.",
+      "description": "Speech-to-text and Speech Understanding API. New accounts get $50 in free credits with no credit card required; the credits do not expire and cover pre-recorded and streaming speech-to-text and Speech Understanding, but not LLM Gateway. Free accounts can run 5 pre-recorded transcriptions in parallel and open 5 new streaming sessions per minute. Pay-as-you-go rates: AssemblyAI-STT-3.7 $0.21/hr; Universal-2 $0.15/hr; AssemblyAI-STT-3.7-Realtime $0.30/hr; AssemblyAI-STT-3.7-Realtime-Agent $0.45/hr; Universal-Streaming $0.15/hr.",
       "tier": "Free Credits",
       "url": "https://www.assemblyai.com/docs/billing-and-pricing",
       "tags": [
