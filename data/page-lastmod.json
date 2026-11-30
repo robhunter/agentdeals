@@ -10255,6 +10255,10 @@
     "/x402-services": {
       "hash": "c2e347a166926de9",
       "changed": "2026-11-30"
+    },
+    "/shutdowns/assemblyai-2027-02-01-universal-streaming-and-real-time-universal-3-5-pro": {
+      "hash": "f9825fbef1dfa8f1",
+      "changed": "2026-11-30"
     }
   }
 }
