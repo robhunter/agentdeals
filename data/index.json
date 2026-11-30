@@ -40868,7 +40868,7 @@
     {
       "vendor": "Modal",
       "category": "AI / ML",
-      "description": "Serverless platform for running CPU and GPU workloads. The Starter plan has no monthly fee and includes $30 of compute per month (GPU, CPU and memory), 3 workspace seats, 100 containers and 10 GPU concurrency. Usage beyond the $30 is billed per second: T4 $0.000164 per second; H100 $0.001097 per second. Since 2026-09-01, Shared Endpoints are billed per token from the first request and are not covered by the $30. Since 2026-10-01, network egress beyond 1 TiB a month is billed at $0.04 per GiB. Team is $250 per month with $100 of compute included.",
+      "description": "Serverless platform for running CPU and GPU workloads. The Starter plan has no monthly fee and includes $30 of compute per month (GPU, CPU and memory), 3 workspace seats, 250 containers and 10 GPU concurrency. Usage beyond the $30 is billed per second: T4 $0.000164 per second; H100 $0.001097 per second. Since 2026-09-01, Shared Endpoints are billed per token from the first request and are not covered by the $30. Since 2026-10-01, network egress beyond 1 TiB a month is billed at $0.04 per GiB. Team is $250 per month with $100 of compute included.",
       "tier": "Free",
       "url": "https://modal.com/pricing",
       "tags": [
