@@ -1142,11 +1142,11 @@
       "changed": "2026-11-28"
     },
     "/category/ci-cd": {
-      "hash": "50e7bcc2263628f7",
+      "hash": "bbacbec4f8af5538",
       "changed": "2026-11-30"
     },
     "/category/cloud-hosting": {
-      "hash": "a4dc721e17af42bf",
+      "hash": "98b1550e19925c28",
       "changed": "2026-11-30"
     },
     "/category/cloud-iaas": {
@@ -1234,7 +1234,7 @@
       "changed": "2026-11-29"
     },
     "/category/infrastructure": {
-      "hash": "8fa17b3869491f93",
+      "hash": "94038d6ffb07f6be",
       "changed": "2026-11-30"
     },
     "/category/localization": {
@@ -1322,7 +1322,7 @@
       "changed": "2026-11-28"
     },
     "/category/testing": {
-      "hash": "5bdf45b8cf42907d",
+      "hash": "0a583e8cdd34bb76",
       "changed": "2026-11-30"
     },
     "/category/tunneling-networking": {
@@ -1349,15 +1349,15 @@
       "daily": true
     },
     "/ci-cd-alternatives": {
-      "hash": "80e5186ecd069906",
+      "hash": "11156a24f1268a49",
       "changed": "2026-11-30"
     },
     "/ci-cd-pricing": {
-      "hash": "337db85fed435733",
+      "hash": "2002b6113d5928fd",
       "changed": "2026-11-30"
     },
     "/cicd-free-tier-comparison-2026": {
-      "hash": "10635c2dc20c1548",
+      "hash": "9036b5d1f43ed5a3",
       "changed": "2026-11-30"
     },
     "/circleci-vs-github-actions": {
@@ -4284,11 +4284,11 @@
       "changed": "2026-11-25"
     },
     "/testing-alternatives": {
-      "hash": "ce04a70ff5f2007d",
+      "hash": "28d81cdd9f380aff",
       "changed": "2026-11-30"
     },
     "/testing-free-tier-comparison-2026": {
-      "hash": "79b74ca9a1ded971",
+      "hash": "985e7dbed8ef1c3b",
       "changed": "2026-11-30"
     },
     "/this-week": {
@@ -5506,7 +5506,7 @@
       "changed": "2026-11-29"
     },
     "/vendor/codemagic": {
-      "hash": "80024228f0c13226",
+      "hash": "1812b91ee6ea2c68",
       "changed": "2026-11-30"
     },
     "/vendor/codemyui": {
@@ -6992,8 +6992,8 @@
       "changed": "2026-11-29"
     },
     "/vendor/improvmx": {
-      "hash": "9bed4fbd3dddf083",
-      "changed": "2026-11-29"
+      "hash": "e3d790d4b73a0914",
+      "changed": "2026-11-30"
     },
     "/vendor/inboxes-app": {
       "hash": "6e065bfe9dea9f4b",
@@ -7918,7 +7918,7 @@
       "changed": "2026-11-29"
     },
     "/vendor/ngrok": {
-      "hash": "2d5bc5620c472228",
+      "hash": "76b541a47db6a7bc",
       "changed": "2026-11-30"
     },
     "/vendor/nhost": {
