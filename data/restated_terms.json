@@ -2976,6 +2976,19 @@
       "record_date": "2026-11-06",
       "change_type": "limits_increased",
       "summary": "By November 6, 2026, Respan's Free plan had 10 prompts. It had 5 prompts on October 22, 2026. The 100k logs, 1k scores, 5 datasets and 2 evaluators did not change. Respan is the new name of Keywords AI."
+    },
+    {
+      "vendor": "PrefectCloud",
+      "url": "https://www.prefect.io/pricing",
+      "restated_on": "2026-11-30",
+      "previous_description": "A complete platform for dataflow automation. Free plan includes 5 deployed workflows and 500 minutes of serverless compute credits per month.",
+      "description": "A complete platform for dataflow automation — Free Hobby tier: 2 users, 5 workflows, managed infrastructure.",
+      "reading_date": "2026-08-28",
+      "reading_terms": "Free Hobby tier: 2 users, 5 workflows, managed infrastructure.",
+      "source_url": "https://www.prefect.io/cloud/",
+      "record_date": "2026-08-28",
+      "change_type": "limits_reduced",
+      "summary": "The free tier now includes 2 users, 5 workflows, and managed infrastructure. Previously 5 deployed workflows and 500 minutes of serverless compute credits per month."
     }
   ]
 }

@@ -1,15 +1,59 @@
 {
   "held": [
     {
-      "vendor": "Browser Use",
-      "change_type": "pricing_restructured",
+      "vendor": "Buildkite",
+      "change_type": "limits_reduced",
       "impact": "medium",
-      "summary": "The pricing page now lists cloud browsers at $0.06 per hour (with a legacy $0.02/hour rate only for US browsers on projects/accounts created before 13 November 2026, 05:30 UTC). The $1 signup credit for eligible Google/GitHub/Microsoft signups is still stated on the page.",
-      "previous_state": "Cloud browsers and an agent API for browser automation. Eligible new accounts that sign up with Google, GitHub or Microsoft (not email and password) get a one-time $1 credit, once per person and with no card, and Browser Use says it does not renew. Browser Use cut the credit from $15 to $1 by 2026-10-04. Until a first top-up, free accounts can use only the cheaper models. Browsers cost $0.02 per browser-hour, and the residential proxy is on by default at $5 per GB ($0.20 per GB direct or through your own proxy), so 0.2 GB of proxied traffic uses the whole credit. There are no subscriptions; top-ups start at $5.",
-      "current_state": "Cloud browsers are $0.06 per browser hour; projects or accounts created before 13 November 2026, 05:30 UTC keep $0.02/hour for US browsers, while EU browsers are $0.06/hour. Home-IP proxy is $5/GB, direct or own proxy is $0.20/GB. Credits from $5, top-ups never expire, and the $1 signup credit is one-time for eligible Google, GitHub, or Microsoft signups.",
-      "source_url": "https://browser-use.com/pricing",
-      "category": "Browser Automation",
-      "first_read_date": "2026-11-29"
+      "summary": "Page now lists artifact retention as 30 days) and the Free Plan now includes 1GB/month of OpenTelemetry traces. Additionally, the Free Plan's artifact storage is 50GB/month and artifact downloads are 250GB/month, matching the stored 50GB/month artifact storage. Previously 30 days build retention. The page confirms. The page adds a new limit: 1GB/month of OpenTelemetry traces (hard cap) and 24-hour test history window.",
+      "previous_state": "The Free Plan offers up to 5 users, up to 10 concurrent jobs, up to 2,000 Linux vCPU minutes per month, up to 250k test executions per month, 30 days build retention, and 50GB/month artifact storage.",
+      "current_state": "Free Plan: Up to 5 users, up to 10 concurrent jobs, up to 2,000 Linux vCPU minutes per month, up to 250k test executions per month, 30 days build retention, 30 days artifact retention, 50GB/month artifact storage, 250GB/month artifact downloads, 1GB/month OpenTelemetry traces (hard cap), 24-hour test history window, dynamic pipelines, community support.",
+      "source_url": "https://buildkite.com/pricing/",
+      "category": "CI/CD",
+      "first_read_date": "2026-11-30"
+    },
+    {
+      "vendor": "cacoo.com",
+      "change_type": "limits_reduced",
+      "impact": "high",
+      "summary": "The Free plan's sheet limit is now 1 sheet (listed as 1 in the comparison table), not 6 sheets as stored. The page also lists the Free plan's activity entries per diagram as up to 50, matching previously. The sheet count differs.",
+      "previous_state": "Online real-time diagrams (flowchart, UML, network). Free plan: unlimited users, 6 sheets max, real-time editing, PNG export, templates & shapes, comment & chat, code-to-graph, kanban tool, media library. In-app video chat limited to 3 users; 50 activity entries per diagram; no revision history or premium templates.",
+      "current_state": "Free plan: unlimited users, 1 sheet, templates & shapes, PNG exports, real-time editing, in-app video chat, comment & chat, follow mode, code-to-graph, kanban tool, media library, Cacoo Academy; activity entries per diagram up to 50; in-app video up to 3 users; no revision history or premium templates.",
+      "source_url": "https://nulab.com/pricing/cacoo/",
+      "category": "Diagramming",
+      "first_read_date": "2026-11-30"
+    },
+    {
+      "vendor": "Flagsmith",
+      "change_type": "restriction",
+      "impact": "low",
+      "summary": "The page also shows the Free plan now includes 'Up to 100,000 Users in Experiments' and 'Unlimited Identities and Segments' with a fair usage policy. The page confirms unlimited flags/environments/identities and A/B testing.",
+      "previous_state": "Feature flags and remote config — 50K API requests/month, unlimited flags/environments/identities, A/B testing, 1 user",
+      "current_state": "Free plan: $0, up to 50,000 requests per month, up to 100,000 users in experiments, 1 team member, unlimited feature flags (fair usage policy applies), unlimited environments, unlimited identities and segments (fair usage policy applies), API access.",
+      "source_url": "https://www.flagsmith.com/pricing",
+      "category": "Feature Flags",
+      "first_read_date": "2026-11-30"
+    },
+    {
+      "vendor": "Miro",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "The Free plan's AI credits are now described as a 'Limited trial' in the comparison table, and the FAQ states '10 credits per month' for AI. The Free plan also now lists '100 MCP calls' per day.",
+      "previous_state": "Collaborative whiteboard — 3 editable boards, unlimited team members, 10 AI credits/month, 5 Talktracks, 250+ app integrations including Microsoft, Slack, Google, and Adobe",
+      "current_state": "Free plan: 3 editable boards, unlimited team members, 10 credits per month to try AI, 100 MCP calls per day, 250+ integrations, 5 Talktracks, 7000+ templates, and formats including Docs, Tables, Slides, and Kanban.",
+      "source_url": "https://miro.com/pricing",
+      "category": "Diagramming",
+      "first_read_date": "2026-11-30"
+    },
+    {
+      "vendor": "Zoho Campaigns",
+      "change_type": "limits_reduced",
+      "impact": "high",
+      "summary": "The free plan limits have been reduced: the page now states the forever free plan supports up to 500 contacts and 2,000 emails per month, down from the stored 2,000 contacts and 6,000 emails per month.",
+      "previous_state": "Email marketing: the Forever Free plan allows up to 2,000 contacts and 6,000 emails a month. Zoho's pricing FAQ gives the 6,000 emails as an example of 3 campaigns sent to 2,000 contacts.",
+      "current_state": "The forever free plan supports up to 500 contacts and 2,000 emails per month.",
+      "source_url": "https://zoho.com/campaigns",
+      "category": "Email",
+      "first_read_date": "2026-11-30"
     }
   ],
   "resolved": [
@@ -4026,6 +4070,18 @@
       "outcome": "contradicted",
       "detail": "a reading on 2026-11-29 read a change the gate refused as states_no_difference",
       "resolved_date": "2026-11-29"
+    },
+    {
+      "vendor": "Browser Use",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The pricing page now lists cloud browsers at $0.06 per hour (with a legacy $0.02/hour rate only for US browsers on projects/accounts created before 13 November 2026, 05:30 UTC). The $1 signup credit for eligible Google/GitHub/Microsoft signups is still stated on the page.",
+      "previous_state": "Cloud browsers and an agent API for browser automation. Eligible new accounts that sign up with Google, GitHub or Microsoft (not email and password) get a one-time $1 credit, once per person and with no card, and Browser Use says it does not renew. Browser Use cut the credit from $15 to $1 by 2026-10-04. Until a first top-up, free accounts can use only the cheaper models. Browsers cost $0.02 per browser-hour, and the residential proxy is on by default at $5 per GB ($0.20 per GB direct or through your own proxy), so 0.2 GB of proxied traffic uses the whole credit. There are no subscriptions; top-ups start at $5.",
+      "source_url": "https://browser-use.com/pricing",
+      "first_read_date": "2026-11-29",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-11-30 read it as pricing_restructured too",
+      "resolved_date": "2026-11-30"
     }
   ]
 }

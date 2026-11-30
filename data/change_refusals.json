@@ -3174,13 +3174,13 @@
       "vendor": "CurrencyScoop",
       "change_type": "rebranded",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-16 (repeats_a_refused_reading) stated the same 2 figures, so the page showed these terms before the date this record gives",
-      "summary": "The stored deal is for 'CurrencyScoop' but the pricing page is for 'CurrencyBeacon' (HATCHSQUARE Technologies LLC). The free tier still exists with 5,000 requests/month, but the vendor name/branding differs from the stored info.",
+      "detail": "the reading of this page refused on 2026-11-23 (repeats_a_refused_reading) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal info names the vendor 'CurrencyScoop', but the pricing page is for 'CurrencyBeacon' (HATCHSQUARE Technologies LLC). The free tier itself still exists with 5,000 requests/month, but the vendor/brand has changed.",
       "previous_state": "Realtime currency data API for fintech apps. The free plan includes 5,000 calls per month.",
-      "current_state": "Free 'Developer sandbox' plan at $0/month with 5,000 API requests per month, hourly updates, REST and MCP calls sharing the quota, latest/historical/conversion rates, and community support.",
+      "current_state": "The page is branded CurrencyBeacon and offers a Free plan at $0/month with 5,000 API requests per month, hourly updates, REST and MCP calls sharing the quota, latest/historical/conversion rates, and community support.",
       "source_url": "https://currencybeacon.com/",
       "category": "Dev Utilities",
-      "refused_date": "2026-11-23"
+      "refused_date": "2026-11-30"
     },
     {
       "vendor": "Cursor",
@@ -3436,6 +3436,18 @@
       "source_url": "https://degoo.com/",
       "category": "Storage",
       "refused_date": "2026-11-12"
+    },
+    {
+      "vendor": "Deno Deploy",
+      "change_type": "product_deprecated",
+      "reason": "confirmed_unchanged",
+      "detail": "The free tier terms are unchanged; the sunset notice is new information not contradicting the stored description.",
+      "summary": "Deno Deploy will be sunset in April 2027, as announced on the pricing page.",
+      "previous_state": "Edge runtime — 1M requests/month, 20 GiB egress, 10 hr active CPU/month, 150 GiB-hr memory time, 1 GiB KV storage, 1M KV read units/month, 500K KV write units/month",
+      "current_state": "The page states 'Deno Deploy will be sunset in April 2027' with a link to the announcement. The Free plan is still listed at $0/month with 1M requests/month, 20GiB egress, 10 hr active CPU, 150 GiB-hr memory time, 1 GiB KV storage, 1,000,000 KV read units/mo, and 500,000 KV write units/mo.",
+      "source_url": "https://deno.com/deploy/pricing",
+      "category": "Cloud Hosting",
+      "refused_date": "2026-11-30"
     },
     {
       "vendor": "deployhq.com",
@@ -6012,6 +6024,18 @@
     {
       "vendor": "Hex",
       "change_type": "limits_reduced",
+      "reason": "states_no_terms",
+      "detail": "every clause of the summary states bookkeeping or hedge or restatement rather than a term the page carries, so it reports the reading rather than a change",
+      "summary": "The stored description says the Community (free) plan includes 'up to 5 published apps' and 'Small compute (4 GB RAM, 0.5 CPU)', but the current pricing page shows Community has no published apps limit listed (published apps row shows 'Up to 5' only for Professional, 'Unlimited' for Team/Enterprise), and compute profiles now list Extra small, Small, and Medium as Free, with Small compute at 4 GB / 0.5 CPU. The free plan's published apps allowance appears to have been removed/changed.",
+      "previous_state": "Collaborative data platform for notebooks, data apps, and knowledge libraries. Community plan (free): unlimited users, Hex agent trial with limited credits, connect any data source, all cell types, Small compute (4 GB RAM, 0.5 CPU), up to 5 published apps.",
+      "current_state": "Community is Free for hobbyists completing small projects and showcasing work. Features include: Hex agent trial, Connect any data source, Build with all cell types, Small compute. The comparison table lists Community published apps as blank (no value), while Professional shows 'Up to 5' and Team/Enterprise show 'Unlimited'. Compute profiles show Extra small (2 GB, 0.25 CPU), Small (4 GB, 0.5 CPU), and Medium (8 GB, 1 CPU) as Free.",
+      "source_url": "https://hex.tech/pricing",
+      "category": "Notebooks & Data Science",
+      "refused_date": "2026-11-30"
+    },
+    {
+      "vendor": "Hex",
+      "change_type": "limits_reduced",
       "reason": "unquantified_limit",
       "detail": "limits_reduced claimed, but the current state names no quantity for anything the stored state measured (5 notebook, 5 published, 4 gb, 0.5 cpu)",
       "summary": "The free Community plan now has limited credits and compute is limited to Small. The stored information stated unlimited users, up to 5 notebooks, up to 5 published apps, and Small compute (4 GB RAM, 0.5 CPU). The current page states the Community plan includes Hex agent trial, connect any data source, and Small compute, but does not explicitly state the number of notebooks or apps.",
@@ -7219,6 +7243,18 @@
       "source_url": "https://leancloud.app/pricing",
       "category": "Cloud Hosting",
       "refused_date": "2026-10-16"
+    },
+    {
+      "vendor": "LeanCloud",
+      "change_type": "record_corrected",
+      "reason": "dangling_reference",
+      "detail": "the summary now opens on a reference to a clause that was dropped, so the sentence that travels alone has no subject",
+      "summary": "The stored description says LeanCloud shuts down all services on January 12, 2027, deletes user data, and no longer accepts new user registrations or new apps. The current pricing page contains no mention of any shutdown date, data deletion, or registration/app-creation restrictions; it still presents Developer, Business, and Enterprise plans as available.",
+      "previous_state": "Backend as a service for mobile apps, with an API similar to Parse Platform. LeanCloud shuts down all services on January 12, 2027 and then deletes user data, and it no longer accepts new user registrations or new apps. Existing apps on the free Developer plan get 1 GB of storage space and 30,000 API requests a day.",
+      "current_state": "The page still lists a free Developer plan with 30K API requests/day, 3 threads, 1 GB free storage space, 10K full-text search queries/day, 100 LiveQuery subscriptions/day, 5K LiveQuery messages/day, 10K push notifications/day, up to 500 IM daily active users, and 6 months of history message storage. It also states 'Get started for free' and describes the Developer plan as a free trial for most products. No shutdown date, data deletion, or registration/app-creation restriction is mentioned.",
+      "source_url": "https://leancloud.app/pricing",
+      "category": "Cloud Hosting",
+      "refused_date": "2026-11-30"
     },
     {
       "vendor": "leapcell",
@@ -10129,13 +10165,13 @@
       "vendor": "Polar",
       "change_type": "pricing_restructured",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-18 (repeats_a_refused_claim) claimed the same change, pricing_restructured, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The stored 'Pay-as-you-go' tier no longer exists. The pricing page now shows a free 'Starter' plan (5.00% + 50¢ per transaction) plus paid monthly plans: Pro $20/mo (3.80% + 40¢), Growth $100/mo (3.60% + 35¢), and Scale $400/mo (3.40% + 30¢). The stored 4% + $0.40 rate with +1.5% international and +0.5% subscription surcharges is not present.",
+      "detail": "the reading of this vendor refused on 2026-11-08 (repeats_a_refused_claim) claimed the same change, pricing_restructured, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored 'Pay-as-you-go' tier no longer exists. The pricing page now lists four tiers: Starter (free, 5.00% + 50¢), Pro ($20/month, 3.80% + 40¢), Growth ($100/month, 3.60% + 35¢), and Scale ($400/month, 3.40% + 30¢). The stored 4% + $0.40 per-transaction rate with +1.5% international and +0.5% subscription surcharges is not present anywhere on the page.",
       "previous_state": "Merchant of record — no monthly fee, 4% + $0.40 per transaction (includes Stripe fees). +1.5% for international cards, +0.5% for subscriptions",
-      "current_state": "Starter is free with a 5.00% + 50¢ transaction fee; Pro is $20/month with 3.80% + 40¢; Growth is $100/month with 3.60% + 35¢; Scale is $400/month with 3.40% + 30¢. A Startup Program offers the Scale plan free for 12 months with 3.40% + 30¢.",
+      "current_state": "Pricing is now tiered: Starter is free with a 5.00% + 50¢ transaction fee; Pro is $20/month with 3.80% + 40¢; Growth is $100/month with 3.60% + 35¢; Scale is $400/month with 3.40% + 30¢. No pay-as-you-go plan with a flat 4% + $0.40 rate is listed.",
       "source_url": "https://polar.sh/",
       "category": "Payments",
-      "refused_date": "2026-11-08"
+      "refused_date": "2026-11-30"
     },
     {
       "vendor": "Polar",
@@ -10282,6 +10318,18 @@
       "category": "Testing",
       "refused_date": "2026-09-18",
       "collided_with": "Postman|limits_reduced|2026-09-02|https://www.postman.com/pricing/"
+    },
+    {
+      "vendor": "PrefectCloud",
+      "change_type": "pricing_restructured",
+      "reason": "confirmed_unchanged",
+      "detail": "The report describes paid tiers not mentioned in the stored description, so it does not identify a change to the free tier terms that were stored.",
+      "summary": "The page also shows a new 'Starter' paid tier at $100/mo and a 'Team' tier at $100/user/mo, indicating a pricing restructure.",
+      "previous_state": "A complete platform for dataflow automation. Free plan includes 5 deployed workflows and 500 minutes of serverless compute credits per month.",
+      "current_state": "Hobby is free forever and includes 2 users, 1 workspace, up to 5 deployments, 500 mins/mo of Prefect Serverless, logging & alerting, and 7 days run retention.",
+      "source_url": "https://www.prefect.io/pricing",
+      "category": "Notebooks & Data Science",
+      "refused_date": "2026-11-30"
     },
     {
       "vendor": "Preset Cloud",
@@ -10549,6 +10597,18 @@
       "source_url": "https://qrtracer.io",
       "category": "Storage",
       "refused_date": "2026-10-02"
+    },
+    {
+      "vendor": "QStash",
+      "change_type": "pricing_model_change",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-08 (states_no_terms) stated the same 11 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored description says retries are free, but the current pricing page FAQ states each delivery attempt counts as one message and each retry is billed as an additional message.",
+      "previous_state": "Serverless message queue by Upstash — 1,000 messages/day, 10 active schedules, 7-day max delay, retries free",
+      "current_state": "Free plan is $0/month with 1,000 messages per day, 50 GB max monthly bandwidth, 1 MB max message size, 7 days max delay, 3 days max DLQ retention, 3 days max logs retention, 10 max active schedules, 10 max queue count, 2 max queue parallelism, 10 max parallelism, and community support. The FAQ states each delivery attempt counts as one message, including retries, so retries are not free.",
+      "source_url": "https://upstash.com/pricing/qstash",
+      "category": "Messaging",
+      "refused_date": "2026-11-30"
     },
     {
       "vendor": "QStash",
@@ -11203,6 +11263,18 @@
       "refused_date": "2026-11-07"
     },
     {
+      "vendor": "ruttl.com",
+      "change_type": "pricing_restructured",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-07 (repeats_a_refused_claim) stated the same 6 figures, so the page showed these terms before the date this record gives",
+      "summary": "Pro plan price increased from $15/user/month to $18/user/month; Basic free tier limits and integrations remain the same.",
+      "previous_state": "All-in-one visual feedback tool to collect digital feedback and review websites, PDFs, and images. Free plan: 1 project, 5 pages, 5 users, unlimited guests; integrations with Trello, Slack, Asana, and Jira. Pro begins at $15/user/month.",
+      "current_state": "Basic is Free /month/user with up to 5 users, 1 project, 5 pages, unlimited guests, all project types, and Trello, Slack, Asana and Jira integrations. Pro is $18 /month/user with 1 admin + up to 50 users, unlimited projects, unlimited pages, unlimited guests, all project types, and all integrations. Business is Custom (contact sales) with unlimited admins and users, unlimited projects, unlimited pages, unlimited guests, all project types, all integrations, centralised project management, dedicated team workspace, and SAML support.",
+      "source_url": "https://ruttl.com/pricing/",
+      "category": "Communication",
+      "refused_date": "2026-11-30"
+    },
+    {
       "vendor": "Rybbit",
       "change_type": "free_tier_removed",
       "reason": "removal_does_not_reach_the_licence",
@@ -11839,6 +11911,18 @@
       "refused_date": "2026-11-07"
     },
     {
+      "vendor": "smartforms.dev",
+      "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-07 (null_comparison) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "The free tier's file storage/bandwidth is now described as 250MB Bandwidth/Month rather than 250MB file storage, and the free plan no longer lists Zapier integration or CSV/JSON export; it now lists Webhooks and White-labeled solution instead.",
+      "previous_state": "Powerful and easy form backend for your website, forever free plan allows 50 submissions per month, 250MB file storage, Zapier integration, CSV/JSON export, custom redirect, custom response page, Telegram & Slack bot, single email notifications.",
+      "current_state": "Generous Forever free: 50 Submissions/Month, 250MB Bandwidth/Month, custom response page, Telegram & Slack bot, spam protection, custom redirect, multiple e-mail notifications, custom success page, webhooks, white-labeled solution.",
+      "source_url": "https://smartforms.dev/pricing",
+      "category": "Forms",
+      "refused_date": "2026-11-30"
+    },
+    {
       "vendor": "smartlook.com",
       "change_type": "product_deprecated",
       "reason": "restates_stored_quantities",
@@ -12018,6 +12102,18 @@
       "source_url": "https://www.sonarsource.com/products/sonarcloud/",
       "category": "Security",
       "refused_date": "2026-09-24"
+    },
+    {
+      "vendor": "SonarQube Cloud",
+      "change_type": "limits_reduced",
+      "reason": "unquantified_limit",
+      "detail": "limits_reduced claimed, but the current state names no quantity for anything the stored state measured (50 lin, 50 loc, 40 languag)",
+      "summary": "The stored deal info describes a free tier for private projects up to 50k lines of code, but the current pricing page no longer states any free-tier LOC limit for private projects. It only says there is a free tier for individuals/developers to trial the platform or use essential features, and mentions a separate open source plan. The Team plan is now listed at $34/month (formerly $65) with a 14-day free trial.",
+      "previous_state": "Code quality and security analysis, free for open-source projects and for private projects up to 50k lines of code: SonarSource lists the \"SonarQube Team Plan, free for your private projects up to 50k LOC. No card, no expiry.\" 40+ languages and frameworks, CI/CD integration. Formerly SonarCloud.",
+      "current_state": "The page states SonarQube Cloud offers a free tier for individuals and developers looking to trial the platform or use essential features without charge, providing access to automated code review and support for many popular languages and DevOps integrations. It also mentions an open source plan is available. The Team plan starts at $34 per month (formerly $65) with a 14-day free trial, and an Enterprise plan exists with annual pricing.",
+      "source_url": "https://www.sonarsource.com/products/sonarcloud/",
+      "category": "Security",
+      "refused_date": "2026-11-30"
     },
     {
       "vendor": "Spacelift",
@@ -13235,6 +13331,18 @@
       "collided_with": "TraceLog|pricing_restructured|2026-08-28|https://tracelog.io/"
     },
     {
+      "vendor": "transfernow",
+      "change_type": "limits_increased",
+      "reason": "measures_no_change",
+      "detail": "limits_increased claimed, and every quantity the record compares holds the same value once notation and period are normalised — 100 GB storage against 100 GB storage",
+      "summary": "The stored description says TransferNow Free has no account storage, but the current pricing page lists 100 GB of storage for the Free plan.",
+      "previous_state": "TransferNow Free includes 5 GB per transfer with files available for 7 days and requires no sign-up. The Free plan has no account storage. Starter costs 3 euros a month on a 2-year plan and adds 10 GB per transfer, 100 GB of storage, and 30-day file availability.",
+      "current_state": "TransferNow Free includes up to 5 GB per transfer, 100 GB of storage, retention up to 7 days, encryption and antivirus scanning, and no sign-up.",
+      "source_url": "https://www.transfernow.net/en/prices",
+      "category": "Storage",
+      "refused_date": "2026-11-30"
+    },
+    {
       "vendor": "transifex.com",
       "change_type": "free_tier_removed",
       "reason": "no_price_signal",
@@ -13864,6 +13972,18 @@
       "source_url": "https://we.team/",
       "category": "Storage",
       "refused_date": "2026-10-12"
+    },
+    {
+      "vendor": "WeatherXu",
+      "change_type": "restriction",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-07 (states_no_terms) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "The Free tier now includes a 'Non-Commercial Use Only' restriction that is not mentioned in the stored deal info.",
+      "previous_state": "Global weather data including current conditions, hourly and daily forecasts, and weather alerts via our API. Integrating AI models and ML systems to analyze and combine multiple weather models to deliver improved forecast accuracy. Free tier includes 10,000 API calls/month.",
+      "current_state": "Free plan: 10,000 API calls/month, $0/month, real-time weather data, basic forecasting, Non-Commercial Use Only.",
+      "source_url": "https://weatherxu.com/pricing",
+      "category": "Dev Utilities",
+      "refused_date": "2026-11-30"
     },
     {
       "vendor": "WeatherXu",
