@@ -21833,6 +21833,21 @@
       "category": "AI / ML",
       "alternatives": [],
       "recorded_date": "2026-12-01"
+    },
+    {
+      "vendor": "Zapier",
+      "change_type": "pricing_model_change",
+      "date": "2026-12-01",
+      "summary": "Starting December 1, 2026, at 17:00 UTC, Next Gen Zaps and Zapier SDK calls use tasks. Every plan is affected, including the Free plan with 100 tasks per month. Each app action, external call, and inbox-lease trigger uses 1 task. The trigger that starts a Next Gen Zap, failed actions and calls, and Zapier Tables, Zapier Forms, and Storage by Zapier use no tasks.",
+      "previous_state": "Before December 1, 2026, Next Gen Zaps and Zapier SDK calls used no tasks.",
+      "current_state": "Zapier's help article \"How Next Gen Zaps and the Zapier SDK are billed\" (updated November 24, 2026; read 2026-12-01): \"Starting December 1, 2026, at 12 pm ET (17:00 UTC), your Next Gen Zaps and Zapier SDK calls use tasks. Next Gen Zaps are free until then, and the free period ends for all customers at once.\" \"Each app action and each external call uses 1 task.\" \"Each inbox-lease trigger in a Next Gen Zap's code uses 1 task. The trigger that starts the Next Gen Zap stays free.\" \"Free By Zapier apps, such as Zapier Tables, Zapier Forms, and Storage by Zapier, are free everywhere.\" \"All of this usage counts toward your plan's task limit\".",
+      "impact": "medium",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/49965546559117-How-Next-Gen-Zaps-and-the-Zapier-SDK-are-billed",
+      "category": "Workflow Automation",
+      "alternatives": [],
+      "recorded_date": "2026-12-01",
+      "date_source": "vendor_page",
+      "announced_on": "2026-10-30"
     }
   ]
 }

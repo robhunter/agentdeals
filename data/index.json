@@ -7812,7 +7812,7 @@
     {
       "vendor": "Zapier",
       "category": "Workflow Automation",
-      "description": "Workflow automation — 100 tasks/month, unlimited Zaps but limited to 2-step only (one trigger + one action), 2,500 table records, 10 form pages",
+      "description": "Workflow automation — 100 tasks/month, unlimited Zaps but limited to 2-step only (one trigger + one action), 2,500 table records, 10 form pages. Starting December 1, 2026, Next Gen Zaps and the Zapier SDK use tasks from the plan's monthly allowance: 1 task per app action, external call, and inbox-lease trigger.",
       "tier": "Free",
       "url": "https://zapier.com/pricing",
       "tags": [
