@@ -21775,6 +21775,34 @@
           }
         ]
       }
+    },
+    {
+      "vendor": "Clockify",
+      "change_type": "limits_reduced",
+      "date": "2026-04-21",
+      "date_source": "hand_written",
+      "summary": "By April 21, 2026, Clockify cut its Free plan from unlimited users to up to 5 active users, including the owner. Kiosk, billable hours, shared reports, project time estimates and CSV/Excel report export moved to paid plans. The Free plan allows 30 API requests per hour, up to 3 webhooks per workspace, and reports with a date range of up to 31 days. All projects on the Free plan are public.",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "\"FREE Time Tracking $ 0 for unlimited number of users\" (clockify.me/pricing, Internet Archive capture of 2026-03-13 00:34 UTC)",
+      "current_state": "\"You can track as much time as you want and invite up to 4 people for free.\" (clockify.me/pricing FAQ, Internet Archive capture of 2026-04-21 16:57 UTC). Today the plan card says \"FREE Time Tracking $ 0 For up to 5 users\" (clockify.me/pricing, read 2026-12-01). Clockify's help page \"Updates to Clockify Free plan\" (read 2026-12-01): \"User Limit: 5 active users (including the Owner and active members).\" CAKE.com's press release of April 21, 2026: \"The Free plan will support up to 5 users.\"",
+      "impact": "medium",
+      "source_url": "https://clockify.me/help/administration/billing/updates-to-clockify-free-plan",
+      "category": "Project Management",
+      "alternatives": [],
+      "recorded_date": "2026-12-01",
+      "archive_check": {
+        "checked": "2026-11-30",
+        "outcome": "vendor_changed",
+        "brackets": [
+          {
+            "last_old": "2026-03-13",
+            "first_new": "2026-04-21",
+            "last_old_capture": "https://web.archive.org/web/20260313003408/https://clockify.me/pricing",
+            "first_new_capture": "https://web.archive.org/web/20260421165716/https://clockify.me/pricing"
+          }
+        ]
+      }
     }
   ]
 }

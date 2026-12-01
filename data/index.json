@@ -28916,9 +28916,9 @@
     {
       "vendor": "Clockify",
       "category": "Project Management",
-      "description": "Time tracker — unlimited users, unlimited projects, unlimited time tracking. Timesheets, reports, kiosk mode, Pomodoro timer, idle detection, calendar view. Desktop, mobile, and web apps",
+      "description": "Time tracker — up to 5 active users, including the owner. Unlimited projects and time tracking. Timesheets, reports (31 days at a time), Pomodoro timer, idle detection, calendar view. 30 API requests an hour and 3 webhooks per workspace. PDF exports only. Kiosk, billable rates, shared reports and CSV/Excel exports need a paid plan. Desktop, mobile and web apps.",
       "tier": "Free",
-      "url": "https://clockify.me",
+      "url": "https://clockify.me/pricing",
       "tags": [
         "developer-tools",
         "free-for-dev"
