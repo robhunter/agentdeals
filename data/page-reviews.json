@@ -491,8 +491,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 111,
-      "table_figures_from_records": 82,
+      "table_figures": 110,
+      "table_figures_from_records": 81,
       "tables": [
         {
           "label": "Always Free Services",
@@ -506,8 +506,8 @@
         },
         {
           "label": "AWS vs Alternatives",
-          "figures": 71,
-          "from_records": 53
+          "figures": 70,
+          "from_records": 52
         },
         {
           "label": "Recent AWS Changes",
@@ -551,8 +551,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 101,
-      "table_figures_from_records": 60,
+      "table_figures": 100,
+      "table_figures_from_records": 59,
       "tables": [
         {
           "label": "Always Free Services",
@@ -571,8 +571,8 @@
         },
         {
           "label": "Azure vs Alternatives",
-          "figures": 68,
-          "from_records": 56
+          "figures": 67,
+          "from_records": 55
         },
         {
           "label": "Recent Azure Changes",
@@ -1130,8 +1130,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 166,
-      "table_figures_from_records": 118,
+      "table_figures": 165,
+      "table_figures_from_records": 117,
       "tables": [
         {
           "label": "Free Services (Permanent)",
@@ -1145,8 +1145,8 @@
         },
         {
           "label": "DigitalOcean vs Alternatives",
-          "figures": 127,
-          "from_records": 110
+          "figures": 126,
+          "from_records": 109
         },
         {
           "label": "Recent DigitalOcean Changes",
@@ -1221,10 +1221,10 @@
       ],
       "badge_subjects_unresolved": [],
       "stat_card_subjects_unresolved": [],
-      "reviewed_at": "2026-10-21",
+      "reviewed_at": "2026-11-29",
       "reviewer": "pm",
-      "review_outcome": "pass",
-      "review_note": "Fact-checked 2026-10-18 and re-read 2026-10-21 against the vendors' pricing pages. The 2026-10-18 corrections are live (https://github.com/robhunter/agentdeals/issues/2904: the Maileroo, Resend and MailerSend cost rows), and the last two errors are corrected (https://github.com/robhunter/agentdeals/issues/2993): SendGrid's Pro plan includes one dedicated IP, with more as an add-on, and the Brevo column gives Brevo Starter's monthly prices (10K $17, 50K $56, 100K $82). Not verified: SendGrid's 100K, 500K and 1M cells, which Twilio prices only through a calculator.",
+      "review_outcome": "fail",
+      "review_note": "Checked on 2026-11-29 against each vendor's own pricing page. Seven hand-typed table cells are wrong, and test readers repeat each (production 0/3): Amazon SES dedicated IPs are called free ($24.95 a month per IP), Maileroo's free plan is said to include one (Pro and up), Postmark's dedicated IP omits its 300,000-message monthly minimum, SMTP2GO's free plan has no daily cap listed (200 a day), AhaSend's Pro dedicated IPs and Plunk's SMTP are missing, and Mailcheck.ai is given 300 free checks (1,000) (https://github.com/robhunter/agentdeals/issues/3612).",
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
@@ -1960,8 +1960,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 151,
-      "table_figures_from_records": 102,
+      "table_figures": 150,
+      "table_figures_from_records": 101,
       "tables": [
         {
           "label": "Always Free Products",
@@ -1975,8 +1975,8 @@
         },
         {
           "label": "GCP vs AWS vs Others",
-          "figures": 74,
-          "from_records": 58
+          "figures": 73,
+          "from_records": 57
         },
         {
           "label": "Recent GCP & Google Changes",
@@ -2339,10 +2339,10 @@
       ],
       "badge_subjects_unresolved": [],
       "stat_card_subjects_unresolved": [],
-      "reviewed_at": "2026-11-09",
+      "reviewed_at": "2026-11-30",
       "reviewer": "pm",
-      "review_outcome": "pass",
-      "review_note": "Re-read on 2026-11-09 against the five records dated after the 2026-10-15 review. OpenAI's 2026-10-23 shutdowns: the reasoning-token gotcha already says o4-mini and o3-mini shut down, and no table prices a retired model. Google Gemini API's deprecations through 2026-10-23: the 2.5 Pro and Flash shutdown on 2026-12-01 is dated in Upcoming Changes. NVIDIA NIM's GLM 5.3: the page names GLM 5.3 Flash as free, not GLM 5.3. Ollama Cloud's 2026-10-27 move to pay as you go: the table and card both say so. xAI's 2026-11-02 retirement is of an image model the page does not price. The hand-typed FAQ and production pick price GPT-4o without its 2027-01-14 shutdown; asked about a new build or next year, readers found the date in Upcoming Changes 6 of 6. Other figures not re-read since 2026-10-15.",
+      "review_outcome": "fail",
+      "review_note": "Checked on 2026-11-30, claim by claim, against the providers' own pages: of 41 hand-written claims, 38 match, 2 could not be confirmed (OpenAI's usage-tier start date and GPT-6.2 Sol's tool support), and 1 is wrong. The Free for light use line gives LLM7.io 100,000 tokens a day with a free token, a quota LLM7 stopped publishing about November 22, 2026 (https://github.com/robhunter/agentdeals/issues/3580).",
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
@@ -2917,13 +2917,13 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 106,
-      "table_figures_from_records": 71,
+      "table_figures": 105,
+      "table_figures_from_records": 70,
       "tables": [
         {
           "label": "Main Comparison Table",
-          "figures": 46,
-          "from_records": 21
+          "figures": 45,
+          "from_records": 20
         },
         {
           "label": "Traditional FaaS",
@@ -3490,10 +3490,10 @@
       ],
       "badge_subjects_unresolved": [],
       "stat_card_subjects_unresolved": [],
-      "reviewed_at": "2026-11-01",
+      "reviewed_at": "2026-11-30",
       "reviewer": "pm",
-      "review_outcome": "pass",
-      "review_note": "Every claim checked against the vendors' pricing pages and docs on 2026-11-01. Qdrant Cloud's and MongoDB Atlas's dimension limits were wrong, and Turbopuffer's minimum and the FAQ's self-hosted Milvus cost contradicted the page's own tables; all four were corrected in https://github.com/robhunter/agentdeals/issues/3163 and read right on production on 2026-11-01. Two figures have no current vendor statement: Cohere embed-v3 at $0.10 per million tokens (Cohere's pricing page now lists only Embed 5) and Supabase's Free Plan needing no card (Supabase's billing doc says only that paid plans require one).",
+      "review_outcome": "fail",
+      "review_note": "Checked on 2026-11-30, claim by claim, against the vendors' own pages: of 53 claims, 43 match, 4 could not be confirmed (the self-hosted VPS cost ranges, two managed-cost estimates that state no workload, and the lede's industry claim), and 6 differ. Pinecone's free 2 GB is said to hold about 1M vectors, where Pinecone's sizing formula gives about 650K at 768 dimensions (production 0/16; 16/16 with corrected text). Cohere's embedding price names embed-v3 at $0.10 per million tokens; Cohere lists Embed 5 Fast at $0.08 and Embed 5 Pro at $0.12 (0/16; 16/16). Weaviate's and Turbopuffer's dimension limits are given as Unlimited, where the vendors state 65,535 and 10,752 (0/16; 16/16 each), and two cells still offer Chroma Cloud's plans, which close on December 22, 2026. Chroma Cloud's own 4,096-dimension cap and LanceDB's move to sales-only Enterprise differ too, but readers reach the right answer from the page. Corrections: https://github.com/robhunter/agentdeals/issues/3636.",
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": false,
