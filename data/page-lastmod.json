@@ -4111,6 +4111,10 @@
       "hash": "0ea482b3bd5c396a",
       "changed": "2026-11-21"
     },
+    "/shutdowns/mistral-ai-2026-12-31-mistral-codestral-codestral-2508-codestral-latest": {
+      "hash": "cffb9302160cbb6e",
+      "changed": "2026-12-01"
+    },
     "/shutdowns/mistral-ai-2027-04-30-mistral-large-3-mistral-medium-3-5-voxtral-tts-voxtral-mini-transcribe-2-and-voxtral-mini-transcribe-realtime": {
       "hash": "6c09306f61985aef",
       "changed": "2026-11-21"
