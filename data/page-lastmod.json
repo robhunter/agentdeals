@@ -1102,8 +1102,8 @@
       "changed": "2026-12-01"
     },
     "/business-bank-account-fees-2026": {
-      "hash": "5f6699b906f79fb7",
-      "changed": "2026-11-30"
+      "hash": "fce8787a07c11990",
+      "changed": "2026-12-01"
     },
     "/category": {
       "hash": "b6e3e8ab78e5cbb9",
@@ -3128,15 +3128,15 @@
       "changed": "2026-12-01"
     },
     "/digest/2026-w51": {
-      "hash": "873070282f42c247",
-      "changed": "2026-11-26"
+      "hash": "1eae721b5545ffb6",
+      "changed": "2026-12-01"
     },
     "/digest/2026-w52": {
       "hash": "53101d2d2c774c1b",
       "changed": "2026-11-16"
     },
     "/digest/2026-w53": {
-      "hash": "fc7eabf7989155d2",
+      "hash": "9c2f568afdb8fde6",
       "changed": "2026-12-01"
     },
     "/digest/2027-w01": {
@@ -3292,11 +3292,11 @@
       "changed": "2026-10-09"
     },
     "/events/google-cloud-next-2026": {
-      "hash": "0d8ecfc8c5047692",
+      "hash": "b51e9048bd0486a4",
       "changed": "2026-12-01"
     },
     "/events/google-io-2026": {
-      "hash": "927204bbc8444d4d",
+      "hash": "a089b293f2ed3c57",
       "changed": "2026-12-01"
     },
     "/events/microsoft-build-2026": {
@@ -3374,7 +3374,7 @@
       "changed": "2026-11-30"
     },
     "/gcp-free-tier-2026": {
-      "hash": "bd981970e52d11d8",
+      "hash": "8e2ad164ceb3a32f",
       "changed": "2026-12-01"
     },
     "/gemini-api-pricing-2026": {
@@ -3450,7 +3450,7 @@
       "changed": "2026-12-01"
     },
     "/llm-api-pricing": {
-      "hash": "c7592feb5d56cc0b",
+      "hash": "67bad5bfc225b30f",
       "changed": "2026-12-01"
     },
     "/localstack-alternatives": {
@@ -3679,8 +3679,8 @@
       "daily": true
     },
     "/reports/2027-01": {
-      "hash": "927ba7be79390062",
-      "changed": "2026-11-29"
+      "hash": "c05bdcf8ba7d2b74",
+      "changed": "2026-12-01"
     },
     "/reports/2027-02": {
       "hash": "4598983f0ffee00b",
@@ -4000,8 +4000,8 @@
       "changed": "2026-11-21"
     },
     "/shutdowns/google-gemini-api-2026-12-18-three-gemini-text-to-speech-preview-models": {
-      "hash": "6b483acc8f8c8f00",
-      "changed": "2026-11-21"
+      "hash": "c84f41fe88d274db",
+      "changed": "2026-12-01"
     },
     "/shutdowns/google-gemini-api-2027-01-28-gemini-3-6-flash-on-gemini-enterprise-agent-platform-formerly-vertex-ai": {
       "hash": "b2a1d8d7a3489dfe",
