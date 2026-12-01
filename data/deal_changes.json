@@ -21750,7 +21750,7 @@
       "change_type": "pricing_restructured",
       "date": "2026-11-13",
       "date_source": "hand_written",
-      "summary": "On November 13, 2026, Browser Use raised its cloud browser price from $0.02 to $0.06 per browser hour for projects created from that date. Projects created earlier keep $0.02 per hour for browsers in the US, and their EU browsers cost $0.06. The one-time $1 signup credit is unchanged but now pays for about 16 browser hours instead of 50.",
+      "summary": "Browser Use raised its cloud browser price to $0.06 per hour for accounts created from November 13, 2026. Projects created earlier, or owned by an account created before that date, keep $0.02 per hour for US browsers, and their EU browsers cost $0.06. The one-time $1 signup credit is unchanged but now pays for about 16 browser hours instead of 50.",
       "tier": "Free Credits",
       "tier_direction": "narrowed",
       "previous_state": "\"$0.02 / hour\" for browsers (browser-use.com/pricing, Internet Archive capture of 2026-11-04 06:13 UTC)",
