@@ -2,7 +2,7 @@ import { describe, it } from "node:test";
 import assert from "node:assert/strict";
 import { comparePublicationFailures, encodeAssertionValue } from "../scripts/compare-publication-failures.js";
 
-const failure = (file = "test/a.test.ts", path = ["suite", "case"], message = "failed", details = "{}") => ({ file, path, message, details });
+const failure = (file = "test/a.test.ts", path = ["suite", "case"], message = "failed", details = "{}") => ({ file, path, message, details, serializedObject: false });
 const report = (...failures: ReturnType<typeof failure>[]) => ({ version: 1, complete: true, failures });
 
 describe("publication failure comparison", () => {
@@ -32,6 +32,13 @@ describe("publication failure comparison", () => {
     assert.throws(() => comparePublicationFailures(report(failure()), { version: 1, complete: false, failures: [] }), /incomplete/);
     assert.throws(() => comparePublicationFailures(report(), report()), /without a reported/);
     assert.throws(() => comparePublicationFailures(report({ ...failure(), path: [] }), report()), /invalid/);
+  });
+  it("permits equal serialized objects only for data-only candidates", () => {
+    const item = { ...failure(), serializedObject: true };
+    assert.throws(() => comparePublicationFailures(report(item), report(item)), /data-only/);
+    assert.deepEqual(comparePublicationFailures(report(item), report(item), { dataOnly: true }), [item]);
+    assert.throws(() => comparePublicationFailures(report({ ...item, details: "changed" }), report(item), { dataOnly: true }), /differs/);
+    assert.throws(() => comparePublicationFailures(report(item), report(item), { dataOnly: false }), /data-only/);
   });
 });
 

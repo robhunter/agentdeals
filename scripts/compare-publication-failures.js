@@ -8,7 +8,7 @@ function readFailures(report, label) {
         !Array.isArray(failure.path) || !failure.path.length ||
         failure.path.some((name) => typeof name !== "string" || !name) ||
         typeof failure.message !== "string" || !failure.message ||
-        typeof failure.details !== "string") {
+        typeof failure.details !== "string" || typeof failure.serializedObject !== "boolean") {
       throw new Error(`${label} failure report contains an invalid failure.`);
     }
     const key = JSON.stringify([failure.file, failure.path]);
@@ -18,17 +18,20 @@ function readFailures(report, label) {
   return failures;
 }
 
-export function comparePublicationFailures(candidateReport, baseReport) {
+export function comparePublicationFailures(candidateReport, baseReport, { dataOnly = false } = {}) {
   const candidate = readFailures(candidateReport, "Candidate");
   const base = readFailures(baseReport, "Base");
   if (!candidate.size) throw new Error("Candidate failed without a reported test failure.");
+  if (!dataOnly && [...candidate.values(), ...base.values()].some((failure) => failure.serializedObject)) {
+    throw new Error("Serialized object values require a data-only candidate.");
+  }
   const baseFiles = new Set([...base.values()].map((failure) => failure.file));
   if (baseFiles.size > 5) throw new Error(`Base failed in ${baseFiles.size} test files; the limit is 5.`);
   const tolerated = [];
   for (const [key, failure] of candidate) {
     const prior = base.get(key);
     if (!prior) throw new Error(`Candidate failure is absent on base: ${key}`);
-    if (failure.message !== prior.message || failure.details !== prior.details) {
+    if (failure.message !== prior.message || failure.details !== prior.details || failure.serializedObject !== prior.serializedObject) {
       throw new Error(`Candidate failure differs from base: ${key}`);
     }
     tolerated.push(failure);

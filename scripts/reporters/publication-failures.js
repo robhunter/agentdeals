@@ -48,10 +48,8 @@ export default async function* publicationFailures(source) {
       const hasExpected = Object.hasOwn(cause, "expected");
       if (cause.code !== "ERR_ASSERTION") throw new Error("Non-assertion failure cannot be compared safely.");
       if (cause.code === "ERR_ASSERTION" && (!hasActual || !hasExpected)) throw new Error("Assertion values are missing.");
-      if ((cause.actual !== null && typeof cause.actual === "object") ||
-          (cause.expected !== null && typeof cause.expected === "object")) {
-        throw new Error("Serialized object values cannot be compared safely.");
-      }
+      const serializedObject = (cause.actual !== null && typeof cause.actual === "object") ||
+        (cause.expected !== null && typeof cause.expected === "object");
       const details = JSON.stringify({
         failureType: error.failureType,
         code: typeof cause.code === "string" ? cause.code : null,
@@ -59,7 +57,7 @@ export default async function* publicationFailures(source) {
         actual: hasActual ? encodeAssertionValue(cause.actual) : null,
         expected: hasExpected ? encodeAssertionValue(cause.expected) : null,
       });
-      failures.push({ file, path, message: cause.message, details });
+      failures.push({ file, path, message: cause.message, details, serializedObject });
     } catch {
       complete = false;
     }
