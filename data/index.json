@@ -37432,10 +37432,10 @@
           "read_on": "2026-11-24"
         },
         {
-          "text": "Gemini 4 Hydrogen is on every plan and is the default model on Free, Google AI Plus and standard Google AI Pro trials. Orchestrator pairs a planner model with an executor model. On Google AI Pro and Google AI Ultra, Orchestrator's planner can be Gemini 4 Neon (the default), Gemini 4 Carbon or Claude Opus 5.5. In Gemini Enterprise, Orchestrator's planner cannot be Gemini 4 Neon or Claude. It runs only Gemini 4 Carbon as the planner with Gemini 4 Hydrogen as the executor. Gemini 4 Neon is still available on its own in Gemini Enterprise.",
+          "text": "Gemini 4 Hydrogen is on every plan and is the default model on Free, Google AI Plus and standard Google AI Pro trials. Orchestrator pairs a planner model with an executor model. On Google AI Pro and Google AI Ultra, Orchestrator's planner can be Gemini 4 Neon (the default), Gemini 4 Carbon or Claude Opus 5.5. Gemini 4 Neon can be Orchestrator's executor on Google AI Pro and Google AI Ultra, alongside Gemini 4 Hydrogen (the default) and Claude Sonnet 5.5. In Gemini Enterprise, Orchestrator's planner cannot be Gemini 4 Neon or Claude. It runs only Gemini 4 Carbon as the planner with Gemini 4 Hydrogen as the executor. Gemini 4 Neon is still available on its own in Gemini Enterprise.",
           "quote": "Gemini 4 Hydrogen is available on all plans and is the default model for Free, Google AI Plus, and standard Google AI Pro trial accounts.",
           "url": "https://antigravity.google/docs/models",
-          "read_on": "2026-11-24"
+          "read_on": "2026-12-01"
         },
         {
           "text": "Since November 18, 2026, Gemini 4 Neon is in Antigravity on paid Google AI Pro, Google AI Pro trials with eligible premium devices, Google AI Ultra, and Enterprise. It is in the app, CLI, and IDE extensions. The Free and Google AI Plus plans do not include it. On every plan that includes it, Gemini 4 Neon is the default model for new conversations unless the user chose another model.",
