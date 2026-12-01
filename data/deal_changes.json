@@ -21817,6 +21817,22 @@
       "recorded_date": "2026-12-01",
       "date_source": "vendor_page",
       "listing_effect": "none"
+    },
+    {
+      "vendor": "Mistral AI",
+      "change_type": "product_deprecated",
+      "date": "2026-12-31",
+      "date_source": "vendor_page",
+      "summary": "Mistral retires Codestral (codestral-2508, codestral-latest) on December 31, 2026. Mistral has deprecated it and names no replacement. Codestral Embed (codestral-embed-2505) is not affected.",
+      "what_ends": "Mistral Codestral (codestral-2508, codestral-latest)",
+      "listing_effect": "none",
+      "previous_state": "Codestral (codestral-2508) was a current Mistral API model at $0.30 per million input tokens and $0.90 per million output tokens.",
+      "current_state": "Mistral's models page lists Codestral (codestral-2508, codestral-latest) under \"Deprecated & retired models\" with a deprecation date of Nov 30, 2026, a retirement date of Dec 31, 2026 and no alternative (docs.mistral.ai/models, read 2026-12-01). The model page: \"This model is deprecated since November 30, 2026.\" Mistral's pricing page no longer lists Codestral.",
+      "impact": "medium",
+      "source_url": "https://docs.mistral.ai/models/codestral-25-08",
+      "category": "AI / ML",
+      "alternatives": [],
+      "recorded_date": "2026-12-01"
     }
   ]
 }
