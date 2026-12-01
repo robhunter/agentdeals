@@ -706,6 +706,11 @@
       "vendor": "Harness CI",
       "tier": "Free",
       "since": "2026-11-26"
+    },
+    {
+      "vendor": "Clockify",
+      "tier": "Free",
+      "since": "2026-12-02"
     }
   ]
 }
