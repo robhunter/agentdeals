@@ -46,7 +46,12 @@ export default async function* publicationFailures(source) {
     try {
       const hasActual = Object.hasOwn(cause, "actual");
       const hasExpected = Object.hasOwn(cause, "expected");
+      if (cause.code !== "ERR_ASSERTION") throw new Error("Non-assertion failure cannot be compared safely.");
       if (cause.code === "ERR_ASSERTION" && (!hasActual || !hasExpected)) throw new Error("Assertion values are missing.");
+      if ((cause.actual !== null && typeof cause.actual === "object") ||
+          (cause.expected !== null && typeof cause.expected === "object")) {
+        throw new Error("Serialized object values cannot be compared safely.");
+      }
       const details = JSON.stringify({
         failureType: error.failureType,
         code: typeof cause.code === "string" ? cause.code : null,

@@ -20,7 +20,7 @@ function runFixture(source: string) {
 }
 
 test("reporter captures nested assertion values and complete test paths", () => {
-  const { status, report } = runFixture('test("parent", async t => { await t.test("child", () => assert.deepEqual([1], [2], "fixed")); });');
+  const { status, report } = runFixture('test("parent", async t => { await t.test("child", () => assert.equal(1, 2, "fixed")); });');
   assert.equal(status, 1);
   assert.equal(report.complete, true);
   assert.deepEqual(report.failures[0].path, ["parent", "child"]);
@@ -48,5 +48,15 @@ test("duplicate passing paths do not make an unrelated failure ambiguous", () =>
 
 test("unrepresentable assertion values refuse the report", () => {
   const { report } = runFixture('test("broken", () => assert.strictEqual(() => {}, null, "broken"));');
+  assert.equal(report.complete, false);
+});
+
+test("serialized custom assertion values refuse the report", () => {
+  const { report } = runFixture('class A { constructor() { this.x = 1; } } test("broken", () => assert.deepEqual(new A(), { x: 1 }, "fixed"));');
+  assert.equal(report.complete, false);
+});
+
+test("custom errors with unreported properties refuse the report", () => {
+  const { report } = runFixture('class Problem extends Error { constructor() { super("fixed"); this.value = 1; } } test("broken", () => { throw new Problem(); });');
   assert.equal(report.complete, false);
 });
