@@ -51,7 +51,7 @@
           "1.3% APY on up to $250K, in months you spend $500 on the debit card or receive $2,500 in customer payments",
           "Up to $3M",
           "Sending abroad: $25 in US dollars; $25 plus 1.5% in other currencies. Receiving a domestic wire: $0. Receiving an international wire: $15",
-          "US-registered businesses; an owner who lives in Israel and has no SSN can apply with a passport and the business's EIN. Sole proprietors can apply with their SSN instead of an EIN"
+          "US-registered businesses. Each owner must provide an SSN. An owner without an SSN can apply only from a country Bluevine supports, with a passport and a US address. The only country Bluevine names is Israel. Sole proprietors can apply with their SSN instead of an EIN"
         ]
       },
       {
@@ -589,11 +589,11 @@
         },
         {
           "url": "https://www.bluevine.com/il/us-business-banking-for-international-owners",
-          "covers": "owners living in Israel without an SSN, read 2026-12-01"
+          "covers": "eligibility: residency in Israel, no SSN, read 2026-12-01"
         },
         {
           "url": "https://www.bluevine.com/help-center/getting-started/how-to-apply-business-checking-account",
-          "covers": "SSN instead of an EIN, read 2026-11-06"
+          "covers": "each owner's SSN at application; SSN instead of an EIN, read 2026-12-01"
         },
         {
           "url": "https://web.archive.org/web/20261028212608/https://www.bluevine.com/business-checking/plans-and-pricing",
@@ -602,6 +602,10 @@
         {
           "url": "https://web.archive.org/web/20261121061136/https://www.bluevine.com/business-checking/plans-and-pricing",
           "covers": "Premier 3.3% APY"
+        },
+        {
+          "url": "https://www.bluevine.com/us-business-banking-for-international-owners",
+          "covers": "owners in select countries: passport and a US address instead of an SSN, read 2026-12-01"
         }
       ]
     },
