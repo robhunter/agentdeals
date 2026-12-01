@@ -4182,6 +4182,10 @@
       "hash": "603a4140c60d9604",
       "changed": "2026-12-01"
     },
+    "/shutdowns/openai-2027-06-01-openai-gpt-realtime-2-and-gpt-live-1": {
+      "hash": "485a93fa318e45f2",
+      "changed": "2026-12-01"
+    },
     "/shutdowns/openai-codex-2026-10-14-gpt-5-5-in-chatgpt-chatgpt-work-and-codex": {
       "hash": "88f7806fc6d9c18e",
       "changed": "2026-11-21"

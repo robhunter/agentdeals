@@ -2346,8 +2346,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 139,
-      "table_figures_from_records": 138,
+      "table_figures": 141,
+      "table_figures_from_records": 140,
       "tables": [
         {
           "label": "Pricing Comparison Table",
@@ -2361,8 +2361,8 @@
         },
         {
           "label": "Upcoming Changes",
-          "figures": 24,
-          "from_records": 24
+          "figures": 26,
+          "from_records": 26
         },
         {
           "label": "Recent Pricing Changes",
@@ -2554,8 +2554,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 69,
-      "table_figures_from_records": 69,
+      "table_figures": 71,
+      "table_figures_from_records": 71,
       "tables": [
         {
           "label": "What’s Changing",
@@ -2574,8 +2574,8 @@
         },
         {
           "label": "Upcoming Changes",
-          "figures": 1,
-          "from_records": 1
+          "figures": 3,
+          "from_records": 3
         }
       ],
       "reads_changes": true,
@@ -2606,8 +2606,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": false,
-      "table_figures": 42,
-      "table_figures_from_records": 15,
+      "table_figures": 44,
+      "table_figures_from_records": 17,
       "tables": [
         {
           "label": "Cost Comparison by Usage Tier",
@@ -2631,8 +2631,8 @@
         },
         {
           "label": "Upcoming Changes",
-          "figures": 1,
-          "from_records": 1
+          "figures": 3,
+          "from_records": 3
         }
       ],
       "reads_changes": true,
@@ -2664,8 +2664,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 74,
-      "table_figures_from_records": 74,
+      "table_figures": 76,
+      "table_figures_from_records": 76,
       "tables": [
         {
           "label": "2. Feature Migration Map",
@@ -2699,8 +2699,8 @@
         },
         {
           "label": "Upcoming Changes",
-          "figures": 1,
-          "from_records": 1
+          "figures": 3,
+          "from_records": 3
         }
       ],
       "reads_changes": true,
@@ -2975,8 +2975,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": false,
-      "table_figures": 77,
-      "table_figures_from_records": 77,
+      "table_figures": 79,
+      "table_figures_from_records": 79,
       "tables": [
         {
           "label": "Related Pricing Changes",
@@ -2985,8 +2985,8 @@
         },
         {
           "label": "Upcoming Changes",
-          "figures": 40,
-          "from_records": 40
+          "figures": 42,
+          "from_records": 42
         }
       ],
       "reads_changes": true,
