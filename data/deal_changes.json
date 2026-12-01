@@ -21803,6 +21803,22 @@
           }
         ]
       }
+    },
+    {
+      "vendor": "Azure",
+      "change_type": "product_deprecated",
+      "date": "2027-03-31",
+      "summary": "Microsoft retires Agents (classic) in Microsoft Foundry Agent Service on March 31, 2027. They are deprecated now. Microsoft's replacement is the new agents in the generally available Foundry Agent Service, which use conversations and responses in place of threads and runs. Microsoft's migration tool moves agent definitions and code but not past runs, threads or messages.",
+      "what_ends": "Microsoft Foundry Agents (classic)",
+      "previous_state": "Users can still run classic agents in Microsoft Foundry Agent Service.",
+      "current_state": "Microsoft Learn, \"What's new in Foundry Agent Service (classic)\" (last updated 2026-09-11, read 2026-12-01): \"Agents (classic) are now deprecated and will be retired on March 31, 2027. Use the new agents in the generally available Microsoft Foundry Agents Service. Follow the migration guide to update your workloads.\" \"Migrate to the new agents developer experience\" (last updated 2026-10-06, read 2026-12-01): \"The tool migrates code constructs such as agent definitions, thread creation, message creation, and run creation. It doesn't migrate state data like past runs, threads, or messages.\"",
+      "impact": "medium",
+      "source_url": "https://learn.microsoft.com/en-us/azure/foundry-classic/agents/whats-new",
+      "category": "AI / ML",
+      "alternatives": [],
+      "recorded_date": "2026-12-01",
+      "date_source": "vendor_page",
+      "listing_effect": "none"
     }
   ]
 }
