@@ -1,6 +1,6 @@
 import { comparePublicationFailures } from "./compare-publication-failures.js";
 
-function validateRun(label, run) {
+export function validatePublicationSuiteRun(label, run) {
   const status = run?.guard;
   if (!status || status.version !== 1 || status.clean !== true || status.signal !== null ||
       !Number.isInteger(status.childStatus) || ![0, 1].includes(status.childStatus) ||
@@ -15,8 +15,8 @@ function validateRun(label, run) {
 }
 
 export function comparePublicationSuiteResults(candidate, base, options) {
-  validateRun("Candidate", candidate);
+  validatePublicationSuiteRun("Candidate", candidate);
   if (candidate.guard.childStatus === 0) return [];
-  validateRun("Base", base);
+  validatePublicationSuiteRun("Base", base);
   return comparePublicationFailures(candidate.report, base.report, options);
 }
