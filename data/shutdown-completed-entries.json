@@ -22,7 +22,7 @@
   {
     "card_title": "OpenAI DALL·E Model Snapshots",
     "card_date": "2026-05-12",
-    "entry": "OpenAI's dall-e-2 and dall-e-3 in the API, including the image variations endpoint, which supported only dall-e-2 (May 12, completed; this includes POST /v1/images/generations calls that leave out the model parameter, which default to dall-e-2; OpenAI's substitutes are gpt-image-2, gpt-image-1, which shut down on October 23, or gpt-image-1-mini, which shuts down on December 1, and its DALL·E model pages now recommend GPT-Image-2.5 Sunburst)"
+    "entry": "OpenAI's dall-e-2 and dall-e-3 in the API, including the image variations endpoint, which supported only dall-e-2 (May 12, completed; this includes POST /v1/images/generations calls that leave out the model parameter, which default to dall-e-2; OpenAI's substitutes are gpt-image-2, gpt-image-1, which shut down on October 23, or gpt-image-1-mini, which shut down on December 1, and its DALL·E model pages now recommend GPT-Image-2.5 Sunburst)"
   },
   {
     "card_title": "OpenAI Realtime API Beta",
@@ -127,7 +127,7 @@
   {
     "card_title": "Gemini 2.5 Pro, 2.5 Flash and 2.5 Flash-Lite on Gemini Enterprise Agent Platform (formerly Vertex AI)",
     "card_date": "2026-10-20",
-    "entry": "gemini-2.5-pro, gemini-2.5-flash and gemini-2.5-flash-lite on Gemini Enterprise Agent Platform (formerly Vertex AI) (October 20, completed; Google names gemini-3.8-flash; on the Gemini API, gemini-2.5-pro and gemini-2.5-flash run until December 1 and gemini-2.5-flash-lite has no shutdown date)"
+    "entry": "gemini-2.5-pro, gemini-2.5-flash and gemini-2.5-flash-lite on Gemini Enterprise Agent Platform (formerly Vertex AI) (October 20, completed; Google names gemini-3.8-flash; on the Gemini API, gemini-2.5-pro and gemini-2.5-flash ran until December 1 and gemini-2.5-flash-lite has no shutdown date)"
   },
   {
     "card_title": "Gemini Omni Flash Preview and the Veo 3.1 preview models",
