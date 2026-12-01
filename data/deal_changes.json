@@ -1016,8 +1016,6 @@
       "source_url": "https://www.isumsoft.com/internet/gemini-2-flash-deprecation-migration-guide.html",
       "category": "AI/ML",
       "alternatives": [
-        "Google Gemini 2.5 Flash",
-        "Google Gemini 2.5 Pro",
         "OpenRouter",
         "Groq"
       ],

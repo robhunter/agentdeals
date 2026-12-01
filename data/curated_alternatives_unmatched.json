@@ -346,18 +346,6 @@
       ]
     },
     {
-      "name": "Google Gemini 2.5 Flash",
-      "named_by": [
-        "Google Gemini 2.0 Flash"
-      ]
-    },
-    {
-      "name": "Google Gemini 2.5 Pro",
-      "named_by": [
-        "Google Gemini 2.0 Flash"
-      ]
-    },
-    {
       "name": "Google Gemini Advanced",
       "named_by": [
         "Anthropic Claude"
