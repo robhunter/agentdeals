@@ -1,6 +1,6 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
-import { comparePublicationFailures } from "../scripts/compare-publication-failures.js";
+import { comparePublicationFailures, encodeAssertionValue } from "../scripts/compare-publication-failures.js";
 
 const failure = (file = "test/a.test.ts", path = ["suite", "case"], message = "failed", details = "{}") => ({ file, path, message, details });
 const report = (...failures: ReturnType<typeof failure>[]) => ({ version: 1, complete: true, failures });
@@ -32,5 +32,24 @@ describe("publication failure comparison", () => {
     assert.throws(() => comparePublicationFailures(report(failure()), { version: 1, complete: false, failures: [] }), /incomplete/);
     assert.throws(() => comparePublicationFailures(report(), report()), /without a reported/);
     assert.throws(() => comparePublicationFailures(report({ ...failure(), path: [] }), report()), /invalid/);
+  });
+});
+
+
+describe("assertion value encoding", () => {
+  it("is deterministic and retains type and value distinctions", () => {
+    assert.equal(encodeAssertionValue({ b: [1, undefined], a: -0 }), encodeAssertionValue({ a: -0, b: [1, undefined] }));
+    assert.notEqual(encodeAssertionValue(-0), encodeAssertionValue(0));
+    assert.notEqual(encodeAssertionValue(undefined), encodeAssertionValue(null));
+    assert.notEqual(encodeAssertionValue(["one"]), encodeAssertionValue(["two"]));
+    assert.doesNotThrow(() => encodeAssertionValue(Array.from({ length: 12 }, (_, n) => n)));
+  });
+  it("refuses values it cannot represent faithfully", () => {
+    const circular: any = {}; circular.self = circular;
+    assert.throws(() => encodeAssertionValue(circular));
+    assert.throws(() => encodeAssertionValue(new Date()));
+    assert.throws(() => encodeAssertionValue({ get value() { return 1; } }));
+    assert.throws(() => encodeAssertionValue([, 1]));
+    assert.throws(() => encodeAssertionValue({ [Symbol("x")]: 1 }));
   });
 });
