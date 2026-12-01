@@ -21862,6 +21862,22 @@
       "category": "AI Coding",
       "alternatives": [],
       "recorded_date": "2026-12-01"
+    },
+    {
+      "vendor": "Stripe",
+      "change_type": "product_deprecated",
+      "date": "2027-01-11",
+      "summary": "From January 11, 2027, Stripe MCP (mcp.stripe.com) stops accepting full-access secret keys and restricted API keys that are not agent API keys. A request with one of those keys gets a 401 response with an OAuth discovery challenge. Interactive MCP clients should connect with OAuth, and agents that cannot use OAuth need an agent API key with only the permissions they use. An OAuth session lasts at most 14 days from the first authorization. For connected accounts, Stripe MCP does not support OAuth, so use an agent API key for the platform.",
+      "what_ends": "Stripe MCP access with secret keys and non-agent restricted API keys",
+      "previous_state": "Stripe MCP (mcp.stripe.com) accepts full-access secret keys and restricted API keys as bearer tokens, as well as OAuth and agent API keys.",
+      "current_state": "docs.stripe.com/mcp, \"Update API key authentication before January 11, 2027\" (read 2026-11-23 and 2026-12-01): \"Starting January 11, 2027, Stripe MCP will no longer accept full-access secret keys or non-agent restricted API keys. Migrate to an agent API key or reconnect with OAuth before that date. Requests using an unsupported key receive a `401` response with an OAuth discovery challenge.\" \"Use OAuth for interactive MCP clients.\" \"For autonomous clients that can't use OAuth, create an agent API key with only the permissions the client needs.\" \"OAuth refresh tokens expire after 14 days, and refreshing tokens doesn't extend the session beyond 14 days from your initial authorization.\" \"MCP doesn't support OAuth when acting on behalf of connected accounts. Instead, authenticate with an agent API key for your platform.\"",
+      "impact": "medium",
+      "source_url": "https://docs.stripe.com/mcp",
+      "category": "Payments",
+      "alternatives": [],
+      "recorded_date": "2026-12-01",
+      "date_source": "vendor_page",
+      "listing_effect": "none"
     }
   ]
 }

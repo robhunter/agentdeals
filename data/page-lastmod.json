@@ -10298,6 +10298,10 @@
     "/x402-services": {
       "hash": "c2e347a166926de9",
       "changed": "2026-11-30"
+    },
+    "/shutdowns/stripe-2027-01-11-stripe-mcp-access-with-secret-keys-and-non-agent-restricted-api-keys": {
+      "hash": "f9e39c28739e3402",
+      "changed": "2026-12-01"
     }
   }
 }
