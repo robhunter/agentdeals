@@ -15325,9 +15325,9 @@
       "vendor": "OpenAI",
       "change_type": "product_deprecated",
       "date": "2026-12-11",
-      "summary": "The OpenAI API keeps running. gpt-5 and gpt-5-2025-08-07 are available until December 11, 2026, replaced by gpt-6.1-sol. gpt-5-mini and gpt-5-mini-2025-08-07 are available until December 11, 2026, replaced by gpt-6.1-terra. gpt-5-nano and gpt-5-nano-2025-08-07 are available until December 11, 2026, replaced by gpt-6-luna. gpt-5-pro and gpt-5-pro-2025-10-06 are available until December 11, 2026, replaced by gpt-6.1-sol with reasoning.mode: pro in the Responses API. o3 and o3-2025-04-16 are available until December 11, 2026, replaced by gpt-6.1-sol. o3-pro and o3-pro-2025-06-10 are available until December 11, 2026, replaced by gpt-6.1-sol with reasoning.mode: pro in the Responses API. o3-mini is a different model from o3, and OpenAI shut it down on October 23.",
+      "summary": "The OpenAI API keeps running. gpt-5 and gpt-5-2025-08-07 are available until December 11, 2026, replaced by gpt-6.2-sol. gpt-5-mini and gpt-5-mini-2025-08-07 are available until December 11, 2026, replaced by gpt-6.1-terra. gpt-5-nano and gpt-5-nano-2025-08-07 are available until December 11, 2026, replaced by gpt-6-luna. gpt-5-pro and gpt-5-pro-2025-10-06 are available until December 11, 2026, replaced by gpt-6.2-sol with reasoning.mode: pro in the Responses API. o3 and o3-2025-04-16 are available until December 11, 2026, replaced by gpt-6.2-sol. o3-pro and o3-pro-2025-06-10 are available until December 11, 2026, replaced by gpt-6.2-sol with reasoning.mode: pro in the Responses API. o3-mini is a different model from o3, and OpenAI shut it down on October 23.",
       "previous_state": "gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro, with their gpt-5-2025-08-07, gpt-5-mini-2025-08-07, gpt-5-nano-2025-08-07, gpt-5-pro-2025-10-06, o3-2025-04-16 and o3-pro-2025-06-10 snapshots, were callable in the OpenAI API at pay-as-you-go rates.",
-      "current_state": "OpenAI's deprecations page (notice of 2026-06-11, read 2026-11-14) lists December 11, 2026 as the shutdown date of gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro and their snapshots. Its recommended replacements are gpt-6.1-sol for gpt-5 and o3, gpt-6.1-terra for gpt-5-mini, gpt-6-luna for gpt-5-nano, and gpt-6.1-sol with reasoning.mode: pro in the Responses API for gpt-5-pro and o3-pro. Until 2026-11-12 the page named gpt-5.6-sol, gpt-5.6-terra and gpt-5.6-luna.",
+      "current_state": "OpenAI's deprecations page (notice of 2026-06-11, read 2026-12-01) lists December 11, 2026 as the shutdown date of gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro and their snapshots. Its recommended replacements are gpt-6.2-sol for gpt-5 and o3, gpt-6.1-terra for gpt-5-mini, gpt-6-luna for gpt-5-nano, and gpt-6.2-sol with reasoning.mode: pro in the Responses API for gpt-5-pro and o3-pro. Until 2026-12-01 the page named gpt-6.1-sol where it now names gpt-6.2-sol, and until 2026-11-12 it named gpt-5.6-sol, gpt-5.6-terra and gpt-5.6-luna.",
       "impact": "medium",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "category": "AI / ML",
@@ -15335,7 +15335,7 @@
       "recorded_date": "2026-10-10",
       "date_source": "hand_written",
       "listing_effect": "none",
-      "what_ends": "gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro"
+      "what_ends": "OpenAI gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro"
     },
     {
       "vendor": "OpenAI",
@@ -15367,7 +15367,7 @@
       "recorded_date": "2026-10-10",
       "date_source": "hand_written",
       "listing_effect": "none",
-      "what_ends": "whisper-1, the gpt-4o transcription models and /v1/audio/translations"
+      "what_ends": "OpenAI whisper-1, the gpt-4o transcription models and /v1/audio/translations"
     },
     {
       "vendor": "OpenAI",
@@ -15389,9 +15389,9 @@
       "vendor": "OpenAI",
       "change_type": "product_deprecated",
       "date": "2027-04-01",
-      "summary": "The OpenAI API keeps running. The gpt-5.3-codex, gpt-5.1 and gpt-5.4-nano models can be called until April 1, 2027. OpenAI's replacements: gpt-6-sol for gpt-5.3-codex and gpt-5.1; gpt-6-luna for gpt-5.4-nano.",
+      "summary": "The OpenAI API keeps running. The gpt-5.3-codex, gpt-5.1 and gpt-5.4-nano models can be called until April 1, 2027. OpenAI's replacements: gpt-6.2-sol for gpt-5.3-codex and gpt-5.1; gpt-6-luna for gpt-5.4-nano.",
       "previous_state": "gpt-5.3-codex, gpt-5.1 and gpt-5.4-nano were callable in the OpenAI API at pay-as-you-go rates.",
-      "current_state": "OpenAI's deprecations page (notice of 2026-10-01) lists April 1, 2027 as the date the three models are removed from the API.",
+      "current_state": "OpenAI's deprecations page (notice of 2026-10-01, read 2026-12-01) lists April 1, 2027 as the date the three models are removed from the API. Until 2026-12-01 it named gpt-6-sol as the replacement for gpt-5.3-codex and gpt-5.1.",
       "impact": "medium",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "category": "AI / ML",
@@ -15399,7 +15399,7 @@
       "recorded_date": "2026-10-10",
       "date_source": "hand_written",
       "listing_effect": "none",
-      "what_ends": "gpt-5.1, gpt-5.3-codex and gpt-5.4-nano"
+      "what_ends": "OpenAI gpt-5.1, gpt-5.3-codex and gpt-5.4-nano"
     },
     {
       "vendor": "Google Gemini API",
@@ -19229,7 +19229,7 @@
       "recorded_date": "2026-11-11",
       "date_source": "vendor_page",
       "listing_effect": "none",
-      "what_ends": "gpt-image-2",
+      "what_ends": "OpenAI gpt-image-2",
       "announced_on": "2026-11-10"
     },
     {
@@ -19246,7 +19246,7 @@
       "recorded_date": "2026-11-11",
       "date_source": "vendor_page",
       "listing_effect": "none",
-      "what_ends": "gpt-5.5-cyber-preview",
+      "what_ends": "OpenAI gpt-5.5-cyber-preview",
       "announced_on": "2026-11-05"
     },
     {

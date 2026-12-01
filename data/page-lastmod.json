@@ -4146,9 +4146,9 @@
       "hash": "a7ba765e78531e71",
       "changed": "2026-11-21"
     },
-    "/shutdowns/openai-2026-12-11-gpt-5-gpt-5-mini-gpt-5-nano-gpt-5-pro-o3-and-o3-pro": {
-      "hash": "a2f7c2bb107bf68b",
-      "changed": "2026-11-21"
+    "/shutdowns/openai-2026-12-11-openai-gpt-5-gpt-5-mini-gpt-5-nano-gpt-5-pro-o3-and-o3-pro": {
+      "hash": "64d3ab1886106f92",
+      "changed": "2026-12-01"
     },
     "/shutdowns/openai-2026-12-15-creating-fine-tuning-jobs-on-openai-s-self-serve-platform": {
       "hash": "ec11057645d828e7",
@@ -4166,21 +4166,21 @@
       "hash": "8767d764f1d50502",
       "changed": "2026-11-21"
     },
-    "/shutdowns/openai-2027-02-01-gpt-5-5-cyber-preview": {
-      "hash": "71821021ef40a92f",
-      "changed": "2026-11-21"
+    "/shutdowns/openai-2027-02-01-openai-gpt-5-5-cyber-preview": {
+      "hash": "fc42a300312306f0",
+      "changed": "2026-12-01"
     },
-    "/shutdowns/openai-2027-02-10-gpt-image-2": {
-      "hash": "c14990cb1acd5103",
-      "changed": "2026-11-21"
+    "/shutdowns/openai-2027-02-10-openai-gpt-image-2": {
+      "hash": "750116a9244b36af",
+      "changed": "2026-12-01"
     },
-    "/shutdowns/openai-2027-02-26-whisper-1-the-gpt-4o-transcription-models-and-v1-audio-translations": {
-      "hash": "30f48ddf2b15d511",
-      "changed": "2026-11-21"
+    "/shutdowns/openai-2027-02-26-openai-whisper-1-the-gpt-4o-transcription-models-and-v1-audio-translations": {
+      "hash": "ee2206e4d5d1110e",
+      "changed": "2026-12-01"
     },
-    "/shutdowns/openai-2027-04-01-gpt-5-1-gpt-5-3-codex-and-gpt-5-4-nano": {
-      "hash": "01717bba764498bb",
-      "changed": "2026-11-21"
+    "/shutdowns/openai-2027-04-01-openai-gpt-5-1-gpt-5-3-codex-and-gpt-5-4-nano": {
+      "hash": "603a4140c60d9604",
+      "changed": "2026-12-01"
     },
     "/shutdowns/openai-codex-2026-10-14-gpt-5-5-in-chatgpt-chatgpt-work-and-codex": {
       "hash": "88f7806fc6d9c18e",
