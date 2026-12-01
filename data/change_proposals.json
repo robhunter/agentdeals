@@ -1,31 +1,5 @@
 {
-  "proposals": [
-    {
-      "proposal_id": "2026-11-30/browser-use/pricing_restructured",
-      "proposed_on": "2026-11-30",
-      "vendor": "Browser Use",
-      "change_type": "pricing_restructured",
-      "date": "2026-11-13",
-      "date_source": "vendor_page",
-      "summary": "The pricing page now lists $0.06 per browser hour (with a legacy $0.02/hour rate only for projects/accounts created before 13 November 2026, 05:30 UTC, and only for US browsers). The $1 signup credit for eligible Google/GitHub/Microsoft signups still exists and is described as one-time and never expiring.",
-      "tier": "Free Credits",
-      "tier_direction": "narrowed",
-      "previous_state": "Cloud browsers and an agent API for browser automation. Eligible new accounts that sign up with Google, GitHub or Microsoft (not email and password) get a one-time $1 credit, once per person and with no card, and Browser Use says it does not renew. Browser Use cut the credit from $15 to $1 by 2026-10-04. Until a first top-up, free accounts can use only the cheaper models. Browsers cost $0.02 per browser-hour, and the residential proxy is on by default at $5 per GB ($0.20 per GB direct or through your own proxy), so 0.2 GB of proxied traffic uses the whole credit. There are no subscriptions; top-ups start at $5.",
-      "current_state": "Browsers are $0.06 per browser hour; projects or accounts created before 13 November 2026, 05:30 UTC keep $0.02/hour for US browsers, while EU browsers are $0.06/hour. Home-IP proxy is $5/GB, direct or own proxy is $0.20/GB, CAPTCHA solving is included, and credits from $5 never expire. The $1 signup credit is one-time for eligible Google, GitHub, or Microsoft signups, one per person, and never expires.",
-      "impact": "medium",
-      "source_url": "https://browser-use.com/pricing",
-      "category": "Browser Automation",
-      "alternatives": [],
-      "detected_by": "reverify-ai",
-      "recorded_date": "2026-11-30",
-      "restatement": [
-        {
-          "url": "https://browser-use.com/pricing",
-          "refused": "tier_is_not_one_we_record_as_free"
-        }
-      ]
-    }
-  ],
+  "proposals": [],
   "dropped": [
     {
       "proposal_id": "2026-10-12/taskade-com/new_tier",

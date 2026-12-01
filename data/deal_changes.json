@@ -17673,7 +17673,7 @@
       "recorded_date": "2026-10-14",
       "date_source": "vendor_page",
       "listing_effect": "none",
-      "what_ends": "gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini"
+      "what_ends": "OpenAI gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini"
     },
     {
       "vendor": "Browser Use",
@@ -21079,7 +21079,7 @@
       "change_type": "product_deprecated",
       "date": "2027-05-23",
       "date_source": "vendor_page",
-      "summary": "Amazon Bedrock removes Claude Opus 4.5 on May 23, 2027, and requests to it on Bedrock fail after that date. It has been Legacy on Bedrock since November 23, 2026. New customers cannot use it. Existing customers may lose access after 15 days of inactivity. Public extended access starts February 23, 2027; Bedrock says to expect higher prices set by Anthropic. Anthropic's own Claude API retires it on January 22, 2027. Bedrock's dates apply only to Bedrock.",
+      "summary": "Amazon Bedrock removes Claude Opus 4.5 on May 23, 2027, and requests to it on Bedrock fail after that date. New customers have not been able to use Claude Opus 4.5 on Bedrock since November 23, 2026, when it became Legacy. Existing customers may lose access after 15 days of inactivity. Public extended access starts February 23, 2027; Bedrock says to expect higher prices set by Anthropic. Anthropic's own Claude API retires it on January 22, 2027. Bedrock's dates apply only to Bedrock.",
       "what_ends": "Claude Opus 4.5 on Amazon Bedrock",
       "previous_state": "Claude Opus 4.5 can be called on Amazon Bedrock as a Legacy model, closed to new customers.",
       "current_state": "Amazon Bedrock User Guide, \"Model lifecycle (Legacy)\" (read 2026-11-24): Claude Opus 4.5, anthropic.claude-opus-4-5-20251101-v1:0, in 33 Regions including us-east-1, us-west-2 and eu-west-1: Legacy date November 23, 2026, EOL date May 23, 2027, public extended access from February 23, 2027. \"Model lifecycle dates on this page are specific to Amazon Bedrock and may differ from dates published by model providers (such as Anthropic or Cohere). For Amazon Bedrock usage, only the dates on this page apply.\" \"New customers can't use Legacy models and existing customers may lose access to Legacy models after 15 days of inactivity.\" \"During this public extended access period, active users of a Legacy model can continue to use it until the EOL date (for a minimum of 3 months), but you should expect higher pricing, which will be set by the model provider.\" \"On, or soon after the EOL date, the model is no longer available for use in all AWS Regions and requests made to this version will fail, unless there is a private arrangement between you and the provider for continued access.\" Anthropic's model deprecations page (read 2026-11-24) retires claude-opus-4-5-20251101 on the Claude API on January 22, 2027.",
@@ -21129,7 +21129,7 @@
       "change_type": "product_deprecated",
       "date": "2027-04-30",
       "date_source": "vendor_page",
-      "summary": "AWS ends support for the Amazon Q Developer IDE plugins and paid subscriptions on April 30, 2027, and points IDE users to Kiro. New Free Tier accounts and new subscriptions have been blocked since May 15, 2026, while existing subscriptions can still add users. Amazon Q Developer in the AWS Console, the documentation site, the mobile app and chat apps continues.",
+      "summary": "AWS ends support for the Amazon Q Developer IDE plugins and paid subscriptions on April 30, 2027, and points IDE users to Kiro. New Free Tier accounts and new subscriptions have been blocked since May 15, 2026. Existing subscriptions can still add users. Amazon Q Developer in the AWS Console, the documentation site, the mobile app and chat apps continues.",
       "what_ends": "Amazon Q Developer IDE plugins and paid subscriptions",
       "listing_effect": "narrows",
       "previous_state": "Amazon Q Developer was open to new users with a Free Tier and a $19 Pro Tier in the IDE plugins and CLI, with no announced end.",
@@ -21744,6 +21744,79 @@
       "category": "AI / ML",
       "alternatives": [],
       "recorded_date": "2026-11-30"
+    },
+    {
+      "vendor": "Browser Use",
+      "change_type": "pricing_restructured",
+      "date": "2026-11-13",
+      "date_source": "hand_written",
+      "summary": "Browser Use raised its cloud browser price to $0.06 per hour for accounts created from November 13, 2026. Projects created earlier, or owned by an account created before that date, keep $0.02 per hour for US browsers, and their EU browsers cost $0.06. The one-time $1 signup credit is unchanged but now pays for about 16 browser hours instead of 50.",
+      "tier": "Free Credits",
+      "tier_direction": "narrowed",
+      "previous_state": "\"$0.02 / hour\" for browsers (browser-use.com/pricing, Internet Archive capture of 2026-11-04 06:13 UTC)",
+      "current_state": "\"$0.06 per browser hour\" and \"Was your project, or the account that owns it, created before 13 November 2026, 05:30 UTC? Its browsers in the US keep $0.02 / hour. Browsers in the EU are $0.06 / hour.\" (browser-use.com/pricing, read 2026-12-01)",
+      "impact": "medium",
+      "source_url": "https://browser-use.com/pricing",
+      "category": "Browser Automation",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-11-30",
+      "archive_check": {
+        "checked": "2026-11-30",
+        "outcome": "vendor_changed",
+        "brackets": [
+          {
+            "last_old": "2026-11-04",
+            "first_new": "2026-11-14",
+            "last_old_capture": "https://web.archive.org/web/20261104061350/https://browser-use.com/pricing",
+            "first_new_capture": "https://web.archive.org/web/20261114042340/https://browser-use.com/pricing"
+          }
+        ]
+      }
+    },
+    {
+      "vendor": "Clockify",
+      "change_type": "limits_reduced",
+      "date": "2026-04-21",
+      "date_source": "hand_written",
+      "summary": "By April 21, 2026, Clockify cut its Free plan from unlimited users to up to 5 active users, including the owner. Kiosk, billable hours, shared reports, project time estimates and CSV/Excel report export moved to paid plans. The Free plan allows 30 API requests per hour, up to 3 webhooks per workspace, and reports with a date range of up to 31 days. All projects on the Free plan are public.",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "\"FREE Time Tracking $ 0 for unlimited number of users\" (clockify.me/pricing, Internet Archive capture of 2026-03-13 00:34 UTC)",
+      "current_state": "\"You can track as much time as you want and invite up to 4 people for free.\" (clockify.me/pricing FAQ, Internet Archive capture of 2026-04-21 16:57 UTC). Today the plan card says \"FREE Time Tracking $ 0 For up to 5 users\" (clockify.me/pricing, read 2026-12-01). Clockify's help page \"Updates to Clockify Free plan\" (read 2026-12-01): \"User Limit: 5 active users (including the Owner and active members).\" CAKE.com's press release of April 21, 2026: \"The Free plan will support up to 5 users.\"",
+      "impact": "medium",
+      "source_url": "https://clockify.me/help/administration/billing/updates-to-clockify-free-plan",
+      "category": "Project Management",
+      "alternatives": [],
+      "recorded_date": "2026-12-01",
+      "archive_check": {
+        "checked": "2026-11-30",
+        "outcome": "vendor_changed",
+        "brackets": [
+          {
+            "last_old": "2026-03-13",
+            "first_new": "2026-04-21",
+            "last_old_capture": "https://web.archive.org/web/20260313003408/https://clockify.me/pricing",
+            "first_new_capture": "https://web.archive.org/web/20260421165716/https://clockify.me/pricing"
+          }
+        ]
+      }
+    },
+    {
+      "vendor": "Azure",
+      "change_type": "product_deprecated",
+      "date": "2027-03-31",
+      "summary": "Microsoft retires Agents (classic) in Microsoft Foundry Agent Service on March 31, 2027. They are deprecated now. Microsoft's replacement is the new agents in the generally available Foundry Agent Service, which use conversations and responses in place of threads and runs. Microsoft's migration tool moves agent definitions and code but not past runs, threads or messages.",
+      "what_ends": "Microsoft Foundry Agents (classic)",
+      "previous_state": "Users can still run classic agents in Microsoft Foundry Agent Service.",
+      "current_state": "Microsoft Learn, \"What's new in Foundry Agent Service (classic)\" (last updated 2026-09-11, read 2026-12-01): \"Agents (classic) are now deprecated and will be retired on March 31, 2027. Use the new agents in the generally available Microsoft Foundry Agents Service. Follow the migration guide to update your workloads.\" \"Migrate to the new agents developer experience\" (last updated 2026-10-06, read 2026-12-01): \"The tool migrates code constructs such as agent definitions, thread creation, message creation, and run creation. It doesn't migrate state data like past runs, threads, or messages.\"",
+      "impact": "medium",
+      "source_url": "https://learn.microsoft.com/en-us/azure/foundry-classic/agents/whats-new",
+      "category": "AI / ML",
+      "alternatives": [],
+      "recorded_date": "2026-12-01",
+      "date_source": "vendor_page",
+      "listing_effect": "none"
     }
   ]
 }

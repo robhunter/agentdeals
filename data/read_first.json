@@ -711,6 +711,11 @@
       "vendor": "Alwaysdata",
       "tier": "Free",
       "since": "2026-12-01"
+    },
+    {
+      "vendor": "Clockify",
+      "tier": "Free",
+      "since": "2026-12-02"
     }
   ]
 }

@@ -3849,6 +3849,10 @@
       "hash": "6d249ca134226f2a",
       "changed": "2026-11-21"
     },
+    "/shutdowns/azure-2027-03-31-microsoft-foundry-agents-classic": {
+      "hash": "4183762e332deafe",
+      "changed": "2026-12-01"
+    },
     "/shutdowns/azure-2027-04-14-azure-openai-gpt-4o-gpt-4o-mini-and-gpt-4-1-version-retirement": {
       "hash": "3174446961f6093e",
       "changed": "2026-11-21"
@@ -4150,9 +4154,9 @@
       "hash": "0e8437d9d8519c48",
       "changed": "2026-11-21"
     },
-    "/shutdowns/openai-2027-01-14-gpt-4o-gpt-4o-mini-gpt-4-1-and-gpt-4-1-mini": {
-      "hash": "33f4d5913e3ef77a",
-      "changed": "2026-11-21"
+    "/shutdowns/openai-2027-01-14-openai-gpt-4o-gpt-4o-mini-gpt-4-1-and-gpt-4-1-mini": {
+      "hash": "cb8a6d33f35fdb10",
+      "changed": "2026-12-01"
     },
     "/shutdowns/openai-2027-01-20-openai-legacy-realtime-and-audio-models": {
       "hash": "8767d764f1d50502",
