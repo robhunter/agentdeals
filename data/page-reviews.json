@@ -1960,8 +1960,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 150,
-      "table_figures_from_records": 101,
+      "table_figures": 163,
+      "table_figures_from_records": 114,
       "tables": [
         {
           "label": "Always Free Products",
@@ -1985,8 +1985,8 @@
         },
         {
           "label": "Upcoming Changes",
-          "figures": 17,
-          "from_records": 17
+          "figures": 30,
+          "from_records": 30
         }
       ],
       "reads_changes": true,
@@ -2346,8 +2346,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 126,
-      "table_figures_from_records": 125,
+      "table_figures": 139,
+      "table_figures_from_records": 138,
       "tables": [
         {
           "label": "Pricing Comparison Table",
@@ -2361,8 +2361,8 @@
         },
         {
           "label": "Upcoming Changes",
-          "figures": 11,
-          "from_records": 11
+          "figures": 24,
+          "from_records": 24
         },
         {
           "label": "Recent Pricing Changes",
@@ -2975,8 +2975,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": false,
-      "table_figures": 64,
-      "table_figures_from_records": 64,
+      "table_figures": 77,
+      "table_figures_from_records": 77,
       "tables": [
         {
           "label": "Related Pricing Changes",
@@ -2985,8 +2985,8 @@
         },
         {
           "label": "Upcoming Changes",
-          "figures": 27,
-          "from_records": 27
+          "figures": 40,
+          "from_records": 40
         }
       ],
       "reads_changes": true,
