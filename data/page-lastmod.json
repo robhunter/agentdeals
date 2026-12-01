@@ -22,11 +22,11 @@
       "changed": "2026-12-01"
     },
     "/ai-free-tiers": {
-      "hash": "850256113b2d1252",
+      "hash": "90a0eb699bbb8762",
       "changed": "2026-12-01"
     },
     "/ai-ml-alternatives": {
-      "hash": "cb872252b55d6d1e",
+      "hash": "3bef741ed46ce57f",
       "changed": "2026-12-01"
     },
     "/alternative-to": {
@@ -1114,7 +1114,7 @@
       "changed": "2026-12-01"
     },
     "/category/ai-ml": {
-      "hash": "1179fa7499994c53",
+      "hash": "df1e9acb9c312d8e",
       "changed": "2026-12-01"
     },
     "/category/analytics": {
@@ -3341,7 +3341,7 @@
       "changed": "2026-12-01"
     },
     "/free-llm-apis": {
-      "hash": "dd913b672fcf3494",
+      "hash": "d3adc847e4e82496",
       "changed": "2026-12-01"
     },
     "/free-nextjs-stack": {
@@ -3450,7 +3450,7 @@
       "changed": "2026-12-01"
     },
     "/llm-api-pricing": {
-      "hash": "d2fea6ee9021ca74",
+      "hash": "2bceca83a6fc4bf1",
       "changed": "2026-12-01"
     },
     "/localstack-alternatives": {
@@ -3486,15 +3486,15 @@
       "changed": "2026-11-30"
     },
     "/openai-assistants-alternatives": {
-      "hash": "31fd7d8d69926d0a",
+      "hash": "50ebd7180a199130",
       "changed": "2026-12-01"
     },
     "/openai-assistants-migration": {
-      "hash": "a9b2bd8a1d219255",
+      "hash": "98e4c0ca85b6f98e",
       "changed": "2026-12-01"
     },
     "/openai-assistants-migration-2026": {
-      "hash": "bb3037dc92f0d6bc",
+      "hash": "4c60a496bcbd6179",
       "changed": "2026-12-01"
     },
     "/postman-alternatives": {
@@ -4263,7 +4263,7 @@
       "daily": true
     },
     "/stack-check": {
-      "hash": "79b992e5fc10a283",
+      "hash": "46f372f7799d1b6a",
       "changed": "2026-12-01"
     },
     "/stacks": {
