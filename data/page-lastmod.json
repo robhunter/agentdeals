@@ -22,11 +22,11 @@
       "changed": "2026-12-02"
     },
     "/ai-free-tiers": {
-      "hash": "5af98629e897bf26",
+      "hash": "57decc301bda66cd",
       "changed": "2026-12-02"
     },
     "/ai-ml-alternatives": {
-      "hash": "ab0d69ddf35383be",
+      "hash": "e920efe17afdd364",
       "changed": "2026-12-02"
     },
     "/alternative-to": {
@@ -1114,7 +1114,7 @@
       "changed": "2026-12-02"
     },
     "/category/ai-ml": {
-      "hash": "6aa831fefd3d3ae8",
+      "hash": "9e7ddb857d7b15c0",
       "changed": "2026-12-02"
     },
     "/category/analytics": {
@@ -3106,8 +3106,8 @@
       "changed": "2026-12-01"
     },
     "/digest/2026-w45": {
-      "hash": "32bb51255d0649a3",
-      "changed": "2026-11-30"
+      "hash": "00a0dfda64d6700e",
+      "changed": "2026-12-02"
     },
     "/digest/2026-w46": {
       "hash": "338b0b9a40afecf6",
@@ -3340,7 +3340,7 @@
       "changed": "2026-12-02"
     },
     "/free-llm-apis": {
-      "hash": "6b65d134e23a57e3",
+      "hash": "58cbc853e13b836d",
       "changed": "2026-12-02"
     },
     "/free-nextjs-stack": {
@@ -3376,7 +3376,7 @@
       "daily": true
     },
     "/gemini-api-pricing-2026": {
-      "hash": "e22a8d99801e7430",
+      "hash": "3f3bf9a188281f61",
       "changed": "2026-12-02"
     },
     "/github-actions-alternatives": {
@@ -3388,7 +3388,7 @@
       "changed": "2026-12-02"
     },
     "/google-developer-program-2026": {
-      "hash": "aa03de7719cf19ed",
+      "hash": "a0c666c5bf88d768",
       "changed": "2026-12-02"
     },
     "/groq-vs-hugging-face": {
@@ -3396,8 +3396,8 @@
       "changed": "2026-11-30"
     },
     "/groq-vs-mistral-ai": {
-      "hash": "13b03f60a0b451e2",
-      "changed": "2026-12-01"
+      "hash": "e9a5f5bf06162cef",
+      "changed": "2026-12-02"
     },
     "/guides": {
       "hash": "794240a816d09e1c",
@@ -3455,8 +3455,8 @@
       "changed": "2026-11-30"
     },
     "/mistral-api-pricing-2026": {
-      "hash": "d525c14297e724cb",
-      "changed": "2026-12-01"
+      "hash": "53c7f0de3bbbaceb",
+      "changed": "2026-12-02"
     },
     "/mongodb-alternatives": {
       "hash": "90e0d14b0495b9c4",
@@ -3483,14 +3483,14 @@
       "changed": "2026-11-30"
     },
     "/openai-assistants-alternatives": {
-      "hash": "9d79cb855e8ce2ca",
+      "hash": "1b0928652749740f",
       "changed": "2026-12-02"
     },
     "/openai-assistants-migration": {
       "daily": true
     },
     "/openai-assistants-migration-2026": {
-      "hash": "6abde3394b4ba8b8",
+      "hash": "4c24658919987435",
       "changed": "2026-12-02"
     },
     "/postman-alternatives": {
