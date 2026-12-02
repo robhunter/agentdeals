@@ -1150,7 +1150,7 @@
       "changed": "2026-12-02"
     },
     "/category/cloud-hosting": {
-      "hash": "58152bfff726954f",
+      "hash": "af3bf6946713503b",
       "changed": "2026-12-02"
     },
     "/category/cloud-iaas": {
@@ -4926,7 +4926,7 @@
       "changed": "2026-12-02"
     },
     "/vendor/aws-amplify": {
-      "hash": "d03156e4b1e6dd43",
+      "hash": "b969f3f0ed49b42a",
       "changed": "2026-12-02"
     },
     "/vendor/aws-sam-cli": {
