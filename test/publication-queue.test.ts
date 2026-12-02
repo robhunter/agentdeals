@@ -255,7 +255,7 @@ describe("reviewed merge publication uses the exact tested tree", () => {
         const result = f.invoke(mode);
         assert.equal(result.status === 0, publishes, result.stdout + result.stderr);
         assert.equal(git(f.origin, "rev-parse", "main") !== f.base, publishes);
-        if (publishes) assert.match(result.stdout, /Inherited regular-suite failure:/);
+        if (publishes) assert.ok(result.stdout.includes(`Inherited regular-suite failure compared with base ${f.base}:`));
       } finally { rmSync(f.root, { recursive: true, force: true }); }
     });
   }

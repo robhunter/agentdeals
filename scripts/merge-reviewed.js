@@ -221,7 +221,7 @@ function testCandidate(requests) {
     tree = run("git", ["rev-parse", `${candidate}^{tree}`], { cwd });
     record(`Testing publication candidate ${candidate}, tree ${tree}, pull requests ${requests.map((request) => request.number).join(", ")}.`);
     const inherited = comparePublicationTrees(cwd, base, candidate, suiteEnv);
-    for (const failure of inherited) record(`Inherited regular-suite failure: ${JSON.stringify(failure)}`);
+    for (const failure of inherited) record(`Inherited regular-suite failure compared with base ${base}: ${JSON.stringify(failure)}`);
     run("node", ["scripts/test-marked-conditions.mjs"], { cwd, stdio: "inherit", env: suiteEnv });
     if (run("git", ["rev-parse", "HEAD"], { cwd }) !== candidate) throw new Error("The suite changed its publication commit.");
     run("git", ["diff", "--exit-code", "HEAD", "--"], { cwd });
