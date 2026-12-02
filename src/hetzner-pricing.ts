@@ -50,6 +50,13 @@ export const HETZNER_CLOUD_PLANS: HetznerPlan[] = [
   { sku: "CCX63", line: "General Purpose", cpu: "dedicated AMD", vcpu: 48, ram: 192, region: "EU", eur: 853.99, usd: 1007.59, helsinki: { eur: 725.49, usd: 856.09 }, available: true },
 ];
 
+export function currentEuRegularPerformanceSentence(plans: readonly HetznerPlan[] = HETZNER_CLOUD_PLANS): string {
+  const names = plans.filter(p => p.line === "Regular Performance" && p.region === "EU" && p.available).map(p => p.sku);
+  if (names.length === 0) return "";
+  const list = names.length === 1 ? names[0] : `${names.slice(0, -1).join(", ")} and ${names.at(-1)}`;
+  return `The current CPX types (${list}) are a separate line from cx22 to cx52 and cpx11 to cpx51, and can be ordered in the EU.`;
+}
+
 export const HETZNER_SINGAPORE_EXAMPLE = { sku: "CCX13", eur: 54.49 };
 
 export const HETZNER_APRIL_DOLLAR_EXAMPLE = { sku: "CX23", before: 3.49, after: 4.99 };

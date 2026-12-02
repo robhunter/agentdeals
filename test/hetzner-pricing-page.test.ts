@@ -13,6 +13,7 @@ import {
   HETZNER_AX42_GERMANY,
   HETZNER_CLOUD_ADD_ON_PRICES,
   HETZNER_CLOUD_PLANS,
+  currentEuRegularPerformanceSentence,
   HETZNER_OBJECT_STORAGE_PRICES,
   HETZNER_PRICES_READ,
   HETZNER_SINGAPORE_EXAMPLE,
@@ -1264,7 +1265,10 @@ describe("the account currency and payment methods Hetzner's listing states", ()
 
 
 describe("Hetzner's stock notice and retired server types", () => {
-  const RETIRED_TYPES = "Hetzner stopped selling cx22, cx32, cx42 and cx52 on 1 January 2026. These server types no longer work by name in the API. cpx11, cpx21, cpx31, cpx41 and cpx51 are no longer sold in Falkenstein, Nuremberg, Helsinki and Singapore. Existing servers keep working. (From https://docs.hetzner.cloud/changelog, read 2026-10-20.)";
+  const names = HETZNER_CLOUD_PLANS.filter(p => p.line === "Regular Performance" && p.region === "EU" && p.available).map(p => p.sku);
+  const list = names.length === 1 ? names[0] : `${names.slice(0, -1).join(", ")} and ${names.at(-1)}`;
+  const sentence = names.length ? `The current CPX types (${list}) are a separate line from cx22 to cx52 and cpx11 to cpx51, and can be ordered in the EU. ` : "";
+  const RETIRED_TYPES = `Hetzner stopped selling cx22, cx32, cx42 and cx52 on 1 January 2026. These server types no longer work by name in the API. cpx11, cpx21, cpx31, cpx41 and cpx51 are no longer sold in Falkenstein, Nuremberg, Helsinki and Singapore. Existing servers keep working. ${sentence}(From https://docs.hetzner.cloud/changelog, read 2026-10-20.)`;
 
   it("places the retired types immediately after the executive summary's opening and cites the changelog", async () => {
     const { body } = await get("/hetzner-pricing-2026");
@@ -1274,6 +1278,16 @@ describe("Hetzner's stock notice and retired server types", () => {
     assert.equal(paragraphs[1], RETIRED_TYPES);
     assert.ok(summary.includes('<a href="https://docs.hetzner.cloud/changelog" target="_blank" rel="noopener">https://docs.hetzner.cloud/changelog</a>'));
     assert.equal(visible(body.replace(/<\/?a\b[^>]*>/g, "")).split(RETIRED_TYPES).length - 1, 1);
+  });
+
+  it("names the orderable EU regular performance rows in the retired-types paragraph", async () => {
+    const { body } = await get("/hetzner-pricing-2026");
+    const paragraph = visible(body.match(/<p>Hetzner stopped selling cx22[\s\S]*?<\/p>/)?.[0] ?? "");
+    assert.ok(paragraph.includes(sentence.trim()));
+    if (names.includes("CPX22")) assert.match(paragraph, /CPX22.*can be ordered in the EU/);
+    const changed = HETZNER_CLOUD_PLANS.map(p => p.sku === "CPX22" ? { ...p, available: false } : p);
+    assert.ok(!currentEuRegularPerformanceSentence(changed).includes("CPX22"));
+    assert.equal(currentEuRegularPerformanceSentence(changed.filter(p => p.region === "US")), "");
   });
 
   it("dates the availability notice to the October 20 read", () => {
