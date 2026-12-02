@@ -1182,7 +1182,7 @@
       "changed": "2026-12-02"
     },
     "/category/databases": {
-      "hash": "1720a019f0e34477",
+      "hash": "ba96569c0f560f8a",
       "changed": "2026-12-02"
     },
     "/category/design": {
@@ -2715,15 +2715,15 @@
       "changed": "2026-12-02"
     },
     "/database-alternatives": {
-      "hash": "d6987858ccc50d10",
+      "hash": "f13c240475955f1d",
       "changed": "2026-12-02"
     },
     "/database-free-tier-comparison-2026": {
-      "hash": "f0bbbf14d582a98a",
+      "hash": "1b6769241c494270",
       "changed": "2026-12-02"
     },
     "/database-pricing": {
-      "hash": "239a0aeee1bca89c",
+      "hash": "0101b25c96823bf1",
       "changed": "2026-12-02"
     },
     "/datadog-alternatives": {
@@ -3285,8 +3285,8 @@
       "changed": "2026-10-11"
     },
     "/estimate": {
-      "hash": "b607b5ef28636658",
-      "changed": "2026-12-01"
+      "hash": "dcb5072dced709fe",
+      "changed": "2026-12-02"
     },
     "/events": {
       "hash": "10c036e7bfb60e32",
@@ -3309,7 +3309,7 @@
       "daily": true
     },
     "/firebase-alternatives": {
-      "hash": "e047fc130f9a7436",
+      "hash": "c5ecca9ac1afc30a",
       "changed": "2026-12-02"
     },
     "/firebase-studio-shutdown": {
@@ -3459,7 +3459,7 @@
       "changed": "2026-12-02"
     },
     "/mongodb-alternatives": {
-      "hash": "c64a234ade8c121b",
+      "hash": "6e8c703a73afd1d3",
       "changed": "2026-12-02"
     },
     "/monitoring-alternatives": {
@@ -3471,12 +3471,12 @@
       "changed": "2026-12-02"
     },
     "/neon-vs-supabase": {
-      "hash": "c35440dbacdcc2c8",
+      "hash": "386e1b8997e8f5a6",
       "changed": "2026-12-02"
     },
     "/neon-vs-turso": {
-      "hash": "3cbf82d91e9d1e96",
-      "changed": "2026-12-01"
+      "hash": "27c2e2cfa5dbaf3f",
+      "changed": "2026-12-02"
     },
     "/netlify-vs-render": {
       "hash": "5b3553dce743377a",
@@ -4314,7 +4314,7 @@
       "changed": "2026-12-02"
     },
     "/supabase-vs-firebase": {
-      "hash": "7159219e048031a8",
+      "hash": "4611064a439eaa6d",
       "changed": "2026-12-02"
     },
     "/team-collaboration-alternatives": {
