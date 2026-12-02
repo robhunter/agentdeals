@@ -42786,7 +42786,15 @@
         "auth",
         "aws"
       ],
-      "verifiedDate": "2026-12-02"
+      "verifiedDate": "2026-12-02",
+      "conditions": [
+        {
+          "text": "An AWS account on the Free plan closes after 6 months or when credits run out, unless converted to the Paid plan. Amplify Basic continues past that only on a Paid plan account, which is not billed for Amplify on Basic.",
+          "quote": "The account closes on its own 6 months after you open it or when your credits run out, whichever comes first. You won’t be charged unless you convert to a Paid plan.",
+          "url": "https://aws.amazon.com/free/",
+          "read_on": "2026-12-02"
+        }
+      ]
     }
   ],
   "changes": []
