@@ -16,7 +16,7 @@ function git(cwd: string, ...args: string[]): string {
   return result.stdout.trim();
 }
 
-function fixture(withLedger = false, realSuite = false, changedFailure = false) {
+function fixture(withLedger = false, realSuite = false, changedFailure = false, scenario = "") {
   const root = mkdtempSync(join(tmpdir(), "publication-queue-"));
   const origin = join(root, "origin.git");
   const work = join(root, "work");
@@ -33,8 +33,11 @@ function fixture(withLedger = false, realSuite = false, changedFailure = false) 
     writeFileSync(join(work, "package.json"), JSON.stringify({ type: "module", scripts: { test: JSON.parse(readFileSync(join(REPO, "package.json"), "utf8")).scripts.test } }));
     mkdirSync(join(work, "test/nested"), { recursive: true });
     mkdirSync(join(work, "data"));
-    writeFileSync(join(work, "data/value.json"), JSON.stringify(["same"]));
+    writeFileSync(join(work, "data/value.json"), JSON.stringify(scenario === "new-failure" ? [] : ["same"]));
     writeFileSync(join(work, "test/nested/example.test.ts"), `import { test } from "node:test"; import assert from "node:assert/strict"; import { readFileSync } from "node:fs"; test("inherited", () => assert.deepEqual(JSON.parse(readFileSync("data/value.json", "utf8")), []));`);
+  }
+  if (scenario === "six-base-files") {
+    for (let i = 0; i < 5; i++) writeFileSync(join(work, `test/nested/extra-${i}.test.ts`), `import { test } from "node:test"; import assert from "node:assert/strict"; test("base failure ${i}", () => assert.equal(1, 2));`);
   }
   writeFileSync(join(work, "scripts/test-marked-conditions.mjs"), `import { appendFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
@@ -71,7 +74,7 @@ if (mode === "ledger-commit") { execFileSync("git", ["add", "."]); execFileSync(
   git(sibling, "config", "user.name", "Fixture");
   git(sibling, "config", "user.email", "fixture@example.com");
   git(work, "checkout", "-b", "feature");
-  if (realSuite) writeFileSync(join(work, "data/value.json"), JSON.stringify(changedFailure ? ["changed"] : ["same"]) + "\n");
+  if (realSuite) writeFileSync(join(work, "data/value.json"), JSON.stringify(changedFailure || scenario === "new-failure" ? ["changed"] : ["same"]) + "\n");
   else writeFileSync(join(work, "app.txt"), "reviewed\n");
   if (withLedger) writeFileSync(join(work, "data/page-lastmod.json"), JSON.stringify({ seed: "reviewed" }) + "\n");
   git(work, "add", ".");
@@ -95,14 +98,15 @@ if (mode === "ledger-commit") { execFileSync("git", ["add", "."]); execFileSync(
 import { readFileSync, appendFileSync } from "node:fs";
 const args = process.argv.slice(2);
 appendFileSync(process.env.QUEUE_LOG, JSON.stringify(args) + "\\n");
-if (args[0] === "pr") { const red = ["ci-red", "ci-main-green"].includes(process.env.QUEUE_MODE); console.log(JSON.stringify([{ name: "test", bucket: red ? "fail" : "pass", link: "https://github.com/example/catalogue/actions/runs/123/job/456" }])); process.exit(red ? 1 : 0); }
+if (args[0] === "pr") { const red = ["ci-red", "ci-main-green", "ci-shard-red"].includes(process.env.QUEUE_MODE); const checks = [{ name: "test", bucket: red ? "fail" : "pass", link: "https://github.com/example/catalogue/actions/runs/123/job/456" }]; if (process.env.QUEUE_MODE === "ci-shard-red") checks.push({ name: "suite 2/3", bucket: "fail", link: "https://github.com/example/catalogue/actions/runs/123/job/457" }); console.log(JSON.stringify(checks)); process.exit(red ? 1 : 0); }
 if (args[0] === "workflow") process.exit(process.env.QUEUE_MODE === "dispatch-red" ? 1 : 0);
 const path = args.at(-1);
 function comments(rows) {
   const since = Date.parse(new URL("https://api.example/" + path).searchParams.get("since"));
   console.log(JSON.stringify([rows.filter(row => Date.parse(row.updated_at) > since)]));
 }
-if (/\\/actions\\/jobs\\/456$/.test(path)) console.log(JSON.stringify({ id: 456, run_id: 123, head_sha: JSON.parse(readFileSync(process.env.QUEUE_PR, "utf8")).head.sha, name: "test", status: "completed", conclusion: ["ci-red", "ci-main-green"].includes(process.env.QUEUE_MODE) ? "failure" : "success" }));
+if (/\\/actions\\/jobs\\/457$/.test(path)) console.log(JSON.stringify({ id: 457, run_id: 123, head_sha: JSON.parse(readFileSync(process.env.QUEUE_PR, "utf8")).head.sha, name: "suite 2/3", status: "completed", conclusion: ["ci-red", "ci-main-green", "ci-shard-red"].includes(process.env.QUEUE_MODE) ? "failure" : "success" }));
+else if (/\\/actions\\/jobs\\/456$/.test(path)) console.log(JSON.stringify({ id: 456, run_id: 123, head_sha: JSON.parse(readFileSync(process.env.QUEUE_PR, "utf8")).head.sha, name: "test", status: "completed", conclusion: ["ci-red", "ci-main-green", "ci-shard-red"].includes(process.env.QUEUE_MODE) ? "failure" : "success" }));
 else if (/\\/actions\\/runs\\/123$/.test(path)) console.log(JSON.stringify({ id: 123, head_sha: JSON.parse(readFileSync(process.env.QUEUE_PR, "utf8")).head.sha, path: ".github/workflows/tests.yml" }));
 else if (/\\/actions\\/workflows\\/tests.yml\\/runs\\?/.test(path)) console.log(JSON.stringify({ workflow_runs: [{ id: 789, status: "completed", conclusion: process.env.QUEUE_MODE === "ci-main-green" ? "success" : "failure", path: ".github/workflows/tests.yml", head_branch: "main" }] }));
 else if (/\\/pulls\\/34$/.test(path)) console.log(readFileSync(process.env.QUEUE_PR, "utf8"));
@@ -255,6 +259,37 @@ describe("reviewed merge publication uses the exact tested tree", () => {
       } finally { rmSync(f.root, { recursive: true, force: true }); }
     });
   }
+
+  for (const [scenario, expected] of [["new-failure", /absent on base/], ["six-base-files", /Base failed in 6 test files/]] as const) {
+    it(`refuses real publication for ${scenario}`, () => {
+      const f = fixture(false, true, false, scenario);
+      try {
+        const result = f.invoke("ci-red");
+        assert.notEqual(result.status, 0, result.stdout + result.stderr);
+        assert.match(result.stdout + result.stderr, expected);
+        assert.equal(git(f.origin, "rev-parse", "main"), f.base);
+      } finally { rmSync(f.root, { recursive: true, force: true }); }
+    });
+  }
+
+  it("publishes inherited failures with failed aggregate and shard checks", () => {
+    const f = fixture(false, true);
+    try {
+      const result = f.invoke("ci-shard-red");
+      assert.equal(result.status, 0, result.stdout + result.stderr);
+      assert.match(result.stdout, /suite 2\/3.*eligible for an exception/);
+      assert.notEqual(git(f.origin, "rev-parse", "main"), f.base);
+    } finally { rmSync(f.root, { recursive: true, force: true }); }
+  });
+
+  it("refuses marked conditions even when regular failures are inherited", () => {
+    const f = fixture(false, true);
+    try {
+      const result = f.invoke("marked-red");
+      assert.notEqual(result.status, 0, result.stdout + result.stderr);
+      assert.equal(git(f.origin, "rev-parse", "main"), f.base);
+    } finally { rmSync(f.root, { recursive: true, force: true }); }
+  });
 
   it("rejects a competing push atomically instead of publishing an untested merge", () => {
     const f = fixture();
