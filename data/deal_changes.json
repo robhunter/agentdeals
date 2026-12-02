@@ -21520,6 +21520,20 @@
       "date_source": "vendor_page"
     },
     {
+      "vendor": "Pollinations.AI",
+      "change_type": "limits_reduced",
+      "date": "2026-12-01",
+      "summary": "On December 1, 2026, Pollinations limited accounts that have never bought a credit pack of $2 or more to 5 paid requests at once across all keys. A request over the limit gets HTTP 429. The first credit pack of $2 or more removes the limit for good. Quest rewards do not remove it. Free models are not counted.",
+      "previous_state": "Before December 1, 2026, an account could run any number of paid requests at once, limited only by its balance.",
+      "current_state": "\"Adds a limit of 5 paid requests at once per account (all keys together) until the account has one completed Stripe pack purchase of $2 or more. Polar, app earnings and Quest rewards do not lift it.\" (pull request 20962, merged 2026-12-01 10:56:40 UTC). shared/billing/wallet-holds.ts on main (read 2026-12-02): \"export const UNPAID_REQUESTS_AT_ONCE = 5;\" and \"free models hold none and are not counted\". The enter.pollinations.ai dashboard (read 2026-12-02): \"This account is at its concurrent paid request limit. Wait for a request to finish, or buy a credit pack ($2 or more) to remove this limit for good.\"",
+      "source_url": "https://github.com/pollinations/pollinations/pull/20962",
+      "impact": "medium",
+      "category": "AI / ML",
+      "alternatives": [],
+      "recorded_date": "2026-12-02",
+      "date_source": "vendor_page"
+    },
+    {
       "vendor": "Supabase",
       "change_type": "record_corrected",
       "date": "2026-11-27",

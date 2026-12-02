@@ -25779,10 +25779,10 @@
           "read_on": "2026-11-27"
         },
         {
-          "text": "Pollinations' API docs publish no fixed request rate for secret keys, which carry their own model permissions and budgets. A request can get HTTP 429 with a Retry-After header saying how long to wait.",
-          "quote": "Secret keys have configurable model permissions, account permissions, and budgets. … Watch 429 and 503. A Retry-After header tells you how long to back off.",
-          "url": "https://github.com/pollinations/pollinations/blob/main/APIDOCS.md",
-          "read_on": "2026-10-23"
+          "text": "Accounts that have never bought a credit pack of $2 or more can run at most 5 paid requests at once, counted across all keys. Requests to free models are not counted. A request over the limit gets HTTP 429 with the error code CONCURRENCY_LIMIT. The first credit pack of $2 or more removes the limit for good. Quest rewards do not remove it. A request can get HTTP 429 with a Retry-After header saying how long to wait.",
+          "quote": "Adds a limit of 5 paid requests at once per account (all keys together) until the account has one completed Stripe pack purchase of $2 or more. Polar, app earnings and Quest rewards do not lift it. … Free models and live voice hold nothing, so they are not counted.",
+          "url": "https://github.com/pollinations/pollinations/pull/20962",
+          "read_on": "2026-12-02"
         },
         {
           "text": "Pollinations' Terms of Service state that model licences vary and commercial use depends on each model's licence. The Terms set no separate rules for usage paid from the free Quest balance. There is no SLA.",
