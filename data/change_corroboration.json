@@ -12,15 +12,15 @@
       "first_read_date": "2026-11-30"
     },
     {
-      "vendor": "cacoo.com",
+      "vendor": "CertKit",
       "change_type": "limits_reduced",
-      "impact": "high",
-      "summary": "The Free plan's sheet limit is now 1 sheet (listed as 1 in the comparison table), not 6 sheets as stored. The page also lists the Free plan's activity entries per diagram as up to 50, matching previously. The sheet count differs.",
-      "previous_state": "Online real-time diagrams (flowchart, UML, network). Free plan: unlimited users, 6 sheets max, real-time editing, PNG export, templates & shapes, comment & chat, code-to-graph, kanban tool, media library. In-app video chat limited to 3 users; 50 activity entries per diagram; no revision history or premium templates.",
-      "current_state": "Free plan: unlimited users, 1 sheet, templates & shapes, PNG exports, real-time editing, in-app video chat, comment & chat, follow mode, code-to-graph, kanban tool, media library, Cacoo Academy; activity entries per diagram up to 50; in-app video up to 3 users; no revision history or premium templates.",
-      "source_url": "https://nulab.com/pricing/cacoo/",
-      "category": "Diagramming",
-      "first_read_date": "2026-11-30"
+      "impact": "low",
+      "summary": "The Homelab free plan still exists with the same core limits (2 certificates, 1 agent, 1 seat, 3 domain SSL monitors). The page now states a maximum of 2 SANs per certificate and 2 maximum deployments per agent, and adds a 2027 price change notice.",
+      "previous_state": "CertKit automates SSL/TLS certificate issuance and renewal, deploys certificates through an agent, monitors domains' SSL certificates, and searches Certificate Transparency logs. The Homelab plan is free for personal, non-commercial use only, with 2 certificates, 1 agent, 1 seat and 3 domain SSL monitors. Businesses evaluating CertKit get a free 30-day trial instead, with no credit card. Homelab allows one account per person or organization.",
+      "current_state": "Homelab is Free for personal, non-commercial use with 2 certificates, 1 agent, 1 seat, 3 domain SSL monitors, maximum 2 deployments per agent, 1 certificate collection, and maximum 2 SANs per certificate.",
+      "source_url": "https://www.certkit.io/pricing",
+      "category": "Security",
+      "first_read_date": "2026-12-02"
     },
     {
       "vendor": "Flagsmith",
@@ -34,26 +34,70 @@
       "first_read_date": "2026-11-30"
     },
     {
-      "vendor": "Miro",
+      "vendor": "Hookdeck",
       "change_type": "limits_reduced",
       "impact": "medium",
-      "summary": "The Free plan's AI credits are now described as a 'Limited trial' in the comparison table, and the FAQ states '10 credits per month' for AI. The Free plan also now lists '100 MCP calls' per day.",
-      "previous_state": "Collaborative whiteboard — 3 editable boards, unlimited team members, 10 AI credits/month, 5 Talktracks, 250+ app integrations including Microsoft, Slack, Google, and Adobe",
-      "current_state": "Free plan: 3 editable boards, unlimited team members, 10 credits per month to try AI, 100 MCP calls per day, 250+ integrations, 5 Talktracks, 7000+ templates, and formats including Docs, Tables, Slides, and Kanban.",
-      "source_url": "https://miro.com/pricing",
-      "category": "Diagramming",
-      "first_read_date": "2026-11-30"
+      "summary": "Developer plan no longer lists 5 events/sec throughput or 100K discarded requests; throughput is now described as an optional add-on and discarded requests are metered at +$2.50 per million.",
+      "previous_state": "Event gateway — 10K events/month, 100K discarded requests, 3-day retention, 5 events/sec throughput. SOC2 compliant",
+      "current_state": "Developer is Always $0/month with up to 10,000 events, 3-day retention, 1 user, and SoC2 compliance. The page does not list 5 events/sec throughput or 100,000 included discarded requests for Developer; it says each destination includes 5 events/second of delivery throughput and more throughput is an optional monthly add-on, and additional discarded requests are +$2.50 per million.",
+      "source_url": "https://hookdeck.com/pricing",
+      "category": "API Gateway",
+      "first_read_date": "2026-12-02"
     },
     {
-      "vendor": "Zoho Campaigns",
+      "vendor": "ipapi",
       "change_type": "limits_reduced",
       "impact": "high",
-      "summary": "The free plan limits have been reduced: the page now states the forever free plan supports up to 500 contacts and 2,000 emails per month, down from the stored 2,000 contacts and 6,000 emails per month.",
-      "previous_state": "Email marketing: the Forever Free plan allows up to 2,000 contacts and 6,000 emails a month. Zoho's pricing FAQ gives the 6,000 emails as an example of 3 campaigns sent to 2,000 contacts.",
-      "current_state": "The forever free plan supports up to 500 contacts and 2,000 emails per month.",
-      "source_url": "https://zoho.com/campaigns",
-      "category": "Email",
-      "first_read_date": "2026-11-30"
+      "summary": "The free tier's daily lookup limit has been reduced from 1000 lookups/day (~30K/month) to up-to 100 IP lookups/day (~3000/month), and the free plan is now described as a limited-time trial rather than an ongoing free tier.",
+      "previous_state": "IP address geolocation API — The free tier offers up to 1000 lookups/day (approximately 30K/month) for testing and development. Paid plans start at $15/month for 60,000 lookups and go up to $399/month for 15,000,000 lookups. Annual billing options are also available.",
+      "current_state": "The free trial offers up-to 100 IP lookups in a day (approximately 3000/month) for a limited time, suitable for testing & development, not for production. Paid plans start at $15/month for 60,000 lookups and go up to $399/month for 15,000,000 lookups, with annual billing options also available.",
+      "source_url": "https://ipapi.co/#pricing",
+      "category": "Dev Utilities",
+      "first_read_date": "2026-12-02"
+    },
+    {
+      "vendor": "localazy.com",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The free plan's source key limit is still 200, but the paid Professional plan now costs $34/mo billed annually ($408/year) for 1,000 source keys, and the page no longer lists a $41 monthly price for Professional. The page also shows new paid tiers (Autopilot $78/mo, Business $175/mo) and states the 14-day trial is of the Business plan, not the Professional plan.",
+      "previous_state": "Localization platform for apps, websites and content. The free plan covers small projects: up to 200 source keys, all essential localization features, unlimited seats and languages, no credit card required. Professional costs $41 a month billed monthly, or $408 a year ($34 a month) billed annually, for 1,000 source keys. Every new account starts with a 14-day trial of the Business plan. Localazy also runs Startup, Nonprofit and Ambassador programs.",
+      "current_state": "Free plan: up to 200 source keys, all essential localization features, unlimited seats & languages, no credit card required. Professional: $34/mo billed annually ($408 billed annually) for 1,000 source keys and 12,000 words translated with Localazy AI. Autopilot: $78/mo billed annually ($936 billed annually) for 3,500 source keys and 32,000 words. Business: $175/mo billed annually ($2,100 billed annually) for 10,000 source keys and 68,000 words. Enterprise is tailored. Every new account starts with a 14-day trial of the Business plan.",
+      "source_url": "https://localazy.com/pricing",
+      "category": "Localization",
+      "first_read_date": "2026-12-02"
+    },
+    {
+      "vendor": "Modal",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The page lists T4 at $0.000150/sec and H100 SXM5 at $0.001192/sec.",
+      "previous_state": "Serverless platform for running CPU and GPU workloads. The Starter plan has no monthly fee and includes $30 of compute per month (GPU, CPU and memory), 3 workspace seats, 250 containers and 10 GPU concurrency. Usage beyond the $30 is billed per second: T4 $0.000164 per second; H100 $0.001097 per second. Since 2026-09-01, Shared Endpoints are billed per token from the first request and are not covered by the $30. Since 2026-10-01, network egress beyond 1 TiB a month is billed at $0.04 per GiB. Team is $250 per month with $100 of compute included.",
+      "current_state": "Starter is $0 + compute/month with $30/month free credits, 3 workspace seats, 250 containers, 10 GPU concurrency, and 1 TiB/month free network egress. GPU rates listed include T4 at $0.000150/sec and H100 SXM5 at $0.001192/sec. Model APIs are billed per token and not covered by included compute. Team is $250 + compute/month with $100/month free credits.",
+      "source_url": "https://modal.com/pricing",
+      "category": "AI / ML",
+      "first_read_date": "2026-12-02"
+    },
+    {
+      "vendor": "Novu",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "Free tier workflow limit reduced from 20 workflows to 5 workflows",
+      "previous_state": "Notification infrastructure — 10K workflow runs/month, 20 workflows, 2 environments, 3 team members. All channels: email, in-app, SMS, chat, push",
+      "current_state": "Free plan includes 10,000 workflow runs/month, all channels (Email, In-app, SMS, Chat, Push), US + EU data residency, up to 5 workflows, 2 environments (Dev + Prod), 24-hour activity feed retention, and up to 3 team members.",
+      "source_url": "https://novu.co/pricing",
+      "category": "Messaging",
+      "first_read_date": "2026-12-02"
+    },
+    {
+      "vendor": "SuperTokens",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The page now shows Cloud pricing at $0.02 per MAU (free under 5,000 MAUs) and adds a $20/user/month dashboard user fee. MFA and Account Linking minimums are now stated as covering 10,000 and 20,000 MAUs respectively.",
+      "previous_state": "Open source authentication — Self hosting the open source features is free without any limits! Cloud is free under 5K MAUs. Multi-factor Authentication is $0.01 / MAU (Minimum $100 / month). Account Linking is $0.005 / MAU (Minimum $100 / month).",
+      "current_state": "Cloud is $0.02 per MAU, free under 5,000 MAUs. Multi-factor Authentication is $0.01/MAU with a $100/month minimum covering 10,000 MAUs. Account Linking is $0.005/MAU with a $100/month minimum covering 20,000 MAUs. Dashboard users are $20/user/month with 3 free users. Self-hosted open source features remain free without limits.",
+      "source_url": "https://supertokens.com/pricing",
+      "category": "Auth",
+      "first_read_date": "2026-12-02"
     }
   ],
   "resolved": [
@@ -4082,6 +4126,42 @@
       "outcome": "corroborated",
       "detail": "a reading on 2026-11-30 read it as pricing_restructured too",
       "resolved_date": "2026-11-30"
+    },
+    {
+      "vendor": "cacoo.com",
+      "change_type": "limits_reduced",
+      "impact": "high",
+      "summary": "The Free plan's sheet limit is now 1 sheet (listed as 1 in the comparison table), not 6 sheets as stored. The page also lists the Free plan's activity entries per diagram as up to 50, matching previously. The sheet count differs.",
+      "previous_state": "Online real-time diagrams (flowchart, UML, network). Free plan: unlimited users, 6 sheets max, real-time editing, PNG export, templates & shapes, comment & chat, code-to-graph, kanban tool, media library. In-app video chat limited to 3 users; 50 activity entries per diagram; no revision history or premium templates.",
+      "source_url": "https://nulab.com/pricing/cacoo/",
+      "first_read_date": "2026-11-30",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-02 read it as limits_reduced too",
+      "resolved_date": "2026-12-02"
+    },
+    {
+      "vendor": "Miro",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "The Free plan's AI credits are now described as a 'Limited trial' in the comparison table, and the FAQ states '10 credits per month' for AI. The Free plan also now lists '100 MCP calls' per day.",
+      "previous_state": "Collaborative whiteboard — 3 editable boards, unlimited team members, 10 AI credits/month, 5 Talktracks, 250+ app integrations including Microsoft, Slack, Google, and Adobe",
+      "source_url": "https://miro.com/pricing",
+      "first_read_date": "2026-11-30",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-02 read it as limits_reduced too",
+      "resolved_date": "2026-12-02"
+    },
+    {
+      "vendor": "Zoho Campaigns",
+      "change_type": "limits_reduced",
+      "impact": "high",
+      "summary": "The free plan limits have been reduced: the page now states the forever free plan supports up to 500 contacts and 2,000 emails per month, down from the stored 2,000 contacts and 6,000 emails per month.",
+      "previous_state": "Email marketing: the Forever Free plan allows up to 2,000 contacts and 6,000 emails a month. Zoho's pricing FAQ gives the 6,000 emails as an example of 3 campaigns sent to 2,000 contacts.",
+      "source_url": "https://zoho.com/campaigns",
+      "first_read_date": "2026-11-30",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-02 read it as limits_reduced too",
+      "resolved_date": "2026-12-02"
     }
   ]
 }

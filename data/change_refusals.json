@@ -5100,6 +5100,18 @@
     },
     {
       "vendor": "GitHub Actions",
+      "change_type": "record_corrected",
+      "reason": "dangling_reference",
+      "detail": "the summary now opens on a reference to a clause that was dropped, so the sentence that travels alone has no subject",
+      "summary": "The stored description says GitHub Free private repos get $12 USD of included compute, which it equates to 2,000 minutes on a standard Linux runner. The current page still lists $12 USD included compute for GitHub Free, but the baseline Linux 2-core rate is now $0.006/min, so $12 covers 2,000 minutes — matching the description. However, the page also lists a new Linux 1-core (x64) SKU at $0.002/min, and the stored description's claim that the $0.002/min self-hosted runner charge was postponed indefinitely is not reflected on this page. The page does not mention self-hosted runner charges at all, so that part is unverifiable. The core free-tier terms (500 MB artifact storage, 10 GB cache per repo, $12 included compute) remain the same.",
+      "previous_state": "Free CI/CD for public repos (standard runners, unlimited minutes). Private repos on GitHub Free: $12 USD of included compute a month, which is 2,000 minutes on a standard Linux runner ($0.006/min), 1,200 on Windows ($0.010/min) or about 193 on macOS ($0.062/min). GitHub's billing docs gave the allowance as 2,000 minutes before a revision published on October 28, 2026. 500 MB artifact storage, 10 GB cache per repo. Self-hosted runners remain free — planned $0.002/min charge was postponed indefinitely after community backlash (March 2026). Hosted runner prices reduced 39% (Jan 2026)",
+      "current_state": "GitHub Free includes 500 MB artifact storage, $12 USD included compute usage per month, and 10 GB cache storage per repository. Standard GitHub-hosted runners in public repositories and self-hosted runners remain free. Baseline Linux 2-core (x64) rate is $0.006/min, Windows 2-core is $0.010/min, macOS is $0.062/min. A Linux 1-core (x64) SKU is listed at $0.002/min.",
+      "source_url": "https://docs.github.com/en/billing/managing-billing-for-github-actions/about-billing-for-github-actions",
+      "category": "CI/CD",
+      "refused_date": "2026-12-02"
+    },
+    {
+      "vendor": "GitHub Actions",
       "change_type": "pricing_restructured",
       "reason": "repeats_a_refused_claim",
       "detail": "the reading of this vendor refused on 2026-11-08 (repeats_a_refused_reading) claimed the same change, pricing_restructured, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
@@ -5837,6 +5849,18 @@
       "source_url": "https://www.harness.io/pricing",
       "category": "CI/CD",
       "refused_date": "2026-09-19"
+    },
+    {
+      "vendor": "Harness Feature Flags",
+      "change_type": "pricing_restructured",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-10-19 (same_transition_graded_differently) claimed the same change, pricing_restructured, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored deal describes Harness Feature Flags as a free tier with 2 developers, 25K client MAU, unlimited flags/environments, and CI/CD pipelines. The current pricing page no longer describes Feature Flags that way: the Free plan is now a unit-based plan ($0/month, up to 25 users, 1,000 fungible units/month, community support), and Feature Flags is metered by Flag Requests (from 1 unit per 1,000 Flag Requests) and Tracked Events (from 1 unit per 5,000 Tracked Events). The old developer/MAU/unlimited-flags framing is gone.",
+      "previous_state": "Feature flags (formerly Split.io) — 2 developers, 25K client MAU, unlimited flags and environments, CI/CD pipelines for rollout",
+      "current_state": "Free plan is $0/month, no credit card needed, up to 25 users, includes 1,000 units/month, community support. Units are fungible across capabilities. Feature Flags consumption is metered: Flag Requests from 1 unit per 1,000 Flag Requests, and Tracked Events from 1 unit per 5,000 Tracked Events.",
+      "source_url": "https://www.harness.io/pricing",
+      "category": "Feature Flags",
+      "refused_date": "2026-12-02"
     },
     {
       "vendor": "Harness Feature Flags",
@@ -8473,6 +8497,18 @@
     {
       "vendor": "Microsoft for Startups",
       "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-09 (confirmed_unchanged) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored deal info describes a $150K base / $200K investor-backed credit structure with specific partner perks (GitHub Enterprise, Microsoft 365 Business Premium, Dynamics 365, Power Platform, LinkedIn Premium, Azure Standard Support). The current page describes a unified program with up to $150K in Startup credits unlocked over time, with an initial up to $5,000 unlocked through business verification. The page no longer mentions the $200K investor-backed tier or the specific partner perks (GitHub Enterprise, M365 Business Premium, Dynamics 365, Power Platform, LinkedIn Premium, Azure Standard Support).",
+      "previous_state": "Azure credits for software startups, up to $150,000, are unlocked over time as a startup verifies its progress and uses more Azure. Startups backed by a partner in Microsoft's Investor Network (a VC, accelerator, incubator or university) may unlock up to $200,000, and sooner. No investor is needed to join. Investor Network-backed startups may also get GitHub Enterprise (up to 20 users), Microsoft 365 Business Premium (up to 50 seats), Dynamics 365, Power Platform and LinkedIn Premium, and Azure Standard Support.",
+      "current_state": "Startups can access up to $150K USD in Startup credits to build, test, and scale on Azure. After approval, startups can start building right away with credits for early development and testing, and unlock up to $5,000 in Startup credits through business verification. As the product evolves and more Azure services are adopted with sustained usage, additional credits unlock, up to $150,000 over time. No mention of a $200,000 investor-backed tier or of GitHub Enterprise, Microsoft 365 Business Premium, Dynamics 365, Power Platform, LinkedIn Premium, or Azure Standard Support.",
+      "source_url": "https://www.microsoft.com/en-us/startups",
+      "category": "Startup Perks",
+      "refused_date": "2026-12-02"
+    },
+    {
+      "vendor": "Microsoft for Startups",
+      "change_type": "limits_reduced",
       "reason": "restates_stored_quantities",
       "detail": "narrowing claimed, and every quantity the current state names is one the stored description already held at the same value (150,000 currency), and drops 5 the stored description carried",
       "summary": "The page states access to up to $150,000 in credits, but does not mention the $5,000 basic path or the included M365, GitHub, Visual Studio, and Power Apps benefits.",
@@ -11084,13 +11120,13 @@
       "vendor": "Retool",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-18 (measures_no_change) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The Free tier no longer lists unlimited web & mobile apps, 5GB database capacity, 5GB file storage, or 20 hours/month of Agents. The page now shows Free includes up to 5 users, 250 pooled AI credits/month, Retool Cloud (production only), unlimited web apps, unlimited mobile apps, and 500 workflow runs/month, with Agents observability/evaluations/tuning included but no Agent hours stated.",
+      "detail": "the reading of this vendor refused on 2026-11-08 (repeats_a_refused_claim) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The Free tier no longer includes unlimited web & mobile apps, 500 workflow runs/month, 5GB database capacity, or 5GB file storage as described. The page now shows Free includes up to 5 users, 250 pooled AI credits/month, Retool Cloud (production only), and lists web apps as Unlimited, mobile apps as Unlimited, workflows runs as 500/month, database rows/tables as up to 5GB, and Agents free hours as up to 20/month. File storage is not mentioned.",
       "previous_state": "Internal tools builder — The Free tier costs $0/mo and includes unlimited web & mobile apps, 500 workflow runs/month, 5GB of database capacity, 5GB of file storage, up to 5 users, up to 20 hours/month of Agents, and 250 AI credits/month.",
-      "current_state": "Free is $0/mo per builder and $0/mo per internal user, includes up to 5 users, 250 pooled AI credits per month, Retool Cloud production only, unlimited web apps, unlimited mobile apps, 500 workflow runs/month, and Agents observability, evaluations, and tuning included.",
+      "current_state": "Free is $0/mo per builder and $0/mo per internal user, includes up to 5 users, 250 pooled AI credits per month, Retool Cloud production only, unlimited web apps, unlimited mobile apps, 500 workflow runs/month, up to 5GB of stored database data, and up to 20 agent free hours/month. External users, embedded apps, audit logs, rich permissions, bring your own AI provider key, granular roles, Git source control, and SSO/SCIM/2FA are not included.",
       "source_url": "https://retool.com/pricing",
       "category": "Low-Code Platforms",
-      "refused_date": "2026-11-08"
+      "refused_date": "2026-12-02"
     },
     {
       "vendor": "reviewable.io",
@@ -11225,6 +11261,18 @@
       "source_url": "https://runjob.eu/",
       "category": "CI/CD",
       "refused_date": "2026-10-26"
+    },
+    {
+      "vendor": "RunMyJob",
+      "change_type": "rebranded",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-17 (repeats_a_refused_reading) claimed the same change, rebranded, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The plan is still Free at €0/month, but the free tier's included integrations and job runners have changed: the stored description says 1 integration with a GitLab or GitHub organisation, while the page now lists 1 integration but also 'Job runners per integration: 1'. The page also lists the same 10 concurrent jobs, 12 vCPU/32 GB per job, 400 vCPU-minutes and 800 GB-minutes included. The vendor is rebranded to RunJob.",
+      "previous_state": "Now RunJob — runmyjob.io redirects to runjob.eu, which serves the same product. Cloud runners for GitHub Actions and GitLab CI. Free plan is EUR 0/month: 1 integration with a GitLab or GitHub organisation, 10 concurrent jobs, 12 vCPU and 32 GB of memory per job, 400 vCPU-minutes and 800 GB-minutes included monthly, usage-priced above that. GitHub runners work with organisation accounts only.",
+      "current_state": "Free €0/mo: 1 integration with your GitLab or GitHub organization, 10 concurrent jobs, 12 vCPU and 32 GB of Memory per Job, 400 vCPU-minutes included monthly and 800 GB-minutes included monthly, with per-usage pricing above. GitHub runners work with organisation accounts only.",
+      "source_url": "https://runjob.eu/",
+      "category": "CI/CD",
+      "refused_date": "2026-12-02"
     },
     {
       "vendor": "RunMyJob",
@@ -12848,13 +12896,13 @@
       "vendor": "TeleportHQ",
       "change_type": "free_tier_removed",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-18 (repeats_a_refused_claim) claimed the same change, free_tier_removed, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The stored free tier description no longer matches the pricing page. The page now presents a 7-day free trial (no credit card) rather than a permanent free plan with three free projects, unlimited collaborators, and free code export. The trial includes 1 website project, 1 web app project, 200 pages per project, code preview only (no export), TeleportHQ branding on published sites, password-protected published site, and 1 editor seat. Code export and custom domains are Pro features.",
+      "detail": "the reading of this vendor refused on 2026-11-08 (repeats_a_refused_claim) claimed the same change, free_tier_removed, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored free tier description says the free plan includes three free projects, unlimited collaborators, and free code export. The current pricing page no longer offers a permanent free plan with those terms: the entry option is a 7-day free trial (1 project, 200 pages, code preview only, no export, password-protected published site, TeleportHQ branding), and the paid Pro plan ($14/month) is required for code export, custom domains, private projects, and unlimited projects.",
       "previous_state": "Low-code Front-end Design & Development Platform. TeleportHQ is the collaborative front-end platform to instantly create and publish headless static websites. Three free projects, unlimited collaborators, and free code export.",
-      "current_state": "7 Day trial: $0 for testing the platform, no credit card needed. Includes 1 website project, 1 web app project (free for 7 days, then upgrade to Pro or add a slot at $19.99/month), 200 pages per project, 30,000 AI tokens once, code preview only with no export, published site password-protected, TeleportHQ branding on the site, 1 editor seat, 1 GB asset storage, 5 GB monthly bandwidth.",
+      "current_state": "The page lists a 7 Day trial at $0 for testing the platform with no credit card needed, including 1 project, up to 200 pages, 30,000 AI tokens, code preview only with no export, password-protected published site, and TeleportHQ branding. Pro is $14/month and Premium is $28/month.",
       "source_url": "https://teleporthq.io/pricing",
       "category": "Design",
-      "refused_date": "2026-11-08"
+      "refused_date": "2026-12-02"
     },
     {
       "vendor": "temp-mail.io",
