@@ -1971,6 +1971,12 @@
           "quote": "If a database was deleted while you were on the Free plan, upgrading afterwards does not guarantee it can be brought back.",
           "url": "https://turso.tech/pricing.md",
           "read_on": "2026-11-30"
+        },
+        {
+          "text": "On October 2, 2026, Turso announced Supabase is acquiring Turso. Turso said its databases, APIs and workflows keep running. No completion date or plan changes given.",
+          "quote": "Turso, pioneers of the many database architecture, is being acquired by Supabase.",
+          "url": "https://turso.tech/blog/turso-is-joining-supabase",
+          "read_on": "2026-12-02"
         }
       ]
     },
@@ -2230,7 +2236,15 @@
         "text": "Free or $0/month and pay as you go Developers (1-6) File storage Text search Vector search Crons Auth Node.js actions Health & insights dashboard Preview deployments Selectable data region",
         "url": "https://www.convex.dev/plans",
         "read_on": "2026-11-22"
-      }
+      },
+      "conditions": [
+        {
+          "text": "Convex Auth is Convex's first-party authentication on the Free plan. Convex also integrates with Clerk, WorkOS AuthKit, Auth0 and OpenID Connect-compatible identity providers.",
+          "quote": "Use Convex Auth to add authentication directly to your Convex application.",
+          "url": "https://docs.convex.dev/auth",
+          "read_on": "2026-12-02"
+        }
+      ]
     },
     {
       "vendor": "Appwrite Cloud",
