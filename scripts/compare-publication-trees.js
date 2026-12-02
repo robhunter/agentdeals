@@ -4,11 +4,11 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { isDataOnlyCandidate } from "./publication-candidate-scope.js";
 import { comparePublicationSuiteResults, validatePublicationSuiteRun } from "./publication-suite-result.js";
-import { runPublicationSuite } from "./run-publication-suite.js";
+import { publicationSuiteMatches, runPublicationSuite } from "./run-publication-suite.js";
 
 function run(command, args, cwd, env) {
   const result = spawnSync(command, args, { cwd, env, stdio: "inherit" });
-  if (result.error || result.signal || result.status !== 0) throw new Error(`${command} failed while preparing the base suite.`);
+  if (result.error || result.signal || result.status !== 0) throw new Error(`${command} failed during publication suite execution.`);
 }
 
 function requireTree(cwd, expected, env) {
@@ -22,6 +22,14 @@ function requireTree(cwd, expected, env) {
 
 export function comparePublicationTrees(candidateDir, base, candidate, env, files) {
   requireTree(candidateDir, candidate, env);
+  if (!files && !publicationSuiteMatches(candidateDir)) {
+    const suiteEnv = { ...env };
+    delete suiteEnv.TEST_SHARD;
+    delete suiteEnv.NODE_TEST_CONTEXT;
+    run("npm", ["test"], candidateDir, suiteEnv);
+    requireTree(candidateDir, candidate, env);
+    return [];
+  }
   const dataOnly = isDataOnlyCandidate(candidateDir, base, candidate);
   const candidateResult = runPublicationSuite(candidateDir, env, files);
   requireTree(candidateDir, candidate, env);

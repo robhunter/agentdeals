@@ -82,7 +82,7 @@ test("default runner selects the same files as the npm test shell glob", () => {
       writeFileSync(path, original);
     }
     writeFileSync(join(cwd, "package.json"), JSON.stringify({ scripts: { test: "node --test" } }));
-    assert.throws(() => runPublicationSuite(cwd, process.env), /does not match/);
+    assert.throws(() => runPublicationSuite(cwd, process.env), /tooling differs/);
   } finally {
     rmSync(cwd, { recursive: true, force: true });
   }

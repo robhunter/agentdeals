@@ -43,6 +43,37 @@ test("base suite runs in a detached worktree and is removed after comparison or 
   }
 });
 
+test("changed suite tooling publishes only after its own complete green test command", () => {
+  const cwd = mkdtempSync(join(tmpdir(), "publication-tooling-test-"));
+  try {
+    git(cwd, "init", "-q");
+    git(cwd, "config", "user.name", "Test");
+    git(cwd, "config", "user.email", "test@example.com");
+    writeFileSync(join(cwd, "package.json"), JSON.stringify({ scripts: { test: "node suite.cjs" } }));
+    writeFileSync(join(cwd, "suite.cjs"), 'if (process.env.TEST_SHARD) process.exit(2);');
+    git(cwd, "add", ".");
+    git(cwd, "commit", "-qm", "base");
+    const base = git(cwd, "rev-parse", "HEAD");
+    writeFileSync(join(cwd, "suite.cjs"), 'if (process.env.TEST_SHARD) process.exit(2); process.stdout.write("complete suite\\n");');
+    git(cwd, "add", ".");
+    git(cwd, "commit", "-qm", "green suite");
+    let candidate = git(cwd, "rev-parse", "HEAD");
+    assert.deepEqual(comparePublicationTrees(cwd, base, candidate, { ...process.env, TEST_SHARD: "1/3" }), []);
+    writeFileSync(join(cwd, "suite.cjs"), "process.exit(1);");
+    git(cwd, "add", ".");
+    git(cwd, "commit", "-qm", "failed suite");
+    candidate = git(cwd, "rev-parse", "HEAD");
+    assert.throws(() => comparePublicationTrees(cwd, base, candidate, process.env), /npm failed/);
+    writeFileSync(join(cwd, "suite.cjs"), 'require("node:fs").writeFileSync("package.json", "changed");');
+    git(cwd, "add", ".");
+    git(cwd, "commit", "-qm", "suite changes tree");
+    candidate = git(cwd, "rev-parse", "HEAD");
+    assert.throws(() => comparePublicationTrees(cwd, base, candidate, process.env), /expected clean commit/);
+  } finally {
+    rmSync(cwd, { recursive: true, force: true });
+  }
+});
+
 test("complete suite comparison uses both committed trees and counts every base failure file", () => {
   const cwd = mkdtempSync(join(tmpdir(), "publication-complete-test-"));
   try {

@@ -7,17 +7,20 @@ import { fileURLToPath } from "node:url";
 const tooling = fileURLToPath(new URL(".", import.meta.url));
 const expectedTestScript = "AGENTDEALS_API_URL=http://tests-start-their-own-api.invalid AGENTDEALS_REFERRAL_HEALTH=off node scripts/with-unchanged-data.js node --test --test-concurrency 4 ${TEST_SHARD:+--test-shard=$TEST_SHARD} test/**/*.test.ts";
 
-export function runPublicationSuite(cwd, env, files) {
-  if (!files) {
-    let testScript;
-    try { testScript = JSON.parse(readFileSync(join(cwd, "package.json"), "utf8")).scripts?.test; } catch {}
-    if (testScript !== expectedTestScript) throw new Error("Publication suite does not match the npm test command.");
-    for (const name of ["with-unchanged-data.js", "reject-tracked-data-writes.js", "local-test-fetch.js"]) {
-      let matches = false;
-      try { matches = readFileSync(join(cwd, "scripts", name)).equals(readFileSync(join(tooling, name))); } catch {}
-      if (!matches) throw new Error(`Publication suite tooling differs from the test tree: ${name}.`);
-    }
+export function publicationSuiteMatches(cwd) {
+  let testScript;
+  try { testScript = JSON.parse(readFileSync(join(cwd, "package.json"), "utf8")).scripts?.test; } catch {}
+  if (testScript !== expectedTestScript) return false;
+  for (const name of ["with-unchanged-data.js", "reject-tracked-data-writes.js", "local-test-fetch.js"]) {
+    let matches = false;
+    try { matches = readFileSync(join(cwd, "scripts", name)).equals(readFileSync(join(tooling, name))); } catch {}
+    if (!matches) return false;
   }
+  return true;
+}
+
+export function runPublicationSuite(cwd, env, files) {
+  if (!files && !publicationSuiteMatches(cwd)) throw new Error("Publication suite tooling differs from the test tree or npm test command.");
   const scratch = mkdtempSync(join(tmpdir(), "publication-suite-"));
   const guardPath = join(scratch, "guard.json");
   const reportPath = join(scratch, "report.json");
