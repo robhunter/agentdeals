@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
-import { mkdtempSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { runPublicationSuite } from "../scripts/run-publication-suite.js";
@@ -55,5 +55,24 @@ test("full runner distinguishes a changed failure and accepts a passing suite", 
     assert.deepEqual(comparePublicationSuiteResults(run(passing), undefined), []);
   } finally {
     for (const cwd of [base, candidate, passing]) rmSync(cwd, { recursive: true, force: true });
+  }
+});
+
+test("default runner selects the same files as the npm test shell glob", () => {
+  const cwd = fixture(failing);
+  try {
+    const packageJson = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8"));
+    writeFileSync(join(cwd, "package.json"), JSON.stringify({ scripts: { test: packageJson.scripts.test } }));
+    writeFileSync(join(cwd, "test/root.test.ts"), failing);
+    mkdirSync(join(cwd, "test/nested"));
+    writeFileSync(join(cwd, "test/nested/pass.test.ts"), `import { test } from "node:test"; test("nested", () => {});`);
+    const native = spawnSync("sh", ["-c", "node --test test/**/*.test.ts"], { cwd, encoding: "utf8" });
+    assert.equal(native.status, 0);
+    const result = runPublicationSuite(cwd, process.env);
+    assert.deepEqual(comparePublicationSuiteResults(result, undefined), []);
+    writeFileSync(join(cwd, "package.json"), JSON.stringify({ scripts: { test: "node --test" } }));
+    assert.throws(() => runPublicationSuite(cwd, process.env), /does not match/);
+  } finally {
+    rmSync(cwd, { recursive: true, force: true });
   }
 });

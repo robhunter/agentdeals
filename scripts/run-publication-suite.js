@@ -5,8 +5,14 @@ import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const tooling = fileURLToPath(new URL(".", import.meta.url));
+const expectedTestScript = "AGENTDEALS_API_URL=http://tests-start-their-own-api.invalid AGENTDEALS_REFERRAL_HEALTH=off node scripts/with-unchanged-data.js node --test --test-concurrency 4 ${TEST_SHARD:+--test-shard=$TEST_SHARD} test/**/*.test.ts";
 
-export function runPublicationSuite(cwd, env, files = ["test/**/*.test.ts"]) {
+export function runPublicationSuite(cwd, env, files) {
+  if (!files) {
+    let testScript;
+    try { testScript = JSON.parse(readFileSync(join(cwd, "package.json"), "utf8")).scripts?.test; } catch {}
+    if (testScript !== expectedTestScript) throw new Error("Publication suite does not match the npm test command.");
+  }
   const scratch = mkdtempSync(join(tmpdir(), "publication-suite-"));
   const guardPath = join(scratch, "guard.json");
   const reportPath = join(scratch, "report.json");
@@ -14,12 +20,15 @@ export function runPublicationSuite(cwd, env, files = ["test/**/*.test.ts"]) {
   delete suiteEnv.TEST_SHARD;
   delete suiteEnv.NODE_TEST_CONTEXT;
   try {
-    const result = spawnSync(process.execPath, [
+    const args = [
       join(tooling, "with-unchanged-data.js"), process.execPath, "--test", "--test-concurrency", "4",
       "--test-reporter=spec", "--test-reporter-destination=stdout",
       `--test-reporter=${join(tooling, "reporters/publication-failures.js")}`,
-      `--test-reporter-destination=${reportPath}`, ...files,
-    ], { cwd: resolve(cwd), env: suiteEnv, stdio: "inherit" });
+      `--test-reporter-destination=${reportPath}`,
+    ];
+    const command = files ? process.execPath : "sh";
+    const commandArgs = files ? [...args, ...files] : ["-c", 'exec "$@" test/**/*.test.ts', "publication-suite", process.execPath, ...args];
+    const result = spawnSync(command, commandArgs, { cwd: resolve(cwd), env: suiteEnv, stdio: "inherit" });
     if (result.error || result.signal) throw new Error("Publication suite did not finish normally.");
     function readJson(path) {
       try { return JSON.parse(readFileSync(path, "utf8")); } catch { return undefined; }
