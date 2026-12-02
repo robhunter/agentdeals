@@ -21911,6 +21911,94 @@
       "category": "Cloud Hosting",
       "alternatives": [],
       "recorded_date": "2026-12-02"
+    },
+    {
+      "vendor": "Zapier",
+      "change_type": "pricing_model_change",
+      "date": "2027-01-05",
+      "summary": "From January 5, 2027, at 12 pm ET (17:00 UTC), each successful Zapier MCP tool call uses 1 task from the plan's allowance, including the Free plan's 100 tasks a month. Failed calls use no tasks. Calls have used no tasks since November 23, 2026, and used 2 tasks each before that.",
+      "previous_state": "Until November 23, 2026, each successful tool call used 2 tasks. From then until January 5, 2027, at 12 pm ET, tool calls use no tasks.",
+      "current_state": "Zapier's MCP docs, \"Usage and billing\" (read 2026-12-02): \"From November 23, 2026, at 12 pm ET until January 5, 2027, at 12 pm ET, successful tool calls through your MCP server use no tasks. Starting January 5, 2027, at 12 pm ET, each successful tool call uses 1 task.\" \"Tool calls that fail do not consume tasks.\" zapier.com/pricing in the Internet Archive's capture of 2026-11-22 00:51 UTC: \"One MCP tool call uses two tasks from your Zapier plan's quota.\"",
+      "impact": "medium",
+      "source_url": "https://docs.zapier.com/mcp/usage",
+      "category": "Workflow Automation",
+      "alternatives": [],
+      "recorded_date": "2026-12-02",
+      "date_source": "vendor_page"
+    },
+    {
+      "vendor": "WhatsApp Business Platform",
+      "change_type": "pricing_restructured",
+      "date": "2027-01-01",
+      "summary": "From January 1, 2027, Meta's USD rates for WhatsApp messages change for India (marketing $0.009, down from $0.0118; utility, authentication and service $0.0012, down from $0.0014), Indonesia (marketing $0.0327, down from $0.0411; utility, authentication and service $0.0199, down from $0.025) and Colombia (utility, authentication and service $0.002, up from $0.0008). Other USD rates stay the same. On the INR rate card, rates for messages to India do not change and rates for messages to every other market rise. On the IDR rate card, rates for messages to Indonesia do not change and rates for messages to every other market rise.",
+      "tier": "Free",
+      "tier_direction": "unchanged",
+      "previous_state": "Meta's USD rate card effective October 1, 2026: India marketing $0.0118, utility, authentication and service $0.0014; Indonesia marketing $0.0411, utility, authentication and service $0.025; Colombia marketing $0.0125, utility, authentication and service $0.0008.",
+      "current_state": "Meta's WhatsApp pricing page (read 2026-12-02): \"Effective January 1, 2027, at 12am by WhatsApp Business Account timezone – The rate updates below apply.\" \"USD rate card: Rates decrease for messages to India and Indonesia.\" \"INR rate card: No change to rates for messages to India in INR. For messages to all other markets, rates increase.\" \"IDR rate card: No change to rates for messages to Indonesia in IDR. For messages to India, marketing rates decrease and other message categories' rates increase. For messages to all other markets, rates increase.\" \"Colombia: Higher utility, authentication and service rates\". Its USD rate card effective January 1, 2027: India $0.009 marketing and $0.0012 utility, authentication and service; Indonesia $0.0327 and $0.0199; Colombia $0.0125 and $0.002.",
+      "impact": "medium",
+      "source_url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/",
+      "category": "Messaging",
+      "alternatives": [],
+      "recorded_date": "2026-12-02",
+      "date_source": "vendor_page"
+    },
+    {
+      "vendor": "Zoho Campaigns",
+      "change_type": "limits_reduced",
+      "date": "2026-12-02",
+      "date_source": "hand_written",
+      "summary": "By December 2, 2026, Zoho Campaigns' Forever Free plan allowed up to 500 contacts and 2,000 emails a month. On November 4, 2026, the home page said the free plan allowed 2,000 contacts and 6,000 emails a month. On November 21, 2026, it said 2,000 contacts and 2,000 emails a month.",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "Email marketing: the Forever Free plan allows up to 2,000 contacts and 6,000 emails a month. Zoho's pricing FAQ gives the 6,000 emails as an example of 3 campaigns sent to 2,000 contacts.",
+      "current_state": "\"Start with the forever free plan for up to 500 contacts and 2,000 emails per month.\" (zoho.com/campaigns, read 2026-12-02). zoho.com/campaigns/pricing.html's Free card (read 2026-12-02): \"Up to 500 contacts Send 2,000 emails/month\". The same home page sentence read \"up to 2,000 contacts and 6,000 emails per month\" in the Internet Archive's capture of 2026-11-04 20:39 UTC and \"up to 2,000 contacts and 2,000 emails per month\" in its capture of 2026-11-21 21:36 UTC.",
+      "impact": "high",
+      "source_url": "https://zoho.com/campaigns",
+      "category": "Email",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-02",
+      "archive_check": {
+        "checked": "2026-12-02",
+        "outcome": "vendor_changed",
+        "brackets": [
+          {
+            "last_old": "2026-11-04",
+            "first_new": null,
+            "last_old_capture": "https://web.archive.org/web/20261104203913/https://www.zoho.com/campaigns/",
+            "first_new_capture": null
+          }
+        ]
+      }
+    },
+    {
+      "vendor": "Zuplo",
+      "change_type": "restriction",
+      "date": "2026-12-02",
+      "date_source": "hand_written",
+      "summary": "By December 2, 2026, Zuplo had paused self-serve sign-ups for its Free plan while it prepares usage-based pricing. New users can email Zuplo's support team to be set up with a free account. Zuplo says free sign-ups return when usage-based pricing launches. The $25-a-month Builder plan is no longer listed.",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "Free tier includes 100K requests / month. Custom domains are $25/mo for 2 domains (max).",
+      "current_state": "zuplo.com/pricing (read 2026-12-02): \"We're taking the holidays off from self-serve signups so we can scale up with demand and roll out usage-based pricing.\" Its FAQ: \"Can I still sign up for free? Yes, just not by yourself this week. ... Email support@zuplo.com and we'll get you a free account. Free signups come back when usage-based pricing launches.\" The page lists the Free plan as \"back soon\", pay as you go as \"Coming soon\", and Enterprise. In the Internet Archive's capture of 2026-11-18 15:21 UTC the Free plan was open to self-serve sign-up (\"Free forever for ≤ 100K req/mo\", \"Start free\") beside Builder at $25 a month.",
+      "impact": "medium",
+      "source_url": "https://zuplo.com/pricing",
+      "category": "API Gateway",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-02",
+      "archive_check": {
+        "checked": "2026-12-02",
+        "outcome": "vendor_changed",
+        "brackets": [
+          {
+            "last_old": "2026-11-18",
+            "first_new": null,
+            "last_old_capture": "https://web.archive.org/web/20261118152115/https://zuplo.com/pricing",
+            "first_new_capture": null
+          }
+        ]
+      }
     }
   ]
 }

@@ -6657,7 +6657,7 @@
     {
       "vendor": "Zuplo",
       "category": "API Gateway",
-      "description": "Free tier includes 100K requests / month. Custom domains are $25/mo for 2 domains (max).",
+      "description": "Zuplo is an API gateway that also offers an MCP gateway, an AI gateway and a developer portal. Self-serve Free sign-ups are paused, and new users can email support@zuplo.com for a free account. Until the pause, the Free plan included 100K requests a month. A pay-as-you-go plan with a free tier is coming.",
       "tier": "Free",
       "url": "https://zuplo.com/pricing",
       "tags": [
@@ -6672,12 +6672,9 @@
         "outcome": "ok",
         "detail": "the page names Zuplo as \"zuplo\" and states amounts, none of which we matched to the terms we publish"
       },
-      "restated_from": {
-        "reading_date": "2026-08-28",
-        "source_url": "https://zuplo.com/pricing",
+      "restatement_reverted": {
         "record_date": "2026-08-28",
-        "change_type": "limits_reduced",
-        "restated_on": "2026-09-20"
+        "reverted_on": "2026-12-02"
       }
     },
     {
@@ -7811,7 +7808,7 @@
     {
       "vendor": "Zapier",
       "category": "Workflow Automation",
-      "description": "Workflow automation — 100 tasks/month, unlimited Zaps but limited to 2-step only (one trigger + one action), 2,500 table records, 10 form pages. Starting December 1, 2026, Next Gen Zaps and the Zapier SDK use tasks from the plan's monthly allowance: 1 task per app action, external call, and inbox-lease trigger.",
+      "description": "Workflow automation — 100 tasks/month, unlimited Zaps but limited to 2-step only (one trigger + one action), 2,500 table records. Starting December 1, 2026, Next Gen Zaps and the Zapier SDK use tasks from the plan's monthly allowance: 1 task per app action, external call, and inbox-lease trigger. Zapier MCP tool calls use no tasks until January 5, 2027, at 12 pm ET, then 1 task per successful call.",
       "tier": "Free",
       "url": "https://zapier.com/pricing",
       "tags": [
@@ -11446,7 +11443,7 @@
     {
       "vendor": "PagerDuty",
       "category": "Monitoring",
-      "description": "Incident management — 5 users, 1 on-call schedule, 1 escalation policy, 100 intl phone/SMS notifications/month, 700+ integrations, API access",
+      "description": "Incident management — 5 users, 1 on-call schedule, 1 escalation policy, 100 intl phone/SMS notifications/month, 750+ integrations, API access",
       "tier": "Free",
       "url": "https://www.pagerduty.com/pricing/",
       "tags": [
@@ -14285,7 +14282,7 @@
     {
       "vendor": "Zoho Campaigns",
       "category": "Email",
-      "description": "Email marketing: the Forever Free plan allows up to 2,000 contacts and 6,000 emails a month. Zoho's pricing FAQ gives the 6,000 emails as an example of 3 campaigns sent to 2,000 contacts.",
+      "description": "Email marketing: the Forever Free plan allows up to 500 contacts and 2,000 emails a month.",
       "tier": "Free",
       "url": "https://zoho.com/campaigns",
       "tags": [
@@ -17786,7 +17783,7 @@
     {
       "vendor": "Miro",
       "category": "Diagramming",
-      "description": "Collaborative whiteboard — 3 editable boards, unlimited team members, 10 AI credits/month, 5 Talktracks, 250+ app integrations including Microsoft, Slack, Google, and Adobe",
+      "description": "Collaborative whiteboard — 3 editable boards, unlimited team members, 10 AI credits/month, 100 MCP calls/day, 5 Talktracks, 250+ app integrations including Microsoft, Slack, Google, and Adobe",
       "tier": "Free",
       "url": "https://miro.com/pricing",
       "tags": [
@@ -28240,7 +28237,7 @@
     {
       "vendor": "8base.com",
       "category": "Databases",
-      "description": "8base is a full-stack low-code development platform built for JavaScript developers built on top of MySQL and GraphQL and serverless backend-as-a-service. It allows you to start building web applications quickly using a UI app builder and scale quickly, The Free tier includes rows: 2,500, Storage: 500, Serverless computing: 1Gb/h, and client app users: 5.",
+      "description": "8base is a full-stack low-code development platform built for JavaScript developers built on top of MySQL and GraphQL and serverless backend-as-a-service. It allows you to start building web applications quickly using a UI app builder and scale quickly, The Free tier includes rows: 2,500, file storage: 0.5 GB, serverless computing: 1 GB-hour, bandwidth: 2 GB/month, GraphQL API calls: 100,000/month, GraphQL subscriptions: 100,000/month, and client app users: 5.",
       "tier": "Free",
       "url": "https://www.8base.com/pricing",
       "tags": [
@@ -40325,7 +40322,7 @@
     {
       "vendor": "Amazon Kiro",
       "category": "AI Coding",
-      "description": "AI coding tool by AWS, with an IDE, a CLI and a web interface. Prompts run by default on Auto, \"an agent that uses a mix of different frontier models\", and users can pick Claude, GPT or open-weight models. KIRO FREE $0 per month 50 credits. KIRO PRO $20 per user / month 1,000 credits. KIRO PRO+ $40 per user / month 2,000 credits. KIRO PRO MAX $100 per user / month 5,000 credits. KIRO POWER $200 per user / month 10,000 credits. Add-on credits are $0.04/credit. Credit pooling is for teams of 2 or more. Each seat costs $20 per month and adds 500 credits a month to the shared pool. Admins can buy add-on credits for the pool at $0.04 per credit. From November 1, 2026, the first upgrade to Pro includes the rest of that month free and 500 trial credits. Trial credits are used after plan credits and expire after 12 months. On the free tier, unused trial credits carry over but can only be spent on free-tier models. Before November 1, 2026, the first upgrade includes a $20 discount. From that date, plan fees and credits are prorated.",
+      "description": "AI coding tool by AWS, with an IDE, a CLI and a web interface. Prompts run by default on Auto, \"an agent that uses a mix of different frontier models\", and users can pick Claude, GPT or open-weight models. KIRO FREE $0 per month 50 credits. KIRO PRO $20 per user / month 1,000 credits. KIRO PRO+ $40 per user / month 2,000 credits. KIRO PRO MAX $100 per user / month 5,000 credits. KIRO POWER $200 per user / month 10,000 credits. Add-on credits are $0.04/credit. Credit pooling is for teams of 2 or more. Each seat costs $20 per month and adds 500 credits a month to the shared pool. Admins can buy add-on credits for the pool at $0.04 per credit. The first upgrade to Pro includes the rest of that month free and 500 trial credits. Trial credits are used after plan credits and expire after 12 months. On the free tier, unused trial credits carry over but can only be spent on free-tier models. Plan fees and credits are prorated.",
       "tier": "Free",
       "url": "https://kiro.dev/pricing",
       "tags": [
@@ -42460,10 +42457,10 @@
           "read_on": "2026-10-18"
         },
         {
-          "text": "Meta may update pricing only on January 1, April 1, July 1 or October 1. The next possible change is 2027-01-01.",
-          "quote": "Meta may update pricing only on the 1st day of each quarter, thus up to 4 times per year: January 1, April 1, July 1, and/or October 1.",
+          "text": "Meta may update pricing only on January 1, April 1, July 1 or October 1. On January 1, 2027, Meta lowers its rates for India and Indonesia and raises Colombia's utility, authentication and service rates.",
+          "quote": "USD rate card: Rates decrease for messages to India and Indonesia.",
           "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing",
-          "read_on": "2026-10-11"
+          "read_on": "2026-12-02"
         }
       ],
       "source_check": {
