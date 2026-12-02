@@ -3,6 +3,7 @@ import { appendFileSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { readPublicationChecks } from "./read-publication-checks.js";
 
 const [number, expectedHead, reviewedAt] = process.argv.slice(2);
 const repository = process.env.GITHUB_REPOSITORY;
@@ -36,11 +37,11 @@ function reviewedPullRequest({ number, expectedHead, reviewedAt }) {
   if (Date.parse(pr.updated_at) >= reviewSecond) {
     throw new Error("The pull request changed in or after its review timestamp's second.");
   }
-  const checks = JSON.parse(run("gh", ["pr", "checks", number, "--repo", repository, "--json", "name,bucket"]));
-  if (!checks.some((check) => check.name === "test" && check.bucket === "pass") ||
-      checks.some((check) => !["pass", "skipping"].includes(check.bucket))) {
-    throw new Error("The reviewed head must have passing checks before publication.");
+  const { excused, mainRun } = readPublicationChecks(number, repository, expectedHead, api);
+  for (const check of excused) {
+    record(`${check} for pull request ${number} is eligible for an exception because main Tests run https://github.com/${repository}/actions/runs/${mainRun.id} failed; candidate comparison is still required.`);
   }
+  if (excused.length) throw new Error("Inherited check failures require candidate comparison before publication.");
   const threads = new Set([number]);
   for (const match of pr.body?.matchAll(/\bRefs\s+(?:#([0-9]+)|https:\/\/github\.com\/([^/]+\/[^/]+)\/issues\/([0-9]+))/g) ?? []) {
     if (match[1]) threads.add(match[1]);

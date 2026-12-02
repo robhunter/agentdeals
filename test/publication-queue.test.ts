@@ -86,14 +86,17 @@ if (mode === "ledger-commit") { execFileSync("git", ["add", "."]); execFileSync(
 import { readFileSync, appendFileSync } from "node:fs";
 const args = process.argv.slice(2);
 appendFileSync(process.env.QUEUE_LOG, JSON.stringify(args) + "\\n");
-if (args[0] === "pr") { console.log(JSON.stringify([{ name: "test", bucket: process.env.QUEUE_MODE === "ci-red" ? "fail" : "pass" }])); process.exit(0); }
+if (args[0] === "pr") { const red = process.env.QUEUE_MODE === "ci-red"; console.log(JSON.stringify([{ name: "test", bucket: red ? "fail" : "pass", link: "https://github.com/example/catalogue/actions/runs/123/job/456" }])); process.exit(red ? 1 : 0); }
 if (args[0] === "workflow") process.exit(process.env.QUEUE_MODE === "dispatch-red" ? 1 : 0);
 const path = args.at(-1);
 function comments(rows) {
   const since = Date.parse(new URL("https://api.example/" + path).searchParams.get("since"));
   console.log(JSON.stringify([rows.filter(row => Date.parse(row.updated_at) > since)]));
 }
-if (/\\/pulls\\/34$/.test(path)) console.log(readFileSync(process.env.QUEUE_PR, "utf8"));
+if (/\\/actions\\/jobs\\/456$/.test(path)) console.log(JSON.stringify({ id: 456, run_id: 123, head_sha: JSON.parse(readFileSync(process.env.QUEUE_PR, "utf8")).head.sha, name: "test", status: "completed", conclusion: process.env.QUEUE_MODE === "ci-red" ? "failure" : "success" }));
+else if (/\\/actions\\/runs\\/123$/.test(path)) console.log(JSON.stringify({ id: 123, head_sha: JSON.parse(readFileSync(process.env.QUEUE_PR, "utf8")).head.sha, path: ".github/workflows/tests.yml" }));
+else if (/\\/actions\\/workflows\\/tests.yml\\/runs\\?/.test(path)) console.log(JSON.stringify({ workflow_runs: [{ id: 789, status: "completed", conclusion: "failure", path: ".github/workflows/tests.yml", head_branch: "main" }] }));
+else if (/\\/pulls\\/34$/.test(path)) console.log(readFileSync(process.env.QUEUE_PR, "utf8"));
 else if (/\\/issues\\/12$/.test(path)) console.log(JSON.stringify({ updated_at: process.env.QUEUE_MODE === "issue-boundary" ? process.env.QUEUE_REVIEW_SECOND : process.env.QUEUE_MODE === "issue-edited" ? new Date().toISOString() : "2026-01-01T00:00:00Z" }));
 else if (/\\/pulls\\/34\\/comments\\?/.test(path)) comments(process.env.QUEUE_MODE === "inline-boundary" ? [{ updated_at: process.env.QUEUE_REVIEW_SECOND }] : (process.env.QUEUE_MODE === "inline-added" || (process.env.QUEUE_MODE === "inline-during" && readFileSync(process.env.QUEUE_LOG, "utf8").includes("tested-tree"))) ? [{ updated_at: new Date().toISOString() }] : []);
 else if (/\\/comments\\?/.test(path)) comments(JSON.parse(readFileSync(process.env.QUEUE_COMMENTS, "utf8")));
@@ -217,6 +220,10 @@ describe("reviewed merge publication uses the exact tested tree", () => {
       try {
         const result = f.invoke(mode);
         assert.notEqual(result.status, 0, result.stdout + result.stderr);
+        if (mode === "ci-red") {
+          assert.match(result.stdout, /test.*eligible for an exception.*actions\/runs\/789/);
+          assert.match(result.stderr, /require candidate comparison/);
+        }
         assert.equal(git(f.origin, "rev-parse", "main"), f.base);
       } finally { rmSync(f.root, { recursive: true, force: true }); }
     });
@@ -329,7 +336,16 @@ const args = process.argv.slice(2);
 const state = JSON.parse(readFileSync(${JSON.stringify(metadata)}, "utf8"));
 const path = args.at(-1);
 let response;
-if (args[0] === "api" && path.includes("actions/workflows/")) {
+if (args[0] === "pr") {
+  const number = args[2];
+  response = [{ name: "test", bucket: "pass", link: "https://github.com/example/catalogue/actions/runs/1" + number + "/job/" + number }];
+} else if (args[0] === "api" && path.includes("/actions/jobs/") && ["34", "35", "36"].includes(path.split("/").at(-1))) {
+  const number = path.split("/").at(-1);
+  response = { id: Number(number), run_id: Number("1" + number), head_sha: state.prs[number].head.sha, name: "test", status: "completed", conclusion: "success" };
+} else if (args[0] === "api" && path.includes("/actions/runs/") && ["134", "135", "136"].includes(path.split("/").at(-1))) {
+  const id = path.split("/").at(-1);
+  response = { id: Number(id), head_sha: state.prs[id.slice(1)].head.sha, path: ".github/workflows/tests.yml" };
+} else if (args[0] === "api" && path.includes("actions/workflows/")) {
   if (process.env.QUEUE_MODE === "discovery-red") process.exit(2);
   const status = new URL("https://api.example/" + path).searchParams.get("status");
   const runs = state.runs.filter(run => run.status === status);
