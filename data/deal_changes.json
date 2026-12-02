@@ -21290,6 +21290,23 @@
       "date_source": "hand_written"
     },
     {
+      "vendor": "OpenAI",
+      "change_type": "product_deprecated",
+      "date": "2027-06-01",
+      "summary": "The OpenAI API keeps running. The gpt-realtime-2 and gpt-live-1 models can be called until June 1, 2027. OpenAI's replacement for gpt-realtime-2 is gpt-realtime-2.1, and for gpt-live-1 it is gpt-live-1.1. gpt-live-1.1 is priced the same as gpt-live-1, $0.05 a minute active and $0.02 on standby.",
+      "previous_state": "gpt-realtime-2 and gpt-live-1 were callable in the OpenAI API, with no shutdown date. OpenAI's pricing page listed gpt-live-1 and gpt-live-1.1 at $0.05 a minute active and $0.02 a minute on standby (read 2026-11-30).",
+      "current_state": "OpenAI's deprecations page (notice of 2026-12-01) gives June 1, 2027 as the shutdown date for gpt-realtime-2, recommended replacement gpt-realtime-2.1, and for gpt-live-1, recommended replacement gpt-live-1.1. They can be called until then. OpenAI's pricing page lists gpt-live-1.1 at $0.05 a minute active and $0.02 a minute on standby and no longer lists gpt-live-1 (read 2026-12-01).",
+      "impact": "medium",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "category": "AI / ML",
+      "alternatives": [],
+      "recorded_date": "2026-12-01",
+      "date_source": "vendor_page",
+      "listing_effect": "none",
+      "what_ends": "OpenAI gpt-realtime-2 and gpt-live-1",
+      "announced_on": "2026-12-01"
+    },
+    {
       "vendor": "GitHub Copilot",
       "change_type": "product_deprecated",
       "date": "2026-10-19",
