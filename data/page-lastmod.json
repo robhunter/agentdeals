@@ -18,15 +18,15 @@
       "changed": "2026-12-01"
     },
     "/ai-coding-tools-pricing": {
-      "hash": "6dbbcccc0fa63afb",
+      "hash": "4df8a9c36f1a8467",
       "changed": "2026-12-02"
     },
     "/ai-free-tiers": {
-      "hash": "ec0441e7db06351a",
+      "hash": "1d3df78de8569371",
       "changed": "2026-12-02"
     },
     "/ai-ml-alternatives": {
-      "hash": "fc5543b624f8d20c",
+      "hash": "be7c2b2267138e94",
       "changed": "2026-12-02"
     },
     "/alternative-to": {
@@ -1110,7 +1110,7 @@
       "changed": "2026-12-02"
     },
     "/category/ai-coding": {
-      "hash": "011542cfe0fccb41",
+      "hash": "cd6499ccfddb6749",
       "changed": "2026-12-02"
     },
     "/category/ai-ml": {
@@ -1464,7 +1464,7 @@
       "changed": "2026-12-02"
     },
     "/compare/amazon-kiro-vs-openai-codex": {
-      "hash": "c0e7ddc05ca9493e",
+      "hash": "be278c0419284c49",
       "changed": "2026-12-02"
     },
     "/compare/amazon-q-developer-vs-github-copilot": {
@@ -1652,8 +1652,8 @@
       "changed": "2026-12-01"
     },
     "/compare/claude-code-vs-openai-codex": {
-      "hash": "91146f629e00d6e8",
-      "changed": "2026-11-25"
+      "hash": "791c4f18ed32e79a",
+      "changed": "2026-12-02"
     },
     "/compare/clerk-vs-zitadel-cloud": {
       "hash": "a8bb4fec7765a4bf",
@@ -2268,8 +2268,8 @@
       "changed": "2026-11-29"
     },
     "/compare/jetbrains-ai-vs-openai-codex": {
-      "hash": "279ef4cbd82f6067",
-      "changed": "2026-11-24"
+      "hash": "5531a4365378e07c",
+      "changed": "2026-12-02"
     },
     "/compare/jetbrains-ai-vs-windsurf": {
       "hash": "341d4fd0222e4aa5",
@@ -2448,8 +2448,8 @@
       "changed": "2026-11-28"
     },
     "/compare/openai-codex-vs-windsurf": {
-      "hash": "8e11d3e6bfcfd838",
-      "changed": "2026-11-28"
+      "hash": "d8412020ace43463",
+      "changed": "2026-12-02"
     },
     "/compare/opencagedata-com-vs-osmnames": {
       "hash": "f9496e40d2cebd4f",
@@ -3169,8 +3169,8 @@
       "changed": "2026-11-16"
     },
     "/digest/2027-w09": {
-      "hash": "52738b0449058c20",
-      "changed": "2026-11-26"
+      "hash": "c872adeb1ed2696e",
+      "changed": "2026-12-02"
     },
     "/digest/2027-w11": {
       "hash": "de5a12849cf32b27",
@@ -3444,7 +3444,7 @@
       "changed": "2026-12-02"
     },
     "/ide-code-editors-alternatives": {
-      "hash": "7d1e467058ffbc60",
+      "hash": "c2b16db880f287e3",
       "changed": "2026-12-02"
     },
     "/llm-api-pricing": {
