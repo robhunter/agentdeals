@@ -21895,6 +21895,22 @@
       "recorded_date": "2026-12-01",
       "date_source": "vendor_page",
       "listing_effect": "none"
+    },
+    {
+      "vendor": "AWS Amplify",
+      "change_type": "new_free_tier",
+      "date": "2026-11-30",
+      "date_source": "vendor_page",
+      "summary": "On November 30, 2026, AWS relaunched Amplify: hosting, a serverless PostgreSQL database, authentication and a data API under one monthly plan. The Basic plan is $0 a month with no time limit for up to 25 apps and 2 backends. Resources pause at their allowances instead of billing. Pro is $20 a month.",
+      "tier": "Basic",
+      "tier_direction": "widened",
+      "previous_state": "Amplify Hosting charged per use, for example $0.01 per build minute and $0.15 per GB served. It had no ongoing free plan. Its free allowances lasted 12 months on the older AWS Free Tier. Accounts created from July 15, 2025 get Free Tier credits.",
+      "current_state": "AWS News Blog, \"AWS builds new paths from idea to app for developers\" (November 30, 2026): \"Today, we announced the new AWS Amplify, which takes an app from code to a live URL in under a minute.\" and \"The Basic plan is $0 per month with no time limit.\" aws.amazon.com/amplify/pricing/, read 2026-12-02: \"Start on the Basic plan for $0 a month, with up to 25 apps and 2 backends. Basic includes hosting, a PostgreSQL database, auth, and a data API. When you use up an allowance, that resource pauses until next month, so Basic never costs you anything.\" The Internet Archive's capture of that page on 2026-10-27 shows per-use pricing (\"$0.01 per minute\" for builds, \"$0.15 per GB served\") and free allowances \"Free for 12 months\" with the AWS Free Tier.",
+      "impact": "medium",
+      "source_url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+      "category": "Cloud Hosting",
+      "alternatives": [],
+      "recorded_date": "2026-12-02"
     }
   ]
 }
