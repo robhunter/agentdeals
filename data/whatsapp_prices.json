@@ -1290,19 +1290,19 @@
         {
           "label": "From 2027-01-01: India",
           "cells": [
-            "Marketing $0.009 (now $0.0118); utility, authentication and service $0.0012 (now $0.0014)"
+            "India marketing falls from $0.0118 to $0.009. Utility, authentication and service fall from $0.0014 to $0.0012."
           ]
         },
         {
           "label": "From 2027-01-01: Indonesia",
           "cells": [
-            "Marketing $0.0327 (now $0.0411); utility, authentication and service $0.0199 (now $0.025)"
+            "Indonesia marketing falls from $0.0411 to $0.0327. Utility, authentication and service fall from $0.025 to $0.0199."
           ]
         },
         {
           "label": "From 2027-01-01: Colombia",
           "cells": [
-            "Utility, authentication and service $0.002 (now $0.0008); marketing stays $0.0125"
+            "Colombia utility, authentication and service rise from $0.0008 to $0.002. Marketing stays at $0.0125."
           ]
         },
         {
