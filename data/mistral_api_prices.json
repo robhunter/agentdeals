@@ -115,7 +115,7 @@
   "answers": [
     {
       "heading": "Is the Mistral API free?",
-      "text": "No. Since about 2026-11-05, Free mode covers Vibe and Studio and does not include API access. API keys and API calls require billing activation and pay-as-you-go with prepaid credits. Before then, Free mode let you create API keys with no credit card, and the pricing page listed $10 a month of API credits on the Free plan until 2026-10-07. Mistral Pro at $14.99 a month includes monthly usage as two separate allowances: one for Vibe and Studio, one for the API. Usage via third-party coding tools counts toward the API allowance. The pricing page has stated no amount since November 20, 2026. It listed $25.50 a month until then. \"labs-\" models are free of charge once you have API access, but experimental and not for production. To use Codestral in a code editor, an editor plugin calls the API and is billed at the API price. Mistral's own editor tool is Vibe Code. Mistral says the Free plan is for getting started with Vibe, and Pro gives full access to coding with Mistral Vibe. NVIDIA's free endpoint for Mistral Large 4 (model ID mistralai/mistral-large-4-1t-a52b) allows free use for testing and evaluation only, not production."
+      "text": "No. Since about 2026-11-05, Free mode covers Vibe and Studio and does not include API access. In Free mode you can create API keys, but API requests made with them fail with HTTP status 402 until you enable pay-as-you-go with prepaid credits or move to Pro, Education or Team. Before 2026-11-05, Free mode included API usage with no credit card, and the pricing page listed $10 a month of API credits on the Free plan until 2026-10-07. Mistral Pro at $14.99 a month includes monthly usage as two separate allowances: one for Vibe and Studio, one for the API. Usage via third-party coding tools counts toward the API allowance. The pricing page has stated no amount since November 20, 2026. It listed $25.50 a month until then. Until late November 2026, Mistral's docs said \"labs-\" models are free of charge once you have API access. Mistral's docs now say labs models may be free of charge or priced, and every labs model in its catalogue is deprecated or retired. To use Codestral in a code editor, an editor plugin calls the API and is billed at the API price. Mistral's own editor tool is Vibe Code. Mistral says the Free plan is for getting started with Vibe, and Pro gives full access to coding with Mistral Vibe. NVIDIA's free endpoint for Mistral Large 4 (model ID mistralai/mistral-large-4-1t-a52b) allows free use for testing and evaluation only, not production."
     },
     {
       "heading": "How does Mistral's pay-as-you-go billing work?",
@@ -144,13 +144,20 @@
   ],
   "retirements": {
     "heading": "Which Mistral models are being retired?",
-    "intro": "Mistral deprecated Mistral Large 3 (mistral-large-2512), Mistral Medium 3.5 (mistral-medium-3-5), Voxtral TTS (voxtral-mini-tts-2603), Voxtral Mini Transcribe 2 (voxtral-mini-2602) and Voxtral Mini Transcribe Realtime (voxtral-mini-transcribe-realtime-2602) on 2026-10-31. All five retire on 2027-04-30. Mistral names Mistral Large 4 as the replacement for both text models and Voxtral TTS 3 for Voxtral TTS. Voxtral Mini Transcribe 3 replaces Voxtral Mini Transcribe 2, and Voxtral Mini Transcribe Realtime 3 replaces Voxtral Mini Transcribe Realtime. Z.ai GLM 5.2 (zai-glm-5-2) retired on 2026-10-31; Mistral names GLM 5.3 as its replacement. Mistral gives 6 months' notice for generally available models and 1 month for public preview, Labs and third-party models. A request to a retired model fails with a 404 error.",
+    "intro": "Mistral deprecated Codestral (codestral-2508, codestral-latest) on 2026-11-30 and retires it on 2026-12-31, naming no replacement. Mistral deprecated Mistral Large 3 (mistral-large-2512), Mistral Medium 3.5 (mistral-medium-3-5), Voxtral TTS (voxtral-mini-tts-2603), Voxtral Mini Transcribe 2 (voxtral-mini-2602) and Voxtral Mini Transcribe Realtime (voxtral-mini-transcribe-realtime-2602) on 2026-10-31. All five retire on 2027-04-30. Mistral names Mistral Large 4 as the replacement for both text models and Voxtral TTS 3 for Voxtral TTS. Voxtral Mini Transcribe 3 replaces Voxtral Mini Transcribe 2, and Voxtral Mini Transcribe Realtime 3 replaces Voxtral Mini Transcribe Realtime. Z.ai GLM 5.2 (zai-glm-5-2) retired on 2026-10-31; Mistral names GLM 5.3 as its replacement. Mistral gives 6 months' notice for generally available models and 1 month for public preview, Labs and third-party models. A request to a retired model fails with a 404 error.",
     "columns": [
       "Model",
       "Retired",
       "Replacement"
     ],
     "rows": [
+      {
+        "model": "Codestral",
+        "retired": "2026-12-31 (scheduled)",
+        "replacement": "None named",
+        "source": "https://docs.mistral.ai/models",
+        "read_on": "2026-12-01"
+      },
       {
         "model": "Mistral Large 3",
         "retired": "2027-04-30 (scheduled)",

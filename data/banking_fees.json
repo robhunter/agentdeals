@@ -3,7 +3,7 @@
   "title": "Business Bank Accounts 2026: Free Plans, Fees and Changes",
   "meta_description": "Mercury and Brex send domestic wires for $0 on free accounts. Found Plus now costs $35 a month. northone.com redirects to Relay.",
   "lead": "Mercury and Brex send domestic wires for $0 on their free accounts. Relay Starter charges $8. Bluevine, Found and Lili charge $15. Novo charges up to $45. Found Plus now costs $35 a month, up from $19.99 in early 2026. Relay's $30 plan is now Grow and charges $5 per domestic wire. northone.com now redirects to Relay's site.",
-  "read_line": "Fees read on each bank's own pages on 2026-10-08. International wires and who can open an account read on 2026-11-06.",
+  "read_line": "Fees read on each bank's own pages on 2026-10-08. International wires and who can open an account read on 2026-11-06. Relay's incoming wire fees, Bluevine's Premier rate and Bluevine's no-SSN rule read on 2026-12-01.",
   "free_accounts": {
     "heading": "Free business accounts",
     "intro": "Each row is a free plan with no monthly fee. The columns are the fees and terms that differ.",
@@ -38,7 +38,7 @@
           "Up to $4.95 at Green Dot retailers; $0 at Allpoint ATMs",
           "1.19% APY on savings",
           "Up to $3M per business",
-          "Sending abroad: $25 by SWIFT, or $5 by local network in EUR, CAD, AUD or GBP, plus currency exchange from as little as 1%. Receiving a domestic or international wire: $0",
+          "Sending abroad: $25 by SWIFT, or $5 by local network in EUR, CAD, AUD or GBP, plus currency exchange from as little as 1%. Receiving a domestic wire costs $5 on every plan in Relay's plan overview updated November 23, 2026. Relay's guide to receiving domestic wires, updated August 11, 2026, says standard incoming wires are free; Relay charges no fee to receive an international wire",
           "Owners who are citizens and residents of over 200 countries, if the business has an operating presence in the US. Sole proprietors apply with an SSN and no EIN"
         ]
       },
@@ -51,7 +51,7 @@
           "1.3% APY on up to $250K, in months you spend $500 on the debit card or receive $2,500 in customer payments",
           "Up to $3M",
           "Sending abroad: $25 in US dollars; $25 plus 1.5% in other currencies. Receiving a domestic wire: $0. Receiving an international wire: $15",
-          "US-registered businesses; an owner without an SSN applies with a passport and the business's EIN. Sole proprietors can apply with their SSN instead of an EIN"
+          "US-registered businesses. Each owner must provide an SSN. An owner without an SSN can apply only from a country Bluevine supports, with a passport and a US address. The only country Bluevine names is Israel. Sole proprietors can apply with their SSN instead of an EIN"
         ]
       },
       {
@@ -151,15 +151,19 @@
       {
         "bank": "Found",
         "change": "Domestic wires on paid plans",
-        "before": "$10 per outgoing wire on Found Plus and Found Pro",
+        "before": "$15 per outgoing wire on Found Plus, as on the free account, and $10 on Found Pro",
         "after": "$12 on Found Plus, $8 on Found Pro; $15 on the free account, as before",
         "when": "Between 2026-11-10 and 2026-11-11",
         "source": {
-          "text": "found.com/legal/fee-schedule-lead (read 2026-11-10 and 2026-11-11)",
+          "text": "found.com/legal/fee-schedule-lead (archived 2026-09-22; read 2026-11-10 and 2026-11-11)",
           "links": [
             {
               "text": "found.com/legal/fee-schedule-lead",
               "url": "https://found.com/legal/fee-schedule-lead"
+            },
+            {
+              "text": "archived 2026-09-22",
+              "url": "https://web.archive.org/web/20260922093819/http://found.com/legal/fee-schedule-lead"
             }
           ]
         }
@@ -310,6 +314,26 @@
       },
       {
         "bank": "Bluevine",
+        "change": "Premier interest",
+        "before": "3.0% APY on all balances",
+        "after": "3.3% APY on all balances",
+        "when": "Between 2026-10-28 and 2026-11-21",
+        "source": {
+          "text": "bluevine.com/business-checking/plans-and-pricing (archived 2026-10-28, 2026-11-21)",
+          "links": [
+            {
+              "text": "2026-10-28",
+              "url": "https://web.archive.org/web/20261028212608/https://www.bluevine.com/business-checking/plans-and-pricing"
+            },
+            {
+              "text": "2026-11-21",
+              "url": "https://web.archive.org/web/20261121061136/https://www.bluevine.com/business-checking/plans-and-pricing"
+            }
+          ]
+        }
+      },
+      {
+        "bank": "Bluevine",
         "change": "Owner",
         "before": "",
         "after": "Valley National Bancorp agreed to buy Bluevine. Bluevine says nothing changes for now: account and routing numbers, pricing and rates stay the same, and the two companies operate separately until the deal closes. It has not said what changes after that",
@@ -408,7 +432,7 @@
         "bank": "Bluevine",
         "plan": "Premier",
         "per_month": "$95; waived when you keep a $100,000 average daily balance and spend $5,000 a month on the debit card",
-        "notes": "3.0% APY on all balances; domestic wires $7.50"
+        "notes": "3.3% APY on all balances; domestic wires $7.50"
       },
       {
         "bank": "Found",
@@ -450,7 +474,7 @@
   },
   "checked_claim": {
     "heading": "A claim we checked",
-    "text": "Search results describe Relay Pro at $30 a month with free outgoing wires. Relay replaced Pro with Grow for accounts opened from 2025-04-29, and Grow charges $5 per domestic wire. The structured data on Relay's pricing page still describes the old plans.",
+    "text": "Search results describe Relay Pro at $30 a month with free outgoing wires. Relay replaced Pro with Grow for accounts opened from 2025-04-29, and Grow charges $5 per domestic wire. Relay's pricing page now lists Starter, Grow and Scale and gives Grow's domestic wires as $5.",
     "links": [
       {
         "text": "Relay's pricing page",
@@ -519,7 +543,7 @@
         },
         {
           "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
-          "covers": "updated 2026-08-11, same-day ACH $1/$0.50/included"
+          "covers": "updated 2026-11-23: same-day ACH $1/$0.50/included, incoming domestic wires $5"
         },
         {
           "url": "https://relayfi.com/faqs",
@@ -528,6 +552,14 @@
         {
           "url": "https://support.relayfi.com/hc/en-us/articles/38049251551636-Required-Documents-and-Organization-Details-to-Open-a-Relay-Account-by-Entity-Type",
           "covers": "sole proprietors, read 2026-11-06"
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/38047970345108-Receiving-a-domestic-wire/",
+          "covers": "standard incoming domestic wires free, updated 2026-08-11"
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/38047992667412-Receiving-an-international-wire/",
+          "covers": "no fee to receive international wires, updated 2026-08-11"
         }
       ]
     },
@@ -537,7 +569,7 @@
       "sources": [
         {
           "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
-          "covers": "plans, fees, APY; international and incoming wires, read 2026-11-06"
+          "covers": "plans, fees, APY; international and incoming wires, read 2026-11-06; Premier APY read 2026-12-01"
         },
         {
           "url": "https://web.archive.org/web/20250313054029/https://www.bluevine.com/business-checking/plans-and-pricing",
@@ -557,11 +589,23 @@
         },
         {
           "url": "https://www.bluevine.com/il/us-business-banking-for-international-owners",
-          "covers": "owners outside the US, read 2026-11-06"
+          "covers": "eligibility: residency in Israel, no SSN, read 2026-12-01"
         },
         {
           "url": "https://www.bluevine.com/help-center/getting-started/how-to-apply-business-checking-account",
-          "covers": "SSN instead of an EIN, read 2026-11-06"
+          "covers": "each owner's SSN at application; SSN instead of an EIN, read 2026-12-01"
+        },
+        {
+          "url": "https://web.archive.org/web/20261028212608/https://www.bluevine.com/business-checking/plans-and-pricing",
+          "covers": "Premier 3.0% APY"
+        },
+        {
+          "url": "https://web.archive.org/web/20261121061136/https://www.bluevine.com/business-checking/plans-and-pricing",
+          "covers": "Premier 3.3% APY"
+        },
+        {
+          "url": "https://www.bluevine.com/us-business-banking-for-international-owners",
+          "covers": "owners in select countries: passport and a US address instead of an SSN, read 2026-12-01"
         }
       ]
     },
@@ -630,6 +674,10 @@
         {
           "url": "https://found.com/legal/fee-schedule-lead",
           "covers": "wire fees by plan, read 2026-11-11"
+        },
+        {
+          "url": "https://web.archive.org/web/20260922093819/http://found.com/legal/fee-schedule-lead",
+          "covers": "wire fees before November: $15, $10 on Pro"
         }
       ]
     },

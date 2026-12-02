@@ -15307,10 +15307,10 @@
       "vendor": "OpenAI",
       "change_type": "pricing_restructured",
       "date": "2026-12-01",
-      "summary": "OpenAI's promotional pricing for gpt-5.6-sol on the OpenAI API ends on November 30, 2026. Until then, gpt-5.6-sol costs $4.00 per million input tokens, $0.40 per million cached input tokens and $20.00 per million output tokens on Standard processing, and $2.00, $0.20 and $10.00 on Flex and Batch. OpenAI has not said what gpt-5.6-sol costs from December 1, 2026. OpenAI's note covers gpt-5.6-sol on the OpenAI API only and says nothing about Azure OpenAI.",
+      "summary": "gpt-5.6-sol Standard input is $5.00 and output $30.00 per 1M tokens on the OpenAI API from December 1, 2026. Promotional prices ended November 30, 2026: input $4.00, cached input $0.40, output $20.00; new cached input is $0.50. Batch and Flex input went from $2.00 to $2.50, cached input from $0.20 to $0.25, and output from $10.00 to $15.00. These prices are for the OpenAI API, not Azure OpenAI.",
       "what_ends": "GPT-5.6 Sol promotional pricing",
       "previous_state": "GPT-5.6 Sol is sold at promotional pricing until November 30, 2026, costing $4.00 per million input tokens and $20.00 per million output tokens on Standard.",
-      "current_state": "OpenAI API pricing page (developers.openai.com/api/docs/pricing, read 2026-11-16): \"GPT-5.6 Sol’s promotional pricing is available until November 30, 2026.\" Standard table: gpt-5.6-sol $4.00 input, $0.40 cached input, $20.00 output per 1M tokens. Flex/Batch table: gpt-5.6-sol $2.00 input, $0.20 cached input, $10.00 output per 1M tokens. OpenAI model page \"GPT-5.6 Sol\" (developers.openai.com/api/docs/models/gpt-5.6-sol, read 2026-11-16): \"GPT-5.6 Sol costs $4 per million input tokens and $20 per million output tokens\" and \"GPT-5.6 Sol’s promotional pricing is available until November 30, 2026.\" Neither page states a gpt-5.6-sol price from December 1, 2026.",
+      "current_state": "OpenAI API pricing page (developers.openai.com/api/docs/pricing, read 2026-12-01 11:15Z): the sentence \"GPT-5.6 Sol’s promotional pricing is available until November 30, 2026.\" is gone. Standard table: gpt-5.6-sol $5.00 input, $0.50 cached input, $30.00 output per 1M tokens. Batch and Flex tables: gpt-5.6-sol $2.50 input, $0.25 cached input, $15.00 output per 1M tokens. OpenAI model page \"GPT-5.6 Sol\" (developers.openai.com/api/docs/models/gpt-5.6-sol, read 2026-12-01): \"Input $5.00\", \"Cached input $0.50\", \"Cache writes $6.25\", \"Output $30.00\" per 1M tokens, with no promotional note. Read 2026-11-16 and 2026-12-01 09:06Z, the pricing page stated the promotional pricing until November 30, 2026: $4.00 input, $0.40 cached input and $20.00 output on Standard, and $2.00, $0.20 and $10.00 on Batch and Flex.",
       "impact": "medium",
       "source_url": "https://developers.openai.com/api/docs/pricing",
       "category": "AI / ML",
@@ -15325,9 +15325,9 @@
       "vendor": "OpenAI",
       "change_type": "product_deprecated",
       "date": "2026-12-11",
-      "summary": "The OpenAI API keeps running. gpt-5 and gpt-5-2025-08-07 are available until December 11, 2026, replaced by gpt-6.1-sol. gpt-5-mini and gpt-5-mini-2025-08-07 are available until December 11, 2026, replaced by gpt-6.1-terra. gpt-5-nano and gpt-5-nano-2025-08-07 are available until December 11, 2026, replaced by gpt-6-luna. gpt-5-pro and gpt-5-pro-2025-10-06 are available until December 11, 2026, replaced by gpt-6.1-sol with reasoning.mode: pro in the Responses API. o3 and o3-2025-04-16 are available until December 11, 2026, replaced by gpt-6.1-sol. o3-pro and o3-pro-2025-06-10 are available until December 11, 2026, replaced by gpt-6.1-sol with reasoning.mode: pro in the Responses API. o3-mini is a different model from o3, and OpenAI shut it down on October 23.",
+      "summary": "The OpenAI API keeps running. gpt-5 and gpt-5-2025-08-07 are available until December 11, 2026, replaced by gpt-6.2-sol. gpt-5-mini and gpt-5-mini-2025-08-07 are available until December 11, 2026, replaced by gpt-6.1-terra. gpt-5-nano and gpt-5-nano-2025-08-07 are available until December 11, 2026, replaced by gpt-6-luna. gpt-5-pro and gpt-5-pro-2025-10-06 are available until December 11, 2026, replaced by gpt-6.2-sol with reasoning.mode: pro in the Responses API. o3 and o3-2025-04-16 are available until December 11, 2026, replaced by gpt-6.2-sol. o3-pro and o3-pro-2025-06-10 are available until December 11, 2026, replaced by gpt-6.2-sol with reasoning.mode: pro in the Responses API. o3-mini is a different model from o3; OpenAI shut it down on October 23 and names gpt-5.6-sol as its replacement.",
       "previous_state": "gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro, with their gpt-5-2025-08-07, gpt-5-mini-2025-08-07, gpt-5-nano-2025-08-07, gpt-5-pro-2025-10-06, o3-2025-04-16 and o3-pro-2025-06-10 snapshots, were callable in the OpenAI API at pay-as-you-go rates.",
-      "current_state": "OpenAI's deprecations page (notice of 2026-06-11, read 2026-11-14) lists December 11, 2026 as the shutdown date of gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro and their snapshots. Its recommended replacements are gpt-6.1-sol for gpt-5 and o3, gpt-6.1-terra for gpt-5-mini, gpt-6-luna for gpt-5-nano, and gpt-6.1-sol with reasoning.mode: pro in the Responses API for gpt-5-pro and o3-pro. Until 2026-11-12 the page named gpt-5.6-sol, gpt-5.6-terra and gpt-5.6-luna.",
+      "current_state": "OpenAI's deprecations page (notice of 2026-06-11, read 2026-12-01) lists December 11, 2026 as the shutdown date of gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro and their snapshots. Its recommended replacements are gpt-6.2-sol for gpt-5 and o3, gpt-6.1-terra for gpt-5-mini, gpt-6-luna for gpt-5-nano, and gpt-6.2-sol with reasoning.mode: pro in the Responses API for gpt-5-pro and o3-pro. Until 2026-12-01 the page named gpt-6.1-sol where it now names gpt-6.2-sol, and until 2026-11-12 it named gpt-5.6-sol, gpt-5.6-terra and gpt-5.6-luna.",
       "impact": "medium",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "category": "AI / ML",
@@ -15335,7 +15335,7 @@
       "recorded_date": "2026-10-10",
       "date_source": "hand_written",
       "listing_effect": "none",
-      "what_ends": "gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro"
+      "what_ends": "OpenAI gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro"
     },
     {
       "vendor": "OpenAI",
@@ -15367,7 +15367,7 @@
       "recorded_date": "2026-10-10",
       "date_source": "hand_written",
       "listing_effect": "none",
-      "what_ends": "whisper-1, the gpt-4o transcription models and /v1/audio/translations"
+      "what_ends": "OpenAI whisper-1, the gpt-4o transcription models and /v1/audio/translations"
     },
     {
       "vendor": "OpenAI",
@@ -15389,9 +15389,9 @@
       "vendor": "OpenAI",
       "change_type": "product_deprecated",
       "date": "2027-04-01",
-      "summary": "The OpenAI API keeps running. The gpt-5.3-codex, gpt-5.1 and gpt-5.4-nano models can be called until April 1, 2027. OpenAI's replacements: gpt-6-sol for gpt-5.3-codex and gpt-5.1; gpt-6-luna for gpt-5.4-nano.",
+      "summary": "The OpenAI API keeps running. The gpt-5.3-codex, gpt-5.1 and gpt-5.4-nano models can be called until April 1, 2027. OpenAI's replacements: gpt-6.2-sol for gpt-5.3-codex and gpt-5.1; gpt-6-luna for gpt-5.4-nano.",
       "previous_state": "gpt-5.3-codex, gpt-5.1 and gpt-5.4-nano were callable in the OpenAI API at pay-as-you-go rates.",
-      "current_state": "OpenAI's deprecations page (notice of 2026-10-01) lists April 1, 2027 as the date the three models are removed from the API.",
+      "current_state": "OpenAI's deprecations page (notice of 2026-10-01, read 2026-12-01) lists April 1, 2027 as the date the three models are removed from the API. Until 2026-12-01 it named gpt-6-sol as the replacement for gpt-5.3-codex and gpt-5.1.",
       "impact": "medium",
       "source_url": "https://developers.openai.com/api/docs/deprecations",
       "category": "AI / ML",
@@ -15399,7 +15399,7 @@
       "recorded_date": "2026-10-10",
       "date_source": "hand_written",
       "listing_effect": "none",
-      "what_ends": "gpt-5.1, gpt-5.3-codex and gpt-5.4-nano"
+      "what_ends": "OpenAI gpt-5.1, gpt-5.3-codex and gpt-5.4-nano"
     },
     {
       "vendor": "Google Gemini API",
@@ -15437,7 +15437,7 @@
       "vendor": "Google Gemini API",
       "change_type": "product_deprecated",
       "date": "2026-12-18",
-      "summary": "The Gemini API keeps running. The text-to-speech preview models gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts and gemini-3.1-flash-tts-preview can be called until December 18, 2026, when Google shuts them down. Google names gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts as the replacement. Google moved this shutdown from an earlier date in November.",
+      "summary": "The Gemini API keeps running. The text-to-speech preview models gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts and gemini-3.1-flash-tts-preview can be called until December 18, 2026, when Google shuts them down. Google names gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts as the replacement. Google moved this shutdown from an earlier date in November. On Google's pricing page, both replacements' paid prices double on January 1, 2027: Standard audio output goes from $9.00 to $18.00 per 1M tokens for gemini-3.8-flash-tts and from $6.00 to $12.00 for gemini-3.8-flash-lite-tts.",
       "previous_state": "gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts and gemini-3.1-flash-tts-preview could be called on the Gemini API.",
       "current_state": "Google's deprecations page lists December 18, 2026 as the shutdown date for gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts and gemini-3.1-flash-tts-preview (replacement gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts).",
       "impact": "low",
@@ -17673,7 +17673,7 @@
       "recorded_date": "2026-10-14",
       "date_source": "vendor_page",
       "listing_effect": "none",
-      "what_ends": "gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini"
+      "what_ends": "OpenAI gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini"
     },
     {
       "vendor": "Browser Use",
@@ -18707,9 +18707,9 @@
       "vendor": "Google Gemini API",
       "change_type": "pricing_restructured",
       "date": "2027-01-01",
-      "summary": "Gemini 3.8 Flash and Gemini 3.6 Flash on the Gemini API have introductory pricing through December 31, 2026 on Google AI Studio and Gemini Enterprise Agent Platform. Standard input is $0.75 per million tokens through December 31, 2026, then $1.50 from January 1, 2027. Output is $3.75 then $7.50. Batch and Flex input is $0.375 then $0.75, output $1.875 then $3.75. Priority input is $1.35 then $2.70, output $6.75 then $13.50. The Free tier stays free of charge.",
-      "previous_state": "Gemini 3.8 Flash and Gemini 3.6 Flash, paid tier, per 1M tokens, through December 31, 2026 (introductory pricing): Standard $0.75 input, $3.75 output, $0.075 context caching; Batch and Flex $0.375 input, $1.875 output; Priority $1.35 input, $6.75 output.",
-      "current_state": "From January 1, 2027: Standard $1.50 input, $7.50 output, $0.15 context caching; Batch and Flex $0.75 input, $3.75 output; Priority $2.70 input, $13.50 output. On the Free tier, input and output stay free of charge.",
+      "summary": "Google doubles the paid-tier prices of six Gemini API models: Gemini 3.8 Flash, Gemini 3.6 Flash, Gemini 3.8 Flash TTS, Gemini 3.8 Flash-Lite TTS, Gemini Robotics ER 2 Preview, Gemini Robotics ER 2 Streaming Preview. Gemini 3.8 Flash and Gemini 3.6 Flash Standard input is $0.75 per million tokens through December 31, 2026, then $1.50 from January 1, 2027, and output $3.75 then $7.50. Their Batch and Flex input is $0.375 then $0.75, output $1.875 then $3.75. Their Priority input is $1.35 then $2.70, output $6.75 then $13.50. Gemini 3.8 Flash TTS Standard text input is $0.50 then $1.00, audio output $9.00 then $18.00. Gemini 3.8 Flash-Lite TTS Standard text input is $0.50 then $1.00, audio output $6.00 then $12.00. Gemini Robotics ER 2 Preview Standard input is $1.00 then $2.00, output $5.00 then $10.00. Gemini Robotics ER 2 Streaming Preview Standard input is $1.00 then $2.00, output $5.00 then $10.00. Their Batch, Flex and Priority prices, where Google offers them, double on the same date. The Free tier stays free of charge.",
+      "previous_state": "Paid tier, per 1M tokens, through December 31, 2026. Gemini 3.8 Flash and Gemini 3.6 Flash: Standard $0.75 input, $3.75 output, $0.075 context caching; Batch and Flex $0.375 input, $1.875 output; Priority $1.35 input, $6.75 output. Gemini 3.8 Flash TTS: Standard $0.50 text input, $9.00 audio output; Batch and Flex $0.25 and $4.50; Priority $0.90 and $16.20. Gemini 3.8 Flash-Lite TTS: Standard $0.50 text input, $6.00 audio output; Batch and Flex $0.25 and $3.00; Priority $0.90 and $10.80. Gemini Robotics ER 2 Preview: Standard $1.00 input, $5.00 output, $0.10 context caching; Batch $0.50 input, $2.50 output. Gemini Robotics ER 2 Streaming Preview: Standard $1.00 input, $5.00 output.",
+      "current_state": "Paid tier, per 1M tokens, from January 1, 2027. Gemini 3.8 Flash and Gemini 3.6 Flash: Standard $1.50 input, $7.50 output, $0.15 context caching; Batch and Flex $0.75 input, $3.75 output; Priority $2.70 input, $13.50 output. Gemini 3.8 Flash TTS: Standard $1.00 text input, $18.00 audio output; Batch and Flex $0.50 and $9.00; Priority $1.80 and $32.40. Gemini 3.8 Flash-Lite TTS: Standard $1.00 text input, $12.00 audio output; Batch and Flex $0.50 and $6.00; Priority $1.80 and $21.60. Gemini Robotics ER 2 Preview: Standard $2.00 input, $10.00 output, $0.20 context caching; Batch $1.00 input, $5.00 output. Gemini Robotics ER 2 Streaming Preview: Standard $2.00 input, $10.00 output. On the Free tier, input and output stay free of charge.",
       "impact": "medium",
       "source_url": "https://aistudio.google.com/docs/pricing",
       "category": "AI / ML",
@@ -19229,7 +19229,7 @@
       "recorded_date": "2026-11-11",
       "date_source": "vendor_page",
       "listing_effect": "none",
-      "what_ends": "gpt-image-2",
+      "what_ends": "OpenAI gpt-image-2",
       "announced_on": "2026-11-10"
     },
     {
@@ -19246,7 +19246,7 @@
       "recorded_date": "2026-11-11",
       "date_source": "vendor_page",
       "listing_effect": "none",
-      "what_ends": "gpt-5.5-cyber-preview",
+      "what_ends": "OpenAI gpt-5.5-cyber-preview",
       "announced_on": "2026-11-05"
     },
     {
@@ -20819,11 +20819,11 @@
       "change_type": "product_deprecated",
       "date": "2026-11-25",
       "date_source": "vendor_page",
-      "summary": "Cursor keeps running, and models from Anthropic, Google, Meta and Grok stay available. The November 25 date has passed, but neither OpenAI nor Cursor has said OpenAI's models left Cursor. OpenAI extended Cursor's access to its models through November 25, 2026, after moving its November 12 cutoff. Neither company has said whether that access continues after November 25. Cursor's models page still listed GPT-5.6 Sol, GPT-5.6 Terra and GPT-5.6 Luna when we read it on November 26. OpenAI is ending its contract to supply models to Cursor and gives Cursor no newer models. OpenAI says Cursor users can keep using OpenAI models in Cursor's local Chat and Agent with their own OpenAI API key, billed by OpenAI, but not in Tab, Auto, Cloud Agents, Automations, the Cursor CLI or Cursor's API.",
+      "summary": "Cursor, renamed Grok Build on November 30, 2026, keeps running, and models from Anthropic, Google, Meta and Grok stay available. On December 1, 2026, Grok Build's models page listed no OpenAI model and no longer named OpenAI among the model providers it supports; on November 30 it listed GPT-5.6 Sol, GPT-5.6 Terra and GPT-5.6 Luna. OpenAI extended Cursor's access through November 25, 2026, and neither company has announced whether it continues. With your own OpenAI API key, billed by OpenAI, OpenAI's standard non-reasoning chat models work in local Chat and Agent, but not in Tab, Auto, Cloud Agents, Automations, the CLI or the API.",
       "what_ends": "OpenAI's models in Cursor",
       "listing_effect": "none",
       "previous_state": "Cursor offered OpenAI's models alongside models from Anthropic, Google and others, with no announced end.",
-      "current_state": "OpenAI, \"Our decision on Cursor following its acquisition by SpaceX\" (openai.com, August 28, 2026, read 2026-11-17): \"Today, we notified SpaceX that we intend to wind down our contract providing OpenAI models to Cursor, with a proposed shutoff date of November 12, 2026.\" \"we've decided to hold the contract cancellation to the latest date we can while not providing future models to Cursor.\" Its update of November 12, 2026: \"We've temporarily extended Cursor's access to our models beyond November 12. We will provide updates as available.\" Cursor's Community Support Engineer on Cursor's forum, November 16, 2026: \"As a result of productive ongoing discussions, OpenAI has extended access to its models in Cursor through November 25. We'll share more updates ahead of November 25 on ongoing access.\" Cursor staff in the same thread, August 29, 2026: \"Models from Anthropic, Google, Meta, and Grok will all continue to be offered through direct partnership.\" cursor.com/docs/models-and-pricing (read 2026-11-26) lists GPT-5.6 Sol, GPT-5.6 Terra and GPT-5.6 Luna and no GPT-6 model. Read 2026-11-26, Cursor's forum thread has no staff post after November 16 and OpenAI's post has no update after November 12. OpenAI, \"Using OpenAI models in Cursor\" (help.openai.com, read 2026-11-26): \"Bring your own OpenAI API key — continue using OpenAI models in Cursor’s local Chat and Agent features, billed at OpenAI API prices.\" \"Cursor doesn’t support “Bring your own key” in Cursor Tab, Auto, Cloud or Background Agents, Automations, the Cursor CLI, or Cursor’s API and SDK.\" cursor.com/help/models-and-usage/api-keys (read 2026-11-26), for OpenAI keys: \"Standard, non-reasoning chat models. The model picker shows which OpenAI models are available.\"",
+      "current_state": "OpenAI, \"Our decision on Cursor following its acquisition by SpaceX\" (openai.com, August 28, 2026, read 2026-11-17): \"Today, we notified SpaceX that we intend to wind down our contract providing OpenAI models to Cursor, with a proposed shutoff date of November 12, 2026.\" \"we've decided to hold the contract cancellation to the latest date we can while not providing future models to Cursor.\" Its update of November 12, 2026: \"We've temporarily extended Cursor's access to our models beyond November 12. We will provide updates as available.\" Cursor's Community Support Engineer on Cursor's forum, November 16, 2026: \"As a result of productive ongoing discussions, OpenAI has extended access to its models in Cursor through November 25. We'll share more updates ahead of November 25 on ongoing access.\" Cursor staff in the same thread, August 29, 2026: \"Models from Anthropic, Google, Meta, and Grok will all continue to be offered through direct partnership.\" cursor.com/docs/models-and-pricing (read 2026-11-26) lists GPT-5.6 Sol, GPT-5.6 Terra and GPT-5.6 Luna and no GPT-6 model. Read 2026-11-26, Cursor's forum thread has no staff post after November 16 and OpenAI's post has no update after November 12. OpenAI, \"Using OpenAI models in Cursor\" (help.openai.com, read 2026-11-26): \"Bring your own OpenAI API key — continue using OpenAI models in Cursor’s local Chat and Agent features, billed at OpenAI API prices.\" \"Cursor doesn’t support “Bring your own key” in Cursor Tab, Auto, Cloud or Background Agents, Automations, the Cursor CLI, or Cursor’s API and SDK.\" cursor.com/help/models-and-usage/api-keys (read 2026-11-26), for OpenAI keys: \"Standard, non-reasoning chat models. The model picker shows which OpenAI models are available.\" Grok Build's models and pricing page (docs.grok.com/build/agents-window/models-and-pricing; cursor.com/docs/models-and-pricing redirects there), read 2026-12-01: \"Grok Build supports frontier models from Anthropic, Google, SpaceXSI, and more.\" \"Third-party models like Claude and Gemini aren't part of the included pool.\" It lists no OpenAI model. The same page on 2026-11-30 (cursor.com/docs/models-and-pricing, Internet Archive capture 20261130164541): \"Cursor supports frontier models from OpenAI, Anthropic, Google, SpaceXSI, and more.\" \"Third-party models like Claude, GPT, and Gemini aren't part of the included pool.\" It listed GPT-5.6 Sol, GPT-5.6 Terra and GPT-5.6 Luna. docs.grok.com/build/agents-window/help/models-and-usage/api-keys, where cursor.com's API key page now redirects, read 2026-12-01: \"OpenAI: Standard, non-reasoning chat models. The model picker shows which OpenAI models are available.\" Read 2026-12-01, OpenAI's post has no update after November 12 and Cursor's forum thread no staff post after November 16.",
       "impact": "low",
       "source_url": "https://forum.cursor.com/t/i-heard-openai-is-about-to-cut-off-gpt-access-for-cursor-is-this-true/169876/58",
       "category": "AI Coding",
@@ -21079,7 +21079,7 @@
       "change_type": "product_deprecated",
       "date": "2027-05-23",
       "date_source": "vendor_page",
-      "summary": "Amazon Bedrock removes Claude Opus 4.5 on May 23, 2027, and requests to it on Bedrock fail after that date. It has been Legacy on Bedrock since November 23, 2026. New customers cannot use it. Existing customers may lose access after 15 days of inactivity. Public extended access starts February 23, 2027; Bedrock says to expect higher prices set by Anthropic. Anthropic's own Claude API retires it on January 22, 2027. Bedrock's dates apply only to Bedrock.",
+      "summary": "Amazon Bedrock removes Claude Opus 4.5 on May 23, 2027, and requests to it on Bedrock fail after that date. New customers have not been able to use Claude Opus 4.5 on Bedrock since November 23, 2026, when it became Legacy. Existing customers may lose access after 15 days of inactivity. Public extended access starts February 23, 2027; Bedrock says to expect higher prices set by Anthropic. Anthropic's own Claude API retires it on January 22, 2027. Bedrock's dates apply only to Bedrock.",
       "what_ends": "Claude Opus 4.5 on Amazon Bedrock",
       "previous_state": "Claude Opus 4.5 can be called on Amazon Bedrock as a Legacy model, closed to new customers.",
       "current_state": "Amazon Bedrock User Guide, \"Model lifecycle (Legacy)\" (read 2026-11-24): Claude Opus 4.5, anthropic.claude-opus-4-5-20251101-v1:0, in 33 Regions including us-east-1, us-west-2 and eu-west-1: Legacy date November 23, 2026, EOL date May 23, 2027, public extended access from February 23, 2027. \"Model lifecycle dates on this page are specific to Amazon Bedrock and may differ from dates published by model providers (such as Anthropic or Cohere). For Amazon Bedrock usage, only the dates on this page apply.\" \"New customers can't use Legacy models and existing customers may lose access to Legacy models after 15 days of inactivity.\" \"During this public extended access period, active users of a Legacy model can continue to use it until the EOL date (for a minimum of 3 months), but you should expect higher pricing, which will be set by the model provider.\" \"On, or soon after the EOL date, the model is no longer available for use in all AWS Regions and requests made to this version will fail, unless there is a private arrangement between you and the provider for continued access.\" Anthropic's model deprecations page (read 2026-11-24) retires claude-opus-4-5-20251101 on the Claude API on January 22, 2027.",
@@ -21129,7 +21129,7 @@
       "change_type": "product_deprecated",
       "date": "2027-04-30",
       "date_source": "vendor_page",
-      "summary": "AWS ends support for the Amazon Q Developer IDE plugins and paid subscriptions on April 30, 2027, and points IDE users to Kiro. New Free Tier accounts and new subscriptions have been blocked since May 15, 2026, while existing subscriptions can still add users. Amazon Q Developer in the AWS Console, the documentation site, the mobile app and chat apps continues.",
+      "summary": "AWS ends support for the Amazon Q Developer IDE plugins and paid subscriptions on April 30, 2027, and points IDE users to Kiro. New Free Tier accounts and new subscriptions have been blocked since May 15, 2026. Existing subscriptions can still add users. Amazon Q Developer in the AWS Console, the documentation site, the mobile app and chat apps continues.",
       "what_ends": "Amazon Q Developer IDE plugins and paid subscriptions",
       "listing_effect": "narrows",
       "previous_state": "Amazon Q Developer was open to new users with a Free Tier and a $19 Pro Tier in the IDE plugins and CLI, with no announced end.",
@@ -21288,6 +21288,23 @@
       "alternatives": [],
       "recorded_date": "2026-11-26",
       "date_source": "hand_written"
+    },
+    {
+      "vendor": "OpenAI",
+      "change_type": "product_deprecated",
+      "date": "2027-06-01",
+      "summary": "The OpenAI API keeps running. The gpt-realtime-2 and gpt-live-1 models can be called until June 1, 2027. OpenAI's replacement for gpt-realtime-2 is gpt-realtime-2.1, and for gpt-live-1 it is gpt-live-1.1. gpt-live-1.1 is priced the same as gpt-live-1, $0.05 a minute active and $0.02 on standby.",
+      "previous_state": "gpt-realtime-2 and gpt-live-1 were callable in the OpenAI API, with no shutdown date. OpenAI's pricing page listed gpt-live-1 and gpt-live-1.1 at $0.05 a minute active and $0.02 a minute on standby (read 2026-11-30).",
+      "current_state": "OpenAI's deprecations page (notice of 2026-12-01) gives June 1, 2027 as the shutdown date for gpt-realtime-2, recommended replacement gpt-realtime-2.1, and for gpt-live-1, recommended replacement gpt-live-1.1. They can be called until then. OpenAI's pricing page lists gpt-live-1.1 at $0.05 a minute active and $0.02 a minute on standby and no longer lists gpt-live-1 (read 2026-12-01).",
+      "impact": "medium",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "category": "AI / ML",
+      "alternatives": [],
+      "recorded_date": "2026-12-01",
+      "date_source": "vendor_page",
+      "listing_effect": "none",
+      "what_ends": "OpenAI gpt-realtime-2 and gpt-live-1",
+      "announced_on": "2026-12-01"
     },
     {
       "vendor": "GitHub Copilot",
@@ -21500,6 +21517,20 @@
       "category": "AI / ML",
       "alternatives": [],
       "recorded_date": "2026-11-30",
+      "date_source": "vendor_page"
+    },
+    {
+      "vendor": "Pollinations.AI",
+      "change_type": "limits_reduced",
+      "date": "2026-12-01",
+      "summary": "On December 1, 2026, Pollinations limited accounts that have never bought a credit pack of $2 or more to 5 paid requests at once across all keys. A request over the limit gets HTTP 429. The first credit pack of $2 or more removes the limit for good. Quest rewards do not remove it. Free models are not counted.",
+      "previous_state": "Before December 1, 2026, an account could run any number of paid requests at once, limited only by its balance.",
+      "current_state": "\"Adds a limit of 5 paid requests at once per account (all keys together) until the account has one completed Stripe pack purchase of $2 or more. Polar, app earnings and Quest rewards do not lift it.\" (pull request 20962, merged 2026-12-01 10:56:40 UTC). shared/billing/wallet-holds.ts on main (read 2026-12-02): \"export const UNPAID_REQUESTS_AT_ONCE = 5;\" and \"free models hold none and are not counted\". The enter.pollinations.ai dashboard (read 2026-12-02): \"This account is at its concurrent paid request limit. Wait for a request to finish, or buy a credit pack ($2 or more) to remove this limit for good.\"",
+      "source_url": "https://github.com/pollinations/pollinations/pull/20962",
+      "impact": "medium",
+      "category": "AI / ML",
+      "alternatives": [],
+      "recorded_date": "2026-12-02",
       "date_source": "vendor_page"
     },
     {
@@ -21744,6 +21775,244 @@
       "category": "AI / ML",
       "alternatives": [],
       "recorded_date": "2026-11-30"
+    },
+    {
+      "vendor": "Browser Use",
+      "change_type": "pricing_restructured",
+      "date": "2026-11-13",
+      "date_source": "hand_written",
+      "summary": "Browser Use raised its cloud browser price to $0.06 per hour for accounts created from November 13, 2026. Projects created earlier, or owned by an account created before that date, keep $0.02 per hour for US browsers, and their EU browsers cost $0.06. The one-time $1 signup credit is unchanged but now pays for about 16 browser hours instead of 50.",
+      "tier": "Free Credits",
+      "tier_direction": "narrowed",
+      "previous_state": "\"$0.02 / hour\" for browsers (browser-use.com/pricing, Internet Archive capture of 2026-11-04 06:13 UTC)",
+      "current_state": "\"$0.06 per browser hour\" and \"Was your project, or the account that owns it, created before 13 November 2026, 05:30 UTC? Its browsers in the US keep $0.02 / hour. Browsers in the EU are $0.06 / hour.\" (browser-use.com/pricing, read 2026-12-01)",
+      "impact": "medium",
+      "source_url": "https://browser-use.com/pricing",
+      "category": "Browser Automation",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-11-30",
+      "archive_check": {
+        "checked": "2026-11-30",
+        "outcome": "vendor_changed",
+        "brackets": [
+          {
+            "last_old": "2026-11-04",
+            "first_new": "2026-11-14",
+            "last_old_capture": "https://web.archive.org/web/20261104061350/https://browser-use.com/pricing",
+            "first_new_capture": "https://web.archive.org/web/20261114042340/https://browser-use.com/pricing"
+          }
+        ]
+      }
+    },
+    {
+      "vendor": "Clockify",
+      "change_type": "limits_reduced",
+      "date": "2026-04-21",
+      "date_source": "hand_written",
+      "summary": "By April 21, 2026, Clockify cut its Free plan from unlimited users to up to 5 active users, including the owner. Kiosk, billable hours, shared reports, project time estimates and CSV/Excel report export moved to paid plans. The Free plan allows 30 API requests per hour, up to 3 webhooks per workspace, and reports with a date range of up to 31 days. All projects on the Free plan are public.",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "\"FREE Time Tracking $ 0 for unlimited number of users\" (clockify.me/pricing, Internet Archive capture of 2026-03-13 00:34 UTC)",
+      "current_state": "\"You can track as much time as you want and invite up to 4 people for free.\" (clockify.me/pricing FAQ, Internet Archive capture of 2026-04-21 16:57 UTC). Today the plan card says \"FREE Time Tracking $ 0 For up to 5 users\" (clockify.me/pricing, read 2026-12-01). Clockify's help page \"Updates to Clockify Free plan\" (read 2026-12-01): \"User Limit: 5 active users (including the Owner and active members).\" CAKE.com's press release of April 21, 2026: \"The Free plan will support up to 5 users.\"",
+      "impact": "medium",
+      "source_url": "https://clockify.me/help/administration/billing/updates-to-clockify-free-plan",
+      "category": "Project Management",
+      "alternatives": [],
+      "recorded_date": "2026-12-01",
+      "archive_check": {
+        "checked": "2026-11-30",
+        "outcome": "vendor_changed",
+        "brackets": [
+          {
+            "last_old": "2026-03-13",
+            "first_new": "2026-04-21",
+            "last_old_capture": "https://web.archive.org/web/20260313003408/https://clockify.me/pricing",
+            "first_new_capture": "https://web.archive.org/web/20260421165716/https://clockify.me/pricing"
+          }
+        ]
+      }
+    },
+    {
+      "vendor": "Azure",
+      "change_type": "product_deprecated",
+      "date": "2027-03-31",
+      "summary": "Microsoft retires Agents (classic) in Microsoft Foundry Agent Service on March 31, 2027. They are deprecated now. Microsoft's replacement is the new agents in the generally available Foundry Agent Service, which use conversations and responses in place of threads and runs. Microsoft's migration tool moves agent definitions and code but not past runs, threads or messages.",
+      "what_ends": "Microsoft Foundry Agents (classic)",
+      "previous_state": "Users can still run classic agents in Microsoft Foundry Agent Service.",
+      "current_state": "Microsoft Learn, \"What's new in Foundry Agent Service (classic)\" (last updated 2026-09-11, read 2026-12-01): \"Agents (classic) are now deprecated and will be retired on March 31, 2027. Use the new agents in the generally available Microsoft Foundry Agents Service. Follow the migration guide to update your workloads.\" \"Migrate to the new agents developer experience\" (last updated 2026-10-06, read 2026-12-01): \"The tool migrates code constructs such as agent definitions, thread creation, message creation, and run creation. It doesn't migrate state data like past runs, threads, or messages.\"",
+      "impact": "medium",
+      "source_url": "https://learn.microsoft.com/en-us/azure/foundry-classic/agents/whats-new",
+      "category": "AI / ML",
+      "alternatives": [],
+      "recorded_date": "2026-12-01",
+      "date_source": "vendor_page",
+      "listing_effect": "none"
+    },
+    {
+      "vendor": "Mistral AI",
+      "change_type": "product_deprecated",
+      "date": "2026-12-31",
+      "date_source": "vendor_page",
+      "summary": "Mistral retires Codestral (codestral-2508, codestral-latest) on December 31, 2026. Mistral has deprecated it and names no replacement. Codestral Embed (codestral-embed-2505) is not affected.",
+      "what_ends": "Mistral Codestral (codestral-2508, codestral-latest)",
+      "listing_effect": "none",
+      "previous_state": "Codestral (codestral-2508) was a current Mistral API model at $0.30 per million input tokens and $0.90 per million output tokens.",
+      "current_state": "Mistral's models page lists Codestral (codestral-2508, codestral-latest) under \"Deprecated & retired models\" with a deprecation date of Nov 30, 2026, a retirement date of Dec 31, 2026 and no alternative (docs.mistral.ai/models, read 2026-12-01). The model page: \"This model is deprecated since November 30, 2026.\" Mistral's pricing page no longer lists Codestral.",
+      "impact": "medium",
+      "source_url": "https://docs.mistral.ai/models/codestral-25-08",
+      "category": "AI / ML",
+      "alternatives": [],
+      "recorded_date": "2026-12-01"
+    },
+    {
+      "vendor": "Zapier",
+      "change_type": "pricing_model_change",
+      "date": "2026-12-01",
+      "summary": "Starting December 1, 2026, at 17:00 UTC, Next Gen Zaps and Zapier SDK calls use tasks. Every plan is affected, including the Free plan with 100 tasks per month. Each app action, external call, and inbox-lease trigger uses 1 task. The trigger that starts a Next Gen Zap, failed actions and calls, and Zapier Tables, Zapier Forms, and Storage by Zapier use no tasks.",
+      "previous_state": "Before December 1, 2026, Next Gen Zaps and Zapier SDK calls used no tasks.",
+      "current_state": "Zapier's help article \"How Next Gen Zaps and the Zapier SDK are billed\" (updated November 24, 2026; read 2026-12-01): \"Starting December 1, 2026, at 12 pm ET (17:00 UTC), your Next Gen Zaps and Zapier SDK calls use tasks. Next Gen Zaps are free until then, and the free period ends for all customers at once.\" \"Each app action and each external call uses 1 task.\" \"Each inbox-lease trigger in a Next Gen Zap's code uses 1 task. The trigger that starts the Next Gen Zap stays free.\" \"Free By Zapier apps, such as Zapier Tables, Zapier Forms, and Storage by Zapier, are free everywhere.\" \"All of this usage counts toward your plan's task limit\".",
+      "impact": "medium",
+      "source_url": "https://help.zapier.com/hc/en-us/articles/49965546559117-How-Next-Gen-Zaps-and-the-Zapier-SDK-are-billed",
+      "category": "Workflow Automation",
+      "alternatives": [],
+      "recorded_date": "2026-12-01",
+      "date_source": "vendor_page",
+      "announced_on": "2026-10-30"
+    },
+    {
+      "vendor": "Cursor",
+      "change_type": "rebranded",
+      "date": "2026-11-30",
+      "date_source": "vendor_page",
+      "summary": "Cursor was renamed Grok Build on November 30, 2026. Plans and prices did not change, and the editor and agent sessions keep working. From December 7, 2026, tag @Build instead of @Cursor in Slack, GitHub, Linear and Jira.",
+      "previous_state": "Cursor, an AI code editor owned by SpaceX since August 2026 and sold as part of The X Subscription (cursor.com/docs/models-and-pricing, Internet Archive capture 20261130164541: \"Cursor is sold as part of The X Subscription, one subscription for Grok, Cursor, and X.\")",
+      "current_state": "\"Today, we’re bringing SpaceXSI’s and Cursor’s AI coding products together under one name: Grok Build.\" \"Cursor becomes the Grok Build desktop app, with improved performance and new features to help teams collaborate.\" \"If you currently tag @Cursor in Slack, GitHub, Linear, Jira, or other apps, switch to @Build starting December 7.\" (grok.com/news/cursor-is-now-grok-build, November 30, 2026, read 2026-12-01). cursor.com, read 2026-12-01: \"Cursor is now Grok Build.\" cursor.com/pricing redirects to grok.com/pricing, which lists the Free, Plus, Premium, Super and Ultra plans at the prices Cursor has charged since 2026-10-12.",
+      "impact": "low",
+      "source_url": "https://grok.com/news/cursor-is-now-grok-build",
+      "category": "AI Coding",
+      "alternatives": [],
+      "recorded_date": "2026-12-01"
+    },
+    {
+      "vendor": "Stripe",
+      "change_type": "product_deprecated",
+      "date": "2027-01-11",
+      "summary": "From January 11, 2027, Stripe MCP (mcp.stripe.com) stops accepting full-access secret keys and restricted API keys that are not agent API keys. A request with one of those keys gets a 401 response with an OAuth discovery challenge. Interactive MCP clients should connect with OAuth, and agents that cannot use OAuth need an agent API key with only the permissions they use. An OAuth session lasts at most 14 days from the first authorization. For connected accounts, Stripe MCP does not support OAuth, so use an agent API key for the platform.",
+      "what_ends": "Stripe MCP access with secret keys and non-agent restricted API keys",
+      "previous_state": "Stripe MCP (mcp.stripe.com) accepts full-access secret keys and restricted API keys as bearer tokens, as well as OAuth and agent API keys.",
+      "current_state": "docs.stripe.com/mcp, \"Update API key authentication before January 11, 2027\" (read 2026-11-23 and 2026-12-01): \"Starting January 11, 2027, Stripe MCP will no longer accept full-access secret keys or non-agent restricted API keys. Migrate to an agent API key or reconnect with OAuth before that date. Requests using an unsupported key receive a `401` response with an OAuth discovery challenge.\" \"Use OAuth for interactive MCP clients.\" \"For autonomous clients that can't use OAuth, create an agent API key with only the permissions the client needs.\" \"OAuth refresh tokens expire after 14 days, and refreshing tokens doesn't extend the session beyond 14 days from your initial authorization.\" \"MCP doesn't support OAuth when acting on behalf of connected accounts. Instead, authenticate with an agent API key for your platform.\"",
+      "impact": "medium",
+      "source_url": "https://docs.stripe.com/mcp",
+      "category": "Payments",
+      "alternatives": [],
+      "recorded_date": "2026-12-01",
+      "date_source": "vendor_page",
+      "listing_effect": "none"
+    },
+    {
+      "vendor": "AWS Amplify",
+      "change_type": "new_free_tier",
+      "date": "2026-11-30",
+      "date_source": "vendor_page",
+      "summary": "On November 30, 2026, AWS relaunched Amplify: hosting, a serverless PostgreSQL database, authentication and a data API under one monthly plan. The Basic plan is $0 a month with no time limit for up to 25 apps and 2 backends. Resources pause at their allowances instead of billing. Pro is $20 a month.",
+      "tier": "Basic",
+      "tier_direction": "widened",
+      "previous_state": "Amplify Hosting charged per use, for example $0.01 per build minute and $0.15 per GB served. It had no ongoing free plan. Its free allowances lasted 12 months on the older AWS Free Tier. Accounts created from July 15, 2025 get Free Tier credits.",
+      "current_state": "AWS News Blog, \"AWS builds new paths from idea to app for developers\" (November 30, 2026): \"Today, we announced the new AWS Amplify, which takes an app from code to a live URL in under a minute.\" and \"The Basic plan is $0 per month with no time limit.\" aws.amazon.com/amplify/pricing/, read 2026-12-02: \"Start on the Basic plan for $0 a month, with up to 25 apps and 2 backends. Basic includes hosting, a PostgreSQL database, auth, and a data API. When you use up an allowance, that resource pauses until next month, so Basic never costs you anything.\" The Internet Archive's capture of that page on 2026-10-27 shows per-use pricing (\"$0.01 per minute\" for builds, \"$0.15 per GB served\") and free allowances \"Free for 12 months\" with the AWS Free Tier.",
+      "impact": "medium",
+      "source_url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+      "category": "Cloud Hosting",
+      "alternatives": [],
+      "recorded_date": "2026-12-02"
+    },
+    {
+      "vendor": "Zapier",
+      "change_type": "pricing_model_change",
+      "date": "2027-01-05",
+      "summary": "From January 5, 2027, at 12 pm ET (17:00 UTC), each successful Zapier MCP tool call uses 1 task from the plan's allowance, including the Free plan's 100 tasks a month. Failed calls use no tasks. Calls have used no tasks since November 23, 2026, and used 2 tasks each before that.",
+      "previous_state": "Until November 23, 2026, each successful tool call used 2 tasks. From then until January 5, 2027, at 12 pm ET, tool calls use no tasks.",
+      "current_state": "Zapier's MCP docs, \"Usage and billing\" (read 2026-12-02): \"From November 23, 2026, at 12 pm ET until January 5, 2027, at 12 pm ET, successful tool calls through your MCP server use no tasks. Starting January 5, 2027, at 12 pm ET, each successful tool call uses 1 task.\" \"Tool calls that fail do not consume tasks.\" zapier.com/pricing in the Internet Archive's capture of 2026-11-22 00:51 UTC: \"One MCP tool call uses two tasks from your Zapier plan's quota.\"",
+      "impact": "medium",
+      "source_url": "https://docs.zapier.com/mcp/usage",
+      "category": "Workflow Automation",
+      "alternatives": [],
+      "recorded_date": "2026-12-02",
+      "date_source": "vendor_page"
+    },
+    {
+      "vendor": "WhatsApp Business Platform",
+      "change_type": "pricing_restructured",
+      "date": "2027-01-01",
+      "summary": "From January 1, 2027, Meta's USD rates for WhatsApp messages change for India (marketing $0.009, down from $0.0118; utility, authentication and service $0.0012, down from $0.0014), Indonesia (marketing $0.0327, down from $0.0411; utility, authentication and service $0.0199, down from $0.025) and Colombia (utility, authentication and service $0.002, up from $0.0008). Other USD rates stay the same. On the INR rate card, rates for messages to India do not change and rates for messages to every other market rise. On the IDR rate card, rates for messages to Indonesia do not change and rates for messages to every other market rise.",
+      "tier": "Free",
+      "tier_direction": "unchanged",
+      "previous_state": "Meta's USD rate card effective October 1, 2026: India marketing $0.0118, utility, authentication and service $0.0014; Indonesia marketing $0.0411, utility, authentication and service $0.025; Colombia marketing $0.0125, utility, authentication and service $0.0008.",
+      "current_state": "Meta's WhatsApp pricing page (read 2026-12-02): \"Effective January 1, 2027, at 12am by WhatsApp Business Account timezone – The rate updates below apply.\" \"USD rate card: Rates decrease for messages to India and Indonesia.\" \"INR rate card: No change to rates for messages to India in INR. For messages to all other markets, rates increase.\" \"IDR rate card: No change to rates for messages to Indonesia in IDR. For messages to India, marketing rates decrease and other message categories' rates increase. For messages to all other markets, rates increase.\" \"Colombia: Higher utility, authentication and service rates\". Its USD rate card effective January 1, 2027: India $0.009 marketing and $0.0012 utility, authentication and service; Indonesia $0.0327 and $0.0199; Colombia $0.0125 and $0.002.",
+      "impact": "medium",
+      "source_url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/",
+      "category": "Messaging",
+      "alternatives": [],
+      "recorded_date": "2026-12-02",
+      "date_source": "vendor_page"
+    },
+    {
+      "vendor": "Zoho Campaigns",
+      "change_type": "limits_reduced",
+      "date": "2026-12-02",
+      "date_source": "hand_written",
+      "summary": "By December 2, 2026, Zoho Campaigns' Forever Free plan allowed up to 500 contacts and 2,000 emails a month. On November 4, 2026, the home page said the free plan allowed 2,000 contacts and 6,000 emails a month. On November 21, 2026, it said 2,000 contacts and 2,000 emails a month.",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "Email marketing: the Forever Free plan allows up to 2,000 contacts and 6,000 emails a month. Zoho's pricing FAQ gives the 6,000 emails as an example of 3 campaigns sent to 2,000 contacts.",
+      "current_state": "\"Start with the forever free plan for up to 500 contacts and 2,000 emails per month.\" (zoho.com/campaigns, read 2026-12-02). zoho.com/campaigns/pricing.html's Free card (read 2026-12-02): \"Up to 500 contacts Send 2,000 emails/month\". The same home page sentence read \"up to 2,000 contacts and 6,000 emails per month\" in the Internet Archive's capture of 2026-11-04 20:39 UTC and \"up to 2,000 contacts and 2,000 emails per month\" in its capture of 2026-11-21 21:36 UTC.",
+      "impact": "high",
+      "source_url": "https://zoho.com/campaigns",
+      "category": "Email",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-02",
+      "archive_check": {
+        "checked": "2026-12-02",
+        "outcome": "vendor_changed",
+        "brackets": [
+          {
+            "last_old": "2026-11-04",
+            "first_new": null,
+            "last_old_capture": "https://web.archive.org/web/20261104203913/https://www.zoho.com/campaigns/",
+            "first_new_capture": null
+          }
+        ]
+      }
+    },
+    {
+      "vendor": "Zuplo",
+      "change_type": "restriction",
+      "date": "2026-12-02",
+      "date_source": "hand_written",
+      "summary": "By December 2, 2026, Zuplo had paused self-serve sign-ups for its Free plan while it prepares usage-based pricing. New users can email Zuplo's support team to be set up with a free account. Zuplo says free sign-ups return when usage-based pricing launches. The $25-a-month Builder plan is no longer listed.",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "Free tier includes 100K requests / month. Custom domains are $25/mo for 2 domains (max).",
+      "current_state": "zuplo.com/pricing (read 2026-12-02): \"We're taking the holidays off from self-serve signups so we can scale up with demand and roll out usage-based pricing.\" Its FAQ: \"Can I still sign up for free? Yes, just not by yourself this week. ... Email support@zuplo.com and we'll get you a free account. Free signups come back when usage-based pricing launches.\" The page lists the Free plan as \"back soon\", pay as you go as \"Coming soon\", and Enterprise. In the Internet Archive's capture of 2026-11-18 15:21 UTC the Free plan was open to self-serve sign-up (\"Free forever for ≤ 100K req/mo\", \"Start free\") beside Builder at $25 a month.",
+      "impact": "medium",
+      "source_url": "https://zuplo.com/pricing",
+      "category": "API Gateway",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-02",
+      "archive_check": {
+        "checked": "2026-12-02",
+        "outcome": "vendor_changed",
+        "brackets": [
+          {
+            "last_old": "2026-11-18",
+            "first_new": null,
+            "last_old_capture": "https://web.archive.org/web/20261118152115/https://zuplo.com/pricing",
+            "first_new_capture": null
+          }
+        ]
+      }
     }
   ]
 }

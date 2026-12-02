@@ -22,7 +22,7 @@
   {
     "card_title": "OpenAI DALL·E Model Snapshots",
     "card_date": "2026-05-12",
-    "entry": "OpenAI's dall-e-2 and dall-e-3 in the API, including the image variations endpoint, which supported only dall-e-2 (May 12, completed; this includes POST /v1/images/generations calls that leave out the model parameter, which default to dall-e-2; OpenAI's substitutes are gpt-image-2, gpt-image-1, which shut down on October 23, or gpt-image-1-mini, which shuts down on December 1, and its DALL·E model pages now recommend GPT-Image-2.5 Sunburst)"
+    "entry": "OpenAI's dall-e-2 and dall-e-3 in the API, including the image variations endpoint, which supported only dall-e-2 (May 12, completed; this includes POST /v1/images/generations calls that leave out the model parameter, which default to dall-e-2; OpenAI's substitutes are gpt-image-2, gpt-image-1, which shut down on October 23, or gpt-image-1-mini, which shut down on December 1, and its DALL·E model pages now recommend GPT-Image-2.5 Sunburst)"
   },
   {
     "card_title": "OpenAI Realtime API Beta",
@@ -127,7 +127,7 @@
   {
     "card_title": "Gemini 2.5 Pro, 2.5 Flash and 2.5 Flash-Lite on Gemini Enterprise Agent Platform (formerly Vertex AI)",
     "card_date": "2026-10-20",
-    "entry": "gemini-2.5-pro, gemini-2.5-flash and gemini-2.5-flash-lite on Gemini Enterprise Agent Platform (formerly Vertex AI) (October 20, completed; Google names gemini-3.8-flash; on the Gemini API, gemini-2.5-pro and gemini-2.5-flash run until December 1 and gemini-2.5-flash-lite has no shutdown date)"
+    "entry": "gemini-2.5-pro, gemini-2.5-flash and gemini-2.5-flash-lite on Gemini Enterprise Agent Platform (formerly Vertex AI) (October 20, completed; Google names gemini-3.8-flash; on the Gemini API, gemini-2.5-pro and gemini-2.5-flash ran until December 1 and gemini-2.5-flash-lite has no shutdown date)"
   },
   {
     "card_title": "Gemini Omni Flash Preview and the Veo 3.1 preview models",
@@ -267,7 +267,7 @@
   {
     "card_date": "2026-12-01",
     "card_title": "Prisma Accelerate",
-    "entry": "Prisma Accelerate (December 1, completed; it retired, including Prisma Postgres connections that went through it; Prisma Postgres keeps running, and its databases come with connection pooling)"
+    "entry": "Prisma Accelerate (December 1, completed; Accelerate in front of databases outside Prisma Postgres retired; hosted Accelerate connections for Prisma Postgres keep working, with at least 30 days' notice before a new cutoff; Prisma Postgres keeps running, and its databases come with connection pooling)"
   },
   {
     "card_date": "2026-12-01",
@@ -298,5 +298,25 @@
     "card_date": "2026-12-07",
     "card_title": "AWS Infrastructure Composer's standalone console",
     "entry": "AWS Infrastructure Composer's standalone console (December 7, completed; the standalone console no longer opens, including for existing customers; the visual editor remains in the AWS Toolkit for Visual Studio Code; CloudFormation templates and stacks keep working)"
+  },
+  {
+    "card_date": "2026-12-08",
+    "card_title": "Free Hetzner Inference API experiment",
+    "entry": "Free Hetzner Inference API experiment (December 8, completed; the free experiment ended; Hetzner's docs did not say whether the API stays available after it or at what price; Hetzner said it would email users before the free status changed; Hetzner Cloud keeps running)"
+  },
+  {
+    "card_date": "2026-12-08",
+    "card_title": "Rackspace Spot",
+    "entry": "Rackspace Spot (December 8, completed; Rackspace wound down the service after a security incident; workloads still running at 5pm CT were terminated; customers can no longer access their data)"
+  },
+  {
+    "card_date": "2026-12-08",
+    "card_title": "ARM32 job execution on GitHub-hosted runners",
+    "entry": "ARM32 job execution on GitHub-hosted runners (December 8, completed; GitHub-hosted runners ended support for ARM32 jobs on Linux and Windows, including native AArch32 user-space execution; self-hosted runners on ARM32 have not been supported since September 2026; GitHub Actions keeps running)"
+  },
+  {
+    "card_date": "2026-12-09",
+    "card_title": "serverless access to deepseek-ai/DeepSeek-V4-Pro-0813, thinkingmachines/Inkling, openai/gpt-oss-120b and together/Tev1-4B-experimental",
+    "entry": "Together AI serverless access to deepseek-ai/DeepSeek-V4-Pro-0813, thinkingmachines/Inkling, openai/gpt-oss-120b and together/Tev1-4B-experimental (December 9, completed)"
   }
 ]

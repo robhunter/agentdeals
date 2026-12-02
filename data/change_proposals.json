@@ -1,31 +1,5 @@
 {
-  "proposals": [
-    {
-      "proposal_id": "2026-11-30/browser-use/pricing_restructured",
-      "proposed_on": "2026-11-30",
-      "vendor": "Browser Use",
-      "change_type": "pricing_restructured",
-      "date": "2026-11-13",
-      "date_source": "vendor_page",
-      "summary": "The pricing page now lists $0.06 per browser hour (with a legacy $0.02/hour rate only for projects/accounts created before 13 November 2026, 05:30 UTC, and only for US browsers). The $1 signup credit for eligible Google/GitHub/Microsoft signups still exists and is described as one-time and never expiring.",
-      "tier": "Free Credits",
-      "tier_direction": "narrowed",
-      "previous_state": "Cloud browsers and an agent API for browser automation. Eligible new accounts that sign up with Google, GitHub or Microsoft (not email and password) get a one-time $1 credit, once per person and with no card, and Browser Use says it does not renew. Browser Use cut the credit from $15 to $1 by 2026-10-04. Until a first top-up, free accounts can use only the cheaper models. Browsers cost $0.02 per browser-hour, and the residential proxy is on by default at $5 per GB ($0.20 per GB direct or through your own proxy), so 0.2 GB of proxied traffic uses the whole credit. There are no subscriptions; top-ups start at $5.",
-      "current_state": "Browsers are $0.06 per browser hour; projects or accounts created before 13 November 2026, 05:30 UTC keep $0.02/hour for US browsers, while EU browsers are $0.06/hour. Home-IP proxy is $5/GB, direct or own proxy is $0.20/GB, CAPTCHA solving is included, and credits from $5 never expire. The $1 signup credit is one-time for eligible Google, GitHub, or Microsoft signups, one per person, and never expires.",
-      "impact": "medium",
-      "source_url": "https://browser-use.com/pricing",
-      "category": "Browser Automation",
-      "alternatives": [],
-      "detected_by": "reverify-ai",
-      "recorded_date": "2026-11-30",
-      "restatement": [
-        {
-          "url": "https://browser-use.com/pricing",
-          "refused": "tier_is_not_one_we_record_as_free"
-        }
-      ]
-    }
-  ],
+  "proposals": [],
   "dropped": [
     {
       "proposal_id": "2026-10-12/taskade-com/new_tier",
@@ -3295,6 +3269,166 @@
       ],
       "dropped_on": "2026-11-29",
       "drop_reason": "Undated: Blackmagic's page has said 'The free version includes multi-user collaboration and HDR grading' since at least the Internet Archive capture of 2026-04-01 (https://web.archive.org/web/20260401112550/https://www.blackmagicdesign.com/products/davinciresolve). Our description's 'No multi-GPU, HDR tools, or team collaboration on free' was wrong; corrected by hand in the same PR."
+    },
+    {
+      "proposal_id": "2026-12-02/miro/limits_reduced",
+      "proposed_on": "2026-12-02",
+      "vendor": "Miro",
+      "change_type": "limits_reduced",
+      "date": "2026-12-02",
+      "date_source": "discovered",
+      "summary": "The Free plan's AI credits changed from 10 AI credits/month to a limited trial, and the MCP allowance is now 100 MCP calls/day. Previously also omits the 5 Talktracks limit.",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "Collaborative whiteboard — 3 editable boards, unlimited team members, 10 AI credits/month, 5 Talktracks, 250+ app integrations including Microsoft, Slack, Google, and Adobe",
+      "current_state": "Free plan: 3 editable boards, unlimited team members, 250+ integrations, 5 Talktracks, and AI credits listed as a 'Limited trial' (with 100 MCP calls per day).",
+      "impact": "medium",
+      "source_url": "https://miro.com/pricing",
+      "category": "Diagramming",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-02",
+      "restatement": [
+        {
+          "url": "https://miro.com/pricing",
+          "refused": "reading_drops_a_figure_our_source_check_found",
+          "figures": [
+            "10 credits per month"
+          ]
+        }
+      ],
+      "dropped_on": "2026-12-02",
+      "drop_reason": "Not a change: miro.com/pricing's plan table showed Free's AI credits as 'Limited trial' and 100 MCP calls a day, and its FAQ said '10 credits per month', in Common Crawl's captures of 2026-10-13 and 2026-11-12 and on the page read 2026-12-02 (the Internet Archive refuses miro.com). The listing now adds the 100 MCP calls a day."
+    },
+    {
+      "proposal_id": "2026-12-02/cacoo-com/limits_reduced",
+      "proposed_on": "2026-12-02",
+      "vendor": "cacoo.com",
+      "change_type": "limits_reduced",
+      "date": "2026-12-02",
+      "date_source": "discovered",
+      "summary": "The Free plan's sheet limit is now 1 sheet (down from 6), and the in-app video chat limit is now up to 3 users; the page also lists the Free plan as having 1 sheet in the comparison table while the plan card says 6 sheets.",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "Online real-time diagrams (flowchart, UML, network). Free plan: unlimited users, 6 sheets max, real-time editing, PNG export, templates & shapes, comment & chat, code-to-graph, kanban tool, media library. In-app video chat limited to 3 users; 50 activity entries per diagram; no revision history or premium templates.",
+      "current_state": "Free plan: unlimited users, 6 sheets (plan card) / 1 sheet (comparison table), templates & shapes, PNG exports, real-time editing, in-app video chat up to 3 users, comment & chat, follow mode, code-to-graph, kanban tool, media library, Cacoo Academy; activity entries per diagram up to 50; no revision history or premium templates.",
+      "impact": "medium",
+      "source_url": "https://nulab.com/pricing/cacoo/",
+      "category": "Diagramming",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-02",
+      "restatement": [
+        {
+          "url": "https://nulab.com/pricing/cacoo/",
+          "description": "Online real-time diagrams (flowchart, UML, network) — Free plan: unlimited users, 6 sheets (plan card) / 1 sheet (comparison table), templates & shapes, PNG exports, real-time editing, in-app video chat up to 3 users, comment & chat, follow mode, code-to-graph, kanban tool, media library, Cacoo Academy; activity entries per diagram up to 50; no revision history or premium templates."
+        }
+      ],
+      "dropped_on": "2026-12-02",
+      "drop_reason": "Not a change: nulab.com/pricing/cacoo/'s Free card says 'Unlimited users, 6 sheets' in the Internet Archive's captures of 2026-10-28 and 2026-11-22 and on the page read 2026-12-02, and no '1 sheet' appears in the page's HTML."
+    },
+    {
+      "proposal_id": "2026-12-02/pagerduty/limits_increased",
+      "proposed_on": "2026-12-02",
+      "vendor": "PagerDuty",
+      "change_type": "limits_increased",
+      "date": "2026-12-02",
+      "date_source": "discovered",
+      "summary": "The Free plan's included integrations count has increased from 700+ to 750+; the page now lists '750+ Integrations' and '750+' out-of-the-box integrations for the Free plan, while other Free terms (5 users, 1 on-call schedule, 1 escalation policy, 100 free global SMS/phone notifications per month, API access) remain the same.",
+      "tier": "Free",
+      "tier_direction": "widened",
+      "previous_state": "Incident management — 5 users, 1 on-call schedule, 1 escalation policy, 100 intl phone/SMS notifications/month, 700+ integrations, API access",
+      "current_state": "Free plan: $0 per year, 5 users, 1 on-call schedule, 1 escalation policy, basic chat experience with limited email, push, SMS & phone notifications, 100 free global SMS or phone notifications per month, 750+ out-of-the-box integrations, open and flexible APIs, max 5 users per account, 3 months historic data access.",
+      "impact": "low",
+      "source_url": "https://www.pagerduty.com/pricing/",
+      "category": "Monitoring",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-02",
+      "restatement": [
+        {
+          "url": "https://www.pagerduty.com/pricing/",
+          "description": "Incident management — Free plan: $0 per year, 5 users, 1 on-call schedule, 1 escalation policy, basic chat experience with limited email, push, SMS & phone notifications, 100 free global SMS or phone notifications per month, 750+ out-of-the-box integrations, open and flexible APIs, max 5 users per account, 3 months historic data access."
+        }
+      ],
+      "dropped_on": "2026-12-02",
+      "drop_reason": "Not a change to the Free plan: '750+ Integrations' is the size of PagerDuty's integration catalogue, shown in the site header; the Free plan's allowances (5 users, 1 on-call schedule, 1 escalation policy) are unchanged on the page read 2026-12-02. The listing now says 750+."
+    },
+    {
+      "proposal_id": "2026-12-02/8base-com/record_corrected",
+      "proposed_on": "2026-12-02",
+      "vendor": "8base.com",
+      "change_type": "record_corrected",
+      "date": "2026-12-02",
+      "date_source": "discovered",
+      "summary": "The Free tier still exists at $0.",
+      "tier": "Free",
+      "tier_direction": "unchanged",
+      "previous_state": "8base is a full-stack low-code development platform built for JavaScript developers built on top of MySQL and GraphQL and serverless backend-as-a-service. It allows you to start building web applications quickly using a UI app builder and scale quickly, The Free tier includes rows: 2,500, Storage: 500, Serverless computing: 1Gb/h, and client app users: 5.",
+      "current_state": "Free plan is $0 and includes: Database Rows 2,500; File Storage 0.5 GB; Serverless Computing 1 GB-Hours; Bandwidth 2 GB/mo.; GraphQL API Calls 100,000/mo.; GraphQL Subscriptions 100,000/mo.; Client App Users up to 5.",
+      "impact": "low",
+      "source_url": "https://www.8base.com/pricing",
+      "category": "Databases",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-02",
+      "restatement": [
+        {
+          "url": "https://www.8base.com/pricing",
+          "description": "Free plan is $0 and includes: Database Rows 2,500; File Storage 0.5 GB; Serverless Computing 1 GB-Hours; Bandwidth 2 GB/mo.; GraphQL API Calls 100,000/mo.; GraphQL Subscriptions 100,000/mo.; Client App Users up to 5."
+        }
+      ],
+      "dropped_on": "2026-12-02",
+      "drop_reason": "Not a change: 8base's Free plan is still $0 with 2,500 database rows, 0.5 GB file storage, 1 GB-hour of serverless computing and 5 client app users on the page read 2026-12-02. The listing's garbled storage and compute figures are corrected by hand."
+    },
+    {
+      "proposal_id": "2026-12-02/amazon-kiro/pricing_postponed",
+      "proposed_on": "2026-12-02",
+      "vendor": "Amazon Kiro",
+      "change_type": "pricing_postponed",
+      "date": "2026-12-02",
+      "date_source": "discovered",
+      "summary": "The current pricing page presents the free trial as already in effect with no date qualifier, and no longer mentions the $20 discount for upgrades before November 1, 2026.",
+      "tier": "Kiro Pro",
+      "tier_direction": "unchanged",
+      "previous_state": "AI coding tool by AWS, with an IDE, a CLI and a web interface. Prompts run by default on Auto, \"an agent that uses a mix of different frontier models\", and users can pick Claude, GPT or open-weight models. KIRO FREE $0 per month 50 credits. KIRO PRO $20 per user / month 1,000 credits. KIRO PRO+ $40 per user / month 2,000 credits. KIRO PRO MAX $100 per user / month 5,000 credits. KIRO POWER $200 per user / month 10,000 credits. Add-on credits are $0.04/credit. Credit pooling is for teams of 2 or more. Each seat costs $20 per month and adds 500 credits a month to the shared pool. Admins can buy add-on credits for the pool at $0.04 per credit. From November 1, 2026, the first upgrade to Pro includes the rest of that month free and 500 trial credits. Trial credits are used after plan credits and expire after 12 months. On the free tier, unused trial credits carry over but can only be spent on free-tier models. Before November 1, 2026, the first upgrade includes a $20 discount. From that date, plan fees and credits are prorated.",
+      "current_state": "The page states: 'Free trial: when you first upgrade to Pro, you'll get the rest of the month free, plus 500 trial credits to use within 12 months.' It also states the first time you upgrade from Kiro Free to Pro, the rest of that month is free and you get 500 trial credits to use within 12 months, with plan fees and credits prorated to the second. It says if you upgraded before November 1, you keep the $20 discount and your unused credits, but does not offer a $20 discount for upgrades before that date.",
+      "impact": "low",
+      "source_url": "https://kiro.dev/pricing",
+      "category": "AI Coding",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-02",
+      "restatement": [],
+      "dropped_on": "2026-12-02",
+      "drop_reason": "Not a change: the trial terms Kiro announced for November 1, 2026 (the rest of the month free and 500 trial credits on the first upgrade to Pro, prorated fees) took effect as announced, and kiro.dev/pricing now states them in the present tense (read 2026-12-02). The listing is re-tensed by hand."
+    },
+    {
+      "proposal_id": "2026-12-02/zapier/record_corrected",
+      "proposed_on": "2026-12-02",
+      "vendor": "Zapier",
+      "change_type": "record_corrected",
+      "date": "2026-12-02",
+      "date_source": "discovered",
+      "summary": "The current pricing page still shows a Free plan at $0/month with 100 tasks, two-step Zaps, and 2,500 table records. It no longer mentions 10 form pages. 5, 2027, after which they use 1 task.",
+      "tier": "Free",
+      "tier_direction": "unchanged",
+      "previous_state": "Workflow automation — 100 tasks/month, unlimited Zaps but limited to 2-step only (one trigger + one action), 2,500 table records, 10 form pages. Starting December 1, 2026, Next Gen Zaps and the Zapier SDK use tasks from the plan's monthly allowance: 1 task per app action, external call, and inbox-lease trigger.",
+      "current_state": "Free plan is $0/month with 100 tasks, two-step Zaps, unlimited Zaps, 2,500 table records, and access to Next Gen Zaps Beta, Zapier MCP, and Zapier SDK Beta. Next Gen Zaps and Zapier SDK use tasks from the same plan as other Zaps. MCP tool calls are free through noon Eastern on Jan. 5, 2027, then use 1 task per successful tool call.",
+      "impact": "low",
+      "source_url": "https://zapier.com/pricing",
+      "category": "Workflow Automation",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-02",
+      "restatement": [
+        {
+          "url": "https://zapier.com/pricing",
+          "description": "Workflow automation — Free plan is $0/month with 100 tasks, two-step Zaps, unlimited Zaps, 2,500 table records, and access to Next Gen Zaps Beta, Zapier MCP, and Zapier SDK Beta. Next Gen Zaps and Zapier SDK use tasks from the same plan as other Zaps. MCP tool calls are free through noon Eastern on Jan. 5, 2027, then use 1 task per successful tool call."
+        }
+      ],
+      "dropped_on": "2026-12-02",
+      "drop_reason": "Not a change: the reading finds the same Free plan ($0, 100 tasks, two-step Zaps, 2,500 table records). 'Form pages' was already absent from zapier.com/pricing in the Internet Archive's capture of 2026-11-22, so the listing drops its '10 form pages'. The MCP tool-call change the reading also found is recorded separately, dated 2027-01-05."
     }
   ]
 }

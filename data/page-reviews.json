@@ -4,7 +4,7 @@
     "A": 30,
     "B": 90
   },
-  "measured_on": "2026-11-30",
+  "measured_on": "2026-12-02",
   "pages": [
     {
       "path": "/agent-payments",
@@ -491,8 +491,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 110,
-      "table_figures_from_records": 81,
+      "table_figures": 112,
+      "table_figures_from_records": 83,
       "tables": [
         {
           "label": "Always Free Services",
@@ -511,8 +511,8 @@
         },
         {
           "label": "Recent AWS Changes",
-          "figures": 13,
-          "from_records": 13
+          "figures": 15,
+          "from_records": 15
         },
         {
           "label": "Upcoming Changes",
@@ -804,8 +804,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 100,
-      "table_figures_from_records": 46,
+      "table_figures": 101,
+      "table_figures_from_records": 47,
       "tables": [
         {
           "label": "Free Trial Credits",
@@ -839,8 +839,8 @@
         },
         {
           "label": "Pricing Change Timeline",
-          "figures": 14,
-          "from_records": 14
+          "figures": 15,
+          "from_records": 15
         },
         {
           "label": "Upcoming Changes",
@@ -916,8 +916,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 149,
-      "table_figures_from_records": 117,
+      "table_figures": 145,
+      "table_figures_from_records": 113,
       "tables": [
         {
           "label": "Main Comparison Table",
@@ -951,13 +951,13 @@
         },
         {
           "label": "Pricing Change Timeline",
-          "figures": 24,
-          "from_records": 24
+          "figures": 22,
+          "from_records": 22
         },
         {
           "label": "Upcoming Changes",
-          "figures": 16,
-          "from_records": 16
+          "figures": 14,
+          "from_records": 14
         }
       ],
       "reads_changes": true,
@@ -1040,13 +1040,13 @@
         },
         {
           "label": "Recent Pricing Changes",
-          "figures": 39,
-          "from_records": 38
+          "figures": 40,
+          "from_records": 39
         },
         {
           "label": "Upcoming Changes",
-          "figures": 1,
-          "from_records": 1
+          "figures": 0,
+          "from_records": 0
         }
       ],
       "reads_changes": true,
@@ -1228,8 +1228,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 57,
-      "table_figures_from_records": 9,
+      "table_figures": 56,
+      "table_figures_from_records": 8,
       "tables": [
         {
           "label": "Main Comparison Table",
@@ -1253,8 +1253,8 @@
         },
         {
           "label": "Pricing Change Timeline",
-          "figures": 9,
-          "from_records": 9
+          "figures": 8,
+          "from_records": 8
         }
       ],
       "reads_changes": true,
@@ -1312,13 +1312,13 @@
         },
         {
           "label": "Firebase Pricing Change Timeline",
-          "figures": 12,
-          "from_records": 11
+          "figures": 13,
+          "from_records": 12
         },
         {
           "label": "Upcoming Changes",
-          "figures": 1,
-          "from_records": 1
+          "figures": 0,
+          "from_records": 0
         }
       ],
       "reads_changes": true,
@@ -1884,7 +1884,8 @@
         "windsurf",
         "x-twitter",
         "xai",
-        "xata"
+        "xata",
+        "zoho-campaigns"
       ],
       "badge_subjects_unresolved": [],
       "stat_card_subjects_unresolved": [],
@@ -1960,8 +1961,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 153,
-      "table_figures_from_records": 104,
+      "table_figures": 163,
+      "table_figures_from_records": 114,
       "tables": [
         {
           "label": "Always Free Products",
@@ -1980,13 +1981,13 @@
         },
         {
           "label": "Recent GCP & Google Changes",
-          "figures": 4,
-          "from_records": 4
+          "figures": 22,
+          "from_records": 22
         },
         {
           "label": "Upcoming Changes",
-          "figures": 38,
-          "from_records": 38
+          "figures": 30,
+          "from_records": 30
         }
       ],
       "reads_changes": true,
@@ -2199,8 +2200,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 108,
-      "table_figures_from_records": 34,
+      "table_figures": 105,
+      "table_figures_from_records": 31,
       "tables": [
         {
           "label": "Main Comparison Table",
@@ -2214,8 +2215,8 @@
         },
         {
           "label": "Pricing Change Timeline",
-          "figures": 34,
-          "from_records": 34
+          "figures": 31,
+          "from_records": 31
         },
         {
           "label": "Upcoming Changes",
@@ -2346,8 +2347,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 124,
-      "table_figures_from_records": 123,
+      "table_figures": 141,
+      "table_figures_from_records": 140,
       "tables": [
         {
           "label": "Pricing Comparison Table",
@@ -2361,13 +2362,13 @@
         },
         {
           "label": "Upcoming Changes",
-          "figures": 37,
-          "from_records": 37
+          "figures": 26,
+          "from_records": 26
         },
         {
           "label": "Recent Pricing Changes",
-          "figures": 12,
-          "from_records": 12
+          "figures": 40,
+          "from_records": 40
         }
       ],
       "reads_changes": true,
@@ -2554,8 +2555,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 63,
-      "table_figures_from_records": 63,
+      "table_figures": 71,
+      "table_figures_from_records": 71,
       "tables": [
         {
           "label": "What’s Changing",
@@ -2569,13 +2570,13 @@
         },
         {
           "label": "OpenAI Pricing Change Timeline",
-          "figures": 2,
-          "from_records": 2
+          "figures": 14,
+          "from_records": 14
         },
         {
           "label": "Upcoming Changes",
-          "figures": 7,
-          "from_records": 7
+          "figures": 3,
+          "from_records": 3
         }
       ],
       "reads_changes": true,
@@ -2606,8 +2607,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": false,
-      "table_figures": 36,
-      "table_figures_from_records": 9,
+      "table_figures": 44,
+      "table_figures_from_records": 17,
       "tables": [
         {
           "label": "Cost Comparison by Usage Tier",
@@ -2626,13 +2627,13 @@
         },
         {
           "label": "OpenAI Pricing Changes Timeline",
-          "figures": 2,
-          "from_records": 2
+          "figures": 14,
+          "from_records": 14
         },
         {
           "label": "Upcoming Changes",
-          "figures": 7,
-          "from_records": 7
+          "figures": 3,
+          "from_records": 3
         }
       ],
       "reads_changes": true,
@@ -2664,8 +2665,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 68,
-      "table_figures_from_records": 68,
+      "table_figures": 76,
+      "table_figures_from_records": 76,
       "tables": [
         {
           "label": "2. Feature Migration Map",
@@ -2694,13 +2695,13 @@
         },
         {
           "label": "7. OpenAI Pricing Change Timeline",
-          "figures": 2,
-          "from_records": 2
+          "figures": 14,
+          "from_records": 14
         },
         {
           "label": "Upcoming Changes",
-          "figures": 7,
-          "from_records": 7
+          "figures": 3,
+          "from_records": 3
         }
       ],
       "reads_changes": true,
@@ -2917,8 +2918,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 105,
-      "table_figures_from_records": 70,
+      "table_figures": 107,
+      "table_figures_from_records": 72,
       "tables": [
         {
           "label": "Main Comparison Table",
@@ -2947,8 +2948,8 @@
         },
         {
           "label": "Pricing Change Timeline",
-          "figures": 15,
-          "from_records": 15
+          "figures": 17,
+          "from_records": 17
         },
         {
           "label": "Upcoming Changes",
@@ -2975,18 +2976,18 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": false,
-      "table_figures": 59,
-      "table_figures_from_records": 59,
+      "table_figures": 79,
+      "table_figures_from_records": 79,
       "tables": [
         {
           "label": "Related Pricing Changes",
-          "figures": 4,
-          "from_records": 4
+          "figures": 37,
+          "from_records": 37
         },
         {
           "label": "Upcoming Changes",
-          "figures": 55,
-          "from_records": 55
+          "figures": 42,
+          "from_records": 42
         }
       ],
       "reads_changes": true,
@@ -3175,13 +3176,8 @@
       "tables": [
         {
           "label": "Recent Changes",
-          "figures": 45,
-          "from_records": 45
-        },
-        {
-          "label": "Upcoming Changes",
-          "figures": 4,
-          "from_records": 4
+          "figures": 49,
+          "from_records": 49
         }
       ],
       "reads_changes": true,
