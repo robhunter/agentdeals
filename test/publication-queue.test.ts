@@ -1,7 +1,7 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
-import { mkdtempSync, mkdirSync, readFileSync, readdirSync, renameSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
+import { copyFileSync, mkdtempSync, mkdirSync, readFileSync, readdirSync, renameSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -16,7 +16,7 @@ function git(cwd: string, ...args: string[]): string {
   return result.stdout.trim();
 }
 
-function fixture(withLedger = false) {
+function fixture(withLedger = false, realSuite = false, changedFailure = false, scenario = "") {
   const root = mkdtempSync(join(tmpdir(), "publication-queue-"));
   const origin = join(root, "origin.git");
   const work = join(root, "work");
@@ -28,6 +28,17 @@ function fixture(withLedger = false) {
   git(work, "config", "user.name", "Fixture");
   git(work, "config", "user.email", "fixture@example.com");
   mkdirSync(join(work, "scripts"));
+  if (realSuite) {
+    for (const name of ["with-unchanged-data.js", "reject-tracked-data-writes.js", "local-test-fetch.js"]) copyFileSync(join(REPO, "scripts", name), join(work, "scripts", name));
+    writeFileSync(join(work, "package.json"), JSON.stringify({ type: "module", scripts: { test: JSON.parse(readFileSync(join(REPO, "package.json"), "utf8")).scripts.test } }));
+    mkdirSync(join(work, "test/nested"), { recursive: true });
+    mkdirSync(join(work, "data"));
+    writeFileSync(join(work, "data/value.json"), JSON.stringify(scenario === "new-failure" ? [] : ["same"]));
+    writeFileSync(join(work, "test/nested/example.test.ts"), `import { test } from "node:test"; import assert from "node:assert/strict"; import { readFileSync } from "node:fs"; test("inherited", () => assert.deepEqual(JSON.parse(readFileSync("data/value.json", "utf8")), []));`);
+  }
+  if (scenario === "six-base-files") {
+    for (let i = 0; i < 5; i++) writeFileSync(join(work, `test/nested/extra-${i}.test.ts`), `import { test } from "node:test"; import assert from "node:assert/strict"; test("base failure ${i}", () => assert.equal(1, 2));`);
+  }
   writeFileSync(join(work, "scripts/test-marked-conditions.mjs"), `import { appendFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 if (process.env.TEST_SHARD) process.exit(3);
@@ -63,7 +74,8 @@ if (mode === "ledger-commit") { execFileSync("git", ["add", "."]); execFileSync(
   git(sibling, "config", "user.name", "Fixture");
   git(sibling, "config", "user.email", "fixture@example.com");
   git(work, "checkout", "-b", "feature");
-  writeFileSync(join(work, "app.txt"), "reviewed\n");
+  if (realSuite) writeFileSync(join(work, "data/value.json"), JSON.stringify(changedFailure || scenario === "new-failure" ? ["changed"] : ["same"]) + "\n");
+  else writeFileSync(join(work, "app.txt"), "reviewed\n");
   if (withLedger) writeFileSync(join(work, "data/page-lastmod.json"), JSON.stringify({ seed: "reviewed" }) + "\n");
   git(work, "add", ".");
   git(work, "commit", "-m", "feature");
@@ -86,14 +98,18 @@ if (mode === "ledger-commit") { execFileSync("git", ["add", "."]); execFileSync(
 import { readFileSync, appendFileSync } from "node:fs";
 const args = process.argv.slice(2);
 appendFileSync(process.env.QUEUE_LOG, JSON.stringify(args) + "\\n");
-if (args[0] === "pr") { console.log(JSON.stringify([{ name: "test", bucket: process.env.QUEUE_MODE === "ci-red" ? "fail" : "pass" }])); process.exit(0); }
+if (args[0] === "pr") { const red = ["ci-red", "ci-main-green", "ci-shard-red"].includes(process.env.QUEUE_MODE); const checks = [{ name: "test", bucket: red ? "fail" : "pass", link: "https://github.com/example/catalogue/actions/runs/123/job/456" }]; if (process.env.QUEUE_MODE === "ci-shard-red") checks.push({ name: "suite " + "2/3", bucket: "fail", link: "https://github.com/example/catalogue/actions/runs/123/job/457" }); console.log(JSON.stringify(checks)); process.exit(red ? 1 : 0); }
 if (args[0] === "workflow") process.exit(process.env.QUEUE_MODE === "dispatch-red" ? 1 : 0);
 const path = args.at(-1);
 function comments(rows) {
   const since = Date.parse(new URL("https://api.example/" + path).searchParams.get("since"));
   console.log(JSON.stringify([rows.filter(row => Date.parse(row.updated_at) > since)]));
 }
-if (/\\/pulls\\/34$/.test(path)) console.log(readFileSync(process.env.QUEUE_PR, "utf8"));
+if (/\\/actions\\/jobs\\/457$/.test(path)) console.log(JSON.stringify({ id: 457, run_id: 123, head_sha: JSON.parse(readFileSync(process.env.QUEUE_PR, "utf8")).head.sha, name: "suite " + "2/3", status: "completed", conclusion: ["ci-red", "ci-main-green", "ci-shard-red"].includes(process.env.QUEUE_MODE) ? "failure" : "success" }));
+else if (/\\/actions\\/jobs\\/456$/.test(path)) console.log(JSON.stringify({ id: 456, run_id: 123, head_sha: JSON.parse(readFileSync(process.env.QUEUE_PR, "utf8")).head.sha, name: "test", status: "completed", conclusion: ["ci-red", "ci-main-green", "ci-shard-red"].includes(process.env.QUEUE_MODE) ? "failure" : "success" }));
+else if (/\\/actions\\/runs\\/123$/.test(path)) console.log(JSON.stringify({ id: 123, head_sha: JSON.parse(readFileSync(process.env.QUEUE_PR, "utf8")).head.sha, path: ".github/workflows/tests.yml" }));
+else if (/\\/actions\\/workflows\\/tests.yml\\/runs\\?/.test(path)) console.log(JSON.stringify({ workflow_runs: [{ id: 789, status: "completed", conclusion: process.env.QUEUE_MODE === "ci-main-green" ? "success" : "failure", path: ".github/workflows/tests.yml", head_branch: "main" }] }));
+else if (/\\/pulls\\/34$/.test(path)) console.log(readFileSync(process.env.QUEUE_PR, "utf8"));
 else if (/\\/issues\\/12$/.test(path)) console.log(JSON.stringify({ updated_at: process.env.QUEUE_MODE === "issue-boundary" ? process.env.QUEUE_REVIEW_SECOND : process.env.QUEUE_MODE === "issue-edited" ? new Date().toISOString() : "2026-01-01T00:00:00Z" }));
 else if (/\\/pulls\\/34\\/comments\\?/.test(path)) comments(process.env.QUEUE_MODE === "inline-boundary" ? [{ updated_at: process.env.QUEUE_REVIEW_SECOND }] : (process.env.QUEUE_MODE === "inline-added" || (process.env.QUEUE_MODE === "inline-during" && readFileSync(process.env.QUEUE_LOG, "utf8").includes("tested-tree"))) ? [{ updated_at: new Date().toISOString() }] : []);
 else if (/\\/comments\\?/.test(path)) comments(JSON.parse(readFileSync(process.env.QUEUE_COMMENTS, "utf8")));
@@ -211,7 +227,7 @@ describe("reviewed merge publication uses the exact tested tree", () => {
     } finally { rmSync(f.root, { recursive: true, force: true }); }
   });
 
-  for (const mode of ["red", "marked-red", "dirty", "head-changed", "comment-added", "review-added", "issue-edited", "ci-red", "inline-added", "inline-during"]) {
+  for (const mode of ["red", "marked-red", "dirty", "head-changed", "comment-added", "review-added", "issue-edited", "inline-added", "inline-during"]) {
     it(`refuses publication when ${mode}`, () => {
       const f = fixture();
       try {
@@ -221,6 +237,59 @@ describe("reviewed merge publication uses the exact tested tree", () => {
       } finally { rmSync(f.root, { recursive: true, force: true }); }
     });
   }
+
+  it("allows an eligible failed check when the candidate suite passes", () => {
+    const f = fixture();
+    try {
+      const result = f.invoke("ci-red");
+      assert.equal(result.status, 0, result.stdout + result.stderr);
+      assert.match(result.stdout, /test.*eligible for an exception.*actions\/runs\/789/);
+      assert.equal(git(f.origin, "show", "main:app.txt"), "reviewed");
+    } finally { rmSync(f.root, { recursive: true, force: true }); }
+  });
+
+  for (const [changed, mode, publishes] of [[false, "ci-red", true], [true, "ci-red", false], [false, "ci-main-green", false]] as const) {
+    it(`compares real suite failures for ${mode}, changed=${changed}`, () => {
+      const f = fixture(false, true, changed);
+      try {
+        const result = f.invoke(mode);
+        assert.equal(result.status === 0, publishes, result.stdout + result.stderr);
+        assert.equal(git(f.origin, "rev-parse", "main") !== f.base, publishes);
+        if (publishes) assert.ok(result.stdout.includes(`Inherited regular-suite failure compared with base ${f.base}:`));
+      } finally { rmSync(f.root, { recursive: true, force: true }); }
+    });
+  }
+
+  for (const [scenario, expected] of [["new-failure", /absent on base/], ["six-base-files", /Base failed in 6 test files/]] as const) {
+    it(`refuses real publication for ${scenario}`, () => {
+      const f = fixture(false, true, false, scenario);
+      try {
+        const result = f.invoke("ci-red");
+        assert.notEqual(result.status, 0, result.stdout + result.stderr);
+        assert.match(result.stdout + result.stderr, expected);
+        assert.equal(git(f.origin, "rev-parse", "main"), f.base);
+      } finally { rmSync(f.root, { recursive: true, force: true }); }
+    });
+  }
+
+  it("publishes inherited failures with failed aggregate and shard checks", () => {
+    const f = fixture(false, true);
+    try {
+      const result = f.invoke("ci-shard-red");
+      assert.equal(result.status, 0, result.stdout + result.stderr);
+      assert.match(result.stdout, new RegExp("suite " + "2/3.*eligible for an exception"));
+      assert.notEqual(git(f.origin, "rev-parse", "main"), f.base);
+    } finally { rmSync(f.root, { recursive: true, force: true }); }
+  });
+
+  it("refuses marked conditions even when regular failures are inherited", () => {
+    const f = fixture(false, true);
+    try {
+      const result = f.invoke("marked-red");
+      assert.notEqual(result.status, 0, result.stdout + result.stderr);
+      assert.equal(git(f.origin, "rev-parse", "main"), f.base);
+    } finally { rmSync(f.root, { recursive: true, force: true }); }
+  });
 
   it("rejects a competing push atomically instead of publishing an untested merge", () => {
     const f = fixture();
@@ -329,7 +398,16 @@ const args = process.argv.slice(2);
 const state = JSON.parse(readFileSync(${JSON.stringify(metadata)}, "utf8"));
 const path = args.at(-1);
 let response;
-if (args[0] === "api" && path.includes("actions/workflows/")) {
+if (args[0] === "pr") {
+  const number = args[2];
+  response = [{ name: "test", bucket: "pass", link: "https://github.com/example/catalogue/actions/runs/1" + number + "/job/" + number }];
+} else if (args[0] === "api" && path.includes("/actions/jobs/") && ["34", "35", "36"].includes(path.split("/").at(-1))) {
+  const number = path.split("/").at(-1);
+  response = { id: Number(number), run_id: Number("1" + number), head_sha: state.prs[number].head.sha, name: "test", status: "completed", conclusion: "success" };
+} else if (args[0] === "api" && path.includes("/actions/runs/") && ["134", "135", "136"].includes(path.split("/").at(-1))) {
+  const id = path.split("/").at(-1);
+  response = { id: Number(id), head_sha: state.prs[id.slice(1)].head.sha, path: ".github/workflows/tests.yml" };
+} else if (args[0] === "api" && path.includes("actions/workflows/")) {
   if (process.env.QUEUE_MODE === "discovery-red") process.exit(2);
   const status = new URL("https://api.example/" + path).searchParams.get("status");
   const runs = state.runs.filter(run => run.status === status);

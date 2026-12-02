@@ -27,10 +27,12 @@ const manifest = join(audit, "manifest.json");
 writeFileSync(manifest, JSON.stringify([...before.keys()].map(file => resolve(file))));
 const preload = new URL("./reject-tracked-data-writes.js", import.meta.url).href;
 const localFetch = new URL("./local-test-fetch.js", import.meta.url).href;
+const childEnv = { ...process.env };
+delete childEnv.AGENTDEALS_DATA_GUARD_STATUS;
 const result = spawnSync(command, args, {
   stdio: "inherit",
   env: {
-    ...process.env,
+    ...childEnv,
     NODE_OPTIONS: `${process.env.NODE_OPTIONS || ""} --import=${preload} --import=${localFetch}`,
     AGENTDEALS_DATA_GUARD_MANIFEST: manifest,
     AGENTDEALS_DATA_GUARD_LOG: audit,
@@ -47,4 +49,12 @@ const changed = [...new Set([...before.keys(), ...trackedData()])]
   .filter(file => !before.has(file) || before.get(file) !== digest(file));
 if (changed.length) console.error(`Tests changed tracked data:\n${changed.join("\n")}`);
 if (result.error) console.error(result.error.message);
+if (process.env.AGENTDEALS_DATA_GUARD_STATUS) {
+  writeFileSync(process.env.AGENTDEALS_DATA_GUARD_STATUS, JSON.stringify({
+    version: 1,
+    clean: changed.length === 0 && violations.length === 0 && !result.error && result.signal === null,
+    childStatus: result.status,
+    signal: result.signal,
+  }), { flag: "wx" });
+}
 process.exitCode = changed.length || violations.length ? 1 : (result.status ?? 1);
