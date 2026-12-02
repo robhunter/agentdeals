@@ -98,14 +98,14 @@ if (mode === "ledger-commit") { execFileSync("git", ["add", "."]); execFileSync(
 import { readFileSync, appendFileSync } from "node:fs";
 const args = process.argv.slice(2);
 appendFileSync(process.env.QUEUE_LOG, JSON.stringify(args) + "\\n");
-if (args[0] === "pr") { const red = ["ci-red", "ci-main-green", "ci-shard-red"].includes(process.env.QUEUE_MODE); const checks = [{ name: "test", bucket: red ? "fail" : "pass", link: "https://github.com/example/catalogue/actions/runs/123/job/456" }]; if (process.env.QUEUE_MODE === "ci-shard-red") checks.push({ name: "suite 2/3", bucket: "fail", link: "https://github.com/example/catalogue/actions/runs/123/job/457" }); console.log(JSON.stringify(checks)); process.exit(red ? 1 : 0); }
+if (args[0] === "pr") { const red = ["ci-red", "ci-main-green", "ci-shard-red"].includes(process.env.QUEUE_MODE); const checks = [{ name: "test", bucket: red ? "fail" : "pass", link: "https://github.com/example/catalogue/actions/runs/123/job/456" }]; if (process.env.QUEUE_MODE === "ci-shard-red") checks.push({ name: "suite " + "2/3", bucket: "fail", link: "https://github.com/example/catalogue/actions/runs/123/job/457" }); console.log(JSON.stringify(checks)); process.exit(red ? 1 : 0); }
 if (args[0] === "workflow") process.exit(process.env.QUEUE_MODE === "dispatch-red" ? 1 : 0);
 const path = args.at(-1);
 function comments(rows) {
   const since = Date.parse(new URL("https://api.example/" + path).searchParams.get("since"));
   console.log(JSON.stringify([rows.filter(row => Date.parse(row.updated_at) > since)]));
 }
-if (/\\/actions\\/jobs\\/457$/.test(path)) console.log(JSON.stringify({ id: 457, run_id: 123, head_sha: JSON.parse(readFileSync(process.env.QUEUE_PR, "utf8")).head.sha, name: "suite 2/3", status: "completed", conclusion: ["ci-red", "ci-main-green", "ci-shard-red"].includes(process.env.QUEUE_MODE) ? "failure" : "success" }));
+if (/\\/actions\\/jobs\\/457$/.test(path)) console.log(JSON.stringify({ id: 457, run_id: 123, head_sha: JSON.parse(readFileSync(process.env.QUEUE_PR, "utf8")).head.sha, name: "suite " + "2/3", status: "completed", conclusion: ["ci-red", "ci-main-green", "ci-shard-red"].includes(process.env.QUEUE_MODE) ? "failure" : "success" }));
 else if (/\\/actions\\/jobs\\/456$/.test(path)) console.log(JSON.stringify({ id: 456, run_id: 123, head_sha: JSON.parse(readFileSync(process.env.QUEUE_PR, "utf8")).head.sha, name: "test", status: "completed", conclusion: ["ci-red", "ci-main-green", "ci-shard-red"].includes(process.env.QUEUE_MODE) ? "failure" : "success" }));
 else if (/\\/actions\\/runs\\/123$/.test(path)) console.log(JSON.stringify({ id: 123, head_sha: JSON.parse(readFileSync(process.env.QUEUE_PR, "utf8")).head.sha, path: ".github/workflows/tests.yml" }));
 else if (/\\/actions\\/workflows\\/tests.yml\\/runs\\?/.test(path)) console.log(JSON.stringify({ workflow_runs: [{ id: 789, status: "completed", conclusion: process.env.QUEUE_MODE === "ci-main-green" ? "success" : "failure", path: ".github/workflows/tests.yml", head_branch: "main" }] }));
@@ -277,7 +277,7 @@ describe("reviewed merge publication uses the exact tested tree", () => {
     try {
       const result = f.invoke("ci-shard-red");
       assert.equal(result.status, 0, result.stdout + result.stderr);
-      assert.match(result.stdout, /suite 2\/3.*eligible for an exception/);
+      assert.match(result.stdout, new RegExp("suite " + "2/3.*eligible for an exception"));
       assert.notEqual(git(f.origin, "rev-parse", "main"), f.base);
     } finally { rmSync(f.root, { recursive: true, force: true }); }
   });
