@@ -285,7 +285,8 @@
       "source_url": "https://zuplo.com/pricing",
       "record_date": "2026-08-28",
       "change_type": "limits_reduced",
-      "summary": "The free tier now has a limit of 100K requests/month, not 1M. The free tier also does not include custom domains."
+      "summary": "The free tier now has a limit of 100K requests/month, not 1M. The free tier also does not include custom domains.",
+      "reverted_on": "2026-12-02"
     },
     {
       "vendor": "Unkey",

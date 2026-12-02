@@ -2,8 +2,8 @@
   "published": "2026-10-11",
   "title": "WhatsApp Business API Pricing 2026: Service Messages No Longer Free",
   "meta_description": "Since 2026-10-01 each business phone number gets 1,000 free service messages a month and then pays per message.",
-  "lead": "Since 2026-10-01 service replies are no longer free. Each business phone number gets 1,000 free service messages a month, then pays the market's rate. Utility templates sent inside the 24-hour window are now charged. An account with no payment method stops delivering replies past 1,000. The next possible price change is 2027-01-01.",
-  "read_line": "Prices read on Meta's pricing page (updated 2026-09-30) and its USD and BRL rate cards effective 2026-10-01, on 2026-10-10 and 2026-10-16. Meta's fees only, before any provider's markup and before tax. Meta charges only when a message is delivered. Messages sent but not delivered are not charged.",
+  "lead": "Since 2026-10-01 service replies are no longer free. Each business phone number gets 1,000 free service messages a month, then pays the market's rate. Utility templates sent inside the 24-hour window are now charged. An account with no payment method stops delivering replies past 1,000. On 2027-01-01 Meta lowers its rates for India and Indonesia and raises Colombia's utility, authentication and service rates.",
+  "read_line": "Prices read on Meta's pricing page (updated 2026-09-30) and its USD and BRL rate cards effective 2026-10-01, on 2026-10-10 and 2026-10-16. The 2027-01-01 rates come from Meta's USD rate card for that date, read on 2026-12-02. Meta's fees only, before any provider's markup and before tax. Meta charges only when a message is delivered. Messages sent but not delivered are not charged.",
   "free_service_messages_per_number": 1000,
   "changes": {
     "heading": "What changed on 2026-10-01",
@@ -1097,7 +1097,7 @@
         }
       ]
     },
-    "note": "A business that sends more than 750,000 messages outside customer service windows in a moving 30-day period to users in the 18 markets with an authentication-international rate becomes eligible. After 30 days' notice, its authentication messages to users in those markets cost the authentication-international rate, unless the business is based in the same country as the user. India's rate is $0.0304, against its list rate of $0.0014. Source: Meta's USD rate card, effective 2026-10-01. INR, EUR, BRL and 12 other currencies have their own cards."
+    "note": "A business that sends more than 750,000 messages outside customer service windows in a moving 30-day period to users in the 18 markets with an authentication-international rate becomes eligible. After 30 days' notice, its authentication messages to users in those markets cost the authentication-international rate, unless the business is based in the same country as the user. India's rate is $0.0304, against its list rate of $0.0014 ($0.026 and $0.0012 from 2027-01-01). Source: Meta's USD rate card, effective 2026-10-01. INR, EUR, BRL and 12 other currencies have their own cards."
   },
   "cost_example": {
     "heading": "What {replies} replies a month cost",
@@ -1288,9 +1288,33 @@
           ]
         },
         {
-          "label": "Next possible change",
+          "label": "From 2027-01-01: India",
           "cells": [
-            "2027-01-01"
+            "India marketing falls from $0.0118 to $0.009. Utility, authentication and service fall from $0.0014 to $0.0012."
+          ]
+        },
+        {
+          "label": "From 2027-01-01: Indonesia",
+          "cells": [
+            "Indonesia marketing falls from $0.0411 to $0.0327. Utility, authentication and service fall from $0.025 to $0.0199."
+          ]
+        },
+        {
+          "label": "From 2027-01-01: Colombia",
+          "cells": [
+            "Colombia utility, authentication and service rise from $0.0008 to $0.002. Marketing stays at $0.0125."
+          ]
+        },
+        {
+          "label": "From 2027-01-01: other markets and currencies",
+          "cells": [
+            "Other USD rates stay the same. On the INR rate card, rates for messages to India do not change and rates for messages to every other market rise. On the IDR rate card, rates for messages to Indonesia do not change and rates for messages to every other market rise."
+          ]
+        },
+        {
+          "label": "Next possible change after 2027-01-01",
+          "cells": [
+            "2027-04-01"
           ]
         }
       ]
