@@ -54,6 +54,10 @@ test("complete suite comparison uses both committed trees and counts every base 
     const original = JSON.parse(readFileSync(join(process.cwd(), "package.json"), "utf8"));
     const pkg = { name: "fixture", version: "1.0.0", scripts: { test: original.scripts.test, build: "node -e \"\"" } };
     writeFileSync(join(cwd, "package.json"), JSON.stringify(pkg));
+    mkdirSync(join(cwd, "scripts"));
+    for (const name of ["with-unchanged-data.js", "reject-tracked-data-writes.js", "local-test-fetch.js"]) {
+      writeFileSync(join(cwd, "scripts", name), readFileSync(join(process.cwd(), "scripts", name)));
+    }
     writeFileSync(join(cwd, "package-lock.json"), JSON.stringify({ name: "fixture", version: "1.0.0", lockfileVersion: 3, packages: { "": { name: "fixture", version: "1.0.0" } } }));
     for (let i = 0; i < 6; i++) {
       writeFileSync(join(cwd, `test/nested/${i}.test.ts`), `import { test } from "node:test"; import assert from "node:assert/strict"; import { readFileSync } from "node:fs"; const data = JSON.parse(readFileSync("data/state.json", "utf8")); test("case ${i}", () => { if (data.count > ${i}) assert.deepEqual([data.value], []); });`);

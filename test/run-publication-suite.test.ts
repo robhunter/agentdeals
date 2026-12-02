@@ -63,6 +63,10 @@ test("default runner selects the same files as the npm test shell glob", () => {
   try {
     const packageJson = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8"));
     writeFileSync(join(cwd, "package.json"), JSON.stringify({ scripts: { test: packageJson.scripts.test } }));
+    mkdirSync(join(cwd, "scripts"));
+    for (const name of ["with-unchanged-data.js", "reject-tracked-data-writes.js", "local-test-fetch.js"]) {
+      writeFileSync(join(cwd, "scripts", name), readFileSync(new URL(`../scripts/${name}`, import.meta.url)));
+    }
     writeFileSync(join(cwd, "test/root.test.ts"), failing);
     mkdirSync(join(cwd, "test/nested"));
     writeFileSync(join(cwd, "test/nested/pass.test.ts"), `import { test } from "node:test"; test("nested", () => {});`);
@@ -70,6 +74,13 @@ test("default runner selects the same files as the npm test shell glob", () => {
     assert.equal(native.status, 0);
     const result = runPublicationSuite(cwd, process.env);
     assert.deepEqual(comparePublicationSuiteResults(result, undefined), []);
+    for (const name of ["with-unchanged-data.js", "reject-tracked-data-writes.js", "local-test-fetch.js"]) {
+      const path = join(cwd, "scripts", name);
+      const original = readFileSync(path);
+      writeFileSync(path, "changed");
+      assert.throws(() => runPublicationSuite(cwd, process.env), /tooling differs/);
+      writeFileSync(path, original);
+    }
     writeFileSync(join(cwd, "package.json"), JSON.stringify({ scripts: { test: "node --test" } }));
     assert.throws(() => runPublicationSuite(cwd, process.env), /does not match/);
   } finally {

@@ -12,6 +12,11 @@ export function runPublicationSuite(cwd, env, files) {
     let testScript;
     try { testScript = JSON.parse(readFileSync(join(cwd, "package.json"), "utf8")).scripts?.test; } catch {}
     if (testScript !== expectedTestScript) throw new Error("Publication suite does not match the npm test command.");
+    for (const name of ["with-unchanged-data.js", "reject-tracked-data-writes.js", "local-test-fetch.js"]) {
+      let matches = false;
+      try { matches = readFileSync(join(cwd, "scripts", name)).equals(readFileSync(join(tooling, name))); } catch {}
+      if (!matches) throw new Error(`Publication suite tooling differs from the test tree: ${name}.`);
+    }
   }
   const scratch = mkdtempSync(join(tmpdir(), "publication-suite-"));
   const guardPath = join(scratch, "guard.json");
