@@ -313,5 +313,10 @@
     "card_date": "2026-12-08",
     "card_title": "ARM32 job execution on GitHub-hosted runners",
     "entry": "ARM32 job execution on GitHub-hosted runners (December 8, completed; GitHub-hosted runners ended support for ARM32 jobs on Linux and Windows, including native AArch32 user-space execution; self-hosted runners on ARM32 have not been supported since September 2026; GitHub Actions keeps running)"
+  },
+  {
+    "card_date": "2026-12-09",
+    "card_title": "serverless access to deepseek-ai/DeepSeek-V4-Pro-0813, thinkingmachines/Inkling, openai/gpt-oss-120b and together/Tev1-4B-experimental",
+    "entry": "Together AI serverless access to deepseek-ai/DeepSeek-V4-Pro-0813, thinkingmachines/Inkling, openai/gpt-oss-120b and together/Tev1-4B-experimental (December 9, completed)"
   }
 ]
