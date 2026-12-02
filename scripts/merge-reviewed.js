@@ -4,6 +4,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { readPublicationChecks } from "./read-publication-checks.js";
+import { comparePublicationTrees } from "./compare-publication-trees.js";
 
 const [number, expectedHead, reviewedAt] = process.argv.slice(2);
 const repository = process.env.GITHUB_REPOSITORY;
@@ -41,7 +42,6 @@ function reviewedPullRequest({ number, expectedHead, reviewedAt }) {
   for (const check of excused) {
     record(`${check} for pull request ${number} is eligible for an exception because main Tests run https://github.com/${repository}/actions/runs/${mainRun.id} failed; candidate comparison is still required.`);
   }
-  if (excused.length) throw new Error("Inherited check failures require candidate comparison before publication.");
   const threads = new Set([number]);
   for (const match of pr.body?.matchAll(/\bRefs\s+(?:#([0-9]+)|https:\/\/github\.com\/([^/]+\/[^/]+)\/issues\/([0-9]+))/g) ?? []) {
     if (match[1]) threads.add(match[1]);
@@ -220,7 +220,8 @@ function testCandidate(requests) {
     run("git", ["diff", "--exit-code", "HEAD", "--"], { cwd });
     tree = run("git", ["rev-parse", `${candidate}^{tree}`], { cwd });
     record(`Testing publication candidate ${candidate}, tree ${tree}, pull requests ${requests.map((request) => request.number).join(", ")}.`);
-    run("npm", ["test"], { cwd, stdio: "inherit", env: suiteEnv });
+    const inherited = comparePublicationTrees(cwd, base, candidate, suiteEnv);
+    for (const failure of inherited) record(`Inherited regular-suite failure: ${JSON.stringify(failure)}`);
     run("node", ["scripts/test-marked-conditions.mjs"], { cwd, stdio: "inherit", env: suiteEnv });
     if (run("git", ["rev-parse", "HEAD"], { cwd }) !== candidate) throw new Error("The suite changed its publication commit.");
     run("git", ["diff", "--exit-code", "HEAD", "--"], { cwd });
