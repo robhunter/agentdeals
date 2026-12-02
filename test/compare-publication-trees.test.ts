@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
-import { mkdtempSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { comparePublicationTrees } from "../scripts/compare-publication-trees.js";
@@ -37,6 +37,45 @@ test("base suite runs in a detached worktree and is removed after comparison or 
     git(cwd, "add", ".");
     git(cwd, "commit", "-qm", "changed failure");
     assert.throws(() => compare(git(cwd, "rev-parse", "HEAD")), /differs from base/);
+    assert.equal(git(cwd, "worktree", "list", "--porcelain").match(/^worktree /gm)?.length, 1);
+  } finally {
+    rmSync(cwd, { recursive: true, force: true });
+  }
+});
+
+test("complete suite comparison uses both committed trees and counts every base failure file", () => {
+  const cwd = mkdtempSync(join(tmpdir(), "publication-complete-test-"));
+  try {
+    git(cwd, "init", "-q");
+    git(cwd, "config", "user.name", "Test");
+    git(cwd, "config", "user.email", "test@example.com");
+    mkdirSync(join(cwd, "data"));
+    mkdirSync(join(cwd, "test/nested"), { recursive: true });
+    const original = JSON.parse(readFileSync(join(process.cwd(), "package.json"), "utf8"));
+    const pkg = { name: "fixture", version: "1.0.0", scripts: { test: original.scripts.test, build: "node -e \"\"" } };
+    writeFileSync(join(cwd, "package.json"), JSON.stringify(pkg));
+    writeFileSync(join(cwd, "package-lock.json"), JSON.stringify({ name: "fixture", version: "1.0.0", lockfileVersion: 3, packages: { "": { name: "fixture", version: "1.0.0" } } }));
+    for (let i = 0; i < 6; i++) {
+      writeFileSync(join(cwd, `test/nested/${i}.test.ts`), `import { test } from "node:test"; import assert from "node:assert/strict"; import { readFileSync } from "node:fs"; const data = JSON.parse(readFileSync("data/state.json", "utf8")); test("case ${i}", () => { if (data.count > ${i}) assert.deepEqual([data.value], []); });`);
+    }
+    const state = (count: number, value: string) => writeFileSync(join(cwd, "data/state.json"), JSON.stringify({ count, value }));
+    const commit = (message: string) => { git(cwd, "add", "."); git(cwd, "commit", "-qm", message); return git(cwd, "rev-parse", "HEAD"); };
+    state(1, "same");
+    const base = commit("base");
+    writeFileSync(join(cwd, "data/other"), "candidate");
+    let candidate = commit("candidate");
+    assert.equal(comparePublicationTrees(cwd, base, candidate, process.env).length, 1);
+    state(1, "changed");
+    candidate = commit("changed value");
+    assert.throws(() => comparePublicationTrees(cwd, base, candidate, process.env), /differs from base/);
+    state(2, "same");
+    candidate = commit("additional failure");
+    assert.throws(() => comparePublicationTrees(cwd, base, candidate, process.env), /absent on base/);
+    state(6, "same");
+    const brokenBase = commit("six failures");
+    state(1, "same");
+    candidate = commit("one failure");
+    assert.throws(() => comparePublicationTrees(cwd, brokenBase, candidate, process.env), /Base failed in 6 test files/);
     assert.equal(git(cwd, "worktree", "list", "--porcelain").match(/^worktree /gm)?.length, 1);
   } finally {
     rmSync(cwd, { recursive: true, force: true });
