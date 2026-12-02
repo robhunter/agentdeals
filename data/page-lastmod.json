@@ -1435,6 +1435,14 @@
       "hash": "c1e7f264efb776de",
       "changed": "2026-12-02"
     },
+    "/compare/alwaysdata-vs-mdb-go": {
+      "hash": "ae05cd1af32d46b9",
+      "changed": "2026-12-02"
+    },
+    "/compare/alwaysdata-vs-pythonanywhere": {
+      "hash": "1dde3cf0bebf99bb",
+      "changed": "2026-12-02"
+    },
     "/compare/amazon-cloudfront-vs-ovhcloud": {
       "hash": "16731c9d0d8126b2",
       "changed": "2026-11-24"
@@ -2059,14 +2067,6 @@
       "hash": "45998f2f82f1d12f",
       "changed": "2026-11-28"
     },
-    "/compare/github-pages-vs-gigalixir-com": {
-      "hash": "555c9cfbc7e50ed4",
-      "changed": "2026-12-02"
-    },
-    "/compare/github-pages-vs-versoly": {
-      "hash": "5d996eed79b8f9b8",
-      "changed": "2026-11-28"
-    },
     "/compare/gleek-io-vs-tldraw-com": {
       "hash": "882669e4647005a2",
       "changed": "2026-11-30"
@@ -2089,6 +2089,14 @@
     },
     "/compare/gmail-vs-tutanota": {
       "hash": "3003170a5e6fb56c",
+      "changed": "2026-12-02"
+    },
+    "/compare/google-cloud-run-vs-mdb-go": {
+      "hash": "4d0cba68c2b3ad1c",
+      "changed": "2026-12-02"
+    },
+    "/compare/google-cloud-run-vs-pythonanywhere": {
+      "hash": "631324b6923bf097",
       "changed": "2026-12-02"
     },
     "/compare/google-colab-vs-jina-ai": {
@@ -2303,14 +2311,6 @@
       "hash": "6eff6bbbf7223e47",
       "changed": "2026-12-02"
     },
-    "/compare/koyeb-vs-gigalixir-com": {
-      "hash": "88edfa1a65dbd7ee",
-      "changed": "2026-12-02"
-    },
-    "/compare/koyeb-vs-versoly": {
-      "hash": "b716ffd7ee67401d",
-      "changed": "2026-11-30"
-    },
     "/compare/kumu-io-vs-gleek-io": {
       "hash": "50be245408bbb09a",
       "changed": "2026-11-27"
@@ -2370,6 +2370,10 @@
     "/compare/matlab-and-simulink-for-startups-vs-remote-for-startups": {
       "hash": "d24620f276d269a7",
       "changed": "2026-11-25"
+    },
+    "/compare/mdb-go-vs-pythonanywhere": {
+      "hash": "eafdd9b4783aaf00",
+      "changed": "2026-12-02"
     },
     "/compare/mintlify-vs-apiary-io": {
       "hash": "3842d94e7e0fc526",
@@ -2662,10 +2666,6 @@
     "/compare/versionfeeds-vs-redirect-pizza": {
       "hash": "52c810be4b337ddd",
       "changed": "2026-11-29"
-    },
-    "/compare/versoly-vs-gigalixir-com": {
-      "hash": "63c800740b3b6851",
-      "changed": "2026-12-02"
     },
     "/compare/wachete-vs-inspector-dev": {
       "hash": "f8d413a50178f2e1",
@@ -4925,6 +4925,9 @@
     "/vendor/aws-activate": {
       "hash": "029b2d7aebde84b4",
       "changed": "2026-12-02"
+    },
+    "/vendor/aws-amplify": {
+      "daily": true
     },
     "/vendor/aws-sam-cli": {
       "hash": "07b7236908bb2390",

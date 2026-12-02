@@ -491,8 +491,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 110,
-      "table_figures_from_records": 81,
+      "table_figures": 112,
+      "table_figures_from_records": 83,
       "tables": [
         {
           "label": "Always Free Services",
@@ -511,8 +511,8 @@
         },
         {
           "label": "Recent AWS Changes",
-          "figures": 13,
-          "from_records": 13
+          "figures": 15,
+          "from_records": 15
         },
         {
           "label": "Upcoming Changes",
@@ -804,8 +804,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 100,
-      "table_figures_from_records": 46,
+      "table_figures": 101,
+      "table_figures_from_records": 47,
       "tables": [
         {
           "label": "Free Trial Credits",
@@ -839,8 +839,8 @@
         },
         {
           "label": "Pricing Change Timeline",
-          "figures": 14,
-          "from_records": 14
+          "figures": 15,
+          "from_records": 15
         },
         {
           "label": "Upcoming Changes",
@@ -2199,8 +2199,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 108,
-      "table_figures_from_records": 34,
+      "table_figures": 105,
+      "table_figures_from_records": 31,
       "tables": [
         {
           "label": "Main Comparison Table",
@@ -2214,8 +2214,8 @@
         },
         {
           "label": "Pricing Change Timeline",
-          "figures": 34,
-          "from_records": 34
+          "figures": 31,
+          "from_records": 31
         },
         {
           "label": "Upcoming Changes",
@@ -2917,8 +2917,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 105,
-      "table_figures_from_records": 70,
+      "table_figures": 107,
+      "table_figures_from_records": 72,
       "tables": [
         {
           "label": "Main Comparison Table",
@@ -2947,8 +2947,8 @@
         },
         {
           "label": "Pricing Change Timeline",
-          "figures": 15,
-          "from_records": 15
+          "figures": 17,
+          "from_records": 17
         },
         {
           "label": "Upcoming Changes",
