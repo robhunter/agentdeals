@@ -35,7 +35,7 @@ function card(page: string, title: string, sourceUrl?: string): { html: string; 
   throw new Error(`Missing card: ${title}`);
 }
 
-async function pages(day: string, zone: string, changes?: string, index?: string): Promise<Record<string, string>> {
+async function pages(day: string, zone: string, changes?: string, index?: string, extraRoutes: string[] = []): Promise<Record<string, string>> {
   const child = spawn("node", ["--import", path.join(REPO, "scripts/shifted-clock.mjs"), path.join(REPO, "dist/serve.js")], {
     cwd: REPO, stdio: ["ignore", "ignore", "pipe"],
     env: { ...process.env, TZ: zone, PORT: "0", BASE_URL: "http://localhost", AGENTDEALS_REFERRAL_HEALTH: "off",
@@ -55,7 +55,7 @@ async function pages(day: string, zone: string, changes?: string, index?: string
       child.on("exit", code => { clearTimeout(timer); reject(new Error(`Server exited ${code}: ${stderr}`)); });
     });
     const result: Record<string, string> = {};
-    for (const route of ["/shutdowns", "/deadlines"]) {
+    for (const route of ["/shutdowns", "/deadlines", ...extraRoutes]) {
       const response = await fetch(`http://localhost:${port}${route}`);
       assert.equal(response.status, 200);
       result[route] = await response.text();
@@ -193,4 +193,32 @@ describe("staged shutdown cards and deadline lists", () => {
     }
     assert.match(live["/deadlines"], /2026-12-01/);
   });
+});
+
+describe("shutdown windows on the tracker", () => {
+  let scratch: string;
+  let changes: string;
+  let index: string;
+  before(() => {
+    scratch = mkdtempSync(path.join(tmpdir(), "shutdown-window-"));
+    changes = path.join(scratch, "changes.json");
+    index = path.join(scratch, "index.json");
+    writeFileSync(changes, JSON.stringify({ changes: [{ ...fixture, shutdown_stages: undefined,
+      shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } }] }));
+    writeFileSync(index, JSON.stringify({ offers: [] }));
+  });
+  after(() => { if (scratch) rmSync(scratch, { recursive: true, force: true }); });
+  for (const day of ["2026-11-14", "2027-01-15", "2027-04-15"]) {
+    it(`keeps the vendor window upcoming on ${day}`, async () => {
+      const route = "/shutdowns/stage-fixture-early-2027-stage-fixture";
+      const response = await pages(day, "UTC", changes, index, [route]);
+      const found = card(response["/shutdowns"], fixture.vendor);
+      assert.match(text(response[route]), /Stage fixture: early 2027 \(no day is given\)/);
+      assert.match(text(response[route]), /Upcoming/);
+      assert.equal(found.section, "upcoming-window");
+      assert.match(text(found.html), /early 2027 \(no day is given\)/);
+      assert.doesNotMatch(text(found.html), /January 1|days left|Completed/);
+      assert.doesNotMatch(found.html, /days-badge/);
+    });
+  }
 });

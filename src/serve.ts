@@ -114,7 +114,7 @@ import { clauseNaming } from "./quoted-figures.js";
 import { figureProvenanceAgainst, statementsWeHold } from "./figure-provenance.js";
 import { statesNoFreeTier } from "./retired-terms.js";
 import { countsDownTo, shutdownDeadlineHtml, shutdownDates, nextShutdownDate } from "./shutdown-deadline.js";
-import { isShutdownMonth, statedShutdownMonthOf, shutdownDateStart, shutdownDateEnd, shutdownMonthLabel, shutdownMonthDateLabel } from "./shutdown-date.js";
+import { isShutdownMonth, statedShutdownMonthOf, statedShutdownWindowOf, shutdownWindowLabel, shutdownDateStart, shutdownDateEnd, shutdownMonthLabel, shutdownMonthDateLabel } from "./shutdown-date.js";
 import { forecastShutdownsWithoutACard, whatEnds, type RecordACardCovers } from "./forecast-shutdowns.js";
 import { datesNamedIn, deadlineTextsOf, quotesTheWholeDescription, statedDeadlines, statedShutdowns, type StatedDeadline } from "./stated-deadlines.js";
 import { COMING_UP_HEADING, lastDayComingUp } from "./coming-up.js";
@@ -27020,6 +27020,7 @@ interface ShutdownEntry {
   statedDeadline?: StatedDeadline;
   groupedDeadlines?: StatedDeadline[];
   stages?: DealChange["shutdown_stages"];
+  window?: DealChange["shutdown_window"];
   resolution?: DealChange["resolution"];
   status: "active" | "imminent" | "completed";
 }
@@ -27269,6 +27270,7 @@ function shutdownEntries(todayDay: string): { shutdowns: ShutdownEntry[]; handTy
     deadline,
     dateSource: record.source_url,
     stages: record.shutdown_stages,
+    window: statedShutdownWindowOf(record),
     status: "active",
   }));
 
@@ -27314,6 +27316,7 @@ function shutdownPageInventory(todayDay: string, strictRedirects = false) {
     deadline,
     dateSource: record.source_url,
     stages: record.shutdown_stages,
+    window: statedShutdownWindowOf(record),
     resolution: originals.get(record)!.resolution,
     status: "active",
   }));
@@ -27355,9 +27358,14 @@ function buildShutdownTrackerPage(): string {
   const imminent: ShutdownEntry[] = [];
   const upcoming: ShutdownEntry[] = [];
   const later: ShutdownEntry[] = [];
+  const windows: ShutdownEntry[] = [];
   const completed: ShutdownEntry[] = [];
 
   for (const s of shutdowns) {
+    if (s.window) {
+      windows.push(s);
+      continue;
+    }
     const nextDate = nextShutdownDate(s, todayDay);
     const deadlineDate = new Date(shutdownDateStart(nextDate));
     const daysLeft = Math.ceil((deadlineDate.getTime() - today.getTime()) / (1000 * 60 * 60 * 24));
@@ -27381,7 +27389,7 @@ function buildShutdownTrackerPage(): string {
   const completedEntries: { card_title: string; card_date: string; entry: string }[] = JSON.parse(readFileSync(join(__dirname, "..", "data", "shutdown-completed-entries.json"), "utf8"));
   const completedCopy = new Map(completedEntries.map(entry => [JSON.stringify([entry.card_title, entry.card_date]), entry.entry]));
   const completedSince = new Date(Date.parse(todayDay) - 183 * 86_400_000).toISOString().slice(0, 10);
-  const activeCount = imminent.length + upcoming.length + later.length;
+  const activeCount = imminent.length + upcoming.length + later.length + windows.length;
   const shutdownMonths = new Map<string, { deadline: string; text: string; card?: string }[]>();
   const monthEntries: { deadline: string; text: string; card?: string }[] = [...imminent, ...upcoming, ...later].flatMap(entry => shutdownDates(entry)
     .filter(stage => shutdownDateEnd(stage.date) >= todayDay)
@@ -27410,7 +27418,7 @@ function buildShutdownTrackerPage(): string {
       }).join("\n      ")}
     </ul>
   </section>`;
-  const nextDeadline = shutdowns.find(s => countsDownTo(s) && shutdownDateEnd(nextShutdownDate(s, todayDay)) >= todayDay);
+  const nextDeadline = shutdowns.find(s => !s.window && countsDownTo(s) && shutdownDateEnd(nextShutdownDate(s, todayDay)) >= todayDay);
   const nextDaysLeft = nextDeadline ? Math.max(0, Math.ceil((new Date(nextShutdownDate(nextDeadline, todayDay)).getTime() - today.getTime()) / (1000 * 60 * 60 * 24))) : 0;
 
   function urgencyColor(deadline: string): string {
@@ -27439,14 +27447,14 @@ function buildShutdownTrackerPage(): string {
     const passedStages = stages.filter(stage => shutdownDateEnd(stage.date) < todayDay);
     const headerStages = [...pendingStages, ...passedStages];
     const deadlineHtml = headerStages.map((stage, index) => shutdownDeadlineHtml(s, {
-      date: isShutdownMonth(stage.date) ? shutdownMonthDateLabel(stage.date) : new Date(stage.date + "T00:00:00Z").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }),
-      color: urgencyColor(stage.date),
-      label: stage.label,
-      countdown: isShutdownMonth(stage.date) ? undefined : stage.date < todayDay ? "Completed" : index === 0 ? daysLabel(deadline) : undefined,
+      date: s.window ? shutdownWindowLabel(s.window) : isShutdownMonth(stage.date) ? shutdownMonthDateLabel(stage.date) : new Date(stage.date + "T00:00:00Z").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }),
+      color: s.window ? "var(--text-dim)" : urgencyColor(stage.date),
+      label: s.window ? undefined : stage.label,
+      countdown: s.window || isShutdownMonth(stage.date) ? undefined : stage.date < todayDay ? "Completed" : index === 0 ? daysLabel(deadline) : undefined,
     }, escHtmlServer, s.statedDeadline ? (url, esc) => " " + listingSourceLinkHtml(url, esc) : undefined)).join("\n");
     const stability = stabilityMap.of(s.vendorSlug);
     const stabColor = stability === "volatile" ? "#f85149" : stability === "watch" ? "#d29922" : stability === "improving" ? "#3fb950" : "var(--text-dim)";
-    const color = urgencyColor(deadline);
+    const color = s.window ? "var(--text-dim)" : urgencyColor(deadline);
     const vendorOffer = offers.find(o => toSlug(o.vendor) === s.vendorSlug);
     const editorialLink = ALTERNATIVES_GUIDES.find(p =>
       p.primaryVendor.toLowerCase() === (vendorOffer?.vendor ?? "").toLowerCase() ||
@@ -27644,7 +27652,7 @@ ${buildGlobalNav("guides")}
   </div>
 
   <div class="timeline-bar">
-    ${shutdowns.filter(s => shutdownDateEnd(nextShutdownDate(s, todayDay)) >= todayDay).map(s => {
+    ${shutdowns.filter(s => !s.window && shutdownDateEnd(nextShutdownDate(s, todayDay)) >= todayDay).map(s => {
       const deadline = nextShutdownDate(s, todayDay);
       const color = urgencyColor(deadline);
       return `<div class="timeline-segment" style="background:${color};flex:1" title="${escHtmlServer(s.service)} \u2014 ${escHtmlServer(daysLabel(deadline))}"></div>`;
@@ -27656,6 +27664,8 @@ ${buildGlobalNav("guides")}
   ${buildSection("\u26a0\ufe0f Imminent", "These shutdowns are happening within the next 30 days. Take action now.", imminent, "imminent")}
 
   ${buildSection("\u23f3 Upcoming", "These shutdowns are 30\u201390 days away. Plan your migration now.", upcoming, "upcoming")}
+
+  ${buildSection("Upcoming: date unspecified", "These shutdowns have no stated day.", windows, "upcoming-window")}
 
   ${buildSection("\u2705 Recently Completed", "These shutdowns have already happened. Listed for reference.", recentCompleted, "completed")}
 
