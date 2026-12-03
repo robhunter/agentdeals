@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "pages": {
     "/": {
       "daily": true
@@ -1202,7 +1202,8 @@
       "changed": "2026-12-02"
     },
     "/category/dns-domain-management": {
-      "daily": true
+      "hash": "f94dd6dfc96fed99",
+      "changed": "2026-12-03"
     },
     "/category/documentation": {
       "hash": "018fdd093af58fdd",
@@ -3293,10 +3294,12 @@
       "changed": "2026-10-09"
     },
     "/events/google-cloud-next-2026": {
-      "daily": true
+      "hash": "c754c54ccbb47cb8",
+      "changed": "2026-12-03"
     },
     "/events/google-io-2026": {
-      "daily": true
+      "hash": "62f4cb83d9032ca5",
+      "changed": "2026-12-03"
     },
     "/events/microsoft-build-2026": {
       "hash": "d101b9517784737f",
@@ -3373,7 +3376,8 @@
       "changed": "2026-12-02"
     },
     "/gcp-free-tier-2026": {
-      "daily": true
+      "hash": "4acf730073f33de3",
+      "changed": "2026-12-03"
     },
     "/gemini-api-pricing-2026": {
       "hash": "b68acc100391d9df",
@@ -3428,8 +3432,8 @@
       "changed": "2026-12-02"
     },
     "/hetzner-pricing-2026": {
-      "hash": "2ccc0db09a790094",
-      "changed": "2026-12-02"
+      "hash": "75c0fc5d7fe12066",
+      "changed": "2026-12-03"
     },
     "/hosting-alternatives": {
       "hash": "c6b701f50d87c9ba",
@@ -3448,7 +3452,8 @@
       "changed": "2026-12-02"
     },
     "/llm-api-pricing": {
-      "daily": true
+      "hash": "f4f36f3a0f978e7c",
+      "changed": "2026-12-03"
     },
     "/localstack-alternatives": {
       "hash": "ca0706685d81100b",
@@ -3487,7 +3492,8 @@
       "changed": "2026-12-02"
     },
     "/openai-assistants-migration": {
-      "daily": true
+      "hash": "fd1db15e36f1b16f",
+      "changed": "2026-12-03"
     },
     "/openai-assistants-migration-2026": {
       "hash": "f6b2812114d01611",
@@ -3898,7 +3904,8 @@
       "changed": "2026-11-21"
     },
     "/shutdowns/cocoapods-2026-12-02-publishing-new-pods-and-versions-to-cocoapods-trunk": {
-      "daily": true
+      "hash": "4e8f381d0a5be37e",
+      "changed": "2026-12-03"
     },
     "/shutdowns/conductor-2026-11-20-conductor-cloud": {
       "hash": "73088439f78f8075",
@@ -3989,8 +3996,7 @@
       "changed": "2026-12-02"
     },
     "/shutdowns/google-gemini-api-2026-12-03-gemini-omni-1-1-flash-gemini-omni-1-1-flash-on-the-gemini-api": {
-      "hash": "45254dd402f73d79",
-      "changed": "2026-11-21"
+      "daily": true
     },
     "/shutdowns/google-gemini-api-2026-12-13-gemini-live-2-5-flash-native-audio-on-gemini-enterprise-agent-platform-formerly-vertex-ai": {
       "hash": "21b7774014840cad",
@@ -4081,8 +4087,7 @@
       "changed": "2026-11-25"
     },
     "/shutdowns/jetbrains-ai-2026-12-03-the-junie-plugin-in-jetbrains-ides": {
-      "hash": "e157a81e9d5e7678",
-      "changed": "2026-11-24"
+      "daily": true
     },
     "/shutdowns/launchdarkly-2026-12-31-launchdarkly-rest-api-versions-older-than-20240415": {
       "hash": "20f668fcc86a5fab",
@@ -4272,7 +4277,8 @@
       "daily": true
     },
     "/stack-check": {
-      "daily": true
+      "hash": "61d53fb7004c43b6",
+      "changed": "2026-12-03"
     },
     "/stacks": {
       "hash": "d2bf0d9f002da6fe",
@@ -4575,7 +4581,8 @@
       "changed": "2026-12-02"
     },
     "/vendor/1984-is": {
-      "daily": true
+      "hash": "9ce3a846bb0750c4",
+      "changed": "2026-12-03"
     },
     "/vendor/1password": {
       "hash": "bcd909ed802d2a96",
@@ -7202,7 +7209,8 @@
       "changed": "2026-12-02"
     },
     "/vendor/jetbrains-ai": {
-      "daily": true
+      "hash": "7edaec0bbf2458de",
+      "changed": "2026-12-03"
     },
     "/vendor/jina-ai": {
       "daily": true
