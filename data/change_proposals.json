@@ -1,5 +1,171 @@
 {
-  "proposals": [],
+  "proposals": [
+    {
+      "proposal_id": "2026-12-03/buildkite/limits_increased",
+      "proposed_on": "2026-12-03",
+      "vendor": "Buildkite",
+      "change_type": "limits_increased",
+      "date": "2026-12-03",
+      "date_source": "discovered",
+      "summary": "The page now lists OpenTelemetry storage (1GB/month, hard cap) and artifact downloads (250GB/month) as Free Plan features, and the artifact retention term is now 30 days. Previously omits the OpenTelemetry trace limit and artifact retention is now stated as 30 days.",
+      "tier": "Free Plan",
+      "tier_direction": "unchanged",
+      "previous_state": "The Free Plan offers up to 5 users, up to 10 concurrent jobs, up to 2,000 Linux vCPU minutes per month, up to 250k test executions per month, 30 days build retention, and 50GB/month artifact storage.",
+      "current_state": "Free Plan: Up to 5 users, Up to 10 concurrent jobs, Up to 2,000 Linux vCPU minutes/month, 250k test executions/month, 30 days build retention, 30 days artifact retention, 50GB/month artifact storage, 250GB/month artifact downloads, 1GB/month OpenTelemetry traces (hard cap), dynamic pipelines, GitHub auth, 24-hour test history window, 1GB/month Package Registries storage.",
+      "impact": "low",
+      "source_url": "https://buildkite.com/pricing/",
+      "category": "CI/CD",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-03",
+      "restatement": [
+        {
+          "url": "https://buildkite.com/pricing/",
+          "description": "Free Plan: Up to 5 users, Up to 10 concurrent jobs, Up to 2,000 Linux vCPU minutes/month, 250k test executions/month, 30 days build retention, 30 days artifact retention, 50GB/month artifact storage, 250GB/month artifact downloads, 1GB/month OpenTelemetry traces (hard cap), dynamic pipelines, GitHub auth, 24-hour test history window, 1GB/month Package Registries storage."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-03/flagsmith/restriction",
+      "proposed_on": "2026-12-03",
+      "vendor": "Flagsmith",
+      "change_type": "restriction",
+      "date": "2026-12-03",
+      "date_source": "discovered",
+      "summary": "The Free plan's A/B testing is no longer included; the page lists 'A/B and MVT Testing' only from Start-Up upward, and the Free plan's experiment user allowance is now capped at 100,000 users in experiments.",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "Feature flags and remote config — 50K API requests/month, unlimited flags/environments/identities, A/B testing, 1 user",
+      "current_state": "Free plan includes up to 50,000 requests per month, up to 100,000 users in experiments, 1 team member, unlimited feature flags, unlimited environments, unlimited identities and segments, and API access. A/B and MVT testing is listed under Start-Up and above, not under Free.",
+      "impact": "low",
+      "source_url": "https://www.flagsmith.com/pricing",
+      "category": "Feature Flags",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-03",
+      "restatement": [
+        {
+          "url": "https://www.flagsmith.com/pricing",
+          "description": "Feature flags and remote config — Free plan includes up to 50,000 requests per month, up to 100,000 users in experiments, 1 team member, unlimited feature flags, unlimited environments, unlimited identities and segments, and API access. A/B and MVT testing is listed under Start-Up and above, not under Free."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-03/ipapi/limits_reduced",
+      "proposed_on": "2026-12-03",
+      "vendor": "ipapi",
+      "change_type": "limits_reduced",
+      "date": "2026-12-03",
+      "date_source": "discovered",
+      "summary": "The free tier's daily lookup limit has been reduced from 1000 lookups/day (~30K/month) to up-to 100 lookups/day (~3000/month) for a limited time.",
+      "tier": "Free Trial",
+      "tier_direction": "narrowed",
+      "previous_state": "IP address geolocation API — The free tier offers up to 1000 lookups/day (approximately 30K/month) for testing and development. Paid plans start at $15/month for 60,000 lookups and go up to $399/month for 15,000,000 lookups. Annual billing options are also available.",
+      "current_state": "Under the free trial, you get up-to 100 IP lookups in a day (approximately 3000/month) for a limited time. The plan is suitable for testing & development purposes. It is not meant for use in production or deployments. The system may use heuristics to further restrict free trial API calls under certain conditions.",
+      "impact": "high",
+      "source_url": "https://ipapi.co/#pricing",
+      "category": "Dev Utilities",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-03",
+      "restatement": []
+    },
+    {
+      "proposal_id": "2026-12-03/localazy-com/pricing_restructured",
+      "proposed_on": "2026-12-03",
+      "vendor": "localazy.com",
+      "change_type": "pricing_restructured",
+      "date": "2026-12-03",
+      "date_source": "discovered",
+      "summary": "The free plan still exists with the same 200 source key limit and unlimited seats/languages. The Professional plan pricing has changed: the page now shows Professional at $34/mo ($408 billed annually) for 1,000 source keys. The page no longer lists a $41 monthly price for Professional.",
+      "tier": "Professional",
+      "tier_direction": "unchanged",
+      "previous_state": "Localization platform for apps, websites and content. The free plan covers small projects: up to 200 source keys, all essential localization features, unlimited seats and languages, no credit card required. Professional costs $41 a month billed monthly, or $408 a year ($34 a month) billed annually, for 1,000 source keys. Every new account starts with a 14-day trial of the Business plan. Localazy also runs Startup, Nonprofit and Ambassador programs.",
+      "current_state": "Free plan: up to 200 source keys, all essential localization features, unlimited seats & languages, no credit card required. Professional: $34/mo, $408 billed annually, 1,000 source keys, 12,000 words translated with Localazy AI. Autopilot: $78/mo, $936 billed annually, 3,500 source keys. Business: $175/mo, $2,100 billed annually, 10,000 source keys. Enterprise: tailored. Every new account starts with a 14-day trial of the Business plan.",
+      "impact": "low",
+      "source_url": "https://localazy.com/pricing",
+      "category": "Localization",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-03",
+      "restatement": [
+        {
+          "url": "https://localazy.com/pricing",
+          "description": "Localization platform for apps, websites and content — Free plan: up to 200 source keys, all essential localization features, unlimited seats & languages, no credit card required. Professional: $34/mo, $408 billed annually, 1,000 source keys, 12,000 words translated with Localazy AI. Autopilot: $78/mo, $936 billed annually, 3,500 source keys. Business: $175/mo, $2,100 billed annually, 10,000 source keys. Enterprise: tailored. Every new account starts with a 14-day trial of the Business plan."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-03/modal/pricing_restructured",
+      "proposed_on": "2026-12-03",
+      "vendor": "Modal",
+      "change_type": "pricing_restructured",
+      "date": "2026-12-03",
+      "date_source": "discovered",
+      "summary": "The page now lists T4 at $0.000150/sec and H100 SXM5 at $0.001192/sec. Instead it says Model APIs are billed per token from the first request and are not covered by included compute.",
+      "tier": "Starter",
+      "tier_direction": "unchanged",
+      "previous_state": "Serverless platform for running CPU and GPU workloads. The Starter plan has no monthly fee and includes $30 of compute per month (GPU, CPU and memory), 3 workspace seats, 250 containers and 10 GPU concurrency. Usage beyond the $30 is billed per second: T4 $0.000164 per second; H100 $0.001097 per second. Since 2026-09-01, Shared Endpoints are billed per token from the first request and are not covered by the $30. Since 2026-10-01, network egress beyond 1 TiB a month is billed at $0.04 per GiB. Team is $250 per month with $100 of compute included.",
+      "current_state": "Starter is $0 + compute / month with $30 / month free credits, 3 workspace seats, 250 containers, 10 GPU concurrency, and 1 TiB / month free network egress. GPU rates include Nvidia T4 at $0.000150/sec and Nvidia H100 SXM5 at $0.001192/sec. Model APIs are billed per token from the first request and are not covered by included compute. Network egress is $0.04/GiB with included usage per plan.",
+      "impact": "medium",
+      "source_url": "https://modal.com/pricing",
+      "category": "AI / ML",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-03",
+      "restatement": []
+    },
+    {
+      "proposal_id": "2026-12-03/novu/limits_reduced",
+      "proposed_on": "2026-12-03",
+      "vendor": "Novu",
+      "change_type": "limits_reduced",
+      "date": "2026-12-03",
+      "date_source": "discovered",
+      "summary": "Free tier workflow limit reduced from 20 workflows to 5 workflows",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "Notification infrastructure — 10K workflow runs/month, 20 workflows, 2 environments, 3 team members. All channels: email, in-app, SMS, chat, push",
+      "current_state": "Free plan includes 10,000 workflow runs/month, all channels (Email, In-app, SMS, Chat, Push), US + EU data residency, up to 5 workflows, 2 environments (Dev + Prod), 24-hour activity feed retention, and up to 3 team members.",
+      "impact": "medium",
+      "source_url": "https://novu.co/pricing",
+      "category": "Messaging",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-03",
+      "restatement": [
+        {
+          "url": "https://novu.co/pricing",
+          "description": "Notification infrastructure — Free plan includes 10,000 workflow runs/month, all channels (Email, In-app, SMS, Chat, Push), US + EU data residency, up to 5 workflows, 2 environments (Dev + Prod), 24-hour activity feed retention, and up to 3 team members."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-03/supertokens/pricing_restructured",
+      "proposed_on": "2026-12-03",
+      "vendor": "SuperTokens",
+      "change_type": "pricing_restructured",
+      "date": "2026-12-03",
+      "date_source": "discovered",
+      "summary": "The current page shows Cloud pricing at $0.02 per MAU with free under 5,000 MAUs, and adds a $20/user/month charge for dashboard users beyond 3 free users. The MFA and Account Linking minimums are now described as covering 10,000 and 20,000 MAUs respectively, and the page now includes a pricing calculator and additional paid add-ons.",
+      "tier": "Cloud",
+      "tier_direction": "narrowed",
+      "previous_state": "Open source authentication — Self hosting the open source features is free without any limits! Cloud is free under 5K MAUs. Multi-factor Authentication is $0.01 / MAU (Minimum $100 / month). Account Linking is $0.005 / MAU (Minimum $100 / month).",
+      "current_state": "Cloud is $0.02 per MAU, free under 5,000 MAUs. Multi-factor Authentication is $0.01/MAU with a $100/month minimum covering 10,000 MAUs. Account Linking is $0.005/MAU with a $100/month minimum covering 20,000 MAUs. Dashboard users are $20/user/month with 3 free users. Self-hosting the open source features is free without any limits.",
+      "impact": "medium",
+      "source_url": "https://supertokens.com/pricing",
+      "category": "Auth",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-03",
+      "restatement": [
+        {
+          "url": "https://supertokens.com/pricing",
+          "description": "Open source authentication — Cloud is $0.02 per MAU, free under 5,000 MAUs. Multi-factor Authentication is $0.01/MAU with a $100/month minimum covering 10,000 MAUs. Account Linking is $0.005/MAU with a $100/month minimum covering 20,000 MAUs. Dashboard users are $20/user/month with 3 free users. Self-hosting the open source features is free without any limits."
+        }
+      ]
+    }
+  ],
   "dropped": [
     {
       "proposal_id": "2026-10-12/taskade-com/new_tier",

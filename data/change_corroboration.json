@@ -1,103 +1,48 @@
 {
   "held": [
     {
-      "vendor": "Buildkite",
-      "change_type": "limits_reduced",
+      "vendor": "Directus",
+      "change_type": "pricing_restructured",
       "impact": "medium",
-      "summary": "Page now lists artifact retention as 30 days) and the Free Plan now includes 1GB/month of OpenTelemetry traces. Additionally, the Free Plan's artifact storage is 50GB/month and artifact downloads are 250GB/month, matching the stored 50GB/month artifact storage. Previously 30 days build retention. The page confirms. The page adds a new limit: 1GB/month of OpenTelemetry traces (hard cap) and 24-hour test history window.",
-      "previous_state": "The Free Plan offers up to 5 users, up to 10 concurrent jobs, up to 2,000 Linux vCPU minutes per month, up to 250k test executions per month, 30 days build retention, and 50GB/month artifact storage.",
-      "current_state": "Free Plan: Up to 5 users, up to 10 concurrent jobs, up to 2,000 Linux vCPU minutes per month, up to 250k test executions per month, 30 days build retention, 30 days artifact retention, 50GB/month artifact storage, 250GB/month artifact downloads, 1GB/month OpenTelemetry traces (hard cap), 24-hour test history window, dynamic pipelines, community support.",
-      "source_url": "https://buildkite.com/pricing/",
-      "category": "CI/CD",
-      "first_read_date": "2026-11-30"
+      "summary": "Directus's own page now redirects to directus.com. Directus Cloud Core pricing changed: the page now shows $89/mo billed yearly (or $99 monthly) for Core. Team pricing also differs: page shows $588/mo billed yearly (or $698 monthly) and FAQ states $499/mo annual commitment or $599/mo monthly. Versus stored $499/mo billed annually.",
+      "previous_state": "Self-hostable headless CMS. Core is $0 a month with 3 user seats, 25 collections and 5 flows. The Open Innovation Grant gives organizations under $5M in annual revenue and fewer than 50 employees a fully permissive license at no cost. Directus Cloud hosting is a $99 a month add-on; Team is $499 a month billed annually.",
+      "current_state": "Core is $89/mo billed yearly, or $99 monthly, with 3 user seats, 25 collections, and 5 flows. Team is $588/mo billed yearly, or $698 monthly, with 10 SSO seats, 50 collections, and 20 flows. Self-hosting is available on every tier; Directus Cloud adds $89/mo billed yearly, or $99 monthly, on Core and Team. The Open Innovation Grant gives qualifying organizations (under $5M annual revenue and fewer than 50 employees) full access at no cost, free to self-host, with cloud hosting at $99/mo.",
+      "source_url": "https://directus.io/pricing",
+      "category": "Headless CMS",
+      "first_read_date": "2026-12-03"
     },
     {
-      "vendor": "CertKit",
-      "change_type": "limits_reduced",
-      "impact": "low",
-      "summary": "The Homelab free plan still exists with the same core limits (2 certificates, 1 agent, 1 seat, 3 domain SSL monitors). The page now states a maximum of 2 SANs per certificate and 2 maximum deployments per agent, and adds a 2027 price change notice.",
-      "previous_state": "CertKit automates SSL/TLS certificate issuance and renewal, deploys certificates through an agent, monitors domains' SSL certificates, and searches Certificate Transparency logs. The Homelab plan is free for personal, non-commercial use only, with 2 certificates, 1 agent, 1 seat and 3 domain SSL monitors. Businesses evaluating CertKit get a free 30-day trial instead, with no credit card. Homelab allows one account per person or organization.",
-      "current_state": "Homelab is Free for personal, non-commercial use with 2 certificates, 1 agent, 1 seat, 3 domain SSL monitors, maximum 2 deployments per agent, 1 certificate collection, and maximum 2 SANs per certificate.",
-      "source_url": "https://www.certkit.io/pricing",
-      "category": "Security",
-      "first_read_date": "2026-12-02"
-    },
-    {
-      "vendor": "Flagsmith",
+      "vendor": "E2B",
       "change_type": "restriction",
       "impact": "low",
-      "summary": "The page also shows the Free plan now includes 'Up to 100,000 Users in Experiments' and 'Unlimited Identities and Segments' with a fair usage policy. The page confirms unlimited flags/environments/identities and A/B testing.",
-      "previous_state": "Feature flags and remote config — 50K API requests/month, unlimited flags/environments/identities, A/B testing, 1 user",
-      "current_state": "Free plan: $0, up to 50,000 requests per month, up to 100,000 users in experiments, 1 team member, unlimited feature flags (fair usage policy applies), unlimited environments, unlimited identities and segments (fair usage policy applies), API access.",
-      "source_url": "https://www.flagsmith.com/pricing",
-      "category": "Feature Flags",
-      "first_read_date": "2026-11-30"
-    },
-    {
-      "vendor": "Hookdeck",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "Developer plan no longer lists 5 events/sec throughput or 100K discarded requests; throughput is now described as an optional add-on and discarded requests are metered at +$2.50 per million.",
-      "previous_state": "Event gateway — 10K events/month, 100K discarded requests, 3-day retention, 5 events/sec throughput. SOC2 compliant",
-      "current_state": "Developer is Always $0/month with up to 10,000 events, 3-day retention, 1 user, and SoC2 compliance. The page does not list 5 events/sec throughput or 100,000 included discarded requests for Developer; it says each destination includes 5 events/second of delivery throughput and more throughput is an optional monthly add-on, and additional discarded requests are +$2.50 per million.",
-      "source_url": "https://hookdeck.com/pricing",
-      "category": "API Gateway",
-      "first_read_date": "2026-12-02"
-    },
-    {
-      "vendor": "ipapi",
-      "change_type": "limits_reduced",
-      "impact": "high",
-      "summary": "The free tier's daily lookup limit has been reduced from 1000 lookups/day (~30K/month) to up-to 100 IP lookups/day (~3000/month), and the free plan is now described as a limited-time trial rather than an ongoing free tier.",
-      "previous_state": "IP address geolocation API — The free tier offers up to 1000 lookups/day (approximately 30K/month) for testing and development. Paid plans start at $15/month for 60,000 lookups and go up to $399/month for 15,000,000 lookups. Annual billing options are also available.",
-      "current_state": "The free trial offers up-to 100 IP lookups in a day (approximately 3000/month) for a limited time, suitable for testing & development, not for production. Paid plans start at $15/month for 60,000 lookups and go up to $399/month for 15,000,000 lookups, with annual billing options also available.",
-      "source_url": "https://ipapi.co/#pricing",
-      "category": "Dev Utilities",
-      "first_read_date": "2026-12-02"
-    },
-    {
-      "vendor": "localazy.com",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "The free plan's source key limit is still 200, but the paid Professional plan now costs $34/mo billed annually ($408/year) for 1,000 source keys, and the page no longer lists a $41 monthly price for Professional. The page also shows new paid tiers (Autopilot $78/mo, Business $175/mo) and states the 14-day trial is of the Business plan, not the Professional plan.",
-      "previous_state": "Localization platform for apps, websites and content. The free plan covers small projects: up to 200 source keys, all essential localization features, unlimited seats and languages, no credit card required. Professional costs $41 a month billed monthly, or $408 a year ($34 a month) billed annually, for 1,000 source keys. Every new account starts with a 14-day trial of the Business plan. Localazy also runs Startup, Nonprofit and Ambassador programs.",
-      "current_state": "Free plan: up to 200 source keys, all essential localization features, unlimited seats & languages, no credit card required. Professional: $34/mo billed annually ($408 billed annually) for 1,000 source keys and 12,000 words translated with Localazy AI. Autopilot: $78/mo billed annually ($936 billed annually) for 3,500 source keys and 32,000 words. Business: $175/mo billed annually ($2,100 billed annually) for 10,000 source keys and 68,000 words. Enterprise is tailored. Every new account starts with a 14-day trial of the Business plan.",
-      "source_url": "https://localazy.com/pricing",
-      "category": "Localization",
-      "first_read_date": "2026-12-02"
-    },
-    {
-      "vendor": "Modal",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "The page lists T4 at $0.000150/sec and H100 SXM5 at $0.001192/sec.",
-      "previous_state": "Serverless platform for running CPU and GPU workloads. The Starter plan has no monthly fee and includes $30 of compute per month (GPU, CPU and memory), 3 workspace seats, 250 containers and 10 GPU concurrency. Usage beyond the $30 is billed per second: T4 $0.000164 per second; H100 $0.001097 per second. Since 2026-09-01, Shared Endpoints are billed per token from the first request and are not covered by the $30. Since 2026-10-01, network egress beyond 1 TiB a month is billed at $0.04 per GiB. Team is $250 per month with $100 of compute included.",
-      "current_state": "Starter is $0 + compute/month with $30/month free credits, 3 workspace seats, 250 containers, 10 GPU concurrency, and 1 TiB/month free network egress. GPU rates listed include T4 at $0.000150/sec and H100 SXM5 at $0.001192/sec. Model APIs are billed per token and not covered by included compute. Team is $250 + compute/month with $100/month free credits.",
-      "source_url": "https://modal.com/pricing",
+      "summary": "The page also shows a new per-sandbox resource cap of up to 8 vCPUs and 8 GiB RAM, and the Pro plan now lists 100 concurrent sandboxes (expandable to 1,100) with sessions up to 24 hours. The page confirms. The page adds a note that some accounts are asked to verify with a one-time $5 card payment.",
+      "previous_state": "Cloud sandboxes for AI agents: isolated Linux machines that run generated code and shell commands, work with files and reach the internet. The Hobby plan has no monthly fee and a one-time $100 usage credit, with no credit card needed to start. When the credit runs out, the account is blocked until a payment method is added. Hobby allows 10 concurrent sandboxes and up to 1 hour of continuous runtime per sandbox. Running sandboxes are billed per second for CPU and RAM. Pro is $150/month plus usage.",
+      "current_state": "Hobby is FREE with a $100 one-time usage credit plus usage costs; sessions up to 1 hour; 10 concurrent sandboxes; up to 8 vCPUs and 8 GiB RAM per sandbox; no credit card required, though some accounts are asked to verify with a one-time $5 card payment that is added as non-refundable usage credits.",
+      "source_url": "https://e2b.dev/pricing",
       "category": "AI / ML",
-      "first_read_date": "2026-12-02"
+      "first_read_date": "2026-12-03"
     },
     {
-      "vendor": "Novu",
+      "vendor": "Gcore DNS",
       "change_type": "limits_reduced",
       "impact": "medium",
-      "summary": "Free tier workflow limit reduced from 20 workflows to 5 workflows",
-      "previous_state": "Notification infrastructure — 10K workflow runs/month, 20 workflows, 2 environments, 3 team members. All channels: email, in-app, SMS, chat, push",
-      "current_state": "Free plan includes 10,000 workflow runs/month, all channels (Email, In-app, SMS, Chat, Push), US + EU data residency, up to 5 workflows, 2 environments (Dev + Prod), 24-hour activity feed retention, and up to 3 team members.",
-      "source_url": "https://novu.co/pricing",
-      "category": "Messaging",
-      "first_read_date": "2026-12-02"
+      "summary": "The Managed DNS free plan's dynamic RRset limit changed from 1 per zone to 1 per account, and the health check record limit is now 1 (frequency 300s) as before, but the dynamic RRset scope narrowed from per-zone to per-account.",
+      "previous_state": "Unlimited requests and unlimited zones on the Managed DNS Free plan, with Anycast across 210+ PoPs, IPv4/IPv6, 1 dynamic RRset per zone (3 records each), a 120-second minimum TTL and 1 health-check record checked every 300 seconds.",
+      "current_state": "Managed DNS FREE plan: Anycast DNS 210+ PoPs, IPv4/IPv6, Unlimited requests, Unlimited zones, 1 dynamic RRset per account, 3 records per dynamic RRset, 120s minimum TTL, 1 health check record, 300s health check frequency.",
+      "source_url": "https://gcore.com/pricing/edge-network",
+      "category": "DNS & Domain Management",
+      "first_read_date": "2026-12-03"
     },
     {
-      "vendor": "SuperTokens",
+      "vendor": "Socket.dev",
       "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "The page now shows Cloud pricing at $0.02 per MAU (free under 5,000 MAUs) and adds a $20/user/month dashboard user fee. MFA and Account Linking minimums are now stated as covering 10,000 and 20,000 MAUs respectively.",
-      "previous_state": "Open source authentication — Self hosting the open source features is free without any limits! Cloud is free under 5K MAUs. Multi-factor Authentication is $0.01 / MAU (Minimum $100 / month). Account Linking is $0.005 / MAU (Minimum $100 / month).",
-      "current_state": "Cloud is $0.02 per MAU, free under 5,000 MAUs. Multi-factor Authentication is $0.01/MAU with a $100/month minimum covering 10,000 MAUs. Account Linking is $0.005/MAU with a $100/month minimum covering 20,000 MAUs. Dashboard users are $20/user/month with 3 free users. Self-hosted open source features remain free without limits.",
-      "source_url": "https://supertokens.com/pricing",
-      "category": "Auth",
-      "first_read_date": "2026-12-02"
+      "impact": "low",
+      "summary": "The page now says free Business plan upgrade for public open-source projects under an OSI-approved license.",
+      "previous_state": "Socket.dev is a supply chain security tool for open source dependencies. The Free plan includes 1 dev seat, unlimited dashboard users and repositories, 1,000 scans a month, and 500 API requests an hour. Team starts at $25 per dev seat a month from 5 seats. Open-source projects can ask for a free Team account.",
+      "current_state": "Free plan: $0/dev seat/month, 1 dev seat, unlimited dashboard users, unlimited public and private repositories, 1,000 scans/month, 500 API requests/hour, 2 attack campaigns, 30 threat feed items, 10,000 dependencies tracked, 14-day scan retention. Team plan: $25/dev seat/month, from 5 dev seats, 5,000 scans/month, 2,500 API requests/hour. FAQ states open-source projects under an OSI-approved license can contact Socket for a free Business plan upgrade.",
+      "source_url": "https://socket.dev/pricing",
+      "category": "Security",
+      "first_read_date": "2026-12-03"
     }
   ],
   "resolved": [
@@ -4162,6 +4107,114 @@
       "outcome": "corroborated",
       "detail": "a reading on 2026-12-02 read it as limits_reduced too",
       "resolved_date": "2026-12-02"
+    },
+    {
+      "vendor": "Buildkite",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "Page now lists artifact retention as 30 days) and the Free Plan now includes 1GB/month of OpenTelemetry traces. Additionally, the Free Plan's artifact storage is 50GB/month and artifact downloads are 250GB/month, matching the stored 50GB/month artifact storage. Previously 30 days build retention. The page confirms. The page adds a new limit: 1GB/month of OpenTelemetry traces (hard cap) and 24-hour test history window.",
+      "previous_state": "The Free Plan offers up to 5 users, up to 10 concurrent jobs, up to 2,000 Linux vCPU minutes per month, up to 250k test executions per month, 30 days build retention, and 50GB/month artifact storage.",
+      "source_url": "https://buildkite.com/pricing/",
+      "first_read_date": "2026-11-30",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-03 read it as limits_increased",
+      "resolved_date": "2026-12-03"
+    },
+    {
+      "vendor": "CertKit",
+      "change_type": "limits_reduced",
+      "impact": "low",
+      "summary": "The Homelab free plan still exists with the same core limits (2 certificates, 1 agent, 1 seat, 3 domain SSL monitors). The page now states a maximum of 2 SANs per certificate and 2 maximum deployments per agent, and adds a 2027 price change notice.",
+      "previous_state": "CertKit automates SSL/TLS certificate issuance and renewal, deploys certificates through an agent, monitors domains' SSL certificates, and searches Certificate Transparency logs. The Homelab plan is free for personal, non-commercial use only, with 2 certificates, 1 agent, 1 seat and 3 domain SSL monitors. Businesses evaluating CertKit get a free 30-day trial instead, with no credit card. Homelab allows one account per person or organization.",
+      "source_url": "https://www.certkit.io/pricing",
+      "first_read_date": "2026-12-02",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-03 read the page as unchanged",
+      "resolved_date": "2026-12-03"
+    },
+    {
+      "vendor": "Flagsmith",
+      "change_type": "restriction",
+      "impact": "low",
+      "summary": "The page also shows the Free plan now includes 'Up to 100,000 Users in Experiments' and 'Unlimited Identities and Segments' with a fair usage policy. The page confirms unlimited flags/environments/identities and A/B testing.",
+      "previous_state": "Feature flags and remote config — 50K API requests/month, unlimited flags/environments/identities, A/B testing, 1 user",
+      "source_url": "https://www.flagsmith.com/pricing",
+      "first_read_date": "2026-11-30",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-03 read it as restriction too",
+      "resolved_date": "2026-12-03"
+    },
+    {
+      "vendor": "Hookdeck",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "Developer plan no longer lists 5 events/sec throughput or 100K discarded requests; throughput is now described as an optional add-on and discarded requests are metered at +$2.50 per million.",
+      "previous_state": "Event gateway — 10K events/month, 100K discarded requests, 3-day retention, 5 events/sec throughput. SOC2 compliant",
+      "source_url": "https://hookdeck.com/pricing",
+      "first_read_date": "2026-12-02",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-03 read the page as unchanged",
+      "resolved_date": "2026-12-03"
+    },
+    {
+      "vendor": "ipapi",
+      "change_type": "limits_reduced",
+      "impact": "high",
+      "summary": "The free tier's daily lookup limit has been reduced from 1000 lookups/day (~30K/month) to up-to 100 IP lookups/day (~3000/month), and the free plan is now described as a limited-time trial rather than an ongoing free tier.",
+      "previous_state": "IP address geolocation API — The free tier offers up to 1000 lookups/day (approximately 30K/month) for testing and development. Paid plans start at $15/month for 60,000 lookups and go up to $399/month for 15,000,000 lookups. Annual billing options are also available.",
+      "source_url": "https://ipapi.co/#pricing",
+      "first_read_date": "2026-12-02",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-03 read it as limits_reduced too",
+      "resolved_date": "2026-12-03"
+    },
+    {
+      "vendor": "localazy.com",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The free plan's source key limit is still 200, but the paid Professional plan now costs $34/mo billed annually ($408/year) for 1,000 source keys, and the page no longer lists a $41 monthly price for Professional. The page also shows new paid tiers (Autopilot $78/mo, Business $175/mo) and states the 14-day trial is of the Business plan, not the Professional plan.",
+      "previous_state": "Localization platform for apps, websites and content. The free plan covers small projects: up to 200 source keys, all essential localization features, unlimited seats and languages, no credit card required. Professional costs $41 a month billed monthly, or $408 a year ($34 a month) billed annually, for 1,000 source keys. Every new account starts with a 14-day trial of the Business plan. Localazy also runs Startup, Nonprofit and Ambassador programs.",
+      "source_url": "https://localazy.com/pricing",
+      "first_read_date": "2026-12-02",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-03 read it as pricing_restructured too",
+      "resolved_date": "2026-12-03"
+    },
+    {
+      "vendor": "Modal",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The page lists T4 at $0.000150/sec and H100 SXM5 at $0.001192/sec.",
+      "previous_state": "Serverless platform for running CPU and GPU workloads. The Starter plan has no monthly fee and includes $30 of compute per month (GPU, CPU and memory), 3 workspace seats, 250 containers and 10 GPU concurrency. Usage beyond the $30 is billed per second: T4 $0.000164 per second; H100 $0.001097 per second. Since 2026-09-01, Shared Endpoints are billed per token from the first request and are not covered by the $30. Since 2026-10-01, network egress beyond 1 TiB a month is billed at $0.04 per GiB. Team is $250 per month with $100 of compute included.",
+      "source_url": "https://modal.com/pricing",
+      "first_read_date": "2026-12-02",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-03 read it as pricing_restructured too",
+      "resolved_date": "2026-12-03"
+    },
+    {
+      "vendor": "Novu",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "Free tier workflow limit reduced from 20 workflows to 5 workflows",
+      "previous_state": "Notification infrastructure — 10K workflow runs/month, 20 workflows, 2 environments, 3 team members. All channels: email, in-app, SMS, chat, push",
+      "source_url": "https://novu.co/pricing",
+      "first_read_date": "2026-12-02",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-03 read it as limits_reduced too",
+      "resolved_date": "2026-12-03"
+    },
+    {
+      "vendor": "SuperTokens",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The page now shows Cloud pricing at $0.02 per MAU (free under 5,000 MAUs) and adds a $20/user/month dashboard user fee. MFA and Account Linking minimums are now stated as covering 10,000 and 20,000 MAUs respectively.",
+      "previous_state": "Open source authentication — Self hosting the open source features is free without any limits! Cloud is free under 5K MAUs. Multi-factor Authentication is $0.01 / MAU (Minimum $100 / month). Account Linking is $0.005 / MAU (Minimum $100 / month).",
+      "source_url": "https://supertokens.com/pricing",
+      "first_read_date": "2026-12-02",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-03 read it as pricing_restructured too",
+      "resolved_date": "2026-12-03"
     }
   ]
 }

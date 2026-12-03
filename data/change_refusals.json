@@ -2392,13 +2392,13 @@
       "vendor": "CMYK Pantone",
       "change_type": "rebranded",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-12 (repeats_a_refused_reading) stated the same figure, so the page showed these terms before the date this record gives",
-      "summary": "The stored deal is for 'CMYK Pantone' but the current page is for 'Color Mapper', a different product/brand offering a free browser-based color toolkit with no signup. The specific CMYK-to-Pantone conversion tool described in the stored deal is not present; the page instead offers an 'RGB to Spot Color Converter' that finds closest colors in its own spot-color reference set.",
+      "detail": "the reading of this page refused on 2026-11-26 (repeats_a_refused_reading) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal describes a free CMYK-to-Pantone converter from 'CMYK Pantone'. The current page is for 'Color Mapper', a free browser-based color toolkit with 18 format converters, palette/contrast/gamut tools, and a 'Spot color matcher' that finds closest colors in its own spot-color reference set. The vendor name and product identity differ, and the page does not mention Pantone or a dedicated CMYK-to-Pantone conversion tool.",
       "previous_state": "Easily convert CMYK values to the closest Pantone colors and other color models in seconds for free.",
-      "current_state": "Color Mapper is a free color toolkit with no signup required; all tools run in the browser, including 18 format converters between RGB, CMYK, HEX, HSL, and HSV, plus an RGB to Spot Color Converter that finds closest colors in the site's own spot-color reference set.",
+      "current_state": "Color Mapper is a free color toolkit with no signup; all tools run in the browser, including 18 converters between RGB, CMYK, HEX, HSL, and HSV, plus a spot color matcher that finds closest colors in its own spot-color reference set.",
       "source_url": "https://www.cmyktopantone.com/",
       "category": "Design",
-      "refused_date": "2026-11-26"
+      "refused_date": "2026-12-03"
     },
     {
       "vendor": "cocalc.com",
@@ -2447,6 +2447,18 @@
       "source_url": "https://superhuman.com/plans/docs",
       "category": "Productivity & Notes",
       "refused_date": "2026-10-22"
+    },
+    {
+      "vendor": "Coda",
+      "change_type": "rebranded",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-10-22 (page_does_not_name_vendor) claimed the same change, rebranded, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The Free plan still exists at $0, but the stored description is outdated: the product is now branded Superhuman Docs, and the Free plan's included features differ. The page lists Free as including collaborative docs, Go (trial), MCP, connected tables/views/forms, formulas and automations, and Grammarly (trial), with limits such as 1Gb attachments per doc, 7-day version history, low automations quota, and limited cross-doc tables. The stored description's claim that 'Docs AI' is included on Free is not supported; AI features are trials on Free and unlimited on paid plans.",
+      "previous_state": "Now sold as Superhuman Docs: coda.io/pricing redirects to superhuman.com/plans/docs. Read 2026-09-13, the Free plan is $0 and includes collaborative docs, Docs AI, connected tables, views and forms, and formulas and automations. Unlimited doc size, AI writing and editing, and 30-day version history are Pro at $12/month per Doc Maker billed annually.",
+      "current_state": "Free is $0 USD and includes collaborative docs, Go (trial), MCP, connected tables, views, and forms, formulas and automations, and Grammarly (trial). The feature table shows Free with limited pages/objects for shared docs, limited Go AI assistant trial, low automations quota, 1Gb attachments per doc, manual refresh connectors, unlimited forms, limited cross-doc tables, 7-day version history, and limited MCP trial.",
+      "source_url": "https://superhuman.com/plans/docs",
+      "category": "Productivity & Notes",
+      "refused_date": "2026-12-03"
     },
     {
       "vendor": "codacy.com",
@@ -5619,6 +5631,18 @@
     },
     {
       "vendor": "Google Vector Search 2.0",
+      "change_type": "rebranded",
+      "reason": "confirmed_unchanged",
+      "detail": "The page confirms the same rebranding, platform affiliation, and under-$100/month minimal setup; differences are only wording and added pricing detail the stored description never contradicted.",
+      "summary": "The page confirms the product has been rebranded: 'Agent Retrieval (formerly Vector Search 2.0)' is now part of the Gemini Enterprise Agent Platform (formerly Vertex AI Platform). The page also confirms the under-$100/month minimal setup claim for Vector Search pricing. The page does not present 'Vector Search 2.0' as a distinct pay-as-you-go tier with its own terms. It is now documented as 'Agent Retrieval (formerly Vector Search 2.0)' under the Agent Platform, and the pricing text refers to Vector Search generally (VM costs for deployed indexes plus index build/update costs). The stored tier name no longer matches the page's naming.",
+      "previous_state": "Google Vector Search 2.0 is now Agent Retrieval. It is part of the Gemini Enterprise Agent Platform, formerly Vertex AI Platform. It does approximate nearest neighbor search for AI applications. Pricing is pay-as-you-go. A minimal setup costs under $100 per month.",
+      "current_state": "The page documents 'Agent Retrieval (formerly Vector Search 2.0) - Intelligent Retrieval for AI Applications' as a section under the Gemini Enterprise Agent Platform (formerly Vertex AI Platform). Vector Search pricing includes the cost of virtual machines used to host deployed indexes, as well as expenses for building and updating indexes, and a minimal setup (under $100 per month) can accommodate high throughput for moderate-sized use cases.",
+      "source_url": "https://cloud.google.com/vertex-ai/docs/vector-search/overview",
+      "category": "AI / ML",
+      "refused_date": "2026-12-03"
+    },
+    {
+      "vendor": "Google Vector Search 2.0",
       "change_type": "pricing_model_change",
       "reason": "dangling_reference",
       "detail": "the summary now opens on a reference to a clause that was dropped, so the sentence that travels alone has no subject",
@@ -6348,6 +6372,18 @@
       "refused_date": "2026-11-09"
     },
     {
+      "vendor": "Hyperbrowser",
+      "change_type": "pricing_model_change",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-09 (repeats_a_refused_claim) stated the same 6 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored info describes Hyperbrowser as a pay-per-use tier with x402 micropayments and no API key needed. The current pricing page shows a credit-based subscription model with a free tier (5,000 credits) and paid plans (Startup $30/mo, Scale $100/mo), and no longer presents pay-per-use as the primary offering.",
+      "previous_state": "Pay-per-use cloud browser sessions for AI agents — x402 micropayments, no API key needed. Headless Chrome instances with full browser automation, screenshot capture, and page interaction. Built for agent workflows.",
+      "current_state": "Pricing is credit-based: Free ($0, 5,000 credits), Startup ($30/month, 30,000 credits), Scale ($100/month, 100,000 credits), with custom pricing available via sales.",
+      "source_url": "https://hyperbrowser.ai",
+      "category": "Browser Automation",
+      "refused_date": "2026-12-03"
+    },
+    {
       "vendor": "Hyperping",
       "change_type": "limits_increased",
       "reason": "confirmed_unchanged",
@@ -7073,6 +7109,18 @@
       "source_url": "https://knock.app/pricing",
       "category": "Messaging",
       "refused_date": "2026-11-09"
+    },
+    {
+      "vendor": "Knock",
+      "change_type": "rebranded",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-09 (confirmed_unchanged) stated the same 5 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal info describes a 'Developer' tier with 10,000 notifications/month, 500 guide active users, and unlimited workflows/broadcasts/channels/team members. The current pricing page no longer has a 'Developer' tier; the free plan is now called 'Free' and includes up to 10,000 messages sent, up to 500 guide recipients, up to 500 agent credits, and unlimited workflows, broadcasts, in-app guides, delivery channels, and team members. The tier name changed and agent credits were added as a new limited resource.",
+      "previous_state": "Notification infrastructure — 10,000 notifications/month, 500 guide active users, unlimited workflows/broadcasts/channels/team members. All delivery channels included",
+      "current_state": "Free plan at $0/month includes up to 10,000 messages sent, up to 500 guide recipients, up to 500 agent credits (additional credits $0.01 each), unlimited stored profiles, unlimited workflows, unlimited broadcasts, unlimited in-app guides, unlimited delivery channels, unlimited team members, and built-in multi-tenancy.",
+      "source_url": "https://knock.app/pricing",
+      "category": "Messaging",
+      "refused_date": "2026-12-03"
     },
     {
       "vendor": "Koyeb",
@@ -8158,13 +8206,13 @@
       "vendor": "Mapbox",
       "change_type": "pricing_restructured",
       "reason": "confirmed_unchanged",
-      "detail": "The report simply restates the stored description.",
-      "summary": "The pricing for Navigation SDK v3.x has changed. While a free tier up to 100 MAUs and 1,000 trips still exists, the cost per user beyond that is $0.30 and per trip is $0.08. There's also an option for a flat fee per MAU (free up to 10, then contact sales).",
-      "previous_state": "Navigation SDK v3.x offers a free tier up to 100 MAUs and 1,000 trips with a cost of $0.30/user and $0.08/trip beyond that. Another option is a flat fee per MAU (free up to 10, then contact sales). Navigation SDK v2.x also has similar tiered pricing.",
-      "current_state": "Navigation SDK v3.x offers a free tier up to 100 MAUs and 1,000 trips with a cost of $0.30/user and $0.08/trip beyond that. Another option is a flat fee per MAU (free up to 10, then contact sales).",
+      "detail": "The stored description already states the same v3.x free-tier limits (100 MAUs, 1,000 trips) and unlimited-trips option; the page merely adds v2.x and extra paid-tier detail, which does not alter the stored terms.",
+      "summary": "Navigation SDK v3.x metered trips free tier now caps monthly active users at 100 and trips at 1,000, with paid tiers above that. The page also shows Navigation SDK v2.x with the same metered-trip structure and an Unlimited trips option for both v2.x and v3.x with up to 10 MAUs free. The page adds v2.x and clarifies the unlimited-trips option.",
+      "previous_state": "Maps, navigation and search APIs with monthly free tiers: 50,000 web map loads (GL JS), 25,000 mobile MAUs (Maps SDKs), 100,000 requests each for Temporary Geocoding, Directions and Tilequery, 200,000 vector tile requests, 50,000 Static Images requests; Navigation SDK v3.x with metered trips: up to 100 MAUs and 1,000 trips free, then $0.30 per MAU and $0.08 per trip; with unlimited trips: up to 10 MAUs free, then contact sales. Permanent Geocoding API is paid only.",
+      "current_state": "Navigation SDK v3.x (Metered trips): up to 100 monthly active users free, then $0.30 per user for 101–20,000, then contact sales; up to 1,000 monthly trips free, then $0.08 per trip for 1,001–50,000, $0.064 for 50,001–100,000, $0.048 for 100,001–200,000, then contact sales. Navigation SDK v3.x (Unlimited trips): up to 10 monthly active users free, then contact sales. Navigation SDK v2.x (Metered trips) and v2.x (Unlimited trips) are also listed with the same free-tier limits.",
       "source_url": "https://www.mapbox.com/pricing",
       "category": "Maps/Geolocation",
-      "refused_date": "2026-09-26"
+      "refused_date": "2026-12-03"
     },
     {
       "vendor": "Mapbox",
@@ -9442,13 +9490,13 @@
       "vendor": "OpenAI Codex",
       "change_type": "pricing_restructured",
       "reason": "confirmed_unchanged",
-      "detail": "The current page confirms Codex is available through ChatGPT subscriptions and the API, which aligns with the stored description. The report highlights a redirect and integration, but doesn't indicate a change in *access* to the functionality as described previously.",
-      "summary": "OpenAI Codex's own page now redirects to learn.chatgpt.com. Codex is now integrated with ChatGPT and its features are accessible through a ChatGPT subscription. The standalone Codex API access is still mentioned.",
-      "previous_state": "Coding agent by OpenAI. Available with a ChatGPT subscription, including the $0 Free plan, and separately with an API key billed on token use; both routes are current. OpenAI's Codex pricing page lists Free ($0/month, \"Explore Codex capabilities on quick coding tasks\") and Go ($8/month, \"Use Codex for lightweight coding tasks\"), both with GPT-6 Luna at Standard speed in the desktop app, subject to rollout. Plus ($20/month) adds Codex on the web, in the CLI, in the IDE extension and on iOS, cloud code review and Slack integrations, and GPT-6 Sol. Pro (from $100/month) gives 5x or 20x more Codex usage than Plus. ChatGPT Business has two seat types, both carrying Codex: Standard at $20/user/mo billed annually ($25 monthly) and Premium at $100/user/mo billed annually ($125 monthly), where Premium buys 5x more usage than Standard and removes the five-hour usage limit. The Codex pricing page we cite lists only the Standard seat — the Premium seat is published on OpenAI's business pricing page. Codex-only pay-as-you-go seats closed to new Business workspaces on 2026-06-24; existing seats continue. With an API key, Codex runs in the CLI, SDK or IDE extension at API prices, without the cloud features.",
-      "current_state": "Codex functionality is available through ChatGPT subscriptions (including a free option) and via the OpenAI API with token-based billing.",
+      "detail": "The current page's Free plan terms match the stored description; the report's added model availability details are not contradicted by the stored description.",
+      "summary": "OpenAI Codex's own page now redirects to learn.chatgpt.com. It now lists GPT-6 Luna at Standard speed in the desktop app for Free, and the page also shows GPT-6.2 Astra and GPT-6.2 Sol as available on Plus, Pro, Business, Enterprise, and Edu, with GPT-6.1 Sol and GPT-6 Luna also listed.",
+      "previous_state": "Coding agent by OpenAI. Available with a ChatGPT subscription, including the $0 Free plan, and separately with an API key billed on token use; both routes are current. OpenAI's Codex pricing page lists Free ($0/month, \"Explore Codex capabilities on quick coding tasks\") and Go ($8/month, \"Use Codex for lightweight coding tasks\"), both with GPT-6 Luna at Standard speed in the desktop app, subject to rollout. Plus ($20/month) adds Codex on the web, in the CLI, in the IDE extension and on iOS, cloud code review and Slack integrations. It includes GPT-6.2 Astra and GPT-6.2 Sol (since November 17, 2026), GPT-6.1 Sol and GPT-6 Luna. Pro plans are Pro 100 ($100/month), Pro 200 ($200/month), and Pro 500 ($500/month). Pro 500 includes Ultrafast mode with GPT-6.2 Astra and GPT-6.2 Sol, and Pro 200 includes it with GPT-6.2 Sol. Enterprise workspaces with a credit-based or usage-based agreement and Edu workspaces with a credit-based plan also include it once an owner turns it on. Free, Go, Plus, Pro 100 and Business do not have it. Pro plans have no five-hour limit. On 2026-10-29 OpenAI canceled the Pro 200 allowance reduction it had announced on September 29, 2026. Every Pro 200 subscription, new or existing, now has the same Work and Codex allowance at $200 a month. Pro 100 and Pro 500 now include twice their previous Work and Codex allowance. Plus usage is unchanged. ChatGPT Business has two seat types, both carrying Codex: Standard at $20/user/mo billed annually ($25 monthly) and Premium at $100/user/mo billed annually ($125 monthly), where Premium buys 5x more usage than Standard and removes the five-hour usage limit. The Codex pricing page we cite lists only the Standard seat — the Premium seat is published on OpenAI's business pricing page. Codex-only pay-as-you-go seats closed to new Business workspaces on 2026-06-24; existing seats continue. With an API key, Codex runs in the CLI, SDK or IDE extension at API prices, without the cloud features.",
+      "current_state": "Free plan is $0/month and includes GPT-6 Luna at Standard speed in the desktop app, subject to rollout.",
       "source_url": "https://developers.openai.com/codex/pricing/",
       "category": "AI Coding",
-      "refused_date": "2026-10-16"
+      "refused_date": "2026-12-03"
     },
     {
       "vendor": "OpenStatus",
@@ -11069,6 +11117,18 @@
       "refused_date": "2026-10-22"
     },
     {
+      "vendor": "RequestBin.com",
+      "change_type": "product_deprecated",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-10-22 (page_does_not_name_vendor) claimed the same change, product_deprecated, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The pricing page is now for Pipedream, not RequestBin.com. RequestBin.com is not mentioned anywhere on the page, and no free endpoint/request-recording tier is described. The page describes Pipedream's integration platform with a free development tier ('Start building for free. Full access in development — no credit card, no paid plan until you move to production.'), but the stored RequestBin free endpoint product is absent.",
+      "previous_state": "Create a free endpoint to which you can send HTTP requests. Any HTTP requests sent to that endpoint will be recorded with the associated payload and headers so you can observe recommendations from webhooks and other services.",
+      "current_state": "The page is Pipedream's integration platform pricing page. It offers a free development tier: 'Start building for free. Full access in development — no credit card, no paid plan until you move to production.' It describes managed auth, 10,000+ tools, 3,000+ APIs, MCP servers, triggers, and a proxy. No RequestBin endpoint/request-recording product is mentioned.",
+      "source_url": "https://requestbin.com",
+      "category": "API Development",
+      "refused_date": "2026-12-03"
+    },
+    {
       "vendor": "Resend",
       "change_type": "pricing_restructured",
       "reason": "confirmed_unchanged",
@@ -11546,6 +11606,18 @@
     {
       "vendor": "Semaphore CI",
       "change_type": "pricing_restructured",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-10 (repeats_a_refused_claim) stated the same 22 figures, so the page showed these terms before the date this record gives",
+      "summary": "The free tier's credit value and concurrency terms are restated, but the page now shows a restructured compute pricing model with per-minute rates by machine type, and the stored description's '$15 credits/month (~2,000 Ubuntu build minutes)' is now specified as '≈ 2,000 Ubuntu x64 2-vCPU minutes' with credits usable across services. The page also adds new paid add-ons (support, success, engineering access, dedicated cache server, private Docker registry) and artifact/cache limits not in the stored description.",
+      "previous_state": "CI/CD platform — free cloud plan: $15 credits/month (~2,000 Ubuntu build minutes), 20 concurrent jobs, YAML pipelines, secrets management. Self-hosted available at $0.0025/min. Cloud starts at $0.0075/min for Ubuntu",
+      "current_state": "Get $15 free credits per month (≈ 2,000 Ubuntu x64 2-vCPU minutes). Credits can be used across available services. Includes 20 concurrent jobs by default; higher limits available on request. Artifacts free up to 20 GB/month egress and 100 GB/month storage; additional usage $0.35/GB egress and $0.07/GB storage. Each project includes 9.6 GB cache storage. Compute pricing: Ubuntu ARM $0.003/min 2vCPU, $0.006/min 4vCPU, $0.012/min 8vCPU; Ubuntu x64 $0.0075/min 2vCPU, $0.015/min 4vCPU; MacOS $0.09/min 4vCPU; Self-Hosted $0.0025/min any machine.",
+      "source_url": "https://semaphore.io/pricing",
+      "category": "CI/CD",
+      "refused_date": "2026-12-03"
+    },
+    {
+      "vendor": "Semaphore CI",
+      "change_type": "pricing_restructured",
       "reason": "same_transition_graded_differently",
       "detail": "same vendor, source_url and previous_state as Semaphore CI|pricing_restructured|2026-08-28|https://semaphore.io/pricing",
       "summary": "The pricing has been restructured. While a free tier with $15 credits (~2,000 Ubuntu x64 2-vCPU minutes) and 20 concurrent jobs still exists, the pricing for paid plans has changed significantly, with different rates for different CPU configurations.",
@@ -11642,15 +11714,15 @@
     },
     {
       "vendor": "Sendbird",
-      "change_type": "pricing_restructured",
+      "change_type": "rebranded",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-09-25 (confirmed_unchanged) stated the same 3 figures, so the page showed these terms before the date this record gives",
-      "summary": "The Developer tier (1,000 MAU) is still offered as a free trial, but it's now called 'Free trial' and has a 6-month retention period for messages, as stated in the stored deal info. However, the page now prominently displays paid plans (Starter, Pro, Enterprise) with specific monthly costs and limits. The 'Free trial' plan does not explicitly state 'unlimited messages/month' and 'all Pro features included' as the stored deal info suggests.",
+      "detail": "the reading of this page refused on 2026-11-09 (repeats_a_refused_claim) stated the same 9 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored 'Developer' plan no longer exists on the pricing page. The free offering is now called 'Free trial' (experiment with chat, no overages allowed, all pro features, no credit card required, community support), and the paid tiers are Starter ($349/mo annual, $399/mo monthly), Pro ($499/mo annual, $599/mo monthly), and Enterprise. The page's comparison table lists 'Free trial' with up to 1,000 MAUs, up to 20 peak concurrent connections, unlimited messages/month, unlimited message storage with 6-month retention, and all pro features — matching the stored limits but under a renamed plan.",
       "previous_state": "Chat SDK — Developer plan: 1,000 MAU, 20 peak concurrent connections, unlimited messages/month, unlimited storage (6-month retention). All Pro features included (typing indicators, read receipts, push notifications)",
-      "current_state": "The Free trial plan offers up to 1,000 MAU and up to 20 peak concurrent connections, unlimited messages/month, and message retention of 6 months. All pro features are included. No credit card is required.",
+      "current_state": "The free plan is now labeled 'Free trial' (also called 'Free' in the comparison table): up to 1,000 MAUs, up to 20 peak concurrent connections, unlimited messages/month, unlimited message storage with 6-month retention, all pro features, no credit card required, community support, no overages allowed. Paid tiers are Starter (5K MAU, $349/month billed annually or $399/month billed monthly), Pro (5K MAU, $499/month billed annually or $599/month billed monthly), and Enterprise (custom pricing).",
       "source_url": "https://sendbird.com/pricing/chat",
       "category": "Communication",
-      "refused_date": "2026-10-19"
+      "refused_date": "2026-12-03"
     },
     {
       "vendor": "Sentry",
@@ -11945,6 +12017,18 @@
       "source_url": "https://slack.com/pricing",
       "category": "Communication & Messaging",
       "refused_date": "2026-11-09"
+    },
+    {
+      "vendor": "Slack",
+      "change_type": "limits_increased",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-09 (measures_no_change) stated the same 6 figures, so the page showed these terms before the date this record gives",
+      "summary": "Slack's free plan now includes Basic AI features (AI conversation summaries, Slackbot AI workflow generation, AI search, AI daily recaps, AI file summaries), whereas the stored description says AI features are not included on Free.",
+      "previous_state": "Slack's free plan includes 90 days of message history, up to 10 apps, 1:1 meetings and 1:1 external messages. It does not include AI features, SAML-based single sign-on or SCIM user management. AI conversation summaries start on Pro. SAML-based single sign-on and SCIM user management start on Business+.",
+      "current_state": "Free plan includes 90 days of message history, up to 10 apps, 1:1 meetings, 1:1 external messages, and Basic AI (AI conversation summaries, Slackbot AI workflow generation, AI search, AI daily recaps, AI file summaries). SAML-based single sign-on and SCIM user management are not included on Free; they start on Business+.",
+      "source_url": "https://slack.com/pricing",
+      "category": "Communication & Messaging",
+      "refused_date": "2026-12-03"
     },
     {
       "vendor": "smartforms.dev",
@@ -12505,6 +12589,18 @@
       "refused_date": "2026-11-26"
     },
     {
+      "vendor": "StreamBackdrops",
+      "change_type": "rebranded",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-26 (page_does_not_name_vendor) claimed the same change, rebranded, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The vendor appears to have rebranded from StreamBackdrops to MeetBackdrops, and the free sample offer is now framed as 'Free samples — no signup' with HD editions from $4.99, matching the stored description but under a new brand name.",
+      "previous_state": "HD editions are available from $4.99. Free samples are available with no signup.",
+      "current_state": "Free samples are available with no signup; HD editions from $4.99.",
+      "source_url": "https://meetbackdrops.com/",
+      "category": "Dev Utilities",
+      "refused_date": "2026-12-03"
+    },
+    {
       "vendor": "Stripe Atlas",
       "change_type": "record_corrected",
       "reason": "confirmed_unchanged",
@@ -12613,6 +12709,18 @@
       "source_url": "https://supportivekoala.com/",
       "category": "Dev Utilities",
       "refused_date": "2026-11-26"
+    },
+    {
+      "vendor": "Supportivekoala",
+      "change_type": "product_deprecated",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-26 (repeats_a_refused_claim) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal info says supportivekoala.com no longer serves the product and the domain redirects to an unrelated online gambling site. The current page is an Indonesian online gambling site (QQEMAS) selling access for Rp. 10.000, confirming the domain has been taken over by an unrelated party and no free tier or image autogeneration product exists.",
+      "previous_state": "There is no free tier: supportivekoala.com no longer serves the product. Checked 2026-09-01, the domain redirects to buyingpropertysingapore.com, which serves an online gambling site, so the expired domain has been taken over by an unrelated party. The former offer was template-based image autogeneration with 50 images per month on the free plan.",
+      "current_state": "The page is an Indonesian online gambling site branded QQEMAS, offering QQ Online access priced at Rp. 10.000 with login/registration, promos, and no free tier or image autogeneration product mentioned.",
+      "source_url": "https://supportivekoala.com/",
+      "category": "Dev Utilities",
+      "refused_date": "2026-12-03"
     },
     {
       "vendor": "SuprSend",
@@ -14191,6 +14299,18 @@
       "category": "AI / ML",
       "refused_date": "2026-09-20",
       "collided_with": "Weights & Biases|restriction|2026-09-03|https://wandb.ai/site/pricing/"
+    },
+    {
+      "vendor": "Whereby",
+      "change_type": "restriction",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-10 (states_no_difference) claimed the same change, restriction, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored description says the Free Explore plan includes 'up to 200 participants per room, 24 active video feeds' without mentioning a meeting time limit. The current page still lists Explore as free with 2,000 participant minutes/mo, 200 participants, and 24 active videos, but now explicitly states a 30 minute time limit per meeting.",
+      "previous_state": "Embeddable video conferencing API. Free Explore plan: 2,000 participant-minutes/month, up to 200 participants per room, 24 active video feeds",
+      "current_state": "Explore is $0 and includes up to 2,000 participant minutes/mo, a 30 minute time limit per meeting, no additional participant minutes, no support SLA, and limited white labelling; the comparison table lists 200 video call participants and 24 active videos for Explore.",
+      "source_url": "https://whereby.com/information/embedded/pricing",
+      "category": "Video",
+      "refused_date": "2026-12-03"
     },
     {
       "vendor": "Whereby",
