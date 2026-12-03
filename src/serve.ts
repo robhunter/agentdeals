@@ -4800,6 +4800,36 @@ function digestStatedDeadlineLine(deadline: StatedDeadline): DeadlineLine {
   return context ? { ...line, summaryHtml: `${line.summaryHtml} ${changeSummaryHtml(context, escHtmlServer)}` } : line;
 }
 
+function digestSinceWeekHtml(end: string, servedOn: string, byWeek: Map<string, typeof dealChanges>): string {
+  if (end >= servedOn) return "";
+  const records = changesTheVendorMade(recordsStillInForce(loadDealChanges()));
+  const stated = statedDeadlines(deadlineTextsOf(offers, records), records, end)
+    .filter(deadline => deadline.date <= servedOn && (!deadline.record || deadline.record.date < deadline.date));
+  const changes = [...byWeek.values()].flatMap(weekRecords => partitionByDateProvenance(vendorChangesAmong(weekRecords)).dated)
+    .filter(change => change.date > end && change.date <= servedOn);
+  const entries = [
+    ...changes.map(change => recordDeadlineLine({ ...change, summary: compactPricingChangeSummary(change.summary, change.date) })),
+    ...stated.map(digestStatedDeadlineLine),
+  ].sort((a, b) => b.date.localeCompare(a.date) || a.vendor.localeCompare(b.vendor));
+  const current = isoWeekWindow(new Date(`${servedOn}T00:00:00Z`));
+  const previous = isoWeekWindow(new Date(Date.parse(`${current.start}T00:00:00Z`) - 86400000));
+  const weekLink = (start: string, finish: string) => {
+    const { year, week } = isoWeekOf(new Date(`${start}T00:00:00Z`));
+    return `<a href="/digest/${formatWeekKey(year, week)}">${weekRangeLabel(start, finish)}</a>`;
+  };
+  const firstDay = new Date(Date.parse(`${end}T00:00:00Z`) + 86400000).toISOString().slice(0, 10);
+  const sinceRange = firstDay === servedOn
+    ? new Date(`${servedOn}T00:00:00Z`).toLocaleDateString("en-US", { timeZone: "UTC", month: "long", day: "numeric", year: "numeric" })
+    : weekRangeLabel(firstDay, servedOn);
+  const overflow = entries.length > 20 ? ` ${entries.length - 20} more changes are not shown here. See ${weekLink(current.start, current.end!)} and ${weekLink(previous.start, previous.end!)}.` : "";
+  const covered = isoWeekWindow(new Date(`${end}T00:00:00Z`));
+  return `\n  <section class="impact-section digest-since">
+    <h2>Since this week ended</h2>
+    <p style="margin-bottom:.75rem">This page covers ${weekRangeLabel(covered.start, covered.end!)}. These ${entries.length} changes took effect after it, from ${sinceRange}, newest first. Today is ${escHtmlServer(servedOn)}. The current week is ${weekLink(current.start, current.end!)}.${overflow}</p>
+    <ul style="padding-left:1.25rem">${entries.slice(0, 20).map(entry => `<li style="margin-bottom:.4rem">${escHtmlServer(entry.dateLabel)} ${escHtmlServer(entry.vendor)}: ${entry.summaryHtml}</li>`).join("\n")}</ul>
+  </section>`;
+}
+
 function buildDigestPage(weekKey: string): string | null {
   const parsed = parseWeekKey(weekKey);
   if (!parsed) return null;
@@ -4972,7 +5002,7 @@ ${OG_IMAGE_META}${GOOGLE_VERIFICATION_META}<link rel="icon" type="image/png" hre
   ${buildGlobalNav("digest")}
   <div class="breadcrumb"><a href="/">AgentDeals</a> &rsaquo; <a href="/digest/archive">Digest</a> &rsaquo; ${weekKey}</div>
   <h1>Pricing Changes: ${dateRange}</h1>
-  <p class="page-meta">${escHtmlServer(weekLine)}${discoveryClause}</p>${announcementNote ? `\n  <p>${escHtmlServer(announcementNote)}</p>` : ""}
+  <p class="page-meta">${escHtmlServer(weekLine)}${discoveryClause}</p>${announcementNote ? `\n  <p>${escHtmlServer(announcementNote)}</p>` : ""}${digestSinceWeekHtml(window.end!, servedOn, byWeek)}
 ${statsHtml}
 ${bodyHtml}
 ${trendingHtml}${announcedHtml}${comingUpHtml}
