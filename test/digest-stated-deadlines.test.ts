@@ -168,7 +168,8 @@ describe("each digest week includes stated deadlines beside its dated changes", 
       assert.equal(structured.description, meta);
       assert.match(html, /<div class="stat-pill"><strong>6<\/strong> events<\/div>/);
       assert.match(html, /<div class="stat-pill"><strong>4<\/strong> stated deadlines<\/div>/);
-      assert.equal(cards(html.split('<section class=')[0]).length, 7, "six events plus one separately labelled first read");
+      const withoutSince = html.replace(/<section class="impact-section digest-since">[\s\S]*?<\/section>/, "");
+      assert.equal(cards(withoutSince.split('<section class=')[0]).length, 7, "six events plus one separately labelled first read");
     }
   });
 
