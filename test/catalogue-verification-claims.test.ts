@@ -572,6 +572,7 @@ const THE_WORD_IS_NOT_A_CLAIM_OVER_OUR_LISTINGS: AnExemption[] = [
   { why: "the sentence is a record we store as the vendor stated it", storedVerbatim: true },
   { why: "the word qualifies whom a vendor checks, not what we list", sentence: /\bverified (?:students|teachers|recipients|paid signups?|compute spend|partners|domains?|accounts?)\b/i },
   { why: "Microsoft for Startups checks the applicant eligibility and progress", route: /^\/azure-free-tier-2026$/, sentence: /\b(?:Microsoft for Startups requires an application on its website and gives up to \$200 in credits immediately while eligibility is verified|Startups get up to \$150K in credits over time as they demonstrate verified progress, service adoption and Azure usage)\b/i },
+  { why: "Microsoft for Startups checks progress", route: /^\/state-of-free-tiers$/, sentence: /^Eligible software startups; credits grow with verified progress and Azure usage\.$/ },
   { why: "Google One verifies student eligibility through SheerID", route: /^\/google-developer-program-2026$/, sentence: /^Eligible college students aged 18\+ in countries where the plan is offered, except Hong Kong, Macau and Tunisia, get a Google AI plan free for 12 months \(which plan depends on the school's country; redeem by December 31, 2026; student status is verified through SheerID, a payment method is required, and the plan then renews at its standard monthly price\)\.$/ },
   { why: "a bare column label is not a sentence about a set of listings", sentence: /^verified\s*\.?$/i },
   { why: "#1058 owns what a per-record stamp means on /best", route: /^\/best\// },
@@ -671,6 +672,18 @@ describe("verification words in withholding statements", () => {
     for (const said of ["Every listing is fully verified.", "All offers are independently verified."]) {
       assert.strictEqual(reasonForVerificationWord("/vendor/example", { where: "body", text: said }, said, []), undefined);
     }
+  });
+});
+
+describe("Microsoft startup progress checks in the report", () => {
+  it("recognizes only the complete eligibility cell on the report", () => {
+    const route = "/state-of-free-tiers";
+    const said = "Eligible software startups; credits grow with verified progress and Azure usage.";
+    const surface = { where: "body", text: said };
+    assert.strictEqual(reasonForVerificationWord(route, surface, said, []), "Microsoft for Startups checks progress");
+    assert.strictEqual(reasonForVerificationWord("/vendor/example", surface, said, []), undefined);
+    assert.strictEqual(reasonForVerificationWord(route, surface, `${said} All listings are verified.`, []), undefined);
+    assert.strictEqual(reasonForVerificationWord(route, surface, said.replace("progress", "listings"), []), undefined);
   });
 });
 

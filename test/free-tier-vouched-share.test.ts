@@ -238,6 +238,19 @@ describe("the free tier report counts what the site is prepared to vouch for", (
     );
   });
 
+  it("distinguishes free plans from trials, credits and restricted licences", async () => {
+    const html = await page("/state-of-free-tiers");
+    const cards = html.split("<h2>Still Free: Vendors You Can Count On</h2>")[1]!.split('<div class="callout callout-good">')[0]!;
+    for (const slug of ["aws", "microsoft-azure", "railway", "n8n"]) {
+      assert.ok(!cards.includes(`href="/vendor/${slug}"`));
+    }
+    assert.match(cards, />GitLab CE<\/a>/);
+    assert.match(html, /Aurora PostgreSQL becoming available within AWS&rsquo;s time-limited credit offer/);
+    assert.match(html, /credits grow with verified progress and Azure usage/);
+    assert.ok(!html.includes("The combined value exceeds $1M"));
+    assert.ok(!html.includes("B2B tech startups, pre-seed through Series B"));
+  });
+
   it("recommends no vendor on the report whose free tier the site says has ended", async () => {
     const html = await page("/state-of-free-tiers");
     const named = countOnVendors(html);
@@ -266,7 +279,7 @@ describe("the free tier report counts what the site is prepared to vouch for", (
       );
     }
     assert.ok(
-      named.length + dropped.length >= 20,
+      named.length + dropped.length >= 16,
       `the cards account for ${named.length} vendors published and ${dropped.length} dropped — a name in these lists resolves to no vendor page at all`,
     );
   });

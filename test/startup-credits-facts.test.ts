@@ -166,7 +166,7 @@ const STATED_ELSEWHERE: Record<string, string[]> = {
   ],
   "/state-of-free-tiers": [
     "Cloudflare Startup Program Up to $350K 3 tiers; upper two via affiliated partners",
-    "Microsoft for Startups Up to $150K B2B tech startups, pre-seed through Series B Azure credits, Foundry models",
+    "Microsoft for Startups Up to $150K Eligible software startups; credits grow with verified progress and Azure usage Azure credits, Foundry models",
     "DigitalOcean Startups Amount varies Not accepting new applications: paused until early 2027 Compute + support credits",
     "AWS Activate Up to $200K Portfolio needs an Activate Provider Org ID",
     "for 16 programs.",

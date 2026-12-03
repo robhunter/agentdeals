@@ -45283,7 +45283,7 @@ const STRUCTURALLY_FREE_CARDS = [
   {
     heading: "Cloud Provider Loss Leaders",
     blurb: "Free tiers subsidized by the larger platform &mdash; they exist to acquire users into the paid ecosystem.",
-    vendors: ["Cloudflare Workers", "Vercel", "Netlify", "Railway", "AWS", "Google Compute Engine", "Azure"],
+    vendors: ["Cloudflare Workers", "Vercel", "Netlify", "Google Compute Engine"],
   },
   {
     heading: "Developer-First Companies",
@@ -45293,7 +45293,7 @@ const STRUCTURALLY_FREE_CARDS = [
   {
     heading: "Open Source Safety Net",
     blurb: "Self-hostable alternatives that can&rsquo;t remove free tiers by definition. Always have an exit strategy.",
-    vendors: ["GitLab", "Gitea", "Plausible", "Umami", "n8n", "Meilisearch"],
+    vendors: ["GitLab", "Gitea", "Plausible", "Umami", "Meilisearch"],
   },
 ];
 
@@ -45412,7 +45412,7 @@ function buildStateOfFreeTiersPage(): string {
         countOnDropped.push(canonical);
         return [];
       }
-      return [{ slug, name: canonical }];
+      return [{ slug, name: canonical === "GitLab CI" ? "GitLab CE" : canonical }];
     }),
   }));
 
@@ -45621,7 +45621,7 @@ ${globalNavCss()}
   ${squeezeHtml}
 
   <h2>The Bright Spots: Who&rsquo;s Expanding</h2>
-  <p class="section-desc">${positiveChanges.length} of the ${trackedHere.length} ${TRACKED_CHANGE_NOUN} are developer-positive: new free tiers, expanded limits, and improved startup programs. Notable expansions include GitHub Copilot Free, Auth0 tripling MAU limits, and Amazon Aurora PostgreSQL joining the AWS Free Tier.</p>
+  <p class="section-desc">${positiveChanges.length} of the ${trackedHere.length} ${TRACKED_CHANGE_NOUN} are developer-positive: new free tiers, expanded limits, and improved startup programs. Notable expansions include GitHub Copilot Free, Auth0 tripling MAU limits, and Amazon Aurora PostgreSQL becoming available within AWS&rsquo;s time-limited credit offer.</p>
   ${brightSpotsHtml}
 
   <h2>Category Erosion: Where Free Tiers Are Disappearing</h2>
@@ -45663,14 +45663,14 @@ ${globalNavCss()}
   </div>
 
   <h2>Startup Credit Programs: The Hidden Goldmine</h2>
-  <p class="section-desc">${eligibilityOffers.length} offers in our index include eligibility restrictions or startup programs. The combined value exceeds $1M in available credits for qualifying startups. Key programs:</p>
+  <p class="section-desc">${eligibilityOffers.length} offers in our index include eligibility restrictions or startup programs. The maximum credit amounts have different eligibility requirements; a startup may not qualify for every program. Key programs:</p>
   <div class="cost-table">
   <table>
     <thead><tr><th>Program</th><th>Credits</th><th>Eligibility</th><th>Notable Benefits</th></tr></thead>
     <tbody>
       <tr><td><a href="/vendor/google-for-startups-cloud-program">Google for Startups</a></td><td style="color:#3fb950;font-weight:600">Up to $350K</td><td>AI-first startups</td><td>GCP credits, technical support</td></tr>
       <tr><td><a href="/vendor/cloudflare-for-startups">Cloudflare Startup Program</a></td><td style="color:#3fb950;font-weight:600">Up to $350K</td><td>3 tiers; upper two via affiliated partners</td><td>Workers, R2, CDN, security</td></tr>
-      <tr><td><a href="/vendor/microsoft-azure">Microsoft for Startups</a></td><td style="color:#3fb950;font-weight:600">Up to $150K</td><td>B2B tech startups, pre-seed through Series B</td><td>Azure credits, Foundry models</td></tr>
+      <tr><td><a href="/vendor/microsoft-azure">Microsoft for Startups</a></td><td style="color:#3fb950;font-weight:600">Up to $150K</td><td>Eligible software startups; credits grow with verified progress and Azure usage</td><td>Azure credits, Foundry models</td></tr>
       <tr><td><a href="/vendor/digitalocean">DigitalOcean Startups</a></td><td style="color:#3fb950;font-weight:600">Amount varies</td><td>Not accepting new applications: paused until early 2027</td><td>Compute + support credits</td></tr>
       <tr><td><a href="/vendor/aws">AWS Activate</a></td><td style="color:#3fb950;font-weight:600">Up to $200K</td><td>Portfolio needs an Activate Provider Org ID</td><td>AWS credits, technical support</td></tr>
       <tr><td><a href="/vendor/railway">Railway</a></td><td style="color:#3fb950;font-weight:600">$5 trial credit, then $1 free/month</td><td>Everyone</td><td>No credit card, usage-based</td></tr>
