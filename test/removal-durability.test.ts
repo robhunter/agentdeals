@@ -28,6 +28,8 @@ type LogRecord = {
   change_type: string;
   date: string;
   summary?: string;
+  tier?: string | null;
+  tier_direction?: "narrowed" | "unchanged" | "widened" | null;
   resolution?: { state: string; date: string; detail?: string } | null;
 };
 
@@ -75,10 +77,24 @@ describe("what makes a recorded removal one that came back", () => {
 
   it("reads a later positive record on the same vendor as a return the resolution field never recorded", () => {
     const subject = removal("Acme", "2026-03-23");
-    const log = [subject, later("Acme", "2026-04-12", "limits_increased")];
+    const log = [subject, { ...later("Acme", "2026-04-12", "limits_increased"), tier: "Free" }];
     const evidence = theFreeTierCameBackAfter(subject, log);
     assert.strictEqual(evidence?.basis, "later_record");
     assert.strictEqual(evidence?.date, "2026-04-12");
+  });
+
+  it("requires a later improvement to concern the free tier", () => {
+    const subject = removal("Acme", "2025-01-01");
+    for (const tier of ["Trial", "Pro", "Paid"]) {
+      const change = { ...later("Acme", "2025-02-01", "limits_increased"), tier };
+      assert.strictEqual(theFreeTierCameBackAfter(subject, [subject, change]), null);
+      assert.ok(removalStillLasting("Acme", [subject, change]));
+    }
+    const unchanged = { ...later("Acme", "2025-02-01", "new_free_tier"), tier: "Free", tier_direction: "unchanged" as const };
+    assert.strictEqual(theFreeTierCameBackAfter(subject, [subject, unchanged]), null);
+    const unnamed = later("Acme", "2025-02-01", "limits_increased");
+    assert.strictEqual(theFreeTierCameBackAfter(subject, [subject, unnamed]), null);
+    assert.ok(theFreeTierCameBackAfter(subject, [subject, later("Acme", "2025-02-01", "new_free_tier")]));
   });
 
   it("does not read a later negative record as a return", () => {

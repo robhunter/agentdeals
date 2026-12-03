@@ -2,11 +2,14 @@ import type { DealChange } from "./types.js";
 import { CHANGE_DIRECTION } from "./change-direction.js";
 import { theEventNeverHappened } from "./change-resolution.js";
 import { changesTheVendorMade } from "./data.js";
+import { tierRecordsAFreeTier } from "./free-tier-record.js";
 
 export const FREE_TIER_REMOVED = "free_tier_removed";
 
 export type RemovalCandidate = Pick<DealChange, "vendor" | "change_type" | "date"> & {
   summary?: string;
+  tier?: DealChange["tier"];
+  tier_direction?: DealChange["tier_direction"];
   resolution?: DealChange["resolution"];
 };
 
@@ -41,6 +44,8 @@ function laterPositiveRecordForTheSameVendor<T extends RemovalCandidate>(
         (c) =>
           c.vendor === removal.vendor &&
           c.date > removal.date &&
+          c.tier_direction !== "unchanged" &&
+          (c.tier ? tierRecordsAFreeTier(c.tier) : c.change_type === "new_free_tier") &&
           CHANGE_DIRECTION[c.change_type as DealChange["change_type"]] === "positive",
       )
       .sort((a, b) => a.date.localeCompare(b.date))[0] ?? null
