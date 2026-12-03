@@ -67,6 +67,8 @@ describe("past digest updates", () => {
     assert.match(update, /2026-12-01 Deadline Cloud: The old API shuts down on 2026-12-01/);
     assert.match(update, /2026-12-01 Tuesday Cloud: The free tier ends on December 1, 2026\./);
     assert.match(update, /2026-11-30 Monday Cloud: Terms changed\. The new price starts on November 30, 2026\./);
+    assert.match(update, /href="https:\/\/example\.com\/Monday Cloud"/);
+    assert.match(update, /href="https:\/\/example\.com\/deadline"/);
     assert.ok(!update.includes("Another sentence"));
     assert.ok(!update.includes("Future Cloud") && !update.includes("Unknown Cloud") && !update.includes("Old Cloud"));
     assert.ok(update.indexOf("Tuesday Cloud") < update.indexOf("Monday Cloud"));

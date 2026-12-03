@@ -4808,8 +4808,8 @@ function digestSinceWeekHtml(end: string, servedOn: string, byWeek: Map<string, 
   const changes = [...byWeek.values()].flatMap(weekRecords => partitionByDateProvenance(vendorChangesAmong(weekRecords)).dated)
     .filter(change => change.date > end && change.date <= servedOn);
   const entries = [
-    ...changes.map(change => ({ date: change.date, vendor: change.vendor, summary: compactPricingChangeSummary(change.summary, change.date) })),
-    ...stated.map(deadline => ({ date: deadline.date, vendor: deadline.vendor, summary: deadline.sentence })),
+    ...changes.map(change => recordDeadlineLine({ ...change, summary: compactPricingChangeSummary(change.summary, change.date) })),
+    ...stated.map(digestStatedDeadlineLine),
   ].sort((a, b) => b.date.localeCompare(a.date) || a.vendor.localeCompare(b.vendor));
   const current = isoWeekWindow(new Date(`${servedOn}T00:00:00Z`));
   const previous = isoWeekWindow(new Date(Date.parse(`${current.start}T00:00:00Z`) - 86400000));
@@ -4826,7 +4826,7 @@ function digestSinceWeekHtml(end: string, servedOn: string, byWeek: Map<string, 
   return `\n  <section class="impact-section digest-since">
     <h2>Since this week ended</h2>
     <p style="margin-bottom:.75rem">This page covers ${weekRangeLabel(covered.start, covered.end!)}. These ${entries.length} changes took effect after it, from ${sinceRange}, newest first. Today is ${escHtmlServer(servedOn)}. The current week is ${weekLink(current.start, current.end!)}.${overflow}</p>
-    <ul style="padding-left:1.25rem">${entries.slice(0, 20).map(entry => `<li style="margin-bottom:.4rem">${escHtmlServer(entry.date)} ${escHtmlServer(entry.vendor)}: ${escHtmlServer(entry.summary)}</li>`).join("\n")}</ul>
+    <ul style="padding-left:1.25rem">${entries.slice(0, 20).map(entry => `<li style="margin-bottom:.4rem">${escHtmlServer(entry.dateLabel)} ${escHtmlServer(entry.vendor)}: ${entry.summaryHtml}</li>`).join("\n")}</ul>
   </section>`;
 }
 
