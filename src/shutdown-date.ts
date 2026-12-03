@@ -3,6 +3,24 @@ export function statedShutdownDateOf(record: { discontinued_date?: string | null
   return typeof stated === "string" && /^\d{4}-\d{2}-\d{2}$/.test(stated) ? stated : null;
 }
 
+export interface ShutdownWindow {
+  label: string;
+  starts_on: string;
+}
+
+export function statedShutdownWindowOf(record: { shutdown_window?: ShutdownWindow | null }): ShutdownWindow | null {
+  const window = record.shutdown_window;
+  if (!window || typeof window.label !== "string" || !window.label.trim() ||
+      typeof window.starts_on !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(window.starts_on)) return null;
+  const date = new Date(`${window.starts_on}T00:00:00Z`);
+  if (!Number.isFinite(date.getTime()) || date.toISOString().slice(0, 10) !== window.starts_on) return null;
+  return { label: window.label.trim(), starts_on: window.starts_on };
+}
+
+export function shutdownWindowLabel(window: ShutdownWindow): string {
+  return `${window.label} (no day is given)`;
+}
+
 export function isShutdownMonth(date: string): boolean {
   return /^\d{4}-(?:0[1-9]|1[0-2])$/.test(date);
 }

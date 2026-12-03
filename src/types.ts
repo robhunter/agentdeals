@@ -231,6 +231,7 @@ export interface DealChange {
   resolution?: ChangeResolution | null;
   source_check?: ChangeSourceCheck | null;
   discontinued_date?: string | null;
+  shutdown_window?: { label: string; starts_on: string } | null;
   what_ends?: string | null;
   shutdown_stages?: ShutdownStage[];
   listing_effect?: import("./product-deprecation.js").DeprecationCall | null;
