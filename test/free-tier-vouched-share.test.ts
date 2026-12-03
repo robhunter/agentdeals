@@ -246,7 +246,7 @@ describe("the free tier report counts what the site is prepared to vouch for", (
     }
     assert.match(cards, />GitLab CE<\/a>/);
     assert.match(html, /Aurora PostgreSQL becoming available within AWS&rsquo;s time-limited credit offer/);
-    assert.match(html, /credits grow as Microsoft confirms progress and Azure usage/);
+    assert.match(html, /credits grow with verified progress and Azure usage/);
     assert.ok(!html.includes("The combined value exceeds $1M"));
     assert.ok(!html.includes("B2B tech startups, pre-seed through Series B"));
   });
