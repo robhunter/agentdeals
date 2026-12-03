@@ -1,9 +1,10 @@
 import type { ShutdownStage } from "./types.js";
 import { figureSourceLinkHtml } from "./source-citation.js";
-import { shutdownDateEnd } from "./shutdown-date.js";
+import { shutdownDateEnd, type ShutdownWindow } from "./shutdown-date.js";
 
 export interface ShutdownDate {
   deadline: string;
+  window?: ShutdownWindow | null;
   dateSource?: string;
   stages?: readonly ShutdownStage[];
 }
