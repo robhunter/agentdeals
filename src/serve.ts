@@ -49446,7 +49446,7 @@ function buildPricingChangesPage(upcomingLimit?: number, allChanges = loadDealCh
       : "";
     const vendorCat = (c.category || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
     const changeYear = dated ? c.date.slice(0, 4) : "";
-    const entryAnchor = originalDate === c.date ? changeAnchor(c) : `${changeAnchor(c)}-retirement-${originalDate}`;
+    const entryAnchor = statedShutdownWindowOf(c) ? changeAnchor({ ...c, date: originalDate }) : originalDate === c.date ? changeAnchor(c) : `${changeAnchor(c)}-retirement-${originalDate}`;
     const summary = compact ? compactPricingChangeSummary(c.summary, c.date) : c.summary;
     return `      <div class="${preview ? "pc-preview" : "pc-entry"}${isUpcoming ? " pc-upcoming" : ""}${dated ? "" : " pc-undated"}${isNoLongerInForce(c) ? " pc-resolved" : ""}${changeIsUncited(c) ? " pc-unsourced" : ""}${housekeeping ? ` ${INDEX_HOUSEKEEPING_CLASS}` : ""}" ${originalDate !== c.date || isCancelledAnnouncement(c) ? `data-event-date="${escHtmlServer(originalDate)}" ` : ""}${preview ? "" : `id="${escHtmlServer(entryAnchor)}" `}data-type="${escHtmlServer(c.change_type)}" data-impact="${escHtmlServer(isCancelledAnnouncement(c) ? "none" : c.impact)}" data-category="${category}" data-vendor-cat="${vendorCat}" data-year="${changeYear}">
         <div class="pc-left">
@@ -49803,9 +49803,11 @@ ${upcomingChanges.length > 0 ? `
     <h2>${UPCOMING_CHANGES_HEADING}</h2>
     <p class="upcoming-intro">${UPCOMING_CHANGES_INTRO}</p>
     ${datedSectionNoticeHtml(
-      `A change is named here only while its effective date is later than ${today}.`,
+      upcomingChanges.some(c => statedShutdownWindowOf(c.original))
+        ? `A dated change is named here while its effective date is later than ${today}. A change with a window and no day stays here until a dated record replaces it.`
+        : `A change is named here only while its effective date is later than ${today}.`,
       [
-        { when: "On that date it stops being upcoming and is listed only under the month it falls in, in the timeline below and in", text: "the full change log", href: "/changes" },
+        { when: upcomingChanges.some(c => statedShutdownWindowOf(c.original)) ? "On its effective date a dated change stops being upcoming and is listed under its month in the timeline below and in" : "On that date it stops being upcoming and is listed only under the month it falls in, in the timeline below and in", text: "the full change log", href: "/changes" },
       ],
       escHtmlServer,
       ' class="upcoming-intro dated-rule"',
@@ -49962,7 +49964,7 @@ ${altHtml}
       </div>`;
   }
 
-  const upcomingCount = countable.filter(c => upcomingDateOf(c, today) > today).length;
+  const upcomingCount = countable.filter(c => hasNotTakenEffect(atUpcomingDate(c, today), today)).length;
   const removedCount = changesTheVendorMade(counted).filter(endsAFreeTier).length;
   const entriesListed = inPageOrder.length;
 
@@ -50119,12 +50121,14 @@ ${upcomingChanges.length > 0 ? `
     <h2 class="month-heading">${UPCOMING_CHANGES_HEADING}</h2>
     <p class="month-note">${UPCOMING_CHANGES_INTRO}</p>
     ${datedSectionNoticeHtml(
-      `A change is named here only while its effective date is later than ${today}.`,
-      [{ when: "On that date it stops being upcoming and is listed only under the month it falls in, in", text: "the timeline below", href: "/changes" }],
+      upcomingChanges.some(c => statedShutdownWindowOf(c.original))
+        ? `A dated change is named here while its effective date is later than ${today}. A change with a window and no day stays here until a dated record replaces it.`
+        : `A change is named here only while its effective date is later than ${today}.`,
+      [{ when: upcomingChanges.some(c => statedShutdownWindowOf(c.original)) ? "On its effective date a dated change stops being upcoming and is listed under its month in" : "On that date it stops being upcoming and is listed only under the month it falls in, in", text: "the timeline below", href: "/changes" }],
       escHtmlServer,
       ' class="month-note dated-rule"',
     )}
-${shownUpcoming.map(c => buildChangeEntry(c.shown, c.original !== c.shown && c.original.date <= today, c.original)).join("\n")}${overflowHtml ? "\n" + overflowHtml : ""}${UPCOMING_TIMELINE_END}
+${shownUpcoming.map(c => buildChangeEntry(c.shown, !statedShutdownWindowOf(c.original) && c.original !== c.shown && c.original.date <= today, c.original)).join("\n")}${overflowHtml ? "\n" + overflowHtml : ""}${UPCOMING_TIMELINE_END}
   </section>
 ` : ""}${indexAfterUpcoming ? "\n" + changeVendorIndexHtml(indexSections, today) : ""}
 ${changeLogSectionsHtml(sections, allChanges.length, buildChangeEntry, escHtmlServer)}
@@ -52503,8 +52507,8 @@ function buildTrendsPage(slug: string): string | null {
   const t = trendEmoji[direction];
 
   const asOf = new Date().toISOString().slice(0, 10);
-  const announced = catTracked.filter(c => c.date > asOf);
-  const history = catTracked.filter(c => c.date <= asOf);
+  const announced = catTracked.filter(c => hasNotTakenEffect(c, asOf));
+  const history = catTracked.filter(c => !hasNotTakenEffect(c, asOf));
   const notCounted = catChanges.length - catTracked.length;
 
   const typeBreakdown = new Map<string, number>();
@@ -52544,9 +52548,11 @@ function buildTrendsPage(slug: string): string | null {
   <div class="section">
     <h2>${ANNOUNCED_HEADING}</h2>
     ${datedSectionNoticeHtml(
-      announcedIntro(announced.length, asOf),
+      announced.some(c => statedShutdownWindowOf(c))
+        ? `These announced changes have not taken effect. Dated changes join the timeline on their effective date; a window with no day stays here until a dated record replaces it.`
+        : announcedIntro(announced.length, asOf),
       [
-        { when: "On its own date a record here joins", text: "the Pricing Change Timeline, below", href: "#timeline" },
+        { when: "On its effective date a dated record here joins", text: "the Pricing Change Timeline, below", href: "#timeline" },
       ],
       escHtmlServer,
       ' class="section-desc dated-rule"',

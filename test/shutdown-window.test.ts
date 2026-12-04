@@ -23,7 +23,7 @@ import { shutdownDateOf, recordedBeforeItHappened } from "../dist/forecast-shutd
 import { shutdownPath } from "../dist/shutdown-paths.js";
 import { shutdownPageContent } from "../dist/shutdown-page.js";
 import { splitAtTheDayServed } from "../dist/upcoming-changes.js";
-import { changeEntryDateLabel } from "../dist/change-dates.js";
+import { changeEntryDateLabel, changeDateClause, changeDatePublished, changeEventStartDate } from "../dist/change-dates.js";
 import { riskCauseOf } from "../dist/data.js";
 
 it("selects a window even after its first possible day without turning it into a deadline", () => {
@@ -39,6 +39,9 @@ it("sorts a window by its first possible day and keeps its label on the risk cau
   assert.deepEqual(split.upcoming.map(c => c.date), ["2027-01-01", "2027-02-01"]);
   assert.equal(split.inEffect.length, 0);
   assert.equal(changeEntryDateLabel(riskCauseOf(window)!), "effective early 2027 (no day is given)");
+  assert.equal(changeDateClause(window), "effective early 2027 (no day is given)");
+  assert.deepEqual(changeDatePublished(window), {});
+  assert.deepEqual(changeEventStartDate(window), {});
   const cancelled = { ...window, resolution: { state: "cancelled", date: "2027-01-10" } };
   assert.equal(splitAtTheDayServed([cancelled], "2027-01-15").inEffect.length, 1);
 });

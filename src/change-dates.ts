@@ -265,17 +265,19 @@ export function changeEntryLongDateLabel(c: DatedChange): string {
 }
 
 export function changeDateClause(c: DatedChange): string {
+  const window = statedShutdownWindowOf(c);
+  if (window && isEventDated(c) && !isCancelledAnnouncement(c)) return `effective ${shutdownWindowLabel(window)}`;
   if (isEventDated(c)) return `on ${c.date}`;
   const bracket = archiveBracketOf(c);
   return bracket ? bracketedDateLabel(bracket) : `${DISCOVERED_DATE_PREFIX} ${c.date}`;
 }
 
 export function changeDatePublished(c: DatedChange): { datePublished: string } | Record<string, never> {
-  return isEventDated(c) ? { datePublished: c.date } : {};
+  return isEventDated(c) && !statedShutdownWindowOf(c) ? { datePublished: c.date } : {};
 }
 
 export function changeEventStartDate(c: DatedChange): { startDate: string } | Record<string, never> {
-  return isEventDated(c) ? { startDate: c.date } : {};
+  return isEventDated(c) && !statedShutdownWindowOf(c) ? { startDate: c.date } : {};
 }
 
 export function capListSections<T>(sections: T[][], cap: number): T[] {
