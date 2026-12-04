@@ -47530,8 +47530,15 @@ ${globalNavCss()}
   var CORRECTION_TO_OUR_OWN_RECORD = ${JSON.stringify(CORRECTION_TO_OUR_OWN_RECORD)};
   var OURS_ARCHIVE_OUTCOME = ${JSON.stringify(OURS_ARCHIVE_OUTCOME)};
   ${isNoLongerInForce.toString()}
+  ${statedShutdownWindowOf.toString()}
+  ${shutdownWindowLabel.toString()}
+  ${isCancelledAnnouncement.toString()}
+  ${hasNotTakenEffect.toString()}
 
   function changeEntryDateLabel(c) {
+    if (isCancelledAnnouncement(c)) return c.resolution.date;
+    var window = statedShutdownWindowOf(c);
+    if (window && c.date_meaning === EFFECTIVE_DATE_PREFIX) return EFFECTIVE_DATE_PREFIX + ' ' + shutdownWindowLabel(window);
     if (c.date_meaning === EFFECTIVE_DATE_PREFIX) return EFFECTIVE_DATE_PREFIX + ' ' + c.date;
     if (c.change_type === CORRECTION_TO_OUR_OWN_RECORD && c.archive_check && c.archive_check.outcome === OURS_ARCHIVE_OUTCOME) return RECORDED_DATE_PREFIX + ' ' + (c.recorded_date || c.date) + ' \u00b7 ' + CORRECTED_DATE_PREFIX + ' ' + c.archive_check.checked;
     if (c.date_meaning === EFFECTIVE_BY_DATE_MEANING) {
@@ -47624,7 +47631,7 @@ ${globalNavCss()}
     var cls = level === 'stable' ? 'badge-stable' : level === 'caution' ? 'badge-caution' : 'badge-risky';
     var badge = '<span class="badge ' + cls + '">' + level + '</span>';
     if (level === 'stable') return badge;
-    return badge + ' <span class="risk-cause">' + escHtml(cause.date) + ' &mdash; ' + citedSummary(cause) + '</span>';
+    return badge + ' <span class="risk-cause">' + escHtml(statedShutdownWindowOf(cause) && !isCancelledAnnouncement(cause) ? shutdownWindowLabel(statedShutdownWindowOf(cause)) : cause.date) + ' &mdash; ' + citedSummary(cause) + '</span>';
   }
 
   function changeTypeBadge(type) {
@@ -47648,8 +47655,8 @@ ${globalNavCss()}
     html += '<a href="/alternative-to/' + slug + '">Alternatives</a>';
     html += '</div>';
     var servedOn = new Date().toISOString().slice(0, 10);
-    var inEffect = changes.filter(function(c) { return !(c.date > servedOn); });
-    var upcoming = changes.filter(function(c) { return c.date > servedOn; }).sort(function(a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
+    var inEffect = changes.filter(function(c) { return !hasNotTakenEffect(c, servedOn); });
+    var upcoming = changes.filter(function(c) { return hasNotTakenEffect(c, servedOn); }).sort(function(a, b) { var ad = (statedShutdownWindowOf(a) || {}).starts_on || a.date; var bd = (statedShutdownWindowOf(b) || {}).starts_on || b.date; return ad < bd ? -1 : ad > bd ? 1 : 0; });
     var changeItemHtml = function(c) {
       return '<div class="change-item' + (isNoLongerInForce(c) ? ' change-resolved' : '') + '"><span class="change-date">' + escHtml(changeEntryDateLabel(c)) + '</span> ' + changeTypeBadge(c.change_type) + ' ' + citedSummary(c, 120) + '</div>';
     };

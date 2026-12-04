@@ -4,6 +4,7 @@ import { spawn } from "node:child_process";
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
+import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 import { nextShutdownDate, shutdownDates } from "../dist/shutdown-deadline.js";
 
@@ -203,7 +204,7 @@ describe("shutdown windows on the tracker", () => {
     scratch = mkdtempSync(path.join(tmpdir(), "shutdown-window-"));
     changes = path.join(scratch, "changes.json");
     index = path.join(scratch, "index.json");
-    writeFileSync(changes, JSON.stringify({ changes: [{ ...fixture, shutdown_stages: undefined,
+    writeFileSync(changes, JSON.stringify({ changes: [{ ...fixture, shutdown_stages: undefined, listing_effect: "ends",
       shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } }] }));
     writeFileSync(index, JSON.stringify({ offers: [{ vendor: fixture.vendor, category: fixture.category,
       description: "Stage fixture provides developer tools.", tier: "Free", url: fixture.source_url, verifiedDate: "2026-11-01" }] }));
@@ -212,7 +213,7 @@ describe("shutdown windows on the tracker", () => {
   for (const day of ["2026-11-14", "2027-01-15", "2027-04-15"]) {
     it(`keeps the vendor window upcoming on ${day}`, async () => {
       const route = "/shutdowns/stage-fixture-early-2027-stage-fixture";
-      const response = await pages(day, "UTC", changes, index, [route, "/vendor/stage-fixture", "/pricing-changes", "/changes", "/pricing-changes/feed.xml", "/expiring"]);
+      const response = await pages(day, "UTC", changes, index, [route, "/vendor/stage-fixture", "/pricing-changes", "/changes", "/pricing-changes/feed.xml", "/expiring", "/", "/compare-tool", "/api/compare?a=Stage%20fixture&b=Stage%20fixture"]);
       const found = card(response["/shutdowns"], fixture.vendor);
       assert.match(text(response[route]), /Stage fixture: early 2027 \(no day is given\)/);
       assert.match(text(response[route]), /Upcoming/);
@@ -226,6 +227,32 @@ describe("shutdown windows on the tracker", () => {
       assert.match(text(deadlineCard), /early 2027 \(no day is given\)/);
       assert.match(text(deadlineCard), /Upcoming/);
       assert.doesNotMatch(deadlineCard, /dl-countdown|2027-01-01/);
+      const homeCard = response["/"].split('<div class="cs-entry">').slice(1).find(part => part.includes("The fixture service shuts down"));
+      if (day === "2026-11-14") {
+        assert.ok(homeCard);
+        const entry = homeCard.split('<div class="cs-entry">')[0];
+        assert.match(text(entry), /early 2027 \(no day is given\)/);
+        assert.doesNotMatch(entry, /cs-countdown|2027-01-01|in \d+ days/);
+      }
+      const elements = new Map<string, { innerHTML: string; style: object; value: string }>();
+      const document = { getElementById(id: string) { if (!elements.has(id)) elements.set(id, { innerHTML: "", style: {}, value: "" }); return elements.get(id); } };
+      const FixedDate = class extends Date { constructor(...args: [] | [string]) { super(...(args.length ? args : [`${day}T12:00:00Z`] as [string])); } };
+      const context = vm.createContext({ document, Date: FixedDate, URLSearchParams, window: { location: { search: "" } }, history: {}, navigator: {}, console });
+      const script = [...response["/compare-tool"].matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]).find(s => s.includes("function renderComparison("));
+      assert.ok(script);
+      vm.runInContext(script, context);
+      const comparison = JSON.parse(response["/api/compare?a=Stage%20fixture&b=Stage%20fixture"]);
+      (context.renderComparison as (data: unknown) => void)(comparison);
+      const rendered = elements.get("results")!.innerHTML;
+      const upcoming = rendered.split(">Upcoming Changes</strong>")[1] ?? "";
+      assert.match(upcoming, /effective early 2027 \(no day is given\)/);
+      assert.match(upcoming, /The fixture service shuts down/);
+      assert.doesNotMatch(rendered, /effective 2027-01-10/);
+      const change = { ...fixture, shutdown_window: { label: "early 2027", starts_on: "2027-01-01" }, date_meaning: "effective" };
+      const riskCard = (context.renderVendorCard as (data: unknown) => string)({ vendor: fixture.vendor, category: fixture.category, tier: "Free", description: "", risk_level: "caution", risk_cause: change, deal_changes: [change] });
+      assert.match(riskCard, /early 2027 \(no day is given\)/);
+      assert.doesNotMatch(riskCard, /2027-01-10/);
+
       const expiring = response["/expiring"];
       const expiringCard = expiring.split('<div class="exp-entry').slice(1).find(part => part.includes("The fixture service shuts down"));
       assert.ok(expiringCard);
