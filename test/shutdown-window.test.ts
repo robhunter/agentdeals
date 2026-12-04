@@ -22,11 +22,25 @@ describe("shutdown windows", () => {
 import { shutdownDateOf, recordedBeforeItHappened } from "../dist/forecast-shutdowns.js";
 import { shutdownPath } from "../dist/shutdown-paths.js";
 import { shutdownPageContent } from "../dist/shutdown-page.js";
+import { splitAtTheDayServed } from "../dist/upcoming-changes.js";
+import { changeEntryDateLabel } from "../dist/change-dates.js";
+import { riskCauseOf } from "../dist/data.js";
 
 it("selects a window even after its first possible day without turning it into a deadline", () => {
   const record = { date: "2026-12-31", discontinued_date: "2026-12-31", recorded_date: "2027-01-15", shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } };
   assert.equal(shutdownDateOf(record), "2027-01-01");
   assert.equal(recordedBeforeItHappened(record), true);
+});
+
+it("sorts a window by its first possible day and keeps its label on the risk cause", () => {
+  const window = { vendor: "Example", date: "2026-12-31", date_source: "vendor_page", change_type: "product_deprecated", summary: "Retiring", shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } };
+  const dated = { ...window, date: "2027-02-01", shutdown_window: undefined };
+  const split = splitAtTheDayServed([dated, window], "2027-01-15");
+  assert.deepEqual(split.upcoming.map(c => c.date), ["2027-01-01", "2027-02-01"]);
+  assert.equal(split.inEffect.length, 0);
+  assert.equal(changeEntryDateLabel(riskCauseOf(window)!), "effective early 2027 (no day is given)");
+  const cancelled = { ...window, resolution: { state: "cancelled", date: "2027-01-10" } };
+  assert.equal(splitAtTheDayServed([cancelled], "2027-01-15").inEffect.length, 1);
 });
 
 it("uses the window in the page path and keeps the page upcoming", () => {

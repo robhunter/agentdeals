@@ -5910,8 +5910,8 @@ function buildVendorPage(slug: string): string | null {
         ${printsBeforeAndAfter(c) ? `<div class="change-detail"><span class="state-label">Before:</span> ${escHtmlServer(c.previous_state)}</div><div class="change-detail"><span class="state-label">After:</span> ${escHtmlServer(c.current_state)}</div>` : ""}
       </div>`;
   };
-  const upcomingHistory = vendorChanges.filter(c => c.date > servedOn).sort((a, b) => a.date.localeCompare(b.date));
-  const pastHistory = vendorChanges.filter(c => c.date <= servedOn).sort((a, b) => b.date.localeCompare(a.date));
+  const upcomingHistory = vendorChanges.filter(c => hasNotTakenEffect(atUpcomingDate(c, servedOn), servedOn)).sort((a, b) => upcomingDateOf(a, servedOn).localeCompare(upcomingDateOf(b, servedOn)));
+  const pastHistory = vendorChanges.filter(c => !hasNotTakenEffect(atUpcomingDate(c, servedOn), servedOn)).sort((a, b) => b.date.localeCompare(a.date));
   const changesHtml = vendorChanges.length > 0 ? [
     upcomingHistory.length > 0 ? `<h3>Upcoming, soonest first</h3>${upcomingHistory.map(renderHistoryChange).join("\n")}` : "",
     pastHistory.length > 0 ? `<h3>Past, latest first</h3>${pastHistory.map(renderHistoryChange).join("\n")}` : "",
@@ -5927,8 +5927,8 @@ function buildVendorPage(slug: string): string | null {
 
   const noticeCandidates = citedChanges(changesTheVendorMade(vendorChanges));
   const latestChange = noticeCandidates
-    .filter(c => c.date > servedOn && NEGATIVE_CHANGE_TYPES.has(c.change_type) && !isNoLongerInForce(c))
-    .sort((a, b) => a.date.localeCompare(b.date))[0] ?? noticeCandidates[0];
+    .filter(c => hasNotTakenEffect(atUpcomingDate(c, servedOn), servedOn) && NEGATIVE_CHANGE_TYPES.has(c.change_type) && !isNoLongerInForce(c))
+    .sort((a, b) => upcomingDateOf(a, servedOn).localeCompare(upcomingDateOf(b, servedOn)))[0] ?? noticeCandidates[0];
   const causeAlreadyShown = riskCause !== null && latestChange !== undefined && latestChange !== null
     && latestChange.date === riskCause.date && latestChange.change_type === riskCause.change_type;
   const changeNoticeHtml = latestChange && !causeAlreadyShown && !isNoLongerInForce(latestChange) && NEGATIVE_CHANGE_TYPES.has(latestChange.change_type) ? (() => {
@@ -49375,7 +49375,7 @@ function changeVendorIndexHtml(sections: ReturnType<typeof changeLogSections<Dea
     const label = isIndexHousekeeping(change)
       ? INDEX_HOUSEKEEPING_BADGE
       : changeTypeBadge[change.change_type]?.label ?? change.change_type;
-    entries.push(isCancelledAnnouncement(change) ? changeSummaryHtml(change, escHtmlServer) : `${escHtmlServer(label)} ${escHtmlServer(date)}${isEventDated(change) && change.date > today ? " (upcoming)" : ""}`);
+    entries.push(isCancelledAnnouncement(change) ? changeSummaryHtml(change, escHtmlServer) : `${escHtmlServer(label)} ${escHtmlServer(date)}${isEventDated(change) && hasNotTakenEffect(change, today) ? " (upcoming)" : ""}`);
     vendors.set(change.vendor, entries);
   }
   const lines = [...vendors].sort(([a], [b]) => a.localeCompare(b)).map(([vendor, entries]) =>
@@ -49394,6 +49394,7 @@ type ChangeTimelineEntry = DealChange & { originalRecord?: DealChange };
 function retirementTimelineEntries(changes: DealChange[]): ChangeTimelineEntry[] {
   const vendorChanges = changesTheVendorMade(changes);
   return vendorChanges.filter(isEventDated).flatMap(change => {
+    if (statedShutdownWindowOf(change)) return [];
     const date = upcomingDateOf(change, change.date);
     if (date <= change.date || vendorChanges.some(other => isEventDated(other) && other.vendor === change.vendor && other.change_type === change.change_type && other.date === date)) return [];
     return [{ ...change, date, originalRecord: change }];
@@ -49432,7 +49433,7 @@ function buildPricingChangesPage(upcomingLimit?: number, allChanges = loadDealCh
         : changeTypeBadge[c.change_type] ?? { label: c.change_type, color: "#8b949e" };
     const impactColor = changeImpactColor(c.impact);
     const dated = isEventDated(c);
-    const isUpcoming = dated && c.date > today && !isNoLongerInForce(c);
+    const isUpcoming = dated && hasNotTakenEffect(c, today) && !isNoLongerInForce(c);
     const category = filterCategory[c.change_type] ?? "neutral";
     const altHtml = !compact && c.alternatives && c.alternatives.length > 0
       ? `<div class="pc-alts"><span class="pc-alts-label">Alternatives:</span> ${c.alternatives.map(a => changeVendorLinkHtml(a)).join(", ")}</div>`
@@ -49471,13 +49472,13 @@ ${altHtml}
   const countedAll = trackedChanges(allChanges);
   const countable = changesTheVendorMade(trackedChanges(sorted));
   const undatedCounted = trackedChanges(undatedChanges).length;
-  const upcomingCount = countable.filter(c => upcomingDateOf(c, today) > today).length;
+  const upcomingCount = countable.filter(c => hasNotTakenEffect(atUpcomingDate(c, today), today)).length;
   const removedCount = changesTheVendorMade(countedAll).filter(endsAFreeTier).length;
   const thisMonth = today.slice(0, 7);
   const thisMonthCount = countable.filter(c => c.date.slice(0, 7) === thisMonth).length;
 
   const currentYearStr = String(currentYear);
-  const ytdChanges = countable.filter(c => c.date.startsWith(currentYearStr) && c.date <= today);
+  const ytdChanges = countable.filter(c => c.date.startsWith(currentYearStr) && !hasNotTakenEffect(c, today));
   const ytdRemovals = ytdChanges.filter(endsAFreeTier).length;
   const ytdReductions = ytdChanges.filter(c => c.change_type === "limits_reduced" || c.change_type === "restriction").length;
   const ytdNewFree = ytdChanges.filter(c => c.change_type === "new_free_tier" || c.change_type === "limits_increased" || c.change_type === "startup_program_expanded").length;
@@ -49488,12 +49489,12 @@ ${altHtml}
   const ytdNetLabel = ytdNet > 0 ? "net positive" : ytdNet < 0 ? "net negative" : "neutral";
   const ytdNetColor = ytdNet > 0 ? "#3fb950" : ytdNet < 0 ? "#f85149" : "#8b949e";
 
-  const latest = changesTheVendorMade(trackedChanges<ChangeTimelineEntry>([...sorted, ...retirementEntries])).filter(c => c.date <= today).sort((a, b) => b.date.localeCompare(a.date)).slice(0, LATEST_PRICING_CHANGES_SHOWN);
-  const upcomingChanges = countable.map(c => ({ original: c, shown: atUpcomingDate(c, today) })).filter(c => c.shown.date > today).sort((a, b) => a.shown.date.localeCompare(b.shown.date));
+  const latest = changesTheVendorMade(trackedChanges<ChangeTimelineEntry>([...sorted, ...retirementEntries])).filter(c => !hasNotTakenEffect(c, today)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, LATEST_PRICING_CHANGES_SHOWN);
+  const upcomingChanges = countable.map(c => ({ original: c, shown: atUpcomingDate(c, today) })).filter(c => hasNotTakenEffect(c.shown, today)).sort((a, b) => a.shown.date.localeCompare(b.shown.date));
   if (upcomingLimit === undefined) return renderUpcomingTimeline(upcomingChanges.map(c => c.shown), (limit, overflow, afterUpcoming) => buildPricingChangesPage(limit, allChanges, overflow, afterUpcoming), page => servedPageHtml(page, "/pricing-changes"));
   const shownUpcoming = upcomingChanges.slice(0, upcomingLimit);
   const omitted = new Set(upcomingChanges.slice(shownUpcoming.length).map(c => c.original));
-  const sections = changeLogSections<ChangeTimelineEntry>([...allChanges, ...retirementEntries].filter((c: ChangeTimelineEntry) => !isEventDated(c) || c.date <= today || isOurOwnBookkeeping(c) || isCancelledAnnouncement(c) || omitted.has(c.originalRecord ?? c)), today);
+  const sections = changeLogSections<ChangeTimelineEntry>([...allChanges, ...retirementEntries].filter((c: ChangeTimelineEntry) => !isEventDated(c) || !hasNotTakenEffect(c, today) || isOurOwnBookkeeping(c) || isCancelledAnnouncement(c) || omitted.has(c.originalRecord ?? c)), today);
   const indexSections = changeLogSections(allChanges, today);
 
   const vendorCategories = [...new Set(sorted.map(c => c.category || "").filter(Boolean))].sort();
@@ -49904,13 +49905,13 @@ function buildChangesPage(upcomingLimit?: number, allChanges = loadDealChanges()
   const sorted = [...eventDated].sort((a, b) => b.date.localeCompare(a.date));
   const retirementEntries = retirementTimelineEntries(allChanges);
   const countable = changesTheVendorMade(trackedChanges(sorted));
-  const latest = changesTheVendorMade(trackedChanges<ChangeTimelineEntry>([...sorted, ...retirementEntries])).filter(c => c.date <= today).sort((a, b) => b.date.localeCompare(a.date)).slice(0, LATEST_PRICING_CHANGES_SHOWN);
-  const upcomingOriginals = changesTheVendorMade(recordsStillInForce(sorted)).filter(c => c.date > today).sort((a, b) => upcomingDateOf(a, today).localeCompare(upcomingDateOf(b, today)));
-  const upcomingChanges = changesTheVendorMade(recordsStillInForce(sorted)).map(c => ({ original: c, shown: atUpcomingDate(c, today) })).filter(c => c.shown.date > today).sort((a, b) => a.shown.date.localeCompare(b.shown.date));
+  const latest = changesTheVendorMade(trackedChanges<ChangeTimelineEntry>([...sorted, ...retirementEntries])).filter(c => !hasNotTakenEffect(c, today)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, LATEST_PRICING_CHANGES_SHOWN);
+  const upcomingOriginals = changesTheVendorMade(recordsStillInForce(sorted)).filter(c => hasNotTakenEffect(atUpcomingDate(c, today), today)).sort((a, b) => upcomingDateOf(a, today).localeCompare(upcomingDateOf(b, today)));
+  const upcomingChanges = changesTheVendorMade(recordsStillInForce(sorted)).map(c => ({ original: c, shown: atUpcomingDate(c, today) })).filter(c => hasNotTakenEffect(c.shown, today)).sort((a, b) => a.shown.date.localeCompare(b.shown.date));
   if (upcomingLimit === undefined) return renderUpcomingTimeline(upcomingChanges.map(c => c.shown), (limit, overflow, afterUpcoming) => buildChangesPage(limit, allChanges, overflow, afterUpcoming), page => servedPageHtml(page, "/changes"));
   const shownUpcoming = upcomingChanges.slice(0, upcomingLimit);
   const omitted = new Set(upcomingChanges.slice(shownUpcoming.length).map(c => c.original));
-  const sections = changeLogSections<ChangeTimelineEntry>([...allChanges, ...retirementEntries].filter((c: ChangeTimelineEntry) => !isEventDated(c) || c.date <= today || isOurOwnBookkeeping(c) || isCancelledAnnouncement(c) || omitted.has(c.originalRecord ?? c)), today);
+  const sections = changeLogSections<ChangeTimelineEntry>([...allChanges, ...retirementEntries].filter((c: ChangeTimelineEntry) => !isEventDated(c) || !hasNotTakenEffect(c, today) || isOurOwnBookkeeping(c) || isCancelledAnnouncement(c) || omitted.has(c.originalRecord ?? c)), today);
   const indexSections = changeLogSections(allChanges, today);
   const inPageOrder = [...upcomingOriginals.filter(c => !omitted.has(c)), ...changeLogInPageOrder(sections).filter(c => !c.originalRecord)];
 
@@ -49936,7 +49937,7 @@ function buildChangesPage(upcomingLimit?: number, allChanges = loadDealChanges()
         : changeTypeBadge[c.change_type] ?? { label: c.change_type, color: "#8b949e" };
     const impactColor = changeImpactColor(c.impact);
     const dated = isEventDated(c);
-    const isUpcoming = dated && c.date > today && !isNoLongerInForce(c);
+    const isUpcoming = dated && hasNotTakenEffect(c, today) && !isNoLongerInForce(c);
     const anchor = changeLogAnchorFor(c.vendor);
     const anchorAttr = !preview && anchor && anchorHolder.get(anchor) === original ? ` id="${anchor}"` : "";
     const altHtml = c.alternatives && c.alternatives.length > 0

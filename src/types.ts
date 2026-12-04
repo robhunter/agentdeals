@@ -156,6 +156,7 @@ export interface ChangeResolution {
 export interface RiskCause {
   vendor: string;
   date: string;
+  shutdown_window?: DealChange["shutdown_window"];
   date_source?: ChangeDateSource;
   recorded_date?: string;
   change_type: string;

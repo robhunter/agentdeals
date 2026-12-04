@@ -234,6 +234,11 @@ describe("shutdown windows on the tracker", () => {
         assert.match(text(response[page]), /effective early 2027 \(no day is given\)/);
         assert.doesNotMatch(text(response[page]), /effective 2027-01-10/);
       }
+      const pricingUpcoming = response["/pricing-changes"].split('id="upcoming"')[1]?.split('<template id="upcoming-timeline-end"')[0] ?? "";
+      assert.match(text(pricingUpcoming), /Stage fixture/);
+      assert.match(pricingUpcoming, /pc-upcoming-badge/);
+      const vendorUpcoming = response["/vendor/stage-fixture"].split('<h3>Upcoming, soonest first</h3>')[1]?.split('<h3>Past, latest first</h3>')[0] ?? "";
+      assert.match(text(vendorUpcoming), /Stage fixture|The fixture service shuts down/);
     });
   }
 });

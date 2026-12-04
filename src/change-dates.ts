@@ -5,6 +5,7 @@ import { sliceById } from "./change-census.js";
 import { isACorrectionToOurOwnRecord, isCancelledAnnouncement } from "./change-resolution.js";
 import { reportsOurIndex } from "./change-reporting.js";
 import { OURS_ARCHIVE_OUTCOME } from "./change-confirmation.js";
+import { statedShutdownWindowOf, shutdownWindowLabel } from "./shutdown-date.js";
 
 export interface DatedChange {
   date: string;
@@ -14,6 +15,7 @@ export interface DatedChange {
   change_type?: string;
   reports?: string | null;
   archive_check?: Pick<ArchiveCheck, "checked" | "outcome" | "brackets"> | null;
+  shutdown_window?: DealChange["shutdown_window"];
 }
 
 type ExpiringChange = DatedChange & Pick<DealChange, "change_type" | "vendor" | "summary">;
@@ -226,6 +228,8 @@ export function changeDateLabel(c: DatedChange): string {
 
 export function changeEntryDateLabelFor(c: DatedChange, render: (date: string) => string): string {
   if (isCancelledAnnouncement(c)) return render(c.resolution!.date);
+  const window = statedShutdownWindowOf(c);
+  if (window && isEventDated(c)) return `${EFFECTIVE_DATE_PREFIX} ${shutdownWindowLabel(window)}`;
   if (isEventDated(c)) return `${EFFECTIVE_DATE_PREFIX} ${render(c.date)}`;
   const corrected = dayWeCorrectedIt(c);
   if (corrected) return correctedDateLabel(c.recorded_date ?? c.date, corrected, render);
@@ -332,8 +336,8 @@ export const ANNOUNCED_HEADING = "Announced, not yet in effect";
 
 export const ANNOUNCED_BADGE = "Announced";
 
-export function hasNotTakenEffect(change: Pick<DealChange, "date">, asOf: string): boolean {
-  return change.date > asOf;
+export function hasNotTakenEffect(change: Pick<DealChange, "date"> & Partial<Pick<DealChange, "shutdown_window" | "resolution">>, asOf: string): boolean {
+  return (!isCancelledAnnouncement(change) && statedShutdownWindowOf(change) !== null) || change.date > asOf;
 }
 
 export function newestChangeInEffect<T extends Pick<DealChange, "date">>(changes: readonly T[], asOf: string): T | null {

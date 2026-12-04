@@ -1444,6 +1444,7 @@ export function riskCauseOf(cause: DealChange | null | undefined): RiskCause | n
   return {
     vendor: cause.vendor,
     date: cause.date,
+    ...(cause.shutdown_window ? { shutdown_window: cause.shutdown_window } : {}),
     date_source: cause.date_source,
     recorded_date: cause.recorded_date,
     change_type: cause.change_type,
