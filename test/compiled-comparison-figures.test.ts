@@ -138,6 +138,11 @@ describe("the join between a compiled figure and the records that postdate it", 
     assert.deepStrictEqual(recordsSinceCompiled(vendorChanges, "2026-12-31", "2027-01-01"), []);
   });
 
+  it("does not treat an undated shutdown window as a completed change", () => {
+    const window = { date: "2026-12-31", summary: "window", shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } };
+    assert.deepStrictEqual(recordsSinceCompiled([window], "2026-01-01", "2027-04-15"), []);
+  });
+
   it("orders the records newest first", () => {
     const since = recordsSinceCompiled(vendorChanges, "2026-01-01", "2026-12-31");
     assert.deepStrictEqual(since.map(c => c.date), ["2026-09-09", "2026-04-02", "2026-03-01"]);

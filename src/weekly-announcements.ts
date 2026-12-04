@@ -1,4 +1,5 @@
 import type { DealChange } from "./types.js";
+import { statedShutdownWindowOf, shutdownWindowLabel } from "./shutdown-date.js";
 import type { DateWindow } from "./change-dates.js";
 
 export const WEEKLY_ANNOUNCEMENTS_INTRO = "These changes were announced this week but take effect after this week. A change announced and taking effect in the same week is listed with the changes that took effect.";
@@ -12,7 +13,8 @@ export function isAnnouncementDate(value: unknown): value is string {
 export function announcementsInWeek(changes: readonly DealChange[], week: DateWindow): DealChange[] {
   return changes.filter(change => isAnnouncementDate(change.announced_on)
     && change.announced_on >= week.start && change.announced_on <= week.end!
-    && change.date > week.end!).sort((a, b) => a.date.localeCompare(b.date));
+    && (statedShutdownWindowOf(change)?.starts_on ?? change.date) > week.end!).sort((a, b) =>
+      (statedShutdownWindowOf(a)?.starts_on ?? a.date).localeCompare(statedShutdownWindowOf(b)?.starts_on ?? b.date));
 }
 
 export function weeklyAnnouncementNote(count: number): string {
@@ -24,5 +26,6 @@ export function weeklyAnnouncementHeading(count: number): string {
 }
 
 export function announcementDateLabel(change: DealChange): string {
-  return `announced ${change.announced_on} · effective ${change.date}`;
+  const window = statedShutdownWindowOf(change);
+  return `announced ${change.announced_on} · effective ${window ? shutdownWindowLabel(window) : change.date}`;
 }
