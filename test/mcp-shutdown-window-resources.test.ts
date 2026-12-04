@@ -4,6 +4,7 @@ import { spawn, type ChildProcess } from "node:child_process";
 import { writeFileSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
+import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 
 const REPO = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -120,3 +121,57 @@ it("uses the window in cost coverage changes", async () => {
   assert.ok(changes.some(line => line.startsWith("early 2027 (no day is given): Window fixture retires.")), JSON.stringify(changes));
   assert.ok(changes.some(line => line.startsWith("2026-11-30: Dated fixture changes.")), JSON.stringify(changes));
 });
+
+async function callToolOverHttp(): Promise<any> {
+  const base = `http://localhost:${serverPort}/mcp`;
+  const headers: Record<string, string> = { "Content-Type": "application/json", Accept: "application/json, text/event-stream" };
+  const send = (body: unknown) => fetch(base, { method: "POST", headers, body: JSON.stringify(body) });
+  const init = await send({ jsonrpc: "2.0", id: 1, method: "initialize", params: { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "test", version: "1.0.0" } } });
+  headers["Mcp-Session-Id"] = init.headers.get("mcp-session-id")!;
+  await send({ jsonrpc: "2.0", method: "notifications/initialized" });
+  const response = await send({ jsonrpc: "2.0", id: 2, method: "tools/call", params: { name: "track_changes", arguments: { since: "2020-01-01", vendor: "Supabase", include_expiring: false, response_format: "concise" } } });
+  const text = await response.text();
+  const payload = JSON.parse((text.split("\n").find(line => line.startsWith("data: ")) ?? text).replace(/^data: /, ""));
+  return JSON.parse(payload.result.content[0].text);
+}
+
+function callToolOverStdio(): Promise<any> {
+  const child = spawn("node", [path.join(REPO, "dist", "index.js")], { stdio: ["pipe", "pipe", "pipe"], env: { ...process.env, AGENTDEALS_API_URL: `http://localhost:${serverPort}` } });
+  return new Promise((resolve, reject) => {
+    const timeout = setTimeout(() => { child.kill(); reject(new Error("stdio MCP timeout")); }, 40000);
+    let buffer = "";
+    child.stdout!.on("data", (chunk: Buffer) => {
+      buffer += chunk.toString();
+      const lines = buffer.split("\n"); buffer = lines.pop() ?? "";
+      for (const line of lines) {
+        if (!line.trim()) continue;
+        const payload = JSON.parse(line);
+        if (payload.id === 2) { clearTimeout(timeout); child.kill(); resolve(JSON.parse(payload.result.content[0].text)); }
+      }
+    });
+    child.on("error", reject);
+    child.stdin!.write(`${JSON.stringify({ jsonrpc: "2.0", id: 1, method: "initialize", params: { protocolVersion: "2024-11-05", capabilities: {}, clientInfo: { name: "test", version: "1.0.0" } } })}\n`);
+    child.stdin!.write(`${JSON.stringify({ jsonrpc: "2.0", method: "notifications/initialized" })}\n`);
+    child.stdin!.write(`${JSON.stringify({ jsonrpc: "2.0", id: 2, method: "tools/call", params: { name: "track_changes", arguments: { since: "2020-01-01", vendor: "Supabase", include_expiring: false, response_format: "concise" } } })}\n`);
+  });
+}
+
+for (const [name, call] of [["HTTP", callToolOverHttp], ["stdio", callToolOverStdio]] as const) {
+  it(`renders concise ${name} tool results in the change timeline`, async () => {
+    const data = await call();
+    const window = data.changes.find((c: any) => c.summary === windowRecord.summary);
+    assert.deepEqual(window.shutdown_window, windowRecord.shutdown_window);
+    const view = (await readResourcesOverHttp(["ui://agentdeals/track-changes"])).get("ui://agentdeals/track-changes")!;
+    const script = view.slice(view.indexOf("function render(args, data)"), view.lastIndexOf("</script>"));
+    const app = { innerHTML: "", querySelectorAll: () => [] };
+    const document = { getElementById: (id: string) => id === "app" ? app : null, createElement: () => { let text = ""; return { set textContent(value: string) { text = value; }, get innerHTML() { return text; } }; } };
+    vm.runInNewContext(`${script}\nrender({}, data);`, { document, data, Date });
+    assert.match(app.innerHTML, /early 2027 \(no day is given\)/);
+    assert.doesNotMatch(app.innerHTML, /2026-12-31|2027-01-01/);
+    assert.match(app.innerHTML, /2026-11-30/);
+    const cancelled = { ...window, resolution: { state: "cancelled", date: "2027-01-10" } };
+    vm.runInNewContext(`${script}\nrender({}, data);`, { document, data: { changes: [cancelled] }, Date });
+    assert.match(app.innerHTML, /2026-12-31/);
+    assert.doesNotMatch(app.innerHTML, /early 2027/);
+  });
+}

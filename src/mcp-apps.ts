@@ -391,6 +391,11 @@ function render(args, data) {
   const summary = isPersonalized ? data.summary : null;
   const expiring = data.expiring_deals || data.expiring || [];
 
+  ${statedShutdownWindowOf.toString()}
+  ${shutdownWindowLabel.toString()}
+  ${isCancelledAnnouncement.toString()}
+  const dateLabel = c => statedShutdownWindowOf(c) && !isCancelledAnnouncement(c) ? shutdownWindowLabel(statedShutdownWindowOf(c)) : c.date;
+
   const endsAFreeTier = (c) => c.ends_a_free_tier === true;
   const reducesAFreeTier = (c) => c.change_type === "limits_reduced" || c.change_type === "restriction" || (c.change_type === "product_deprecated" && c.listing_effect === "narrows");
   const removals = changes.filter(endsAFreeTier);
@@ -425,7 +430,7 @@ function render(args, data) {
   function renderTimelineItem(c, isPersonalItem) {
     return \`
       <div class="timeline-item \${timelineClass(c)}\${isPersonalItem ? " personal" : ""}">
-        <div class="change-date">\${esc(c.date)}</div>
+        <div class="change-date">\${esc(dateLabel(c))}</div>
         <div><span class="change-vendor">\${esc(c.vendor)}</span> <span class="badge \${changeBadge(c)}">\${esc((c.change_type || "").replace(/_/g, " "))}</span></div>
         <div class="change-summary">\${esc(c.summary)}</div>
         \${c.previous_state ? \`<div style="margin-top:4px;font-size:12px"><span style="color:#64748b">Before:</span> \${esc(c.previous_state)}</div>\` : ""}

@@ -92,3 +92,13 @@ it("window dates do not become offer expiries or completed event dates", async (
   assert.equal(offerExpiryAfter([window], "2026-11-01"), null);
   assert.equal(latestEventDate([window], "2027-04-15"), null);
 });
+
+
+it("announced narrowing wording and ordering use the window", async () => {
+  const { narrowingSentence } = await import("../dist/vendor-verdict.js");
+  const window = { vendor: "Example", date: "2026-12-31", date_source: "vendor_page", change_type: "product_deprecated", listing_effect: "narrows", summary: "Retiring", source_url: "https://example.com", shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } };
+  const dated = { ...window, date: "2026-12-30", shutdown_window: undefined };
+  assert.match(narrowingSentence([window], null, false, "2027-04-15"), /announced for early 2027 \(no day is given\)/);
+  assert.match(narrowingSentence([window, dated], null, false, "2026-11-01"), /first is a product deprecation on 2026-12-30/);
+  assert.match(narrowingSentence([window, { ...dated, date: "2027-02-01" }], null, false, "2026-11-01"), /first is a product deprecation in early 2027 \(no day is given\)/);
+});

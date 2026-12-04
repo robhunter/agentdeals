@@ -69,7 +69,7 @@ function termsWithTheirConditions(offer: Offer, terms: string, allChanges: reado
 }
 
 function toConciseDealChange(change: DealChange) {
-  return { vendor: change.vendor, change_type: change.change_type, date: change.date, date_source: change.date_source, date_meaning: dateMeaningOf(change), standing: standingOf(change), summary: change.summary, ...listingEffectOf(change) };
+  return { vendor: change.vendor, change_type: change.change_type, date: change.date, date_source: change.date_source, date_meaning: dateMeaningOf(change), standing: standingOf(change), summary: change.summary, ...(change.shutdown_window ? { shutdown_window: change.shutdown_window, resolution: change.resolution } : {}), ...listingEffectOf(change) };
 }
 
 export function createServer(getSessionId?: () => string | undefined, getClientName?: () => string | undefined): McpServer {
