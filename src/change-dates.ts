@@ -221,6 +221,8 @@ export function undatedGroupHeading(count: number, heldTotal: number): string {
 }
 
 export function changeDateLabel(c: DatedChange): string {
+  const window = statedShutdownWindowOf(c);
+  if (window && isEventDated(c) && !isCancelledAnnouncement(c)) return shutdownWindowLabel(window);
   if (isEventDated(c)) return c.date;
   const bracket = archiveBracketOf(c);
   return bracket ? bracketedDateLabel(bracket) : `${DISCOVERED_DATE_PREFIX} ${c.date}`;

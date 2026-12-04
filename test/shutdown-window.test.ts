@@ -76,3 +76,9 @@ it("does not mark a product discontinued on the superseded day", async () => {
   assert.equal(discontinuationDate(change), null);
   assert.equal(discontinuedOnOrBefore([change], "2027-04-15"), null);
 });
+
+it("uses the window wherever the short change date is shown", async () => {
+  const { changeDateLabel } = await import("../dist/change-dates.js");
+  assert.equal(changeDateLabel({ date: "2026-12-31", date_source: "vendor_page",
+    shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } }), "early 2027 (no day is given)");
+});
