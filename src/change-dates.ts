@@ -313,7 +313,7 @@ export function endsTheListedOffer(change: ExpiringChange): boolean {
 export function offerExpiryAfter(changes: ExpiringChange[], onDate: string): string | null {
   let earliest: string | null = null;
   for (const c of changes) {
-    if (!c.date || c.date <= onDate) continue;
+    if (!c.date || c.date <= onDate || statedShutdownWindowOf(c)) continue;
     if (!isEventDated(c)) continue;
     if (!endsTheListedOffer(c)) continue;
     if (earliest === null || c.date < earliest) earliest = c.date;
@@ -324,7 +324,7 @@ export function offerExpiryAfter(changes: ExpiringChange[], onDate: string): str
 export function latestEventDate(changes: DatedChange[], notAfter: string = new Date().toISOString().slice(0, 10)): string | null {
   let latest: string | null = null;
   for (const c of changes) {
-    if (!c.date || !isEventDated(c)) continue;
+    if (!c.date || !isEventDated(c) || statedShutdownWindowOf(c)) continue;
     if (c.date > notAfter) continue;
     if (latest === null || c.date > latest) latest = c.date;
   }

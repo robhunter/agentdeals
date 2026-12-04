@@ -82,3 +82,13 @@ it("uses the window wherever the short change date is shown", async () => {
   assert.equal(changeDateLabel({ date: "2026-12-31", date_source: "vendor_page",
     shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } }), "early 2027 (no day is given)");
 });
+
+
+it("window dates do not become offer expiries or completed event dates", async () => {
+  const { offerExpiryAfter, latestEventDate } = await import("../dist/change-dates.js");
+  const window = { vendor: "Example", date: "2026-12-31", date_source: "vendor_page",
+    change_type: "free_tier_removed", summary: "Free tier ends",
+    shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } };
+  assert.equal(offerExpiryAfter([window], "2026-11-01"), null);
+  assert.equal(latestEventDate([window], "2027-04-15"), null);
+});

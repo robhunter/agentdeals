@@ -1302,17 +1302,18 @@ function buildChangingSoonSection(): string {
     const badge = c.citedRecord
       ? changeTypeBadge[c.citedRecord.change_type] ?? { label: c.citedRecord.change_type, color: "#8b949e" }
       : null;
+    const undatedWindow = c.citedRecord && statedShutdownWindowOf(c.citedRecord) !== null;
     const deadlineDate = new Date(shutdownDateStart(c.date) + "T00:00:00Z");
     const todayDate = new Date(today + "T00:00:00Z");
     const daysLeft = Math.ceil((deadlineDate.getTime() - todayDate.getTime()) / 86400000);
     const relTime = daysLeft === 0 ? "today" : daysLeft === 1 ? "tomorrow" : `in ${daysLeft} days`;
     return `      <div class="cs-entry">
-        ${isShutdownMonth(c.date) ? "" : `<div class="cs-countdown${daysLeft <= 14 ? " cs-urgent" : ""}">${daysLeft}<span class="cs-unit">${daysLeft === 1 ? "day" : "days"}</span></div>`}
+        ${isShutdownMonth(c.date) || undatedWindow ? "" : `<div class="cs-countdown${daysLeft <= 14 ? " cs-urgent" : ""}">${daysLeft}<span class="cs-unit">${daysLeft === 1 ? "day" : "days"}</span></div>`}
         <div class="cs-detail">
           <div class="cs-head">
             ${badge ? `<span class="change-badge" style="background:${badge.color}">${badge.label}</span>` : ""}
             ${changeVendorLinkHtml(c.vendor, ' class="cs-vendor"')}
-            <span class="cs-rel"${isShutdownMonth(c.date) ? ` data-date="${c.date}"` : ""}>${escHtmlServer(c.dateLabel)}${isShutdownMonth(c.date) ? "" : ` · ${relTime}`}</span>
+            <span class="cs-rel"${isShutdownMonth(c.date) ? ` data-date="${c.date}"` : ""}>${escHtmlServer(c.dateLabel)}${isShutdownMonth(c.date) || undatedWindow ? "" : ` · ${relTime}`}</span>
           </div>
           <div class="cs-summary">${c.summaryHtml}</div>
         </div>
@@ -50162,18 +50163,20 @@ function buildExpiringPage(): string {
     if (displayedDeadline) upcomingRecords.add(record);
   }
   const recentDate = (c: DealChange) => resolutionOf(c)?.date ?? c.date;
-  const recent = eventDated.filter(c => recentDate(c) < today && recentDate(c) >= thirtyDaysAgo).sort((a, b) => recentDate(b).localeCompare(recentDate(a)));
+  const recent = eventDated.filter(c => !hasNotTakenEffect(c, today) && recentDate(c) < today && recentDate(c) >= thirtyDaysAgo).sort((a, b) => recentDate(b).localeCompare(recentDate(a)));
   const recentlyDiscovered = undatedChanges.filter(c => c.date >= thirtyDaysAgo && !upcomingRecords.has(c)).sort((a, b) => b.date.localeCompare(a.date));
 
   const upcomingByMonth = new Map<string, typeof upcoming>();
   for (const c of upcoming) {
-    const monthKey = c.date.slice(0, 7);
+    const window = c.citedRecord && statedShutdownWindowOf(c.citedRecord);
+    const monthKey = window ? `window:${shutdownWindowLabel(window)}` : c.date.slice(0, 7);
     if (!upcomingByMonth.has(monthKey)) upcomingByMonth.set(monthKey, []);
     upcomingByMonth.get(monthKey)!.push(c);
   }
 
   const monthNames = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   function formatMonth(key: string): string {
+    if (key.startsWith("window:")) return key.slice("window:".length);
     const [y, m] = key.split("-");
     return `${monthNames[parseInt(m, 10) - 1]} ${y}`;
   }
@@ -50197,7 +50200,7 @@ function buildExpiringPage(): string {
     const resolution = showResolution && c ? resolutionOf(c) : null;
     const badge = resolution ? { label: resolution.state, color: "#8b949e" } : c ? changeTypeBadge[c.change_type] ?? { label: c.change_type, color: "#8b949e" } : null;
     const dated = line.datedRecord ? isEventDated(line.datedRecord) : true;
-    const countdown = showCountdown && !isShutdownMonth(line.date) ? countdownLabel(line.date) : null;
+    const countdown = showCountdown && !isShutdownMonth(line.date) && !(line.citedRecord && statedShutdownWindowOf(line.citedRecord)) ? countdownLabel(line.date) : null;
     const urgentClass = countdown?.urgent ? " entry-urgent" : "";
     return `      <div class="exp-entry${urgentClass}${dated ? "" : " exp-undated"}">
         <div class="exp-left">
@@ -50224,7 +50227,7 @@ ${entriesHtml}
   }).join("\n");
 
   const totalUpcoming = upcoming.length;
-  const urgentCount = upcoming.filter(c => !isShutdownMonth(c.date)).filter(c => {
+  const urgentCount = upcoming.filter(c => !isShutdownMonth(c.date) && !(c.citedRecord && statedShutdownWindowOf(c.citedRecord))).filter(c => {
     const diff = Math.ceil((new Date(c.date + "T00:00:00Z").getTime() - todayMs) / 86400000);
     return diff <= 14;
   }).length;
@@ -50254,7 +50257,7 @@ ${entriesHtml}
         "@type": "NewsArticle",
         headline: line.citedRecord ? `${line.vendor}: ${resolution?.state ?? (changeTypeBadge[line.citedRecord.change_type] ?? { label: line.citedRecord.change_type }).label}` : line.vendor,
         description,
-        ...(resolution ? { datePublished: resolution.date } : line.datedRecord ? changeDatePublished(line.datedRecord) : { datePublished: line.date }),
+        ...(resolution ? { datePublished: resolution.date } : line.datedRecord ? changeDatePublished(line.datedRecord) : line.citedRecord && statedShutdownWindowOf(line.citedRecord) ? {} : { datePublished: line.date }),
         ...changeVendorUrlField(line.vendor),
         publisher: { "@type": "Organization", name: "AgentDeals", url: BASE_URL },
       },

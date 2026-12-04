@@ -212,7 +212,7 @@ describe("shutdown windows on the tracker", () => {
   for (const day of ["2026-11-14", "2027-01-15", "2027-04-15"]) {
     it(`keeps the vendor window upcoming on ${day}`, async () => {
       const route = "/shutdowns/stage-fixture-early-2027-stage-fixture";
-      const response = await pages(day, "UTC", changes, index, [route, "/vendor/stage-fixture", "/pricing-changes", "/changes", "/pricing-changes/feed.xml"]);
+      const response = await pages(day, "UTC", changes, index, [route, "/vendor/stage-fixture", "/pricing-changes", "/changes", "/pricing-changes/feed.xml", "/expiring"]);
       const found = card(response["/shutdowns"], fixture.vendor);
       assert.match(text(response[route]), /Stage fixture: early 2027 \(no day is given\)/);
       assert.match(text(response[route]), /Upcoming/);
@@ -226,6 +226,15 @@ describe("shutdown windows on the tracker", () => {
       assert.match(text(deadlineCard), /early 2027 \(no day is given\)/);
       assert.match(text(deadlineCard), /Upcoming/);
       assert.doesNotMatch(deadlineCard, /dl-countdown|2027-01-01/);
+      const expiring = response["/expiring"];
+      const expiringCard = expiring.split('<div class="exp-entry').slice(1).find(part => part.includes("The fixture service shuts down"));
+      assert.ok(expiringCard);
+      assert.match(text(expiringCard.split('<div class="exp-entry')[0]), /early 2027 \(no day is given\)/);
+      assert.doesNotMatch(expiringCard.split('<div class="exp-entry')[0], /exp-countdown|2027-01-01/);
+      const expiringList = JSON.parse(expiring.match(/<script type="application\/ld\+json">(.*?)<\/script>/)![1]);
+      const expiringItem = expiringList.itemListElement.find((entry: { item: { headline: string } }) => entry.item.headline.includes(fixture.vendor));
+      assert.ok(expiringItem);
+      assert.equal(expiringItem.item.datePublished, undefined);
       const list = JSON.parse(response["/deadlines"].match(/<script type="application\/ld\+json">(.*?)<\/script>/)![1]);
       const item = list.itemListElement.find((entry: { item: { headline: string } }) => entry.item.headline.includes(fixture.vendor));
       assert.ok(item);
