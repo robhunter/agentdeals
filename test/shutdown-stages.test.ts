@@ -212,7 +212,7 @@ describe("shutdown windows on the tracker", () => {
   for (const day of ["2026-11-14", "2027-01-15", "2027-04-15"]) {
     it(`keeps the vendor window upcoming on ${day}`, async () => {
       const route = "/shutdowns/stage-fixture-early-2027-stage-fixture";
-      const response = await pages(day, "UTC", changes, index, [route, "/vendor/stage-fixture", "/pricing-changes", "/changes"]);
+      const response = await pages(day, "UTC", changes, index, [route, "/vendor/stage-fixture", "/pricing-changes", "/changes", "/pricing-changes/feed.xml"]);
       const found = card(response["/shutdowns"], fixture.vendor);
       assert.match(text(response[route]), /Stage fixture: early 2027 \(no day is given\)/);
       assert.match(text(response[route]), /Upcoming/);
@@ -234,6 +234,8 @@ describe("shutdown windows on the tracker", () => {
         assert.match(text(response[page]), /effective early 2027 \(no day is given\)/);
         assert.doesNotMatch(text(response[page]), /effective 2027-01-10/);
       }
+      assert.match(response["/pricing-changes/feed.xml"], /effective early 2027 \(no day is given\)/);
+      assert.doesNotMatch(response["/pricing-changes/feed.xml"], /<ad:effective_date>/);
       const pricingUpcoming = response["/pricing-changes"].split('id="upcoming"')[1]?.split('<template id="upcoming-timeline-end"')[0] ?? "";
       assert.match(text(pricingUpcoming), /Stage fixture/);
       assert.match(pricingUpcoming, /pc-upcoming-badge/);

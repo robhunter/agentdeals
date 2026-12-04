@@ -56,3 +56,23 @@ it("uses the window in the page path and keeps the page upcoming", () => {
     assert.doesNotMatch(page.body, /Completed|January 1|days left/);
   }
 });
+
+
+describe("shutdown windows in change feeds", () => {
+  it("does not publish the old day as the effective date", async () => {
+    const { effectiveDateOf, feedEntryDateSentence } = await import("../dist/change-feed.js");
+    const change = { date: "2026-12-31", date_source: "vendor_page", recorded_date: "2026-11-15",
+      shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } };
+    assert.equal(effectiveDateOf(change), null);
+    assert.equal(feedEntryDateSentence(change), "effective early 2027 (no day is given) · recorded 2026-11-15.");
+  });
+});
+
+it("does not mark a product discontinued on the superseded day", async () => {
+  const { discontinuationDate, discontinuedOnOrBefore } = await import("../dist/product-deprecation.js");
+  const change = { vendor: "Example", change_type: "product_deprecated", summary: "Example is shutting down on December 31, 2026.",
+    current_state: "Example is retired.", discontinued_date: "2026-12-31",
+    shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } };
+  assert.equal(discontinuationDate(change), null);
+  assert.equal(discontinuedOnOrBefore([change], "2027-04-15"), null);
+});
