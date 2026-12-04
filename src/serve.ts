@@ -47712,7 +47712,7 @@ ${globalNavCss()}
       risk_level: data.risk_level,
       risk_cause: data.risk_cause,
       verifiedDate: data.verified_date,
-      deal_changes: data.recent_changes || []
+      deal_changes: data.changes || data.recent_changes || []
     });
     if (data.safer_alternatives && data.safer_alternatives.length > 0) {
       html += '<div style="margin-top:1rem;font-size:.85rem;color:var(--text-muted)"><strong>Alternatives:</strong> ';

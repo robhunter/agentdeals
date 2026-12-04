@@ -557,6 +557,21 @@ describe("the change lists the browser builds from the API, with announced recor
     assert.ok(codexUpcoming.indexOf(sooner.summary) >= 0 && codexUpcoming.indexOf(sooner.summary) < codexUpcoming.indexOf(later.summary));
   });
 
+  it("the Compare Vendors view keeps an undated shutdown window upcoming after its first possible day", async () => {
+    const window = { ...fixture("Google Gemini API", dayOffset(-20), "product_deprecated", "The fixture shuts down."),
+      shutdown_window: { label: "early 2027", starts_on: dayOffset(-30) } };
+    await withServedChangeLog([window], async (base) => {
+      const view = await resourceTextOverHttp(base, "ui://agentdeals/compare-vendors");
+      const data = await (await fetch(`${base}/api/vendor-risk/google-gemini-api`)).json();
+      const html = riskViewRendering(view, data);
+      const sections = partsAround(html, "<h3>Recent Pricing Changes</h3>", `<h3>${UPCOMING_CHANGES_HEADING}</h3>`);
+      assert.ok(!sections.recent.includes(window.summary));
+      assert.ok(sections.upcoming.includes("early 2027 (no day is given)"));
+      assert.ok(sections.upcoming.includes(window.summary));
+      assert.ok(!html.includes(window.date));
+    });
+  });
+
   it("the Compare Vendors view's risk assessment keeps announced changes out of Recent Pricing Changes and lists them under Upcoming Changes, soonest first", () => {
     const { recent, upcoming } = partsAround(riskView, "<h3>Recent Pricing Changes</h3>", `<h3>${UPCOMING_CHANGES_HEADING}</h3>`);
     assert.ok(recent, "the view prints no Recent Pricing Changes");

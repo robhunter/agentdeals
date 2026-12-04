@@ -213,7 +213,7 @@ describe("shutdown windows on the tracker", () => {
   for (const day of ["2026-11-14", "2027-01-15", "2027-04-15"]) {
     it(`keeps the vendor window upcoming on ${day}`, async () => {
       const route = "/shutdowns/stage-fixture-early-2027-stage-fixture";
-      const response = await pages(day, "UTC", changes, index, [route, "/vendor/stage-fixture", "/pricing-changes", "/changes", "/pricing-changes/feed.xml", "/expiring", "/", "/compare-tool", "/api/compare?a=Stage%20fixture&b=Stage%20fixture"]);
+      const response = await pages(day, "UTC", changes, index, [route, "/vendor/stage-fixture", "/pricing-changes", "/changes", "/pricing-changes/feed.xml", "/expiring", "/", "/compare-tool", "/api/compare?a=Stage%20fixture&b=Stage%20fixture", "/api/vendor-risk/Stage%20fixture"]);
       const found = card(response["/shutdowns"], fixture.vendor);
       assert.match(text(response[route]), /Stage fixture: early 2027 \(no day is given\)/);
       assert.match(text(response[route]), /Upcoming/);
@@ -248,6 +248,12 @@ describe("shutdown windows on the tracker", () => {
       assert.match(upcoming, /effective early 2027 \(no day is given\)/);
       assert.match(upcoming, /The fixture service shuts down/);
       assert.doesNotMatch(rendered, /effective 2027-01-10/);
+      const single = JSON.parse(response["/api/vendor-risk/Stage%20fixture"]);
+      assert.equal(single.changes[0].date_meaning, "effective");
+      (context.renderSingleVendor as (data: unknown) => void)(single);
+      const singleRendered = elements.get("results")!.innerHTML;
+      assert.match(singleRendered.split(">Upcoming Changes</strong>")[1] ?? "", /effective early 2027 \(no day is given\)/);
+      assert.doesNotMatch(singleRendered, /effective 2027-01-10/);
       const change = { ...fixture, shutdown_window: { label: "early 2027", starts_on: "2027-01-01" }, date_meaning: "effective" };
       const riskCard = (context.renderVendorCard as (data: unknown) => string)({ vendor: fixture.vendor, category: fixture.category, tier: "Free", description: "", risk_level: "caution", risk_cause: change, deal_changes: [change] });
       assert.match(riskCard, /early 2027 \(no day is given\)/);

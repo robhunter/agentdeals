@@ -1647,7 +1647,7 @@ export function checkVendorRisk(
       source_check: published.source_check,
       gate,
       free_tier_longevity_days: gate && GATES_WITHOUT_A_LONGEVITY_REFERENT.has(gate.code) ? null : longevityDays,
-      changes: vendorChanges,
+      changes: vendorChanges.map(withDateMeaningDeclared),
       alternatives,
       tie_break: alternativesRanking.tie_break,
       summary,
