@@ -220,6 +220,11 @@ export function undatedGroupHeading(count: number, heldTotal: number): string {
   return `Effective date unknown (${count} ${count === 1 ? "change" : "changes"}, of ${heldTotal.toLocaleString("en-US")} ${noun})`;
 }
 
+export function changeResourceDateLabel(c: DatedChange): string {
+  const window = statedShutdownWindowOf(c);
+  return window && !isCancelledAnnouncement(c) ? shutdownWindowLabel(window) : c.date;
+}
+
 export function changeDateLabel(c: DatedChange): string {
   const window = statedShutdownWindowOf(c);
   if (window && isEventDated(c) && !isCancelledAnnouncement(c)) return shutdownWindowLabel(window);

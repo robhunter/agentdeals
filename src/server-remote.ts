@@ -33,6 +33,7 @@ import { conditionsBesidePublishedTerms, withConditionsAfter } from "./listing-c
 import type { RefusedReadWeHold } from "./change-refusal.js";
 import { NOT_VERIFIED, theReadConfirmedThePrice, publishedTermsEvidence, termsTheVerdictWithholds, termsWithTheReasonWeCannotConfirmThem, unconfirmedTermsFrom } from "./vendor-verdict.js";
 import { reasonWeCannotConfirmTheTerms } from "./vendor-verdict-input.js";
+import { changeResourceDateLabel } from "./change-dates.js";
 import { SINCE_DEFAULT_SENTENCE } from "./change-window.js";
 import { NAME_MATCH_SENTENCE } from "./name-match.js";
 import { LATEST_PRICING_CHANGES_DESCRIPTION, latestPricingChangesText } from "./upcoming-changes.js";
@@ -726,7 +727,7 @@ Suggested monitoring cadence: run this check weekly to catch pricing changes ear
       if (vendorChanges.length > 0) {
         text += `\n## Pricing Changes\n\n`;
         for (const c of vendorChanges) {
-          text += `- **${c.date}** [${c.change_type}] ${c.summary}\n  Previous: ${c.previous_state}\n  Current: ${c.current_state}\n`;
+          text += `- **${changeResourceDateLabel(c)}** [${c.change_type}] ${c.summary}\n  Previous: ${c.previous_state}\n  Current: ${c.current_state}\n`;
         }
       }
 
@@ -754,7 +755,7 @@ Suggested monitoring cadence: run this check weekly to catch pricing changes ear
         changes: Array<{ date: string; vendor: string; change_type: string; summary: string; current_state?: string }>;
         change_census?: { tracked_pricing_changes?: number };
       };
-      const lines = data.changes.map(c => `- **${c.date}** | ${c.vendor} | ${c.change_type} | ${c.summary}`);
+      const lines = data.changes.map(c => `- **${changeResourceDateLabel(c)}** | ${c.vendor} | ${c.change_type} | ${c.summary}`);
       const tracked = data.change_census?.tracked_pricing_changes ?? trackedChanges(data.changes).length;
       const text = `# AgentDeals Pricing Changes\n\n${tracked} ${TRACKED_CHANGE_NOUN}, by the rule at ${TRACKED_CHANGE_RULE_PATH}. This list holds ${data.changes.length} entries: the tracked changes plus the ones a vendor reversed and our own index housekeeping.\n\n${lines.join("\n")}`;
       return { contents: [{ uri: "agentdeals://changes", text, mimeType: "text/plain" }] };
@@ -771,7 +772,7 @@ Suggested monitoring cadence: run this check weekly to catch pricing changes ear
     async () => {
       const data = (await fetchEveryDealChange({ since: "2020-01-01" })) as { changes: Array<{ date: string; vendor: string; change_type: string; summary: string; previous_state: string; current_state: string }> };
       const text = latestPricingChangesText(data.changes, c =>
-        `- **${c.date}** | ${c.vendor} [${c.change_type}]\n  ${c.summary}\n  Previous: ${c.previous_state}\n  Current: ${c.current_state}`
+        `- **${changeResourceDateLabel(c)}** | ${c.vendor} [${c.change_type}]\n  ${c.summary}\n  Previous: ${c.previous_state}\n  Current: ${c.current_state}`
       );
       return { contents: [{ uri: "agentdeals://changes/latest", text, mimeType: "text/plain" }] };
     }
@@ -843,7 +844,7 @@ Suggested monitoring cadence: run this check weekly to catch pricing changes ear
         if (relatedChanges.length > 0) {
           text += `\n## Related Pricing Changes\n\n`;
           for (const c of relatedChanges.slice(0, 5)) {
-            text += `- **${c.date}** | ${c.vendor} [${c.change_type}] ${c.summary}\n`;
+            text += `- **${changeResourceDateLabel(c)}** | ${c.vendor} [${c.change_type}] ${c.summary}\n`;
           }
         }
       } catch {
