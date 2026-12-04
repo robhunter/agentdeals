@@ -205,13 +205,14 @@ describe("shutdown windows on the tracker", () => {
     index = path.join(scratch, "index.json");
     writeFileSync(changes, JSON.stringify({ changes: [{ ...fixture, shutdown_stages: undefined,
       shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } }] }));
-    writeFileSync(index, JSON.stringify({ offers: [] }));
+    writeFileSync(index, JSON.stringify({ offers: [{ vendor: fixture.vendor, category: fixture.category,
+      description: "Stage fixture provides developer tools.", tier: "Free", url: fixture.source_url, verifiedDate: "2026-11-01" }] }));
   });
   after(() => { if (scratch) rmSync(scratch, { recursive: true, force: true }); });
   for (const day of ["2026-11-14", "2027-01-15", "2027-04-15"]) {
     it(`keeps the vendor window upcoming on ${day}`, async () => {
       const route = "/shutdowns/stage-fixture-early-2027-stage-fixture";
-      const response = await pages(day, "UTC", changes, index, [route]);
+      const response = await pages(day, "UTC", changes, index, [route, "/vendor/stage-fixture", "/pricing-changes"]);
       const found = card(response["/shutdowns"], fixture.vendor);
       assert.match(text(response[route]), /Stage fixture: early 2027 \(no day is given\)/);
       assert.match(text(response[route]), /Upcoming/);
@@ -229,6 +230,10 @@ describe("shutdown windows on the tracker", () => {
       const item = list.itemListElement.find((entry: { item: { headline: string } }) => entry.item.headline.includes(fixture.vendor));
       assert.ok(item);
       assert.equal(item.item.datePublished, undefined);
+      for (const page of ["/vendor/stage-fixture", "/pricing-changes"]) {
+        assert.match(text(response[page]), /effective early 2027 \(no day is given\)/);
+        assert.doesNotMatch(text(response[page]), /effective 2027-01-10/);
+      }
     });
   }
 });

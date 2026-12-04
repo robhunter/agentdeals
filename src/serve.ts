@@ -5902,7 +5902,7 @@ function buildVendorPage(slug: string): string | null {
     return `<div class="change-item${isNoLongerInForce(c) ? " change-resolved" : ""}${uncited ? " change-unsourced" : ""}">
         <div class="change-head">
           <span class="badge" style="background:${badge.color}">${badge.label}</span>
-          <span class="change-date"><a href="/pricing-changes#${anchor}" style="color:var(--text-dim);text-decoration:none">${changeEntryDateLabel(c)}</a></span>
+          <span class="change-date"><a href="/pricing-changes#${anchor}" style="color:var(--text-dim);text-decoration:none">${escHtmlServer(shutdownAwareDateLabel(c))}</a></span>
           <span class="impact impact-${changeImpactWord(c.impact)}">${changeImpactWord(c.impact)} impact</span>
           ${uncited ? unsourcedTagHtml() : ""}
         </div>
@@ -5935,7 +5935,7 @@ function buildVendorPage(slug: string): string | null {
     const badge = changeTypeBadge[latestChange.change_type] ?? { label: latestChange.change_type, color: "#8b949e" };
     const anchor = `${toSlug(latestChange.vendor)}-${latestChange.date}`;
     return `<div class="change-notice" style="margin:1rem 0;padding:.75rem 1rem;border:1px solid ${badge.color}40;border-left:3px solid ${badge.color};border-radius:0 8px 8px 0;background:${badge.color}10">
-      <span style="font-size:.85rem">\u26a0\ufe0f <strong>Pricing change:</strong> ${changeSummaryHtml(latestChange, escHtmlServer)} (${escHtmlServer(changeEntryDateLabel(latestChange))})</span>
+      <span style="font-size:.85rem">\u26a0\ufe0f <strong>Pricing change:</strong> ${changeSummaryHtml(latestChange, escHtmlServer)} (${escHtmlServer(shutdownAwareDateLabel(latestChange))})</span>
       <a href="/pricing-changes#${anchor}" style="display:block;font-size:.8rem;margin-top:.25rem">View in changelog &rarr;</a>
     </div>`;
   })() : "";
@@ -49357,6 +49357,13 @@ ${rows}
   </div>`;
 }
 
+function shutdownAwareDateLabel(change: DealChange): string {
+  const window = statedShutdownWindowOf(change);
+  return window && isEventDated(change) && !isCancelledAnnouncement(change)
+    ? `${EFFECTIVE_DATE_PREFIX} ${shutdownWindowLabel(window)}`
+    : changeEntryDateLabel(change);
+}
+
 function changeVendorIndexHtml(sections: ReturnType<typeof changeLogSections<DealChange>>, today: string): string {
   const dated = [...sections.recentMonths, ...sections.olderMonths]
     .flatMap(group => group.changes)
@@ -49364,7 +49371,7 @@ function changeVendorIndexHtml(sections: ReturnType<typeof changeLogSections<Dea
   const vendors = new Map<string, string[]>();
   for (const change of [...dated, ...sections.undated]) {
     const entries = vendors.get(change.vendor) ?? [];
-    const date = isEventDated(change) ? changeEntryDateLabel(change) : "(date unknown)";
+    const date = isEventDated(change) ? shutdownAwareDateLabel(change) : "(date unknown)";
     const label = isIndexHousekeeping(change)
       ? INDEX_HOUSEKEEPING_BADGE
       : changeTypeBadge[change.change_type]?.label ?? change.change_type;
@@ -49442,7 +49449,7 @@ function buildPricingChangesPage(upcomingLimit?: number, allChanges = loadDealCh
     const summary = compact ? compactPricingChangeSummary(c.summary, c.date) : c.summary;
     return `      <div class="${preview ? "pc-preview" : "pc-entry"}${isUpcoming ? " pc-upcoming" : ""}${dated ? "" : " pc-undated"}${isNoLongerInForce(c) ? " pc-resolved" : ""}${changeIsUncited(c) ? " pc-unsourced" : ""}${housekeeping ? ` ${INDEX_HOUSEKEEPING_CLASS}` : ""}" ${originalDate !== c.date || isCancelledAnnouncement(c) ? `data-event-date="${escHtmlServer(originalDate)}" ` : ""}${preview ? "" : `id="${escHtmlServer(entryAnchor)}" `}data-type="${escHtmlServer(c.change_type)}" data-impact="${escHtmlServer(isCancelledAnnouncement(c) ? "none" : c.impact)}" data-category="${category}" data-vendor-cat="${vendorCat}" data-year="${changeYear}">
         <div class="pc-left">
-          <div class="pc-date${dated ? "" : " pc-date-unknown"}">${changeEntryDateLabelHtml(c, escHtmlServer)}</div>
+          <div class="pc-date${dated ? "" : " pc-date-unknown"}">${statedShutdownWindowOf(c) && dated && !isCancelledAnnouncement(c) ? escHtmlServer(shutdownAwareDateLabel(c)) : changeEntryDateLabelHtml(c, escHtmlServer)}</div>
           ${isUpcoming ? `<div class="pc-upcoming-badge">upcoming</div>` : ""}
           ${compact ? "" : `<a href="#${escHtmlServer(entryAnchor)}" class="pc-anchor" title="Link to this change">#</a>`}
         </div>
