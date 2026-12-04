@@ -164,6 +164,76 @@
           "description": "Open source authentication — Cloud is $0.02 per MAU, free under 5,000 MAUs. Multi-factor Authentication is $0.01/MAU with a $100/month minimum covering 10,000 MAUs. Account Linking is $0.005/MAU with a $100/month minimum covering 20,000 MAUs. Dashboard users are $20/user/month with 3 free users. Self-hosting the open source features is free without any limits."
         }
       ]
+    },
+    {
+      "proposal_id": "2026-12-04/appcircle/limits_increased",
+      "proposed_on": "2026-12-04",
+      "vendor": "Appcircle",
+      "change_type": "limits_increased",
+      "date": "2026-12-04",
+      "date_source": "discovered",
+      "summary": "Starter plan now includes additional limits not in previously: 100 Enterprise App Store downloads/month, 5 Publishes to stores/month, and 10 AI credits/month.",
+      "tier": "Starter",
+      "tier_direction": "widened",
+      "previous_state": "Mobile CI/CD and distribution — free Starter plan: 20 builds/month, 1 concurrent build, 30-minute max build time, unlimited apps, 1,000 CodePush updates/month, 100 testing distribution downloads/month",
+      "current_state": "Starter (Always Free): 1 concurrent build, 30 minutes max build time per build, 20 builds per month, 1000 CodePush updates per month, 100 Testing Distribution downloads per month, 100 Enterprise App Store downloads per month, 5 Publishes to stores per month, 10 AI credits per month.",
+      "impact": "low",
+      "source_url": "https://appcircle.io/pricing",
+      "category": "CI/CD",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-04",
+      "restatement": [
+        {
+          "url": "https://appcircle.io/pricing",
+          "description": "Mobile CI/CD and distribution — Starter (Always Free): 1 concurrent build, 30 minutes max build time per build, 20 builds per month, 1000 CodePush updates per month, 100 Testing Distribution downloads per month, 100 Enterprise App Store downloads per month, 5 Publishes to stores per month, 10 AI credits per month."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-04/amazon-cognito/limits_increased",
+      "proposed_on": "2026-12-04",
+      "vendor": "Amazon Cognito",
+      "change_type": "limits_increased",
+      "date": "2026-12-04",
+      "date_source": "discovered",
+      "summary": "Previously the free tier is 10,000 MAU for Lite and Essentials, with user pools created on or before November 22, 2024 keeping 50,000. The page confirms the 10,000 MAU free tier for Lite/Essentials and the 50 MAU SAML/OIDC free tier. It also states that existing user pools created on or before November 22, 2024 continue to have a free tier of the first 50,000 MAUs, and that eligible customers can create new Lite-tier user pools counting against that 50,000 MAU free tier. Only mentions user pools created on or before that date keeping 50,000.",
+      "tier": "Lite",
+      "tier_direction": "widened",
+      "previous_state": "User sign-up and sign-in for web and mobile apps. Free tier: 10,000 monthly active users per account on the Lite and Essentials tiers, with no 12-month limit; user pools created on or before November 22, 2024 keep 50,000. Users who sign in through SAML or OIDC federation: 50 MAU free. The Plus tier and machine-to-machine token requests are paid only.",
+      "current_state": "Amazon Cognito Essentials and Lite have a free tier that does not expire at the end of the 12-month AWS Free Tier term and is available to existing and new AWS customers indefinitely. For users who sign in directly via Amazon Cognito or through a social identity provider, the free tier is 10,000 MAU per month per account or per AWS organization for Lite or Essentials; there is no free tier for Plus. For users federated through SAML 2.0 or OIDC, the free tier is 50 MAUs per month per account or per AWS organization regardless of tier. There is no free tier for machine-to-machine token requests. Existing user pools created on or before 10:00am Pacific Time, November 22, 2024 continue to have a free tier of the first 50,000 MAUs, and eligible customers can create new Lite-tier user pools in existing accounts and count those MAUs against the 50,000 MAU free tier.",
+      "impact": "medium",
+      "source_url": "https://aws.amazon.com/cognito/pricing/",
+      "category": "Auth",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-04",
+      "restatement": [
+        {
+          "url": "https://aws.amazon.com/cognito/pricing/",
+          "description": "User sign-up and sign-in for web and mobile apps — Amazon Cognito Essentials and Lite have a free tier that does not expire at the end of the 12-month AWS Free Tier term and is available to existing and new AWS customers indefinitely. For users who sign in directly via Amazon Cognito or through a social identity provider, the free tier is 10,000 MAU per month per account or per AWS organization for Lite or Essentials; there is no free tier for Plus. For users federated through SAML 2.0 or OIDC, the free tier is 50 MAUs per month per account or per AWS organization regardless of tier. There is no free tier for machine-to-machine token requests. Existing user pools created on or before 10:00am Pacific Time, November 22, 2024 continue to have a free tier of the first 50,000 MAUs, and eligible customers can create new Lite-tier user pools in existing accounts and count those MAUs against the 50,000 MAU free tier."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-04/directus/pricing_restructured",
+      "proposed_on": "2026-12-04",
+      "vendor": "Directus",
+      "change_type": "pricing_restructured",
+      "date": "2026-12-04",
+      "date_source": "discovered",
+      "summary": "Directus's own page now redirects to directus.com. Directus Cloud Core hosting price changed from $99/mo to $89/mo billed yearly (or $99 monthly), and Team cloud hosting changed from $499/mo billed annually to $588/mo billed yearly (or $698 monthly). The self-hosted Core limits (3 seats, 25 collections, 5 flows) and the Open Innovation Grant terms remain the same.",
+      "tier": "Team",
+      "tier_direction": "unchanged",
+      "previous_state": "Self-hostable headless CMS. Core is $0 a month with 3 user seats, 25 collections and 5 flows. The Open Innovation Grant gives organizations under $5M in annual revenue and fewer than 50 employees a fully permissive license at no cost. Directus Cloud hosting is a $99 a month add-on; Team is $499 a month billed annually.",
+      "current_state": "Core cloud hosting is $89/mo billed yearly or $99 monthly; Team cloud hosting is $588/mo billed yearly or $698 monthly; Enterprise is custom. Self-hosted Core includes 3 user seats, 25 collections, and 5 flows. The Open Innovation Grant gives qualifying organizations (under $5M annual revenue, fewer than 50 employees) full access at no cost, free to self-host or $99/mo for cloud hosting.",
+      "impact": "medium",
+      "source_url": "https://directus.io/pricing",
+      "category": "Headless CMS",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-04",
+      "restatement": []
     }
   ],
   "dropped": [

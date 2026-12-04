@@ -1,50 +1,5 @@
 {
-  "held": [
-    {
-      "vendor": "Directus",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "Directus's own page now redirects to directus.com. Directus Cloud Core pricing changed: the page now shows $89/mo billed yearly (or $99 monthly) for Core. Team pricing also differs: page shows $588/mo billed yearly (or $698 monthly) and FAQ states $499/mo annual commitment or $599/mo monthly. Versus stored $499/mo billed annually.",
-      "previous_state": "Self-hostable headless CMS. Core is $0 a month with 3 user seats, 25 collections and 5 flows. The Open Innovation Grant gives organizations under $5M in annual revenue and fewer than 50 employees a fully permissive license at no cost. Directus Cloud hosting is a $99 a month add-on; Team is $499 a month billed annually.",
-      "current_state": "Core is $89/mo billed yearly, or $99 monthly, with 3 user seats, 25 collections, and 5 flows. Team is $588/mo billed yearly, or $698 monthly, with 10 SSO seats, 50 collections, and 20 flows. Self-hosting is available on every tier; Directus Cloud adds $89/mo billed yearly, or $99 monthly, on Core and Team. The Open Innovation Grant gives qualifying organizations (under $5M annual revenue and fewer than 50 employees) full access at no cost, free to self-host, with cloud hosting at $99/mo.",
-      "source_url": "https://directus.io/pricing",
-      "category": "Headless CMS",
-      "first_read_date": "2026-12-03"
-    },
-    {
-      "vendor": "E2B",
-      "change_type": "restriction",
-      "impact": "low",
-      "summary": "The page also shows a new per-sandbox resource cap of up to 8 vCPUs and 8 GiB RAM, and the Pro plan now lists 100 concurrent sandboxes (expandable to 1,100) with sessions up to 24 hours. The page confirms. The page adds a note that some accounts are asked to verify with a one-time $5 card payment.",
-      "previous_state": "Cloud sandboxes for AI agents: isolated Linux machines that run generated code and shell commands, work with files and reach the internet. The Hobby plan has no monthly fee and a one-time $100 usage credit, with no credit card needed to start. When the credit runs out, the account is blocked until a payment method is added. Hobby allows 10 concurrent sandboxes and up to 1 hour of continuous runtime per sandbox. Running sandboxes are billed per second for CPU and RAM. Pro is $150/month plus usage.",
-      "current_state": "Hobby is FREE with a $100 one-time usage credit plus usage costs; sessions up to 1 hour; 10 concurrent sandboxes; up to 8 vCPUs and 8 GiB RAM per sandbox; no credit card required, though some accounts are asked to verify with a one-time $5 card payment that is added as non-refundable usage credits.",
-      "source_url": "https://e2b.dev/pricing",
-      "category": "AI / ML",
-      "first_read_date": "2026-12-03"
-    },
-    {
-      "vendor": "Gcore DNS",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The Managed DNS free plan's dynamic RRset limit changed from 1 per zone to 1 per account, and the health check record limit is now 1 (frequency 300s) as before, but the dynamic RRset scope narrowed from per-zone to per-account.",
-      "previous_state": "Unlimited requests and unlimited zones on the Managed DNS Free plan, with Anycast across 210+ PoPs, IPv4/IPv6, 1 dynamic RRset per zone (3 records each), a 120-second minimum TTL and 1 health-check record checked every 300 seconds.",
-      "current_state": "Managed DNS FREE plan: Anycast DNS 210+ PoPs, IPv4/IPv6, Unlimited requests, Unlimited zones, 1 dynamic RRset per account, 3 records per dynamic RRset, 120s minimum TTL, 1 health check record, 300s health check frequency.",
-      "source_url": "https://gcore.com/pricing/edge-network",
-      "category": "DNS & Domain Management",
-      "first_read_date": "2026-12-03"
-    },
-    {
-      "vendor": "Socket.dev",
-      "change_type": "pricing_restructured",
-      "impact": "low",
-      "summary": "The page now says free Business plan upgrade for public open-source projects under an OSI-approved license.",
-      "previous_state": "Socket.dev is a supply chain security tool for open source dependencies. The Free plan includes 1 dev seat, unlimited dashboard users and repositories, 1,000 scans a month, and 500 API requests an hour. Team starts at $25 per dev seat a month from 5 seats. Open-source projects can ask for a free Team account.",
-      "current_state": "Free plan: $0/dev seat/month, 1 dev seat, unlimited dashboard users, unlimited public and private repositories, 1,000 scans/month, 500 API requests/hour, 2 attack campaigns, 30 threat feed items, 10,000 dependencies tracked, 14-day scan retention. Team plan: $25/dev seat/month, from 5 dev seats, 5,000 scans/month, 2,500 API requests/hour. FAQ states open-source projects under an OSI-approved license can contact Socket for a free Business plan upgrade.",
-      "source_url": "https://socket.dev/pricing",
-      "category": "Security",
-      "first_read_date": "2026-12-03"
-    }
-  ],
+  "held": [],
   "resolved": [
     {
       "vendor": "CatchJS.com",
@@ -4215,6 +4170,54 @@
       "outcome": "corroborated",
       "detail": "a reading on 2026-12-03 read it as pricing_restructured too",
       "resolved_date": "2026-12-03"
+    },
+    {
+      "vendor": "Directus",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "Directus's own page now redirects to directus.com. Directus Cloud Core pricing changed: the page now shows $89/mo billed yearly (or $99 monthly) for Core. Team pricing also differs: page shows $588/mo billed yearly (or $698 monthly) and FAQ states $499/mo annual commitment or $599/mo monthly. Versus stored $499/mo billed annually.",
+      "previous_state": "Self-hostable headless CMS. Core is $0 a month with 3 user seats, 25 collections and 5 flows. The Open Innovation Grant gives organizations under $5M in annual revenue and fewer than 50 employees a fully permissive license at no cost. Directus Cloud hosting is a $99 a month add-on; Team is $499 a month billed annually.",
+      "source_url": "https://directus.io/pricing",
+      "first_read_date": "2026-12-03",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-04 read it as pricing_restructured too",
+      "resolved_date": "2026-12-04"
+    },
+    {
+      "vendor": "E2B",
+      "change_type": "restriction",
+      "impact": "low",
+      "summary": "The page also shows a new per-sandbox resource cap of up to 8 vCPUs and 8 GiB RAM, and the Pro plan now lists 100 concurrent sandboxes (expandable to 1,100) with sessions up to 24 hours. The page confirms. The page adds a note that some accounts are asked to verify with a one-time $5 card payment.",
+      "previous_state": "Cloud sandboxes for AI agents: isolated Linux machines that run generated code and shell commands, work with files and reach the internet. The Hobby plan has no monthly fee and a one-time $100 usage credit, with no credit card needed to start. When the credit runs out, the account is blocked until a payment method is added. Hobby allows 10 concurrent sandboxes and up to 1 hour of continuous runtime per sandbox. Running sandboxes are billed per second for CPU and RAM. Pro is $150/month plus usage.",
+      "source_url": "https://e2b.dev/pricing",
+      "first_read_date": "2026-12-03",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-04 read it as pricing_restructured",
+      "resolved_date": "2026-12-04"
+    },
+    {
+      "vendor": "Gcore DNS",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "The Managed DNS free plan's dynamic RRset limit changed from 1 per zone to 1 per account, and the health check record limit is now 1 (frequency 300s) as before, but the dynamic RRset scope narrowed from per-zone to per-account.",
+      "previous_state": "Unlimited requests and unlimited zones on the Managed DNS Free plan, with Anycast across 210+ PoPs, IPv4/IPv6, 1 dynamic RRset per zone (3 records each), a 120-second minimum TTL and 1 health-check record checked every 300 seconds.",
+      "source_url": "https://gcore.com/pricing/edge-network",
+      "first_read_date": "2026-12-03",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-04 read a change the gate refused as states_no_terms",
+      "resolved_date": "2026-12-04"
+    },
+    {
+      "vendor": "Socket.dev",
+      "change_type": "pricing_restructured",
+      "impact": "low",
+      "summary": "The page now says free Business plan upgrade for public open-source projects under an OSI-approved license.",
+      "previous_state": "Socket.dev is a supply chain security tool for open source dependencies. The Free plan includes 1 dev seat, unlimited dashboard users and repositories, 1,000 scans a month, and 500 API requests an hour. Team starts at $25 per dev seat a month from 5 seats. Open-source projects can ask for a free Team account.",
+      "source_url": "https://socket.dev/pricing",
+      "first_read_date": "2026-12-03",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-04 read a change the gate refused as states_no_difference",
+      "resolved_date": "2026-12-04"
     }
   ]
 }
