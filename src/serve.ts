@@ -50620,17 +50620,17 @@ ${freshestRows}
 </html>`;
 }
 
-function monthShutdownDeadlines(changes: readonly DealChange[], today: string): StatedDeadline[] {
+function undatedShutdownDeadlines(changes: readonly DealChange[], today: string): StatedDeadline[] {
   return forecastShutdownsWithoutACard(changes, [])
-    .filter(({ deadline }) => isShutdownMonth(deadline) && shutdownDateEnd(deadline) >= today)
+    .filter(({ record, deadline }) => statedShutdownWindowOf(record) !== null || (isShutdownMonth(deadline) && shutdownDateEnd(deadline) >= today))
     .map(({ record, deadline }) => ({ vendor: record.vendor, category: record.category, date: deadline,
       sentence: record.summary, sourceUrl: record.source_url, statedIn: "record", record }));
 }
 
 function deadlinesOurTextStates(changes: readonly DealChange[], listed: readonly DealChange[], today: string): StatedDeadline[] {
-  const recordsBeforeToday = changesTheVendorMade(recordsStillInForce(changes)).filter(c => c.date <= today);
-  const stated = [...statedDeadlines(deadlineTextsOf(offers, recordsBeforeToday), listed, today), ...monthShutdownDeadlines(changes, today)];
-  const stages = forecastShutdownsWithoutACard(changes, []).flatMap(({ record, deadline }) =>
+  const recordsBeforeToday = changesTheVendorMade(recordsStillInForce(changes)).filter(c => c.date <= today && !statedShutdownWindowOf(c));
+  const stated = [...statedDeadlines(deadlineTextsOf(offers, recordsBeforeToday), listed, today), ...undatedShutdownDeadlines(changes, today)];
+  const stages = forecastShutdownsWithoutACard(changes, []).filter(({ record }) => !statedShutdownWindowOf(record)).flatMap(({ record, deadline }) =>
     shutdownDates({ deadline, stages: record.shutdown_stages }).filter(stage => stage.label && stage.date > today && stage.date < deadline)
       .map(stage => ({ vendor: record.vendor, category: record.category, date: stage.date,
         sentence: record.summary, sourceUrl: record.source_url, statedIn: "record" as const, record })));
@@ -50642,7 +50642,7 @@ function deadlinesOurTextStates(changes: readonly DealChange[], listed: readonly
 function vendorRecordsDatedAfter(changes: readonly DealChange[], today: string): DealChange[] {
   return changesTheVendorMade(recordsStillInForce(changes))
     .filter(c => c.date > today)
-    .filter(record => record.change_type !== "product_deprecated" || statedShutdownMonthOf(record) === null)
+    .filter(record => record.change_type !== "product_deprecated" || statedShutdownMonthOf(record) === null && statedShutdownWindowOf(record) === null)
     .sort((a, b) => a.date.localeCompare(b.date));
 }
 
@@ -50674,7 +50674,7 @@ function statedDeadlineLine(s: StatedDeadline): DeadlineLine {
     date: s.date,
     vendor: s.vendor,
     category: s.category,
-    dateLabel: isShutdownMonth(s.date) ? shutdownMonthDateLabel(s.date) : s.date,
+    dateLabel: s.record && statedShutdownWindowOf(s.record) ? shutdownWindowLabel(statedShutdownWindowOf(s.record)!) : isShutdownMonth(s.date) ? shutdownMonthDateLabel(s.date) : s.date,
     sentence: s.sentence,
     summaryHtml: s.record
       ? changeSummaryHtml({ ...s.record, summary: s.sentence }, escHtmlServer)
@@ -50795,10 +50795,12 @@ function buildDeadlinesPage(): string {
   }
 
   const criticalCount = [...deadlines, ...stated].filter(c => {
+    if ("record" in c && c.record && statedShutdownWindowOf(c.record)) return false;
     const d = new Date(shutdownDateStart(c.date) + "T00:00:00Z").getTime();
     return Math.ceil((d - todayMs) / 86400000) <= 14;
   }).length;
   const warningCount = [...deadlines, ...stated].filter(c => {
+    if ("record" in c && c.record && statedShutdownWindowOf(c.record)) return false;
     const d = new Date(shutdownDateStart(c.date) + "T00:00:00Z").getTime();
     const diff = Math.ceil((d - todayMs) / 86400000);
     return diff > 14 && diff <= 30;
@@ -50816,9 +50818,10 @@ function buildDeadlinesPage(): string {
     summaryHtml: string;
     alternatives: readonly string[];
     guideText: string;
+    window: boolean;
   }): string {
-    const urgency = urgencyBadge(due);
-    const countdown = countdownText(due);
+    const urgency = card.window ? { label: "Upcoming", color: "#3fb950", cssClass: "urgency-upcoming" } : urgencyBadge(due);
+    const countdown = card.window ? "" : countdownText(due);
     const guide = findMigrationGuide(card.vendor, card.guideText);
     const altHtml = card.alternatives.length > 0
       ? `<div class="dl-alts"><span class="dl-alts-label">Alternatives:</span> ${card.alternatives.map(a => changeVendorLinkHtml(a)).join(", ")}</div>`
@@ -50857,6 +50860,7 @@ ${altHtml}${guideHtml}
       summaryHtml: line.summaryHtml,
       alternatives: line.citedRecord?.alternatives ?? [],
       guideText: line.sentence,
+      window: !!line.citedRecord && statedShutdownWindowOf(line.citedRecord) !== null,
     }))
     .join("\n");
 
@@ -50888,7 +50892,7 @@ ${altHtml}${guideHtml}
         "@type": "NewsArticle",
         headline: item.headline,
         description: item.description,
-        datePublished: item.entry.date,
+        ...("record" in item.entry && item.entry.record && statedShutdownWindowOf(item.entry.record) ? {} : { datePublished: item.entry.date }),
         ...changeVendorUrlField(item.entry.vendor),
         publisher: { "@type": "Organization", name: "AgentDeals", url: BASE_URL },
       },

@@ -219,6 +219,16 @@ describe("shutdown windows on the tracker", () => {
       assert.match(text(found.html), /early 2027 \(no day is given\)/);
       assert.doesNotMatch(text(found.html), /January 1|days left|Completed/);
       assert.doesNotMatch(found.html, /days-badge/);
+      const deadline = response["/deadlines"].split('<div class="dl-card ').slice(1).find(part => part.includes("The fixture service shuts down"));
+      assert.ok(deadline);
+      const deadlineCard = deadline.split('<div class="dl-card ')[0];
+      assert.match(text(deadlineCard), /early 2027 \(no day is given\)/);
+      assert.match(text(deadlineCard), /Upcoming/);
+      assert.doesNotMatch(deadlineCard, /dl-countdown|2027-01-01/);
+      const list = JSON.parse(response["/deadlines"].match(/<script type="application\/ld\+json">(.*?)<\/script>/)![1]);
+      const item = list.itemListElement.find((entry: { item: { headline: string } }) => entry.item.headline.includes(fixture.vendor));
+      assert.ok(item);
+      assert.equal(item.item.datePublished, undefined);
     });
   }
 });
