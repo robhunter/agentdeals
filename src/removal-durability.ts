@@ -2,12 +2,14 @@ import type { DealChange } from "./types.js";
 import { CHANGE_DIRECTION } from "./change-direction.js";
 import { theEventNeverHappened } from "./change-resolution.js";
 import { changesTheVendorMade } from "./data.js";
+import { statedShutdownWindowOf } from "./shutdown-date.js";
 
 export const FREE_TIER_REMOVED = "free_tier_removed";
 
 export type RemovalCandidate = Pick<DealChange, "vendor" | "change_type" | "date"> & {
   summary?: string;
   resolution?: DealChange["resolution"];
+  shutdown_window?: DealChange["shutdown_window"];
 };
 
 export type ReturnEvidence =
@@ -40,6 +42,7 @@ function laterPositiveRecordForTheSameVendor<T extends RemovalCandidate>(
       .filter(
         (c) =>
           c.vendor === removal.vendor &&
+          !statedShutdownWindowOf(c) &&
           c.date > removal.date &&
           CHANGE_DIRECTION[c.change_type as DealChange["change_type"]] === "positive",
       )
@@ -51,7 +54,7 @@ export function theFreeTierCameBackAfter<T extends RemovalCandidate>(
   removal: RemovalCandidate,
   log: readonly T[],
 ): ReturnEvidence | null {
-  if (theEventNeverHappened(removal)) return null;
+  if (theEventNeverHappened(removal) || statedShutdownWindowOf(removal)) return null;
   if (removal.resolution?.state === "reversed") {
     return { basis: "resolution", date: removal.resolution.date, detail: removal.resolution.detail ?? null };
   }
@@ -61,7 +64,7 @@ export function theFreeTierCameBackAfter<T extends RemovalCandidate>(
 }
 
 export function removalDurability<T extends RemovalCandidate>(log: readonly T[]): RemovalDurability {
-  const recorded = log.filter(isAFreeTierRemoval);
+  const recorded = log.filter((c) => isAFreeTierRemoval(c) && !statedShutdownWindowOf(c));
   const retracted = recorded.filter(theEventNeverHappened);
   const weStandBehind = recorded.filter((r) => !theEventNeverHappened(r));
   const cameBack: ReturnedRemoval[] = [];
@@ -121,7 +124,7 @@ export function removalStillLasting<T extends RemovalCandidate>(
   log: readonly T[],
   resolve: VendorNameResolver = spelledAsTheLogStoresIt,
 ): LastingRemovalExample | null {
-  const removals = removalsRecordedFor(vendor, log, resolve).filter((removal) => !theEventNeverHappened(removal));
+  const removals = removalsRecordedFor(vendor, log, resolve).filter((removal) => !theEventNeverHappened(removal) && !statedShutdownWindowOf(removal));
   if (removals.length === 0) return null;
   if (removals.some((removal) => theFreeTierCameBackAfter(removal, log))) return null;
   const first = removals[0]!;
