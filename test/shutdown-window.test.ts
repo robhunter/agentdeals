@@ -93,6 +93,17 @@ it("window dates do not become offer expiries or completed event dates", async (
   assert.equal(latestEventDate([window], "2027-04-15"), null);
 });
 
+it("does not treat a window as a completed removal or restoration", async () => {
+  const { freeTierEndingRecord } = await import("../dist/data.js");
+  const window = { label: "early 2027", starts_on: "2027-01-01" };
+  const removal = { change_type: "free_tier_removed", date: "2026-12-31" };
+  const restoration = { change_type: "new_free_tier", date: "2027-02-01" };
+  assert.equal(freeTierEndingRecord([{ ...removal, shutdown_window: window }]), null);
+  assert.deepEqual(freeTierEndingRecord([removal, { ...restoration, shutdown_window: window }]), removal);
+  assert.equal(freeTierEndingRecord([removal, restoration]), null);
+  assert.deepEqual(freeTierEndingRecord([removal, { ...removal, date: "2027-01-01", shutdown_window: window }]), removal);
+});
+
 
 it("announced narrowing wording and ordering use the window", async () => {
   const { narrowingSentence } = await import("../dist/vendor-verdict.js");

@@ -35,6 +35,7 @@ export { sanitizeQuery } from "./search-query.js";
 import { matchingSubject } from "./gate-disclosure.js";
 import { DATE_SOURCES, isEventDated, withDateMeaningDeclared, type DatedChange, changeDateClause, changeEntryDateLabel, isoWeekWindow, weekRangeLabel, changesInWindow, discoveryBatchNote, coveringBracketedChanges, firstReadHeading, hasNotTakenEffect, newestChangeInEffect, type DateWindow } from "./change-dates.js";
 import { PRODUCT_DEPRECATED, deprecationCall, withListingEffectDeclared } from "./product-deprecation.js";
+import { statedShutdownWindowOf } from "./shutdown-date.js";
 import { DEMOTION_FOR_A_DEPRECATION, RISK_DEMOTION } from "./change-demotion.js";
 import { sinceFilterDay } from "./since-parameter.js";
 import { DEFAULT_CHANGE_WINDOW_DAYS, defaultChangeWindow, servedWindowOpens, windowFromSinceParameter, wholeChangeLog, type ChangeWindow } from "./change-window.js";
@@ -448,6 +449,7 @@ export const FREE_TIER_ENDING_TYPES = new Set(["free_tier_removed"]);
 type EndingCandidate = Pick<DealChange, "change_type" | "date"> & {
   resolution?: DealChange["resolution"];
   current_state?: string | null;
+  shutdown_window?: DealChange["shutdown_window"];
 };
 
 function statesAFreePlanItDoesNotDeny(text: string | null | undefined): boolean {
@@ -459,7 +461,7 @@ export function recordRestoringTheFreeTier<T extends EndingCandidate>(
   vendorChanges: readonly T[],
 ): T | null {
   return changesTheVendorMade(recordsStillInForce(vendorChanges))
-    .filter(c => c.date > removal.date && !FREE_TIER_ENDING_TYPES.has(c.change_type))
+    .filter(c => c.date > removal.date && !statedShutdownWindowOf(c) && !FREE_TIER_ENDING_TYPES.has(c.change_type))
     .filter(c => c.change_type === "new_free_tier" || statesAFreePlanItDoesNotDeny(c.current_state))
     .sort((a, b) => a.date.localeCompare(b.date))[0] ?? null;
 }
@@ -519,7 +521,7 @@ export function demotionInForceAmong<T extends RateableChange & EndingCandidate>
 export function freeTierEndingRecord<T extends EndingCandidate>(vendorChanges: readonly T[]): T | null {
   const inForce = vendorChanges.filter(c => !isNoLongerInForce(c));
   const ending = inForce
-    .filter(c => FREE_TIER_ENDING_TYPES.has(c.change_type))
+    .filter(c => FREE_TIER_ENDING_TYPES.has(c.change_type) && !statedShutdownWindowOf(c))
     .sort((a, b) => b.date.localeCompare(a.date))[0];
   if (!ending) return null;
   return recordRestoringTheFreeTier(ending, vendorChanges) ? null : ending;
