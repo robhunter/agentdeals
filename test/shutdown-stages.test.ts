@@ -327,6 +327,31 @@ it("keeps a windowed reduction in the deadlines API without a countdown", async 
   }
 });
 
+it("shows windowed disclosures in recommendations without a fabricated day", async () => {
+  const scratch = mkdtempSync(path.join(tmpdir(), "recommendation-window-"));
+  try {
+    const changes = path.join(scratch, "changes.json");
+    const index = path.join(scratch, "index.json");
+    const original = JSON.parse(readFileSync(path.join(REPO, "data/index.json"), "utf8"));
+    original.offers = original.offers.filter((offer: { vendor: string }) => offer.vendor === "Supabase");
+    assert.ok(original.offers.length > 0);
+    writeFileSync(index, JSON.stringify(original));
+    writeFileSync(changes, JSON.stringify({ changes: [{ ...fixture, vendor: "Supabase", date: "2026-12-31", change_type: "limits_reduced", listing_effect: "narrows", shutdown_stages: undefined, shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } }] }));
+    const route = "/api/stack?use_case=database&requirements=database";
+    const response = await pages("2027-01-15", "UTC", changes, index, ["/best/free-databases", route]);
+    const html = response["/best/free-databases"];
+    const disclosures = [...html.matchAll(/<div class="best-disclosure">([\s\S]*?)<\/div>/g)].map(match => text(match[1]));
+    assert.ok(disclosures.some(disclosure => /early 2027 \(no day is given\)/.test(disclosure) && /fixture service/.test(disclosure)));
+    assert.ok(disclosures.every(disclosure => !disclosure.includes("2026-12-31")));
+    const result = JSON.parse(response[route]);
+    const warning = result.risk_warnings.find((value: string) => value.includes("fixture service"));
+    assert.match(warning, /Supabase.*early 2027 \(no day is given\)/);
+    assert.doesNotMatch(warning, /2026-12-31/);
+  } finally {
+    rmSync(scratch, { recursive: true, force: true });
+  }
+});
+
 it("shows window labels in stack health results", async () => {
   const scratch = mkdtempSync(path.join(tmpdir(), "stack-window-"));
   try {
