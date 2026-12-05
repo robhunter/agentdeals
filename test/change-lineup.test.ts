@@ -79,6 +79,14 @@ describe("the newest lineup a vendor has is the one that reads as current", () =
     assert.strictEqual(superseded.has(newest), false);
   });
 
+  it("does not treat an undated window as a completed replacement", () => {
+    const older = claim({ date: "2026-03-19" });
+    const window = claim({ date: "2026-12-31", shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } });
+    const dated = claim({ date: "2027-02-01" });
+    assert.strictEqual(supersededLineups([window, older]).size, 0);
+    assert.strictEqual(supersededLineups([dated, window, older]).get(older), dated);
+  });
+
   it("does not let one vendor's lineup supersede another's", () => {
     const cursor = claim({ vendor: "Cursor", date: "2026-04-13" });
     const windsurf = claim({ vendor: "Windsurf", date: "2026-03-19" });

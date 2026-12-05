@@ -352,6 +352,25 @@ it("shows windowed disclosures in recommendations without a fabricated day", asy
   }
 });
 
+it("does not supersede a price lineup with an undated window", async () => {
+  const scratch = mkdtempSync(path.join(tmpdir(), "lineup-window-"));
+  try {
+    const changes = path.join(scratch, "changes.json");
+    writeFileSync(changes, JSON.stringify({ changes: [
+      { ...fixture, vendor: "Cursor", date: "2026-03-01", change_type: "pricing_restructured", summary: "Earlier lineup $10 and $20.", shutdown_stages: undefined },
+      { ...fixture, vendor: "Cursor", date: "2026-12-31", change_type: "pricing_restructured", summary: "Window lineup $15 and $25.", shutdown_stages: undefined, shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } },
+    ] }));
+    const response = await pages("2027-01-15", "UTC", changes, undefined, ["/ai-coding-tools-pricing"]);
+    const html = response["/ai-coding-tools-pricing"];
+    const row = [...html.matchAll(/<tr[^>]*>[\s\S]*?<\/tr>/g)].map(match => match[0]).find(part => part.includes("Earlier lineup"));
+    assert.ok(row);
+    assert.doesNotMatch(text(row), /Superseded by our/);
+    assert.match(text(html), /early 2027 \(no day is given\).*Window lineup/);
+  } finally {
+    rmSync(scratch, { recursive: true, force: true });
+  }
+});
+
 it("keeps the window sorting day out of page-review results", async () => {
   const scratch = mkdtempSync(path.join(tmpdir(), "page-review-window-"));
   try {
