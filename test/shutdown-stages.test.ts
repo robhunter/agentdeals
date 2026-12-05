@@ -352,6 +352,24 @@ it("shows windowed disclosures in recommendations without a fabricated day", asy
   }
 });
 
+it("keeps the window sorting day out of page-review results", async () => {
+  const scratch = mkdtempSync(path.join(tmpdir(), "page-review-window-"));
+  try {
+    const changes = path.join(scratch, "changes.json");
+    writeFileSync(changes, JSON.stringify({ changes: [{ ...fixture, vendor: "Supabase", date: "2026-12-31", shutdown_stages: undefined, shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } }] }));
+    const response = await pages("2027-01-15", "UTC", changes, undefined, ["/api/page-reviews"]);
+    const report = JSON.parse(response["/api/page-reviews"]);
+    assert.ok(report.pages.some((page: { vendors_asserted: string[] }) => page.vendors_asserted.includes("supabase")));
+    for (const page of report.pages) {
+      for (const finding of [...page.verdict_records_changed_since_review, ...page.records_changed_since_read]) {
+        assert.notEqual(finding.slug, "supabase");
+      }
+    }
+  } finally {
+    rmSync(scratch, { recursive: true, force: true });
+  }
+});
+
 it("shows window labels in stack health results", async () => {
   const scratch = mkdtempSync(path.join(tmpdir(), "stack-window-"));
   try {
