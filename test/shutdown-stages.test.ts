@@ -213,7 +213,7 @@ describe("shutdown windows on the tracker", () => {
   for (const day of ["2026-11-14", "2027-01-15", "2027-04-15"]) {
     it(`keeps the vendor window upcoming on ${day}`, async () => {
       const route = "/shutdowns/stage-fixture-early-2027-stage-fixture";
-      const response = await pages(day, "UTC", changes, index, [route, "/vendor/stage-fixture", "/pricing-changes", "/changes", "/pricing-changes/feed.xml", "/expiring", "/", "/compare-tool", "/api/compare?a=Stage%20fixture&b=Stage%20fixture", "/api/vendor-risk/Stage%20fixture"]);
+      const response = await pages(day, "UTC", changes, index, [route, "/vendor/stage-fixture", "/pricing-changes", "/changes", "/pricing-changes/feed.xml", "/expiring", "/", "/compare-tool", "/api/deadlines", "/api/compare?a=Stage%20fixture&b=Stage%20fixture", "/api/vendor-risk/Stage%20fixture"]);
       const found = card(response["/shutdowns"], fixture.vendor);
       assert.match(text(response[route]), /Stage fixture: early 2027 \(no day is given\)/);
       assert.match(text(response[route]), /Upcoming/);
@@ -227,6 +227,10 @@ describe("shutdown windows on the tracker", () => {
       assert.match(text(deadlineCard), /early 2027 \(no day is given\)/);
       assert.match(text(deadlineCard), /Upcoming/);
       assert.doesNotMatch(deadlineCard, /dl-countdown|2027-01-01/);
+      const apiDeadline = JSON.parse(response["/api/deadlines"]).deadlines.find((entry: { vendor: string }) => entry.vendor === fixture.vendor);
+      assert.equal(apiDeadline.date_label, "early 2027 (no day is given)");
+      assert.deepEqual(apiDeadline.shutdown_window, { label: "early 2027", starts_on: "2027-01-01" });
+      assert.equal(apiDeadline.countdown_days, null);
       const homeCard = response["/"].split('<div class="cs-entry">').slice(1).find(part => part.includes("The fixture service shuts down"));
       if (day === "2026-11-14") {
         assert.ok(homeCard);
@@ -301,6 +305,23 @@ it("shows the stated window in a comparison FAQ", async () => {
     const html = text(response["/compare/supabase-vs-firebase"]);
     assert.match(html, /on a record effective early 2027 \(no day is given\)/);
     assert.doesNotMatch(html, /on a record dated 2027-01-10/);
+  } finally {
+    rmSync(scratch, { recursive: true, force: true });
+  }
+});
+
+it("keeps a windowed reduction in the deadlines API without a countdown", async () => {
+  const scratch = mkdtempSync(path.join(tmpdir(), "reduction-window-"));
+  try {
+    const changes = path.join(scratch, "changes.json");
+    writeFileSync(changes, JSON.stringify({ changes: [{ ...fixture, change_type: "limits_reduced", shutdown_stages: undefined, shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } }] }));
+    for (const day of ["2026-11-14", "2027-04-15"]) {
+      const response = await pages(day, "UTC", changes, undefined, ["/api/deadlines"]);
+      const entries = JSON.parse(response["/api/deadlines"]).deadlines.filter((entry: { vendor: string }) => entry.vendor === fixture.vendor);
+      assert.equal(entries.length, 1);
+      assert.equal(entries[0].date_label, "early 2027 (no day is given)");
+      assert.equal(entries[0].countdown_days, null);
+    }
   } finally {
     rmSync(scratch, { recursive: true, force: true });
   }

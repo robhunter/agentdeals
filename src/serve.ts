@@ -50664,9 +50664,9 @@ function deadlinesOurTextStates(changes: readonly DealChange[], listed: readonly
 
 function vendorRecordsDatedAfter(changes: readonly DealChange[], today: string): DealChange[] {
   return changesTheVendorMade(recordsStillInForce(changes))
-    .filter(c => c.date > today)
+    .filter(c => c.date > today || statedShutdownWindowOf(c) !== null)
     .filter(record => record.change_type !== "product_deprecated" || statedShutdownMonthOf(record) === null && statedShutdownWindowOf(record) === null)
-    .sort((a, b) => a.date.localeCompare(b.date));
+    .sort((a, b) => (statedShutdownWindowOf(a)?.starts_on ?? a.date).localeCompare(statedShutdownWindowOf(b)?.starts_on ?? b.date));
 }
 
 interface DeadlineLine {
@@ -50682,7 +50682,7 @@ interface DeadlineLine {
 
 function recordDeadlineLine(record: DealChange): DeadlineLine {
   return {
-    date: record.date, dateLabel: changeEntryDateLabel(record),
+    date: statedShutdownWindowOf(record)?.starts_on ?? record.date, dateLabel: changeEntryDateLabel(record),
     vendor: record.vendor,
     category: record.category,
     sentence: record.summary,
@@ -54554,7 +54554,8 @@ const dispatchRequest = async (req: IncomingMessage, res: ServerResponse) => {
       .filter(c => !typeFilter || c.change_type === typeFilter)
       .map(c => ({
         ...c,
-        countdown_days: countdownDays(c.date),
+        ...(statedShutdownWindowOf(c) ? { date_label: shutdownWindowLabel(statedShutdownWindowOf(c)!) } : {}),
+        countdown_days: statedShutdownWindowOf(c) ? null : countdownDays(c.date),
       }));
     const statedDeadlineEntries = deadlinesOurTextStates(allChanges, listed, today)
       .filter(s => !typeFilter || s.record?.change_type === typeFilter)
@@ -54566,10 +54567,11 @@ const dispatchRequest = async (req: IncomingMessage, res: ServerResponse) => {
         source_url: s.sourceUrl,
         stated_in: s.record ? "record" : "listing",
         ...(s.record ? { change_type: s.record.change_type, record_date: s.record.date } : {}),
-        countdown_days: isShutdownMonth(s.date) ? null : countdownDays(s.date),
+        ...(s.record && statedShutdownWindowOf(s.record) ? { shutdown_window: statedShutdownWindowOf(s.record), date_label: shutdownWindowLabel(statedShutdownWindowOf(s.record)!) } : {}),
+        countdown_days: isShutdownMonth(s.date) || (s.record && statedShutdownWindowOf(s.record)) ? null : countdownDays(s.date),
       }));
     const deadlines = [...recordDeadlines, ...statedDeadlineEntries]
-      .sort((a, b) => a.date.localeCompare(b.date));
+      .sort((a, b) => (a.shutdown_window?.starts_on ?? a.date).localeCompare(b.shutdown_window?.starts_on ?? b.date));
     logRequest({ ts: new Date().toISOString(), type: "api", endpoint: "/api/deadlines", params: { type: typeFilter }, user_agent: req.headers["user-agent"] ?? "unknown", result_count: deadlines.length });
     res.writeHead(200, { "Content-Type": "application/json", "Access-Control-Allow-Origin": "*" });
     res.end(JSON.stringify(citedAt({ deadlines, count: deadlines.length }, "/deadlines")));
