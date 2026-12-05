@@ -153,7 +153,7 @@ import { buildProductFunctions, functionMembers, functionDefinitions, functionMe
 import { curatedAlternativesFor } from "./curated-alternatives.js";
 import { vendorSubstitutes, substitutesListedFor } from "./vendor-substitutes.js";
 import type { Agent, ChangeDateSource, DealChange, FreePlanExcerpt, RiskCause, RatingWithheld, LinkUnreachable, ListingCondition, Offer, StabilityClass, SubtypeLabel } from "./types.js";
-import { A_DATED_HEADING_MARKER, A_DATED_SECTION_MARKER, archiveBracketOf, datedHeadingNoticeHtml, datedSectionNoticeHtml, namedFromItsDate, namedOnceItsDateArrived, namedWhileAheadOf, statedDatesShownWhileLaterThan, ANNOUNCED_BADGE, ANNOUNCED_HEADING, announcedIntro, changeDateLabel, changeEntryDateLabel, changeEntryLongDateLabel, changeDateClause, changeDatePublished, changeEventStartDate, capListSections, latestEventDate, offerExpiryAfter, feedEntryUpdated, UNDATED_TILE_LABEL, firstReadHeading, discoveryBatchNote, coveringBracketedChanges, changeEntryDateLabelHtml, isoWeekOf, monthlyChangeSeries, changesInWindow, discoveryMonthSeriesHeading, periodComparisonSentence, DISCOVERED_DATE_PREFIX, EFFECTIVE_DATE_PREFIX, UNKNOWN_EFFECTIVE_DATE_MARKER, EFFECTIVE_BY_DATE_MEANING, BRACKETED_DATE_PREFIX, RECORDED_DATE_PREFIX, CORRECTED_DATE_PREFIX, EFFECTIVE_MONTH_SERIES_NOTE, DISCOVERY_MONTH_SERIES_NOTE, weekRangeLabel, isoWeekWindow, newestChangeInEffect, hasNotTakenEffect, vendorPageLastUpdated } from "./change-dates.js";
+import { A_DATED_HEADING_MARKER, A_DATED_SECTION_MARKER, archiveBracketOf, datedHeadingNoticeHtml, datedSectionNoticeHtml, namedFromItsDate, namedOnceItsDateArrived, namedWhileAheadOf, statedDatesShownWhileLaterThan, ANNOUNCED_BADGE, ANNOUNCED_HEADING, announcedIntro, changeDateLabel, changeResourceDateLabel, changeEntryDateLabel, changeEntryLongDateLabel, changeDateClause, changeDatePublished, changeEventStartDate, capListSections, latestEventDate, offerExpiryAfter, feedEntryUpdated, UNDATED_TILE_LABEL, firstReadHeading, discoveryBatchNote, coveringBracketedChanges, changeEntryDateLabelHtml, isoWeekOf, monthlyChangeSeries, changesInWindow, discoveryMonthSeriesHeading, periodComparisonSentence, DISCOVERED_DATE_PREFIX, EFFECTIVE_DATE_PREFIX, UNKNOWN_EFFECTIVE_DATE_MARKER, EFFECTIVE_BY_DATE_MEANING, BRACKETED_DATE_PREFIX, RECORDED_DATE_PREFIX, CORRECTED_DATE_PREFIX, EFFECTIVE_MONTH_SERIES_NOTE, DISCOVERY_MONTH_SERIES_NOTE, weekRangeLabel, isoWeekWindow, newestChangeInEffect, hasNotTakenEffect, vendorPageLastUpdated } from "./change-dates.js";
 import { changeFeedEntries, feedEntryFields, feedUpdatedTimestamp, changeFeedProvenanceNote, CHANGE_FEED_ENTRY_LIMIT, CHANGE_FEED_DESCRIPTION, CHANGE_FEED_NAMESPACE, CHANGE_FEED_NAMESPACE_PREFIX, channelUpdatedTimestamp, WEEKLY_FEED_POPULATION_NOTE, feedLinkTag, feedEntrySourceXml, digestSourceXml, PER_CHANGE_FEED, WEEKLY_DIGEST_FEED } from "./change-feed.js";
 import { changeLogInPageOrder, changeLogSections, changeLogSectionsHtml, monthHeadingLabel } from "./change-log-sections.js";
 import { FEED_CORRECTIONS, correctionEntriesXml } from "./feed-corrections.js";
@@ -47181,6 +47181,10 @@ function buildStackCheckPage(): string {
     var RATED_LEVELS = ${JSON.stringify(RATED_LEVELS)};
     ${isRated.toString()}
     ${gradeForStack.toString()}
+    ${statedShutdownWindowOf.toString()}
+    ${shutdownWindowLabel.toString()}
+    ${isCancelledAnnouncement.toString()}
+    ${changeResourceDateLabel.toString()}
     ${conditionsForTheBrowser(offers.some(offer => conditionsOf(offer).some(condition => condition.operating_detail === true)))}
 
     function usePreset(services) {
@@ -47264,7 +47268,7 @@ function buildStackCheckPage(): string {
         var slug = toSlug(svc.vendor);
         cardsHtml += '<div class="service-card"><div class="card-header"><span class="card-vendor"><a href="/vendor/' + esc(slug) + '">' + esc(svc.vendor) + '</a></span>';
         cardsHtml += '<div style="display:flex;gap:.5rem;align-items:center"><span class="card-category">' + esc(svc.category) + '</span><span class="risk-badge ' + (isRated(rl) ? esc(rl) : 'unrated') + '">' + (isRated(rl) ? esc(rl) : 'Unrated') + '</span></div></div>';
-        if (isRated(rl) && rl !== 'stable' && rc) cardsHtml += '<p class="card-risk-cause"><strong>Why ' + esc(rl) + ':</strong> ' + esc(rc.date) + ' &mdash; ' + esc(rc.summary) + '</p>';
+        if (isRated(rl) && rl !== 'stable' && rc) cardsHtml += '<p class="card-risk-cause"><strong>Why ' + esc(rl) + ':</strong> ' + esc(changeResourceDateLabel(rc)) + ' &mdash; ' + esc(rc.summary) + '</p>';
         if (!isRated(rl)) cardsHtml += '<p class="card-unrated">' + esc(svc.level_withheld_because || '') + '</p>';
         cardsHtml += '<p class="card-tier">' + esc(svc.tier) + '</p>';
 
@@ -47274,7 +47278,7 @@ function buildStackCheckPage(): string {
           for (var j = 0; j < shown; j++) {
             var ch = svc.recent_changes[j];
             var cls = negTypes.indexOf(ch.change_type) >= 0 ? 'change-negative' : posTypes.indexOf(ch.change_type) >= 0 ? 'change-positive' : 'change-neutral';
-            cardsHtml += '<div class="change-item' + (ch.resolved ? ' change-resolved' : '') + '"><span class="change-type ' + cls + '">' + esc(ch.change_type.replace(/_/g, ' ')) + '</span>' + esc(ch.date) + ' — ' + esc(ch.summary) + '</div>';
+            cardsHtml += '<div class="change-item' + (ch.resolved ? ' change-resolved' : '') + '"><span class="change-type ' + cls + '">' + esc(ch.change_type.replace(/_/g, ' ')) + '</span>' + esc(changeResourceDateLabel(ch)) + ' — ' + esc(ch.summary) + '</div>';
           }
           cardsHtml += '</div>';
         }

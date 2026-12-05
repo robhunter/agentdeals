@@ -326,3 +326,36 @@ it("keeps a windowed reduction in the deadlines API without a countdown", async 
     rmSync(scratch, { recursive: true, force: true });
   }
 });
+
+it("shows window labels in stack health results", async () => {
+  const scratch = mkdtempSync(path.join(tmpdir(), "stack-window-"));
+  try {
+    const changes = path.join(scratch, "changes.json");
+    const index = path.join(scratch, "index.json");
+    writeFileSync(changes, JSON.stringify({ changes: [{ ...fixture, change_type: "limits_reduced", shutdown_stages: undefined, shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } }] }));
+    writeFileSync(index, JSON.stringify({ offers: [{ vendor: fixture.vendor, category: fixture.category, description: "Developer tools", tier: "Free", url: fixture.source_url, verifiedDate: "2027-01-15" }] }));
+    const response = await pages("2027-01-15", "UTC", changes, index, ["/stack-check", "/api/audit-stack?services=Stage%20fixture"]);
+    const result = JSON.parse(response["/api/audit-stack?services=Stage%20fixture"]);
+    assert.equal(result.services[0].recent_changes[0].shutdown_window.label, "early 2027");
+    const elements = new Map<string, { innerHTML: string; style: object; textContent: string; disabled: boolean }>();
+    const document = {
+      getElementById(id: string) { if (!elements.has(id)) elements.set(id, { innerHTML: "", style: {}, textContent: "", disabled: false }); return elements.get(id); },
+      createElement() { return { set textContent(value: string) { this.innerHTML = value; }, innerHTML: "" }; },
+    };
+    const context = vm.createContext({ document, URLSearchParams, window: { location: { search: "", origin: "http://localhost" } }, history: {}, navigator: {}, console });
+    const script = [...response["/stack-check"].matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]).find(s => s.includes("function renderResults("));
+    assert.ok(script);
+    vm.runInContext(script, context);
+    result.services[0].risk_level = "caution";
+    result.services[0].risk_cause = result.services[0].recent_changes[0];
+    (context.renderResults as (data: unknown, names: string[]) => void)(result, [fixture.vendor]);
+    const rendered = elements.get("service-cards")!.innerHTML;
+    assert.equal((rendered.match(/early 2027 \(no day is given\)/g) ?? []).length, 2);
+    assert.doesNotMatch(rendered, /2027-01-10/);
+    result.services[0].risk_cause.shutdown_window = undefined;
+    (context.renderResults as (data: unknown, names: string[]) => void)(result, [fixture.vendor]);
+    assert.match(elements.get("service-cards")!.innerHTML, /2027-01-10/);
+  } finally {
+    rmSync(scratch, { recursive: true, force: true });
+  }
+});
