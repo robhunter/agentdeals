@@ -397,3 +397,23 @@ it("keeps windows out of quarterly reports and dated change counts", async () =>
     assert.match(response["/digest/archive"], /\/digest\/2026-w16[^]*?week-count">1 change</);
   } finally { rmSync(scratch, { recursive: true, force: true }); }
 });
+
+it("keeps a window on an event page when its stored date predates the recent updates cutoff", async () => {
+  const scratch = mkdtempSync(path.join(tmpdir(), "event-window-"));
+  try {
+    const changes = path.join(scratch, "changes.json");
+    writeFileSync(changes, JSON.stringify({ changes: [
+      { ...fixture, vendor: "Google window fixture", date: "2026-03-31", shutdown_stages: undefined, shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } },
+      { ...fixture, vendor: "Google dated fixture", date: "2026-04-01", shutdown_stages: undefined, summary: "A dated event control." },
+    ] }));
+    for (const day of ["2026-11-14", "2027-04-15"]) {
+      const response = await pages(day, "UTC", changes, undefined, ["/events/google-cloud-next-2026"]);
+      const event = response["/events/google-cloud-next-2026"];
+      const upcoming = event.split('<h2 id="upcoming-changes">')[1];
+      assert.ok(upcoming);
+      assert.match(text(upcoming), /Google window fixture.*early 2027 \(no day is given\)/);
+      assert.doesNotMatch(text(upcoming), /Google dated fixture/);
+      assert.match(text(event), /Google dated fixture/);
+    }
+  } finally { rmSync(scratch, { recursive: true, force: true }); }
+});

@@ -10004,7 +10004,7 @@ function buildEventPage(slug: string): string | null {
     .filter(c => event.vendorFilter(c.vendor))
     .sort((a, b) => b.date.localeCompare(a.date));
 
-  const recentChanges = eventChanges.filter(c => c.date >= "2026-04-01");
+  const recentChanges = eventChanges.filter(c => (statedShutdownWindowOf(c)?.starts_on ?? c.date) >= "2026-04-01");
 
   const today = new Date().toISOString().split("T")[0];
   const isPast = event.endDate < today;
