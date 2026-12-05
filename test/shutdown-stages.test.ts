@@ -384,12 +384,16 @@ it("keeps windows out of quarterly reports and dated change counts", async () =>
       { ...fixture, vendor: "Dated control", date: "2026-04-14", shutdown_stages: undefined, summary: "A dated control changes." },
       { ...fixture, vendor: "Future control", date: "2026-05-01", shutdown_stages: undefined },
     ] }));
-    const response = await pages("2026-04-15", "UTC", changes, undefined, ["/q1-2026-developer-pricing-report", "/q2-pricing-preview-2026", "/changes", "/pricing-changes"]);
+    const response = await pages("2026-04-15", "UTC", changes, undefined, ["/q1-2026-developer-pricing-report", "/q2-pricing-preview-2026", "/changes", "/pricing-changes", "/digest/2026-w16", "/digest/archive"]);
     assert.doesNotMatch(text(response["/q1-2026-developer-pricing-report"]), /Quarter window|Q2 window/);
     assert.match(text(response["/q1-2026-developer-pricing-report"]), /Dated control/);
     assert.doesNotMatch(text(response["/q2-pricing-preview-2026"]), /Quarter window|Q2 window/);
     assert.match(text(response["/q2-pricing-preview-2026"]), /Dated control/);
     assert.match(response["/changes"], /<div class="stat-value">1<\/div>\s*<div class="stat-label">Last 30 Days/);
     assert.match(response["/pricing-changes"], /<div class="stat-value">1<\/div>\s*<div class="stat-label">This Month/);
+    const highImpact = response["/digest/2026-w16"].split("High Impact (1)")[1].split("Deadlines stated for")[0];
+    assert.doesNotMatch(text(highImpact), /Q2 window/);
+    assert.match(text(highImpact), /Dated control/);
+    assert.match(response["/digest/archive"], /\/digest\/2026-w16[^]*?week-count">1 change</);
   } finally { rmSync(scratch, { recursive: true, force: true }); }
 });

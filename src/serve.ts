@@ -4705,6 +4705,7 @@ function parseWeekKey(key: string): { year: number; week: number } | null {
 function getChangesByWeek(): Map<string, typeof dealChanges> {
   const byWeek = new Map<string, typeof dealChanges>();
   for (const c of recordsStillInForce(dealChanges)) {
+    if (statedShutdownWindowOf(c)) continue;
     const d = new Date(c.date + "T00:00:00Z");
     const { year, week } = isoWeekOf(d);
     const key = formatWeekKey(year, week);
