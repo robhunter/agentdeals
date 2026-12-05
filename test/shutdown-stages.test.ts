@@ -417,3 +417,20 @@ it("keeps a window on an event page when its stored date predates the recent upd
     }
   } finally { rmSync(scratch, { recursive: true, force: true }); }
 });
+
+it("counts a dated retirement preview only once in the change timeline", async () => {
+  const scratch = mkdtempSync(path.join(tmpdir(), "retirement-count-"));
+  try {
+    const changes = path.join(scratch, "changes.json");
+    writeFileSync(changes, JSON.stringify({ changes: [
+      { ...fixture, date: "2026-11-01", discontinued_date: "2027-01-10", shutdown_stages: undefined },
+      { ...fixture, vendor: "Window control", date: "2026-12-31", discontinued_date: undefined, shutdown_stages: undefined, shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } },
+    ] }));
+    const response = await pages("2026-12-01", "UTC", changes, undefined, ["/changes"]);
+    const timeline = response["/changes"];
+    assert.equal((timeline.match(/<div class="chg-entry/g) ?? []).length, 2);
+    assert.match(timeline, /class="chg-preview/);
+    const list = [...timeline.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(match => JSON.parse(match[1])).find(node => node["@type"] === "ItemList");
+    assert.equal(list.numberOfItems, 2);
+  } finally { rmSync(scratch, { recursive: true, force: true }); }
+});

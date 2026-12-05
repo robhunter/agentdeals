@@ -49923,7 +49923,7 @@ function buildChangesPage(upcomingLimit?: number, allChanges = loadDealChanges()
   const retirementEntries = retirementTimelineEntries(allChanges);
   const countable = changesTheVendorMade(trackedChanges(sorted));
   const latest = changesTheVendorMade(trackedChanges<ChangeTimelineEntry>([...sorted, ...retirementEntries])).filter(c => !hasNotTakenEffect(c, today)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, LATEST_PRICING_CHANGES_SHOWN);
-  const upcomingOriginals = changesTheVendorMade(recordsStillInForce(sorted)).filter(c => hasNotTakenEffect(atUpcomingDate(c, today), today)).sort((a, b) => upcomingDateOf(a, today).localeCompare(upcomingDateOf(b, today)));
+  const upcomingOriginals = changesTheVendorMade(recordsStillInForce(sorted)).filter(c => hasNotTakenEffect(c, today)).sort((a, b) => upcomingDateOf(a, today).localeCompare(upcomingDateOf(b, today)));
   const upcomingChanges = changesTheVendorMade(recordsStillInForce(sorted)).map(c => ({ original: c, shown: atUpcomingDate(c, today) })).filter(c => hasNotTakenEffect(c.shown, today)).sort((a, b) => a.shown.date.localeCompare(b.shown.date));
   if (upcomingLimit === undefined) return renderUpcomingTimeline(upcomingChanges.map(c => c.shown), (limit, overflow, afterUpcoming) => buildChangesPage(limit, allChanges, overflow, afterUpcoming), page => servedPageHtml(page, "/changes"));
   const shownUpcoming = upcomingChanges.slice(0, upcomingLimit);
