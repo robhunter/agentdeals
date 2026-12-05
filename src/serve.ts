@@ -604,7 +604,7 @@ const mistralPrices: MistralPrices = readMistralPrices();
 const trackedChangeRecords = trackedChanges(dealChanges);
 const trackedChangeCount = trackedChangeRecords.length;
 
-const q1TrackedChanges = trackedChanges(changesInWindow(dealChanges, { start: "2026-01-01", end: "2026-03-31" }).dated);
+const q1TrackedChanges = trackedChanges(changesInWindow(dealChanges, { start: "2026-01-01", end: "2026-03-31" }).dated.filter(c => !statedShutdownWindowOf(c)));
 const q1ChangeCount = q1TrackedChanges.length;
 const q1FreeTierRemovalCount = q1TrackedChanges.filter(c => c.change_type === "free_tier_removed").length;
 const q1LimitsReducedCount = q1TrackedChanges.filter(c => c.change_type === "limits_reduced").length;
@@ -20774,7 +20774,7 @@ function buildQ1PricingReportPage(): string {
   const sortedMonths = [...monthlyData.entries()].sort((a, b) => a[0].localeCompare(b[0]));
   const maxMonthTotal = Math.max(...sortedMonths.map(([, v]) => v.total), 1);
 
-  const upcomingDeadlines = changesTheVendorMade(recordsStillInForce(dealChanges)).filter(c => c.date > "2026-03-31").slice(0, 6);
+  const upcomingDeadlines = changesTheVendorMade(recordsStillInForce(dealChanges)).filter(c => !statedShutdownWindowOf(c) && c.date > "2026-03-31" && c.date <= "2026-06-30").slice(0, 6);
 
   const relatedPages = ALTERNATIVES_PAGES.filter(p =>
     ["localstack-alternatives", "postman-alternatives", "hetzner-alternatives", "hetzner-pricing-2026", "firebase-alternatives", "github-actions-alternatives", "hosting-alternatives", "monitoring-alternatives", "ai-ml-alternatives", "database-alternatives", "terraform-alternatives", "gemini-api-pricing-2026"].includes(p.slug)
@@ -21096,7 +21096,7 @@ function buildQ2PricingPreview2026Page(): string {
   const pubDate = "2026-03-25";
   const previewedPeriod: PreviewedPeriod = { from: "2026-04-01", to: "2026-06-30" };
 
-  const confirmed = trackedChanges(dealChanges);
+  const confirmed = trackedChanges(dealChanges).filter(c => !statedShutdownWindowOf(c));
   const q2Changes = confirmed.filter(c => c.date >= previewedPeriod.from && c.date <= previewedPeriod.to);
   const lateQ1Changes = confirmed.filter(c => c.date >= "2026-03-25" && c.date < previewedPeriod.from);
   const timelineChanges = [...lateQ1Changes, ...q2Changes].sort((a, b) => a.date.localeCompare(b.date));
@@ -49489,7 +49489,7 @@ ${altHtml}
   const upcomingCount = countable.filter(c => hasNotTakenEffect(atUpcomingDate(c, today), today)).length;
   const removedCount = changesTheVendorMade(countedAll).filter(endsAFreeTier).length;
   const thisMonth = today.slice(0, 7);
-  const thisMonthCount = countable.filter(c => c.date.slice(0, 7) === thisMonth).length;
+  const thisMonthCount = countable.filter(c => !statedShutdownWindowOf(c) && c.date.slice(0, 7) === thisMonth).length;
 
   const currentYearStr = String(currentYear);
   const ytdChanges = countable.filter(c => c.date.startsWith(currentYearStr) && !hasNotTakenEffect(c, today));
@@ -49915,7 +49915,7 @@ function buildChangesPage(upcomingLimit?: number, allChanges = loadDealChanges()
   const { dated: eventDated, discovered: undatedChanges } = partitionByDateProvenance(allChanges);
   const today = new Date().toISOString().slice(0, 10);
   const thirtyDaysAgo = new Date(Date.now() - 30 * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
-  const last30DaysCount = changesTheVendorMade(trackedChanges(eventDated)).filter(c => c.date >= thirtyDaysAgo).length;
+  const last30DaysCount = changesTheVendorMade(trackedChanges(eventDated)).filter(c => !statedShutdownWindowOf(c) && c.date >= thirtyDaysAgo && c.date <= today).length;
   const undatedCounted = trackedChanges(undatedChanges).length;
 
   const sorted = [...eventDated].sort((a, b) => b.date.localeCompare(a.date));

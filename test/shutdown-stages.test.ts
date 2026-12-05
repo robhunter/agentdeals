@@ -373,3 +373,23 @@ it("does not assign a window to the stored day's monthly report", async () => {
     assert.match(text(response["/reports/2026-12"]), /Dated control/);
   } finally { rmSync(scratch, { recursive: true, force: true }); }
 });
+
+it("keeps windows out of quarterly reports and dated change counts", async () => {
+  const scratch = mkdtempSync(path.join(tmpdir(), "quarter-window-"));
+  try {
+    const changes = path.join(scratch, "changes.json");
+    writeFileSync(changes, JSON.stringify({ changes: [
+      { ...fixture, vendor: "Quarter window", date: "2026-03-31", shutdown_stages: undefined, shutdown_window: { label: "early 2026", starts_on: "2026-04-01" } },
+      { ...fixture, vendor: "Q2 window", date: "2026-04-15", shutdown_stages: undefined, shutdown_window: { label: "spring 2026", starts_on: "2026-04-01" } },
+      { ...fixture, vendor: "Dated control", date: "2026-04-14", shutdown_stages: undefined, summary: "A dated control changes." },
+      { ...fixture, vendor: "Future control", date: "2026-05-01", shutdown_stages: undefined },
+    ] }));
+    const response = await pages("2026-04-15", "UTC", changes, undefined, ["/q1-2026-developer-pricing-report", "/q2-pricing-preview-2026", "/changes", "/pricing-changes"]);
+    assert.doesNotMatch(text(response["/q1-2026-developer-pricing-report"]), /Quarter window|Q2 window/);
+    assert.match(text(response["/q1-2026-developer-pricing-report"]), /Dated control/);
+    assert.doesNotMatch(text(response["/q2-pricing-preview-2026"]), /Quarter window|Q2 window/);
+    assert.match(text(response["/q2-pricing-preview-2026"]), /Dated control/);
+    assert.match(response["/changes"], /<div class="stat-value">1<\/div>\s*<div class="stat-label">Last 30 Days/);
+    assert.match(response["/pricing-changes"], /<div class="stat-value">1<\/div>\s*<div class="stat-label">This Month/);
+  } finally { rmSync(scratch, { recursive: true, force: true }); }
+});
