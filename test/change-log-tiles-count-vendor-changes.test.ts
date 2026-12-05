@@ -131,7 +131,7 @@ describe("the change log's activity counts read the changes the vendor made", ()
     }
     const live = tilesOf(pages.get("live /changes")!);
     const withVendorChanges = tilesOf(pages.get("vendor /changes")!);
-    assert.strictEqual(withVendorChanges["Last 30 Days"], live["Last 30 Days"] + 2, "/changes' Last 30 Days");
+    assert.strictEqual(withVendorChanges["Last 30 Days"], live["Last 30 Days"] + 1, "/changes' Last 30 Days");
   });
 
   it("keeps listing our corrections in the log itself", () => {

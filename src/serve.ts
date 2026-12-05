@@ -47540,10 +47540,11 @@ ${globalNavCss()}
   ${statedShutdownWindowOf.toString()}
   ${shutdownWindowLabel.toString()}
   ${isCancelledAnnouncement.toString()}
+  ${cancelledOn.toString()}
   ${hasNotTakenEffect.toString()}
 
   function changeEntryDateLabel(c) {
-    if (isCancelledAnnouncement(c)) return c.resolution.date;
+    if (isCancelledAnnouncement(c)) return cancelledOn(c);
     var window = statedShutdownWindowOf(c);
     if (window && c.date_meaning === EFFECTIVE_DATE_PREFIX) return EFFECTIVE_DATE_PREFIX + ' ' + shutdownWindowLabel(window);
     if (c.date_meaning === EFFECTIVE_DATE_PREFIX) return EFFECTIVE_DATE_PREFIX + ' ' + c.date;

@@ -625,7 +625,7 @@ describe("no surface renders a discovery date as the date the vendor changed som
       const page = await (await fetch(`http://localhost:${port}/compare-tool`)).text();
       const constants = [...page.matchAll(/var (?:EFFECTIVE_DATE_PREFIX|DISCOVERED_DATE_PREFIX|UNKNOWN_EFFECTIVE_DATE_MARKER|EFFECTIVE_BY_DATE_MEANING|BRACKETED_DATE_PREFIX|RECORDED_DATE_PREFIX|CORRECTED_DATE_PREFIX|CORRECTION_TO_OUR_OWN_RECORD|OURS_ARCHIVE_OUTCOME) = [^;]+;/g)];
       const labeller = page.match(/function changeEntryDateLabel\(c\) \{[\s\S]*?\n  \}/);
-      const helpers = ["isCancelledAnnouncement", "statedShutdownWindowOf", "shutdownWindowLabel"].map(name => page.match(new RegExp(`function ${name}\\([^]*?\\n\\}`))?.[0]);
+      const helpers = ["isCancelledAnnouncement", "cancelledOn", "statedShutdownWindowOf", "shutdownWindowLabel"].map(name => page.match(new RegExp(`function ${name}\\([^]*?\\n\\}`))?.[0]);
       assert.strictEqual(constants.length, 9, "the compare tool no longer ships the words it labels dates with");
       assert.ok(labeller, "the compare tool no longer labels dates in the browser");
       assert.ok(helpers.every(Boolean));
