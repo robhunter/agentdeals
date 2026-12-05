@@ -10229,12 +10229,12 @@ function getMonthName(monthNum: number): string {
 function getAvailableReportMonths(): string[] {
   const allChanges = loadDealChanges();
   const months = new Set<string>();
-  for (const c of allChanges) if (isEventDated(c)) months.add(c.date.slice(0, 7));
+  for (const c of allChanges) if (isEventDated(c) && !statedShutdownWindowOf(c)) months.add(c.date.slice(0, 7));
   return [...months].sort().reverse();
 }
 
 function changesEffectiveIn(changes: DealChange[], yearMonthPrefix: string): DealChange[] {
-  return changes.filter((c) => isEventDated(c) && c.date.startsWith(yearMonthPrefix));
+  return changes.filter((c) => isEventDated(c) && !statedShutdownWindowOf(c) && c.date.startsWith(yearMonthPrefix));
 }
 
 function monthHasNotStarted(yearMonth: string, servedOn: string): boolean {

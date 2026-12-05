@@ -359,3 +359,17 @@ it("shows window labels in stack health results", async () => {
     rmSync(scratch, { recursive: true, force: true });
   }
 });
+
+it("does not assign a window to the stored day's monthly report", async () => {
+  const scratch = mkdtempSync(path.join(tmpdir(), "report-window-"));
+  try {
+    const changes = path.join(scratch, "changes.json");
+    writeFileSync(changes, JSON.stringify({ changes: [
+      { ...fixture, date: "2026-12-31", shutdown_stages: undefined, shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } },
+      { ...fixture, vendor: "Dated control", date: "2026-12-15", shutdown_stages: undefined, summary: "A dated control changes." },
+    ] }));
+    const response = await pages("2027-04-15", "UTC", changes, undefined, ["/reports/2026-12"]);
+    assert.doesNotMatch(text(response["/reports/2026-12"]), /early 2027|Stage fixture/);
+    assert.match(text(response["/reports/2026-12"]), /Dated control/);
+  } finally { rmSync(scratch, { recursive: true, force: true }); }
+});

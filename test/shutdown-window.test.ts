@@ -93,6 +93,16 @@ it("window dates do not become offer expiries or completed event dates", async (
   assert.equal(latestEventDate([window], "2027-04-15"), null);
 });
 
+it("does not count a window as an effective or discovered month", async () => {
+  const { monthlyChangeSeries } = await import("../dist/change-dates.js");
+  const window = { date: "2026-12-31", date_source: "vendor_page", shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } };
+  const dated = { date: "2026-12-15", date_source: "vendor_page" };
+  const discovered = { date: "2026-12-16", date_source: "discovered" };
+  const result = monthlyChangeSeries([window, dated, discovered]);
+  assert.deepEqual(result.effective.get("2026-12"), [dated]);
+  assert.deepEqual(result.discovered.get("2026-12"), [discovered]);
+});
+
 it("does not treat a window as a completed removal or restoration", async () => {
   const { freeTierEndingRecord } = await import("../dist/data.js");
   const window = { label: "early 2027", starts_on: "2027-01-01" };

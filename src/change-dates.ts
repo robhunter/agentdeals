@@ -126,7 +126,7 @@ export function groupByMonth<T extends Pick<DealChange, "date">>(changes: T[]): 
 export function monthlyChangeSeries<T extends DatedChange>(
   changes: T[]
 ): { effective: Map<string, T[]>; discovered: Map<string, T[]> } {
-  const { dated, discovered } = partitionByDateProvenance(changes);
+  const { dated, discovered } = partitionByDateProvenance(changes.filter(change => !statedShutdownWindowOf(change)));
   return { effective: groupByMonth(dated), discovered: groupByMonth(discovered) };
 }
 
