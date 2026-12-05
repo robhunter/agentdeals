@@ -41,6 +41,9 @@ export function verdictLapseSentence(context: VendorVerdictContext): string | nu
     const lapsesOn = demotionLapsesOn(cause.date);
     const remainingRisk = publishedRisk(context.primary, context.vendorChanges, lapsesOn, Date.parse(`${lapsesOn}T00:00:00Z`));
     const remaining = remainingRisk.cause;
+    if (remaining && statedShutdownWindowOf(remaining) && demotionCanLapse(remaining.change_type)) {
+      return `${A_VERDICT_LAPSES_RULE} The record ${changeEntryDateLabel(cause)} stops counting on ${lapsesOn}, but the rating stays ${remainingRisk.history_level} because of the ${changeKindNoun(remaining.change_type)} ${changeEntryDateLabel(remaining)}. Without a day, its lapse date cannot be calculated.`;
+    }
     if (remaining && !demotionCanLapse(remaining.change_type) && freeTierRestoredOn(remaining, grading) === null) {
       const remainingDescription = statedShutdownWindowOf(remaining)
         ? `${changeEntryDateLabel(remaining)}, an announced change with no day`

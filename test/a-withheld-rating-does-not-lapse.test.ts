@@ -244,6 +244,19 @@ describe("a dated demotion with another standing cause", () => {
     assert.doesNotMatch(sentence, /2026-01-01/);
   });
 
+  it("does not promise a rating lapses while a windowed reduction still counts", () => {
+    const event = record({ date: "2026-12-31" });
+    const window = record({ date: "2026-01-01", shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } });
+    const changes = [event, window];
+    const expires = demotionLapsesOn(event.date);
+    assert.strictEqual(vendorRiskAssessment(changes, atDay(expires)).cause, window);
+    const sentence = verdictLapseSentence(contextFor(changes, event))!;
+    assert.match(sentence, /rating stays caution/);
+    assert.match(sentence, /effective early 2027 \(no day is given\)/);
+    assert.match(sentence, /Without a day, its lapse date cannot be calculated/);
+    assert.doesNotMatch(sentence, /so it lapses on|2026-01-01/);
+  });
+
   it("keeps an existing standing-condition sentence", () => {
     const standing = record({ change_type: "restriction" });
     assert.strictEqual(verdictLapseSentence(contextFor([standing], standing)), lapsingDemotionStated(standing, [standing]));
