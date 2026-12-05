@@ -1119,6 +1119,7 @@ const hasAlreadyTakenEffect = (c: { date: string }) => c.date <= today;
 function newestChangesInEffect<T extends DealChange>(changes: readonly T[]): T[] {
   return changes
     .filter(isEventDated)
+    .filter(c => !statedShutdownWindowOf(c))
     .filter(hasAlreadyTakenEffect)
     .filter(changeTouchesTheListing)
     .sort((a, b) => b.date.localeCompare(a.date));

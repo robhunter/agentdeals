@@ -2049,7 +2049,8 @@ export function getWeeklyDigest(): {
   const fmt = (d: Date) => d.toISOString().slice(0, 10);
   const today = fmt(now);
 
-  const allDealChanges = changesTheVendorMade(trackedChanges(loadDealChanges()));
+  const allDealChanges = changesTheVendorMade(trackedChanges(loadDealChanges()))
+    .filter(c => !statedShutdownWindowOf(c));
   const weekWindow = isoWeekWindow(now);
   const week = `${weekWindow.start} to ${weekWindow.end}`;
   const inWeek = changesInWindow(allDealChanges, weekWindow);
@@ -2187,7 +2188,7 @@ export function getFormattedWeeklyDigest(weeksAgo: number = 0, limit: number = 2
   const vendorChanges = changesTheVendorMade(allChanges);
   const announced = announcementsInWeek(vendorChanges, week);
   const announcementNote = announced.length ? weeklyAnnouncementNote(announced.length) : "";
-  const { dated: weekChanges, discovered: weekDiscovered } = changesInWindow(vendorChanges, week);
+  const { dated: weekChanges, discovered: weekDiscovered } = changesInWindow(vendorChanges.filter(c => !statedShutdownWindowOf(c)), week);
   const sorted = [...weekChanges].sort((a, b) => scoreChange(b) - scoreChange(a));
   const topChanges = sorted.slice(0, limit);
   const discoveredChanges = [...weekDiscovered].sort((a, b) => scoreChange(b) - scoreChange(a)).slice(0, limit);

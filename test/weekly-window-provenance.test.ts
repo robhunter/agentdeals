@@ -96,7 +96,7 @@ function announcedChange(vendor: string, date: string) {
   };
 }
 
-function weeklyDigestAt(instant: string, changes: unknown[]) {
+function weeklyDigestAt(instant: string, changes: unknown[], formatted = false) {
   const dir = mkdtempSync(path.join(tmpdir(), "weekly-window-at-"));
   const changesPath = path.join(dir, "deal_changes.json");
   const indexPath = path.join(dir, "index.json");
@@ -110,7 +110,7 @@ function weeklyDigestAt(instant: string, changes: unknown[]) {
         "--import",
         path.join(REPO, "scripts", "shifted-clock.mjs"),
         "-e",
-        `import(${JSON.stringify(dataModule)}).then((m) => process.stdout.write(JSON.stringify(m.getWeeklyDigest())))`,
+        `import(${JSON.stringify(dataModule)}).then((m) => process.stdout.write(JSON.stringify(m.${formatted ? "getFormattedWeeklyDigest" : "getWeeklyDigest"}())))`,
       ],
       {
         env: {
@@ -129,6 +129,26 @@ function weeklyDigestAt(instant: string, changes: unknown[]) {
     rmSync(dir, { recursive: true, force: true });
   }
 }
+
+describe("weekly digest with an undated effective window", () => {
+  it("does not use the sorting day as a completed change or deadline", () => {
+    const window = { ...announcedChange("Windowfixture", "2026-10-31"), category: "Databases", shutdown_window: { label: "early 2027", starts_on: "2026-11-01" } };
+    const dated = { ...announcedChange("Datedfixture", "2026-11-02"), category: "Databases" };
+    for (const instant of ["2026-10-30T12:00:00Z", "2026-11-01T12:00:00Z", "2026-11-03T12:00:00Z"]) {
+      const digest = weeklyDigestAt(instant, [window, dated]);
+      assert.ok(!digest.deal_changes.some((c: { vendor: string }) => c.vendor === "Windowfixture"));
+      assert.ok(!digest.upcoming_deadlines.some((c: { vendor: string }) => c.vendor === "Windowfixture"));
+      const key = instant.startsWith("2026-11-03") ? "deal_changes" : "upcoming_deadlines";
+      assert.ok(digest[key].some((c: { vendor: string }) => c.vendor === "Datedfixture"));
+    }
+    const formatted = weeklyDigestAt("2026-11-01T12:00:00Z", [window, dated], true);
+    assert.equal(formatted.changes_in_week, 0);
+    assert.ok(!formatted.top_changes.some((c: { vendor: string }) => c.vendor === "Windowfixture"));
+    const datedWeek = weeklyDigestAt("2026-11-03T12:00:00Z", [window, dated], true);
+    assert.equal(datedWeek.changes_in_week, 1);
+    assert.equal(datedWeek.top_changes[0].vendor, "Datedfixture");
+  });
+});
 
 const WEEKS_OF_ARCHIVE = 120;
 const FEED_WEEKS = 4;

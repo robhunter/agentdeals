@@ -131,7 +131,7 @@ export function monthlyChangeSeries<T extends DatedChange>(
 }
 
 export const EFFECTIVE_MONTH_SERIES_NOTE =
-  "Each change is counted in the month its terms took effect. A change we hold no effective date for is not counted here; those are below, by the month we recorded it.";
+  "Each change is counted in the month its terms took effect. Changes with no known effective date are below, by the month we recorded them. Changes with an effective window but no day are excluded from both series.";
 
 export function discoveryMonthSeriesHeading(count: number): string {
   return `Changes With No Known Effective Date (${count})`;
