@@ -538,3 +538,12 @@ describe("comparison verdict — as rendered", () => {
     }
   });
 });
+
+
+it("uses a stated window in the stability FAQ", () => {
+  const a = side({ vendor: "Example", recordedChanges: 1, rating: "caution", ratedOnClause: "effective early 2027 (no day is given)" });
+  const b = side({ vendor: "Other", recordedChanges: 1, rating: "stable", ratedOn: "2026-11-01" });
+  const answer = stabilityFaqAnswer(a, b);
+  assert.match(answer, /on a record effective early 2027 \(no day is given\)/);
+  assert.match(answer, /on a record dated 2026-11-01/);
+});

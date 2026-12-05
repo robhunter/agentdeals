@@ -291,3 +291,17 @@ describe("shutdown windows on the tracker", () => {
     });
   }
 });
+
+it("shows the stated window in a comparison FAQ", async () => {
+  const scratch = mkdtempSync(path.join(tmpdir(), "comparison-window-"));
+  try {
+    const changes = path.join(scratch, "changes.json");
+    writeFileSync(changes, JSON.stringify({ changes: [{ ...fixture, vendor: "Supabase", change_type: "limits_reduced", listing_effect: "narrows", shutdown_stages: undefined, shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } }] }));
+    const response = await pages("2027-01-15", "UTC", changes, undefined, ["/compare/supabase-vs-firebase"]);
+    const html = text(response["/compare/supabase-vs-firebase"]);
+    assert.match(html, /on a record effective early 2027 \(no day is given\)/);
+    assert.doesNotMatch(html, /on a record dated 2027-01-10/);
+  } finally {
+    rmSync(scratch, { recursive: true, force: true });
+  }
+});
