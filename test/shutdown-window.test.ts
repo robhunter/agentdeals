@@ -104,6 +104,23 @@ it("does not treat a window as a completed removal or restoration", async () => 
   assert.deepEqual(freeTierEndingRecord([removal, { ...removal, date: "2027-01-01", shutdown_window: window }]), removal);
 });
 
+it("does not calculate a risk lapse or age from a window's stored day", async () => {
+  const { vendorRiskAssessment, classifyStability, lapsingDemotionStated, freeTierRestoredOn } = await import("../dist/data.js");
+  const change = { vendor: "Example", date: "2026-12-31", date_source: "vendor_page", change_type: "limits_reduced", summary: "Limits will fall", source_url: "https://example.com", shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } };
+  for (const day of ["2027-01-15", "2028-04-15"]) {
+    const now = Date.parse(`${day}T00:00:00Z`);
+    assert.equal(vendorRiskAssessment([change], now).level, "caution");
+    assert.equal(classifyStability([change], now), "watch");
+    assert.match(lapsingDemotionStated(change), /without a day, its lapse date cannot be calculated/);
+    assert.doesNotMatch(lapsingDemotionStated(change), /2027-06-30/);
+    assert.equal(vendorRiskAssessment([{ ...change, shutdown_window: undefined }], now).level, day === "2027-01-15" ? "caution" : "stable");
+  }
+  const removal = { ...change, change_type: "free_tier_removed" };
+  const restoration = { ...change, change_type: "new_free_tier", date: "2027-02-01", shutdown_window: undefined };
+  assert.equal(freeTierRestoredOn(removal, [removal, restoration]), null);
+  assert.equal(vendorRiskAssessment([removal, restoration], Date.parse("2028-04-15T00:00:00Z")).level, "risky");
+});
+
 
 it("announced narrowing wording and ordering use the window", async () => {
   const { narrowingSentence } = await import("../dist/vendor-verdict.js");

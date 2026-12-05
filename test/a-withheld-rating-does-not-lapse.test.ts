@@ -228,6 +228,22 @@ describe("a dated demotion with another standing cause", () => {
     assert.strictEqual(verdictLapseSentence(contextFor([event], event)), lapsingDemotionStated(event, [event]));
   });
 
+  it("does not invent a lapse date for a window beside a standing cause", () => {
+    const event = record({ date: "2026-12-31", shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } });
+    const standing = record({ date: "2025-08-01", change_type: "restriction" });
+    const sentence = verdictLapseSentence(contextFor([event, standing], event))!;
+    assert.match(sentence, /without a day, its lapse date cannot be calculated/);
+    assert.doesNotMatch(sentence, /2027-06-30|stops counting on/);
+  });
+
+  it("names a remaining window when a dated demotion lapses", () => {
+    const event = record({ date: "2026-12-31" });
+    const standing = record({ date: "2026-01-01", change_type: "restriction", shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } });
+    const sentence = verdictLapseSentence(contextFor([event, standing], event))!;
+    assert.match(sentence, /effective early 2027 \(no day is given\), an announced change with no day/);
+    assert.doesNotMatch(sentence, /2026-01-01/);
+  });
+
   it("keeps an existing standing-condition sentence", () => {
     const standing = record({ change_type: "restriction" });
     assert.strictEqual(verdictLapseSentence(contextFor([standing], standing)), lapsingDemotionStated(standing, [standing]));

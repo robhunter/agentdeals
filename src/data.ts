@@ -467,11 +467,12 @@ export function recordRestoringTheFreeTier<T extends EndingCandidate>(
 }
 
 export function freeTierRestoredOn(
-  removal: { change_type: string; date: string; resolution?: DealChange["resolution"] },
+  removal: { change_type: string; date: string; resolution?: DealChange["resolution"]; shutdown_window?: DealChange["shutdown_window"] },
   vendorChanges: readonly EndingCandidate[],
 ): string | null {
   if (!FREE_TIER_ENDING_TYPES.has(removal.change_type)) return null;
   if (isNoLongerInForce(removal)) return reversedOn(removal);
+  if (statedShutdownWindowOf(removal)) return null;
   return recordRestoringTheFreeTier(removal, vendorChanges)?.date ?? null;
 }
 
@@ -1334,10 +1335,10 @@ export function demotionCanLapse(changeType: string): boolean {
 }
 
 export function verdictHasLapsed(
-  change: Pick<DealChange, "change_type" | "date">,
+  change: Pick<DealChange, "change_type" | "date"> & Partial<Pick<DealChange, "shutdown_window">>,
   nowMs: number = Date.now(),
 ): boolean {
-  if (!demotionCanLapse(change.change_type)) return false;
+  if (!demotionCanLapse(change.change_type) || statedShutdownWindowOf(change)) return false;
   return !insideTheVerdictWindow(change.date, nowMs);
 }
 
@@ -1347,7 +1348,7 @@ function insideTheVerdictWindow(date: string, nowMs: number): boolean {
 }
 
 export function demotionInForce(
-  change: Pick<DealChange, "change_type" | "vendor" | "summary" | "date"> & CitableChange & { resolution?: DealChange["resolution"] },
+  change: Pick<DealChange, "change_type" | "vendor" | "summary" | "date"> & CitableChange & { resolution?: DealChange["resolution"]; shutdown_window?: DealChange["shutdown_window"] },
   nowMs: number = Date.now(),
 ): "risky" | "caution" | null {
   return verdictHasLapsed(change, nowMs) ? null : demotionForChange(change);
@@ -1362,6 +1363,9 @@ export function lapsingDemotionStated(
   cause: DatedChange & { change_type: string; resolution?: DealChange["resolution"] },
   vendorChanges: readonly EndingCandidate[] = [],
 ): string {
+  if (statedShutdownWindowOf(cause) && demotionCanLapse(cause.change_type)) {
+    return `${A_VERDICT_LAPSES_RULE} This one rests on a record ${changeEntryDateLabel(cause)}; without a day, its lapse date cannot be calculated.`;
+  }
   return demotionCanLapse(cause.change_type) || freeTierRestoredOn(cause, vendorChanges) !== null
     ? `${A_VERDICT_LAPSES_RULE} This one rests on a record ${changeEntryDateLabel(cause)}, so it lapses on ${demotionLapsesOn(cause.date)} unless we record something new first.`
     : `${A_VERDICT_LAPSES_RULE} This one rests on a standing condition, so it does not lapse.`;
@@ -1416,13 +1420,13 @@ export function vendorRiskAssessment(vendorChanges: DealChange[], nowMs: number 
   for (const c of vendorChanges) {
     const demotion = demotionInForceAmong(c, vendorChanges, nowMs);
     if (demotion) {
-      const level = atTwelveMonths(demotion, c.date);
+      const level = statedShutdownWindowOf(c) ? demotion : atTwelveMonths(demotion, c.date);
       if (better(best, level, c)) best = { level, cause: c };
       continue;
     }
     const withheld = demotionWithheldAmong(c, vendorChanges, nowMs);
     if (!withheld) continue;
-    const level = atTwelveMonths(withheld.level, c.date);
+    const level = statedShutdownWindowOf(c) ? withheld.level : atTwelveMonths(withheld.level, c.date);
     if (better(withheldAt[withheld.reason], level, c)) withheldAt[withheld.reason] = { level, cause: c };
   }
 
