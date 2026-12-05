@@ -14,6 +14,7 @@ import {
   partitionByDateProvenance,
 } from "../dist/change-dates.js";
 import { FEED_CORRECTIONS } from "../dist/feed-corrections.js";
+import { statedShutdownWindowOf } from "../dist/shutdown-date.js";
 import { recordsStillInForce, CORRECTION_TO_OUR_OWN_RECORD } from "../dist/change-resolution.js";
 import { statesWhenItTookEffect } from "./effective-date-rule.ts";
 import { assertFutureChangesInDigestWindow } from "./weekly-deadline-window.ts";
@@ -35,6 +36,7 @@ const publishedChanges = JSON.parse(
   change_type: string;
   vendor: string;
   summary: string;
+  shutdown_window?: { label: string; starts_on: string } | null;
   resolution?: { state: string; date: string } | null;
 }>;
 
@@ -772,7 +774,9 @@ describe("every weekly surface reports the same week", () => {
     const base = `http://127.0.0.1:${serverPort}`;
     const changesPage = await (await fetch(`${base}/changes`)).text();
     const thirtyDaysAgo = new Date(serverInstant - 30 * 86400000).toISOString().slice(0, 10);
-    const expected = changesInWindow(vendorChangesStillInForce(publishedChanges) as never[], { start: thirtyDaysAgo }).dated.length;
+    const today = new Date(serverInstant).toISOString().slice(0, 10);
+    const records = vendorChangesStillInForce(publishedChanges).filter(c => !statedShutdownWindowOf(c));
+    const expected = changesInWindow(records as never[], { start: thirtyDaysAgo, end: today }).dated.length;
     const rendered = changesPage.match(/<div class="stat-value">(\d+)<\/div>\s*<div class="stat-label">Last 30 Days<\/div>/);
     assert.ok(rendered, "/changes should publish a Last 30 Days count");
     assert.strictEqual(parseInt(rendered![1], 10), expected);
