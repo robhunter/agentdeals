@@ -1,5 +1,28 @@
 {
-  "held": [],
+  "held": [
+    {
+      "vendor": "IP Geolocation API by ipwho.org",
+      "change_type": "restriction",
+      "impact": "medium",
+      "summary": "From $2.50/mo' (5,000 requests/day) rather than a $2.50/mo plan that clears business use. The free tier's stated purpose/terms have shifted.",
+      "previous_state": "IP geolocation API. Free forever for side projects, learning and non-profits: 2,000 lookups/day, all features, 100 requests/second burst cap, no card, no support. Commercial use needs a paid plan: $2.50/mo clears you for business use. 16 global data centres.",
+      "current_state": "Free tier: 'Perfect for testing. No credit card required. 2,000 requests/day with every field included.' Paid plans listed: Launch — from $2.50/mo (5,000 requests/day), Startup — from $10/mo (250,000 requests/day, every field, no gating, email support), Enterprise — from $69/mo (unlimited requests, guaranteed throughput & priority routing, dedicated account manager).",
+      "source_url": "https://ipwho.org/",
+      "category": "Dev Utilities",
+      "first_read_date": "2026-12-05"
+    },
+    {
+      "vendor": "MailerSend.com",
+      "change_type": "restriction",
+      "impact": "low",
+      "summary": "The free plan now lists 500 emails/month and 10 email verification credits.",
+      "previous_state": "Email API and SMTP. Free plan: 500 emails/month, at most 100 a day, for transactional email.",
+      "current_state": "Free plan: 500 emails /month, 10 email verification credits, Email threads support, Drag & Drop email builder.",
+      "source_url": "https://www.mailersend.com",
+      "category": "Email",
+      "first_read_date": "2026-12-05"
+    }
+  ],
   "resolved": [
     {
       "vendor": "CatchJS.com",

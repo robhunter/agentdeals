@@ -1503,6 +1503,18 @@
       "refused_date": "2026-09-14"
     },
     {
+      "vendor": "Buddy",
+      "change_type": "free_tier_removed",
+      "reason": "no_baseline",
+      "detail": "free_tier_removed claimed, and the clause that named the terms the change was measured on was dropped — what is left states no earlier figure and nothing the stored description measured",
+      "summary": "The free plan described in the stored deal info no longer exists as a free tier; the page now shows a 14-day trial with $5 usage credit and 10 GB pipeline cache, and paid Pro/Team plans.",
+      "previous_state": "CI/CD pipeline automation — free plan: 1 seat, 2 concurrent pipeline runs, a $1 monthly usage credit for compute and storage, 1 GB pipeline cache.",
+      "current_state": "The page shows a Trial at €0 requiring a credit card, with 1 seat (extra seats free), 2 concurrents (no extra concurrents), $5 usage credit (compute & storage), and 10 GB of pipeline cache. The trial is 14 days long and ends when the credit is used up or the trial period expires. Paid plans are Pro at €29/month and Team at €299/month.",
+      "source_url": "https://buddy.works/pricing",
+      "category": "CI/CD",
+      "refused_date": "2026-12-05"
+    },
+    {
       "vendor": "BuddyNS",
       "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
@@ -1926,6 +1938,18 @@
       "source_url": "https://circumicons.com",
       "category": "Design",
       "refused_date": "2026-09-28"
+    },
+    {
+      "vendor": "Circum Icons",
+      "change_type": "free_tier_removed",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-10-22 (repeats_a_refused_reading) claimed the same change, free_tier_removed, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The page no longer describes a free open-source icon library; it now presents a paid icon library priced at $9 for 1600+ icons, with no free tier mentioned.",
+      "previous_state": "Consistent open-source icons such as SVG for React, Vue, and Svelte.",
+      "current_state": "Access to 1600+ unique icons is offered for $9; the page promotes a paid library with 1600+ SVG icons, 2 styles, and 18 categories, and directs users to 'See our pricing' with no free tier described.",
+      "source_url": "https://circumicons.com",
+      "category": "Design",
+      "refused_date": "2026-12-05"
     },
     {
       "vendor": "Circum Icons",
@@ -3872,6 +3896,18 @@
       "source_url": "https://duo.com/",
       "category": "Auth",
       "refused_date": "2026-09-28"
+    },
+    {
+      "vendor": "duo.com",
+      "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-10-21 (repeats_a_refused_reading) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "Duo Free tier still exists but is now limited to 10 users with 'Strong MFA' and 'Seamless integrations' and a 'Free authenticator app'; the stored description's broader claims (all authentication methods, unlimited, hardware tokens) are not reflected on the page.",
+      "previous_state": "Two-factor authentication (2FA) for website or app. Free for ten users, all authentication methods, unlimited, integrations, hardware tokens.",
+      "current_state": "Duo Free is $0 per user/month, best for small businesses with 10 or fewer users, and includes up to 10 users, Strong MFA, Seamless integrations, and a Free authenticator app.",
+      "source_url": "https://duo.com/",
+      "category": "Auth",
+      "refused_date": "2026-12-05"
     },
     {
       "vendor": "duo.com",
@@ -10602,13 +10638,13 @@
       "vendor": "Pulumi",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-08-28 (confirmed_unchanged) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The Free tier no longer lists 500 deployment minutes/mo, 25 secrets, or 10K secret API calls/mo as included limits; it now shows 'Up to 500 workflow minutes' and the secrets/API-call limits appear only as metered pricing rows (25 free secrets, 10K free API calls) rather than as stated plan inclusions.",
+      "detail": "the reading of this vendor refused on 2026-11-11 (repeats_a_refused_claim) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The Free edition no longer includes 25 secrets or 10K secret API calls/month as stated; the page now lists '25 free' on-demand secrets and '10K free' API calls as metered pricing, and the Free plan's feature list no longer mentions secrets/API call allowances.",
       "previous_state": "Infrastructure as Code platform — free for individuals with 1 user, unlimited projects/stacks/updates, 500 deployment minutes/mo, 25 secrets, 10K secret API calls/mo",
-      "current_state": "Free edition: 1 user, IaC state management, Pulumi Deployments Basic, Pulumi ESC, unlimited projects/stacks/environments, unlimited updates and history, up to 500 workflow minutes; secrets priced at 25 free then $0.000685/hour ($0.50/month), and API calls at 10K free then $0.10 per 10K.",
+      "current_state": "Free edition includes 1 user, IaC state management, Pulumi Deployments (1 Delivery pipeline), Basic Pulumi ESC, unlimited projects/stacks/environments, unlimited updates and history, and up to 500 workflow minutes. Secrets & Configuration table shows on-demand secret price '25 free' then $0.000685/hour ($0.50/month), and price per 10K API calls '10K free' then $0.10; Max # of secrets is 25 and Max # of API calls is 10K/month.",
       "source_url": "https://www.pulumi.com/pricing/",
       "category": "Infrastructure",
-      "refused_date": "2026-11-11"
+      "refused_date": "2026-12-05"
     },
     {
       "vendor": "PythonAnywhere",
@@ -12711,6 +12747,18 @@
       "collided_with": "Supermaven|limits_reduced|2026-08-28|https://www.supermaven.com/"
     },
     {
+      "vendor": "Supermemory",
+      "change_type": "pricing_restructured",
+      "reason": "confirmed_unchanged",
+      "detail": "The stored description already said credits pay the same rates on every plan and gave examples; the live page still lists the same $5 plain-text memory and $5 search rates, just with additional rate details and wording changes.",
+      "summary": "The Free plan's included credits are now described as $5 of usage/credits per month. The page no longer states the $5 per 1M SM tokens plain-text memory rate or the $5 per 1M search queries rate in the same way. It now lists $5 per million searches and separate per-million rates for Memory Plain text ($5 SM tokens), Memory Rich content ($10 SM tokens), SuperRAG Text ($1 SM tokens), SuperRAG Rich ($2 SM tokens), and Operations ($100 operations).",
+      "previous_state": "Memory and search API for AI agents, with user profiles and plugins for coding agents. The Free plan is $0/month with $5 of credits included, renewed every month; plan credits do not roll over. Credits pay the same rates on every plan, such as $5 per 1M SM tokens of plain-text memory and $5 per 1M search queries, and usage needs an available credit balance. Free includes the memory and search API and the coding-agent plugins for 1 team seat and unlimited end users; connectors such as Google Drive and Notion need a paid plan. Pro is $19/month with $20 of credits included.",
+      "current_state": "Free is $0 and includes $5 of usage/credits monthly, all plugins (Claude Code, Cursor, Hermes and more), full search and memory API, 1 team seat, unlimited end users, and email support. The page states rates are the same on every plan: Memory Plain text $5 per 1M SM tokens, Memory Rich content $10 per 1M SM tokens, SuperRAG Text $1 per 1M SM tokens, SuperRAG Rich (images, PDFs, audio, video) $2 per 1M SM tokens, Search and traversal $5 per query, and Operations $100 per operation. Subscription credits reset monthly; top-up credits never expire; usage requires an available credit balance.",
+      "source_url": "https://supermemory.ai/pricing/",
+      "category": "AI / ML",
+      "refused_date": "2026-12-05"
+    },
+    {
       "vendor": "SuperTokens",
       "change_type": "limits_reduced",
       "reason": "confirmed_unchanged",
@@ -13159,15 +13207,15 @@
     },
     {
       "vendor": "The GoSquared Early Stage Plan",
-      "change_type": "rebranded",
+      "change_type": "product_deprecated",
       "reason": "page_does_not_name_vendor",
       "detail": "the page read never names The GoSquared Early Stage Plan and is not served from its domain, so any terms on it belong to somebody else",
-      "summary": "The GoSquared Early Stage Plan no longer exists. The page now promotes EcoSend, an email marketing platform, with a 'Start Free' option offering a free forever plan with no credit card required.",
+      "summary": "The GoSquared Early Stage Plan no longer exists; the former early-stage URL now leads to EcoSend, an email marketing product with its own free-forever plan and no startup offer.",
       "previous_state": "There is no early stage plan: gosquared.com/early-stage/ redirects to ecosend.io, an email marketing product with its own pricing and no startup offer. Checked 2026-09-02, GoSquared's analytics product is not sold at the destination. The former offer was all GoSquared features at a fixed low price for the first year.",
-      "current_state": "EcoSend offers a 'Start Free' plan that is free forever, requires no credit card, and can be cancelled anytime.",
+      "current_state": "EcoSend is an email marketing platform offering a free-forever plan with no credit card required and cancel anytime, plus features including email builder, dashboard, contacts, automations, and insights.",
       "source_url": "https://ecosend.io/",
       "category": "Communication",
-      "refused_date": "2026-09-15"
+      "refused_date": "2026-12-05"
     },
     {
       "vendor": "The GoSquared Early Stage Plan",
@@ -13644,15 +13692,15 @@
     },
     {
       "vendor": "Tyk",
-      "change_type": "pricing_restructured",
+      "change_type": "open_source_killed",
       "reason": "confirmed_unchanged",
-      "detail": "The stored description already stated a 48-hour free trial for Tyk Cloud.",
-      "summary": "The free trial is now 48 hours for Tyk Cloud. The open-source offering is still available.",
+      "detail": "Stored description already said only the gateway is free under MPL-2.0; the page confirms the same, with added detail about other paid components.",
+      "summary": "Only Tyk Gateway and Tyk Pump are free under MPL 2.0.",
       "previous_state": "Open-source API gateway — self-hosted: free forever under MPL-2.0, includes rate limiting, auth, analytics. Cloud: 48-hour free trial only, paid plans usage-based. Dashboard and developer portal included",
-      "current_state": "Tyk provides a free version of its open source API gateway via GitHub. A fully featured, free, 48-hour trial of Tyk Cloud is also available.",
+      "current_state": "Tyk Gateway and Tyk Pump are free under MPL 2.0; Tyk Dashboard, Developer Portal, Tyk Operator, MDCB, and Enterprise Edition features (Tyk Streams, advanced upstream auth) are not open source and are licensed/paid. Support for open source is community-only (guides and forums).",
       "source_url": "https://tyk.io/pricing/",
       "category": "API Gateway",
-      "refused_date": "2026-09-10"
+      "refused_date": "2026-12-05"
     },
     {
       "vendor": "Tyk",
