@@ -3,6 +3,10 @@
   "rule": "A test file belongs here only when its failures mean a record the run produced is wrong: the assertion reads the catalogue the run rewrote, the message names the record or the vendor it is about, and the remedy is to change that record rather than the code, the clock or the environment. The default is out. A test file that is not named here is reported and does not hold the push, and a test file added later holds nothing until somebody adds it here in a pull request. A failure that carries a drifted population floor never holds the push, in a file named here or not: a floor that has drifted into its own headroom states how a guard is calibrated, not that the data is wrong. This file is under scripts/, so no path a scheduled job may commit reaches it.",
   "tests": [
     {
+      "file": "test/shutdown-window-data.test.ts",
+      "reason": "checks each stored shutdown window for the label and valid first possible day its reader needs, and names any record that would otherwise fall back to its stored date."
+    },
+    {
       "file": "test/change-direction-review.test.ts",
       "reason": "reviews the direction every stored record claims against the terms on both sides of it, and fails naming the vendor and the day of a record that claims a movement no review measured."
     },
