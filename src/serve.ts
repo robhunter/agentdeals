@@ -23721,14 +23721,14 @@ function buildFreeTierRiskPage(): string {
   const gradingDates = gradingDatesClause(riskEntries);
   const safestPicks = ["Cloudflare", "GitHub", "Grafana Cloud", "AWS Free Tier", "Google Cloud (Always Free)"];
   const safestPicksGraded = gradesLastSet(riskEntries.filter(e => safestPicks.includes(e.vendor)));
-  const metaDesc = `Predictive risk scores for ${riskEntries.length} developer tool free tiers — which will disappear next? ${gradingDates}, scored against every change tracked since. Category heatmap, pattern analysis from ${trackedChangeCount} tracked pricing changes, counter-trends.`;
   const slug = "free-tier-risk";
   const pubDate = "2026-03-26";
 
   const changesInForce = recordsStillInForce(dealChanges);
 
   const positiveTypes = POSITIVE_CHANGE_TYPES;
-  const trackedHere = trackedChanges(changesInForce);
+  const trackedHere = trackedChanges(changesInForce).filter(c => !statedShutdownWindowOf(c));
+  const metaDesc = `Predictive risk scores for ${riskEntries.length} developer tool free tiers — which will disappear next? ${gradingDates}, scored against dated changes tracked since. Category heatmap, pattern analysis from ${trackedHere.length} tracked pricing changes, counter-trends.`;
   const negativeChanges = trackedHere.filter(countsAsANegativeChange);
   const positiveChanges = trackedHere.filter(c => positiveTypes.has(c.change_type));
 
@@ -23822,7 +23822,7 @@ function buildFreeTierRiskPage(): string {
     { q: `Which free tiers are safest to build on in ${currentYearLabel()}?`, a: "Cloudflare, GitHub, Grafana Cloud, AWS Always Free, and Google Cloud Always Free are our lowest-risk picks, graded " + safestPicksGraded + ". They share three traits: backed by profitable companies, the free tier is a strategic acquisition funnel, and strong competitive pressure prevents removal. Section 6 of this page publishes what has happened to each band since." },
     { q: "What are the warning signs that a free tier is about to be removed?", a: "Key signals: (1) acquisition or ownership change (HashiCorp/IBM, Neon/Databricks), (2) end of open-source maintenance (MinIO's AGPLv3 server), (3) credit-based pricing transition (Vercel, Netlify), (4) two or more negative changes within 6 months, and (5) 'sustaining mode' language in announcements." },
     { q: "How do you calculate risk scores?", a: "We weight four factors: pricing history (40%) — has the vendor changed before and how recently; financial signals (25%) — profitable vs VC-subsidized, recent acquisitions; competitive pressure (20%) — intense competition keeps free tiers alive; free tier strategic value (15%) — is the free tier a funnel or a cost center. " + pricingHistoryCoverageAnswer(gradedWithNoRecordAtAll, riskEntries) },
-    { q: "How accurate have the risk grades been?", a: gradingDates + ", and scored against every change tracked since: " + bandScores.map(b => riskLabels[b.grade].toLowerCase() + " " + b.vendorsWithANegative + " of " + b.vendors + " (" + b.rate + "%)").join(", ") + ". A vendor counts if our change log holds a record in force since its grading date that removed a free tier, cut limits, added a restriction, killed an open-source edition, or deprecated the graded product itself. Vendors with nothing tracked stay in the denominator rather than being dropped." },
+    { q: "How accurate have the risk grades been?", a: gradingDates + ", and scored against dated changes tracked since: " + bandScores.map(b => riskLabels[b.grade].toLowerCase() + " " + b.vendorsWithANegative + " of " + b.vendors + " (" + b.rate + "%)").join(", ") + ". A vendor counts if our change log holds a record in force since its grading date that removed a free tier, cut limits, added a restriction, killed an open-source edition, or deprecated the graded product itself. Windows without an effective day cannot establish whether a change followed the grade. Vendors with nothing tracked stay in the denominator rather than being dropped." },
     { q: "What should I do if a tool I depend on is rated high risk?", a: "Start planning your migration now. Use abstractions (ORMs, S3-compatible APIs, OpenTelemetry) to minimize switching cost. Identify 2-3 alternatives and test them in a staging environment. Subscribe to our pricing change feed at /feed.xml for early warning." },
     { q: "Are there any categories where free tiers are expanding?", a: "Yes — AI coding tools (GitHub Copilot Free, Windsurf launch) and cloud infrastructure (Cloudflare Queues, Workers expansion, AWS restructuring). Competition for developer mindshare drives expansion. See the Counter-Trends section for details." },
   ];
@@ -23936,9 +23936,9 @@ ${globalNavCss()}
 
   <div class="executive-summary">
     <p><strong>The question developers should ask isn't "what's free?" — it's "what will still be free in a year?"</strong></p>
-    <p>We track ${trackedChanges(changesInForce).length} pricing changes across the developer tool ecosystem, by the rule at <a href="${TRACKED_CHANGE_RULE_PATH}">what counts as a change</a>. The data shows a clear pattern: <strong>${negativeChanges.length} negative changes</strong> (free tier removals, limit reductions, restrictions) vs <strong>${positiveChanges.length} positive changes</strong> (expansions, new tiers). Free tier erosion is real, but not universal — some vendors are actively expanding.</p>
+    <p>We track ${trackedHere.length} dated pricing changes across the developer tool ecosystem, by the rule at <a href="${TRACKED_CHANGE_RULE_PATH}">what counts as a change</a>. Windows without an effective day are excluded from these pattern and category counts. The data shows a clear pattern: <strong>${negativeChanges.length} negative changes</strong> (free tier removals, limit reductions, restrictions) vs <strong>${positiveChanges.length} positive changes</strong> (expansions, new tiers). Free tier erosion is real, but not universal — some vendors are actively expanding.</p>
     <p>This index scores ${riskEntries.length} major developer tools by free tier sustainability, using our deal change data, company financial signals, and competitive dynamics. <strong>Build on the greens, watch the yellows, plan exits from the reds.</strong></p>
-    <p>The grades are editorial. ${gradingDates}, and each row below carries the date its own grade was set. They do not move on their own, so <a href="#scorecard">section 6 scores them</a> against every change we have tracked since — band by band, with the vendors that took nothing left in the denominator.</p>
+    <p>The grades are editorial. ${gradingDates}, and each row below carries the date its own grade was set. They do not move on their own, so <a href="#scorecard">section 6 scores them</a> against dated changes we have tracked since — band by band, with the vendors that took nothing left in the denominator.</p>
   </div>
 
   <div class="toc">

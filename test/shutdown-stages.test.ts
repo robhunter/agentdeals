@@ -523,3 +523,26 @@ it("keeps undated windows out of scorecard chronology and identifies them on the
     rmSync(scratch, { recursive: true, force: true });
   }
 });
+
+it("excludes undated windows from risk patterns and dated tracker counts", async () => {
+  const scratch = mkdtempSync(path.join(tmpdir(), "risk-pattern-window-"));
+  try {
+    const changes = path.join(scratch, "changes.json");
+    const window = { ...fixture, vendor: "Window fixture", date: "2026-03-01", change_type: "limits_reduced", shutdown_stages: undefined, shutdown_window: { label: "early 2026", starts_on: "2026-01-01" } };
+    const dated = { ...window, vendor: "Dated fixture", date: "2026-03-02", shutdown_window: undefined };
+    writeFileSync(changes, JSON.stringify({ changes: [window, dated] }));
+    const response = await pages("2027-04-15", "UTC", changes, undefined, ["/free-tier-risk", "/free-tier-tracker"]);
+    const risk = response["/free-tier-risk"];
+    assert.match(text(risk), /We track 1 dated pricing changes/);
+    assert.match(text(risk), /1 negative changes.*0 positive changes/);
+    assert.match(text(risk), /Based on 1 tracked changes across all categories/);
+    assert.match(risk, /title="Negative: 1"/);
+    assert.match(text(risk), /Windows without an effective day are excluded from these pattern and category counts/);
+    const tracker = text(response["/free-tier-tracker"]);
+    assert.match(tracker, /1 Total Q1 Changes/);
+    assert.match(tracker, /Dated fixture/);
+    assert.doesNotMatch(tracker, /Window fixture/);
+  } finally {
+    rmSync(scratch, { recursive: true, force: true });
+  }
+});
