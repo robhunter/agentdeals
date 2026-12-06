@@ -29,7 +29,9 @@ test("failed gh checks can be compared while malformed, pending and unrelated fa
     assert.throws(() => execute([{ name: "test", bucket: "pending", link }], 8));
     assert.throws(() => execute([{ name: "test", bucket: "fail", link }, { name: "records", bucket: "fail" }], 1));
     assert.throws(() => execute([{ name: "test", bucket: "pass", link }], 1));
-    assert.throws(() => execute([{ name: "test", bucket: "fail", link }], 0));
+    assert.deepEqual(execute([{ name: "test", bucket: "fail", link }], 0).excused, ["test"]);
+    assert.throws(() => execute([{ name: "test", bucket: "pending", link }], 0));
+    assert.throws(() => execute([{ name: "test", bucket: "fail", link }, { name: "records", bucket: "fail" }], 0));
     assert.throws(() => execute({ message: "API error" }, 1));
     assert.throws(() => execute([{ name: "test", bucket: "fail", link }], 2));
   } finally {
