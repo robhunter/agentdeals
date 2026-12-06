@@ -531,7 +531,17 @@ it("excludes undated windows from risk patterns and dated tracker counts", async
     const window = { ...fixture, vendor: "Window fixture", date: "2026-03-01", change_type: "limits_reduced", shutdown_stages: undefined, shutdown_window: { label: "early 2026", starts_on: "2026-01-01" } };
     const dated = { ...window, vendor: "Dated fixture", date: "2026-03-02", shutdown_window: undefined };
     writeFileSync(changes, JSON.stringify({ changes: [window, dated] }));
-    const response = await pages("2027-04-15", "UTC", changes, undefined, ["/free-tier-risk", "/free-tier-tracker"]);
+    const response = await pages("2027-04-15", "UTC", changes, undefined, ["/free-tier-risk", "/free-tier-tracker", "/state-of-free-tiers"]);
+    const report = response["/state-of-free-tiers"];
+    assert.match(text(report), /1 negative vs 0 positive/);
+    assert.match(text(report), /Of 1 tracked changes excluding windows with no effective day, 1 \(100%\)/);
+    const squeeze = report.split("The Free Tier Squeeze")[1].split("The Bright Spots")[0];
+    assert.match(text(squeeze), /Dated fixture/);
+    assert.doesNotMatch(text(squeeze), /Window fixture/);
+    const category = report.split("Category Erosion")[1].split("</table>")[0];
+    assert.match(category, /<td style="text-align:right;color:#f85149;font-weight:600">1<\/td>/);
+    assert.match(text(report), /direction counts exclude windows with no effective day/);
+    assert.match(text(report), /tracked with a date or stated window/);
     const risk = response["/free-tier-risk"];
     assert.match(text(risk), /We track 1 dated pricing changes/);
     assert.match(text(risk), /1 negative changes.*0 positive changes/);

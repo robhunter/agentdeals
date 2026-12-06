@@ -45367,15 +45367,17 @@ function buildStateOfFreeTiersPage(): string {
       <span><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#3fb950;vertical-align:middle;margin-right:.25rem"></span> Positive (new tiers, expansions)</span>
     </div>`;
 
+  const datedChangesInForce = changesInForce.filter(c => !statedShutdownWindowOf(c));
+  const datedTracked = trackedChanges(datedChangesInForce);
   const changeTypeCounts = new Map<string, number>();
-  for (const c of changesInForce) {
+  for (const c of datedChangesInForce) {
     changeTypeCounts.set(c.change_type, (changeTypeCounts.get(c.change_type) ?? 0) + 1);
   }
   const sortedChangeTypes = [...changeTypeCounts.entries()].sort((a, b) => b[1] - a[1]);
   const maxChangeTypeCount = Math.max(...sortedChangeTypes.map(([, v]) => v), 1);
 
   const catChangeCounts = new Map<string, { negative: number; positive: number; total: number }>();
-  for (const c of changesInForce) {
+  for (const c of datedChangesInForce) {
     if (c.category) {
       const entry = catChangeCounts.get(c.category) ?? { negative: 0, positive: 0, total: 0 };
       entry.total++;
@@ -45389,8 +45391,8 @@ function buildStateOfFreeTiersPage(): string {
     .slice(0, 15);
 
   const trackedHere = trackedChanges(changesInForce);
-  const negativeChanges = trackedHere.filter(countsAsANegativeChange).sort((a, b) => b.date.localeCompare(a.date));
-  const positiveChanges = trackedHere.filter(c => positiveTypes.has(c.change_type)).sort((a, b) => b.date.localeCompare(a.date));
+  const negativeChanges = datedTracked.filter(countsAsANegativeChange).sort((a, b) => b.date.localeCompare(a.date));
+  const positiveChanges = datedTracked.filter(c => positiveTypes.has(c.change_type)).sort((a, b) => b.date.localeCompare(a.date));
 
   const durability = removalDurability(dealChanges);
   const lastingExamples = lastingRemovalExamplesFor("/state-of-free-tiers", dealChanges, vendorNameAsPublished);
@@ -45570,7 +45572,7 @@ ${globalNavCss()}
   ${buildGlobalNav("report")}
   <div class="breadcrumb"><a href="/">AgentDeals</a> &rsaquo; <a href="/guides">Guides</a> &rsaquo; State of Free Tiers</div>
   <h1>State of Developer Free Tiers (${currentYearLabel()})</h1>
-  <p class="page-meta">${changeCountPhrase("tracked", changesInForce)} across ${offers.length.toLocaleString()} developer tools, by the rule at <a href="${TRACKED_CHANGE_RULE_PATH}">what counts as a change</a>. ${negativeChanges.length} negative vs ${positiveChanges.length} positive. The ratio tells the story.${dataChangesSegment(changesInForce)}</p>
+  <p class="page-meta">${changeCountPhrase("tracked", changesInForce)} across ${offers.length.toLocaleString()} developer tools, by the rule at <a href="${TRACKED_CHANGE_RULE_PATH}">what counts as a change</a>. ${negativeChanges.length} negative vs ${positiveChanges.length} positive. These direction counts exclude windows with no effective day.${dataChangesSegment(changesInForce)}</p>
 
   <h2>Executive Summary</h2>
   <p class="section-desc">We analyzed ${offers.length.toLocaleString()} developer tool offerings across ${categories.length} categories, tracking ${trackedChanges(changesInForce).length} pricing changes over 2024&ndash;2026. Here&rsquo;s what the data shows:</p>
@@ -45614,7 +45616,7 @@ ${globalNavCss()}
   </div>` : ""}
 
   <h2>Change Type Breakdown</h2>
-  <p class="section-desc">What kinds of pricing changes are we seeing? The breakdown by change type reveals the dominant patterns.</p>
+  <p class="section-desc">What kinds of pricing changes are we seeing? The breakdown excludes windows with no effective day.</p>
   <div style="margin:1.5rem 0">
     ${sortedChangeTypes.map(([type, count]) => {
       const badge = changeTypeBadgeMap[type] ?? { label: type, color: "#8b949e" };
@@ -45630,18 +45632,18 @@ ${globalNavCss()}
   </div>
 
   <h2>The Free Tier Squeeze: Who&rsquo;s Cutting Back</h2>
-  <p class="section-desc">Of ${changeCountPhrase("tracked", changesInForce)}, ${negativeChanges.length} (${Math.round((negativeChanges.length / Math.max(trackedChanges(changesInForce).length, 1)) * 100)}%) are negative for developers &mdash; free tier removals, limit reductions, and new restrictions. The pattern is clear: as companies mature, raise prices, or get acquired, free tiers shrink.</p>
+  <p class="section-desc">Of ${datedTracked.length} tracked changes excluding windows with no effective day, ${negativeChanges.length} (${Math.round((negativeChanges.length / Math.max(datedTracked.length, 1)) * 100)}%) are negative for developers &mdash; free tier removals, limit reductions, and new restrictions. The pattern is clear: as companies mature, raise prices, or get acquired, free tiers shrink.</p>
   <div class="callout callout-warn">
     <strong>Key pattern:</strong> ${escHtmlServer(removalDurabilityPattern(durability, lastingExamples))} Plan your architecture around services with structural commitment to free tiers (open-source alternatives, cloud provider loss leaders, or developer-first companies).
   </div>
   ${squeezeHtml}
 
   <h2>The Bright Spots: Who&rsquo;s Expanding</h2>
-  <p class="section-desc">${positiveChanges.length} of the ${trackedHere.length} ${TRACKED_CHANGE_NOUN} are developer-positive: new free tiers, expanded limits, and improved startup programs. Notable expansions include GitHub Copilot Free, Auth0 tripling MAU limits, and Amazon Aurora PostgreSQL joining the AWS Free Tier.</p>
+  <p class="section-desc">${positiveChanges.length} of the ${datedTracked.length} tracked changes excluding windows with no effective day are developer-positive: new free tiers, expanded limits, and improved startup programs. Notable expansions include GitHub Copilot Free, Auth0 tripling MAU limits, and Amazon Aurora PostgreSQL joining the AWS Free Tier.</p>
   ${brightSpotsHtml}
 
   <h2>Category Erosion: Where Free Tiers Are Disappearing</h2>
-  <p class="section-desc">Which of our ${categories.length} categories have been hit hardest by negative pricing changes? This breakdown shows where developers face the most free tier erosion.</p>
+  <p class="section-desc">Which of our ${categories.length} categories have been hit hardest by negative pricing changes? This breakdown excludes windows with no effective day.</p>
   <div class="cost-table">
   <table>
     <thead><tr><th>Category</th><th style="text-align:right">Negative</th><th style="text-align:right">Positive</th><th style="text-align:right">Total</th><th>Erosion</th></tr></thead>
@@ -45745,7 +45747,7 @@ ${globalNavCss()}
   <p class="section-desc">How we built this dataset:</p>
   <ul style="color:var(--text-muted);font-size:.9rem;padding-left:1.25rem;margin-bottom:1rem">
     <li style="margin-bottom:.4rem"><strong>Verification:</strong> Every offer records the date we read the vendor&rsquo;s public pricing page and the URL we read it from. That is not the same as being able to vouch for it today: ${freeTiers.unconfirmed.toLocaleString()} of the ${freeTiers.recorded.toLocaleString()} recorded free tiers have a source that states no price we can read, cannot be read at all, does not name the vendor, or carried a change on our last read that we refused to record, and those are the ones counted as unconfirmed above.</li>
-    <li style="margin-bottom:.4rem"><strong>Change tracking:</strong> ${trackedChanges(changesInForce).length} pricing changes tracked with date, previous state, current state, impact level, and source documentation.</li>
+    <li style="margin-bottom:.4rem"><strong>Change tracking:</strong> ${trackedChanges(changesInForce).length} pricing changes tracked with a date or stated window, previous state, current state, impact level, and source documentation.</li>
     <li style="margin-bottom:.4rem"><strong>Definition of &ldquo;free tier&rdquo;:</strong> Perpetual free plans, always-free offerings, and generous hobby/starter tiers without time limits. We exclude limited trials (e.g., 14-day, 30-day) and one-time credits.</li>
     <li style="margin-bottom:.4rem"><strong>Update frequency:</strong> Continuous. Our <a href="/freshness">data freshness dashboard</a> shows verification recency by category.</li>
     <li style="margin-bottom:.4rem"><strong>Open data:</strong> All data is accessible via our <a href="/developers">REST API</a> and <a href="/setup">MCP server</a>. Query it from your AI coding assistant.</li>
