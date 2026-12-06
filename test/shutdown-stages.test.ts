@@ -496,3 +496,30 @@ it("counts a dated retirement preview only once in the change timeline", async (
     assert.equal(list.numberOfItems, 2);
   } finally { rmSync(scratch, { recursive: true, force: true }); }
 });
+
+it("keeps undated windows out of scorecard chronology and identifies them on the risk page", async () => {
+  const { trackedSinceGrading, negativesSinceGrading, scorecard, lastChangeShown } = await import("../dist/risk-scorecard.js");
+  const entry = { vendor: "Supabase", risk: "medium" as const, category: "Databases", reasoning: "", graded: "2026-11-15", lastChange: "2027-01-01", changeType: "limits_reduced" };
+  const window = { ...fixture, vendor: "Supabase", date: "2027-01-01", change_type: "limits_reduced", shutdown_stages: undefined, shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } };
+  const dated = { ...window, date: "2026-12-01", shutdown_window: undefined };
+  for (const grade of ["2026-11-15", "2027-01-15", "2027-05-01"]) {
+    const graded = { ...entry, graded: grade };
+    assert.equal(trackedSinceGrading(graded, [window]).length, 0);
+    assert.equal(negativesSinceGrading(graded, [window]).length, 0);
+    assert.equal(scorecard([graded], [window]).find((band: { grade: string }) => band.grade === "medium")!.rate, 0);
+    assert.equal(lastChangeShown(graded, [window], "2027-05-01"), null);
+  }
+  assert.equal(negativesSinceGrading(entry, [dated]).length, 1);
+  const scratch = mkdtempSync(path.join(tmpdir(), "risk-window-"));
+  try {
+    const changes = path.join(scratch, "changes.json");
+    writeFileSync(changes, JSON.stringify({ changes: [window] }));
+    const response = await pages("2027-04-15", "UTC", changes, undefined, ["/free-tier-risk"]);
+    const html = text(response["/free-tier-risk"]);
+    assert.match(html, /early 2027 \(no day is given\).*not scored.*no effective day is given/);
+    assert.match(html, /A window cannot establish whether the change took effect after the grade/);
+    assert.doesNotMatch(html, /2027-01-01/);
+  } finally {
+    rmSync(scratch, { recursive: true, force: true });
+  }
+});

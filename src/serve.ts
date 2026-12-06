@@ -82,7 +82,7 @@ import { CORRECTION_TO_OUR_OWN_RECORD, isACorrectionToOurOwnRecord, isCancelledA
 import { trackedChanges, howEachRecordWasRead, isTrackedChange, isIndexHousekeeping, recordsOtherThanOurOwnIndexHousekeeping, changeCensus, changeCountPhrase, recordsNotCountedSentence, sliceById, CHANGE_SLICES, CENSUS_NOTE, TRACKED_CHANGE_RULE_ANCHOR, TRACKED_CHANGE_RULE_PATH, TRACKED_CHANGE_NOUN, INDEX_HOUSEKEEPING_CLASS, CORRECTION_TO_OUR_OWN_RECORD_CLASS, INDEX_HOUSEKEEPING_BADGE, INDEX_HOUSEKEEPING_BADGE_COLOR, INDEX_HOUSEKEEPING_NOTE, INCLUDE_INDEX_HOUSEKEEPING_REJECTED, indexHousekeepingHeadline } from "./change-census.js";
 import { SINCE_DEFAULT_SENTENCE } from "./change-window.js";
 import { NAME_MATCH_SENTENCE } from "./name-match.js";
-import { FREE_TIER_STANDING_LABELS, GRADE_FACTORS_WITHOUT_PRICING_HISTORY, NOT_EVIDENCE_LABELS, citesAChangeOlderThanTheGrade, lastChangeShown, freeTierStanding, gradesFirstSet, gradesLastSet, gradingDatesClause, neverTracked, pricingHistoryCoverageAnswer, pricingHistoryCoverageSentence, riskEntries, scorecard, splitByFreeTierStanding, trackedSinceGrading, type RiskEntry } from "./risk-scorecard.js";
+import { FREE_TIER_STANDING_LABELS, GRADE_FACTORS_WITHOUT_PRICING_HISTORY, NOT_EVIDENCE_LABELS, citesAChangeOlderThanTheGrade, lastChangeShown, freeTierStanding, gradesFirstSet, gradesLastSet, gradingDatesClause, neverTracked, pricingHistoryCoverageAnswer, pricingHistoryCoverageSentence, riskEntries, scorecard, splitByFreeTierStanding, trackedSinceGrading, windowedRecordsFor, type RiskEntry } from "./risk-scorecard.js";
 import { CHANGE_DIRECTION, changeDirectionTable, directionRatioLabel } from "./change-direction.js";
 import { removalDurability, removalReturnRateSentence, removalDurabilityPattern, lastingRemovalExamplesFor } from "./removal-durability.js";
 import { cutsByYearAndQuarterNewestFirst, cutsWindow, freeTierCutsWithin, rollingCutsWindow } from "./free-tier-cuts.js";
@@ -23750,8 +23750,8 @@ function buildFreeTierRiskPage(): string {
       return `No change has ever been tracked for ${escHtmlServer(e.vendor)}. This grade rests on ${GRADE_FACTORS_WITHOUT_PRICING_HISTORY} — not on our deal change data.`;
     }
     const tracked = trackedSinceGrading(e, dealChanges);
-    if (tracked.length === 0) return "Nothing tracked since it was graded.";
-    return tracked.map(t => {
+    const windows = windowedRecordsFor(e, dealChanges);
+    const dated = tracked.map(t => {
       const label = t.notEvidence
         ? ` <span style="color:var(--text-dim)">not counted &mdash; ${escHtmlServer(NOT_EVIDENCE_LABELS[t.notEvidence])}</span>`
         : t.negative
@@ -23759,6 +23759,8 @@ function buildFreeTierRiskPage(): string {
           : ` <span style="color:var(--text-dim)">not a free tier negative</span>`;
       return `<div style="margin-bottom:.5rem"><span style="font-family:var(--mono);color:var(--text-dim)">${escHtmlServer(changeEntryDateLabel(t.change))}</span><div>${escHtmlServer(t.change.change_type)}${label}</div></div>`;
     }).join("");
+    const undated = windows.map(change => `<div style="margin-bottom:.5rem"><span style="font-family:var(--mono);color:var(--text-dim)">${escHtmlServer(shutdownWindowLabel(statedShutdownWindowOf(change)!))}</span><div>${escHtmlServer(change.change_type)} <span style="color:var(--text-dim)">not scored &mdash; no effective day is given</span></div></div>`).join("");
+    return (dated || (windows.length ? "No dated change tracked since it was graded." : "Nothing tracked since it was graded.")) + undated;
   };
 
   const buildRiskRow = (e: RiskEntry) => {
@@ -24047,7 +24049,7 @@ ${globalNavCss()}
   <div style="overflow-x:auto">
     <table class="risk-table">
       <thead>
-        <tr><th>Band</th><th>Vendors graded</th><th>Took a free tier negative</th><th>Rate</th><th>Negative records</th><th>Nothing tracked since</th></tr>
+        <tr><th>Band</th><th>Vendors graded</th><th>Took a free tier negative</th><th>Rate</th><th>Negative records</th><th>No dated record since</th></tr>
       </thead>
       <tbody>
         ${bandScores.map(b => `<tr>
@@ -24062,7 +24064,7 @@ ${globalNavCss()}
     </table>
   </div>
   <div class="context-box">
-    <strong>What the scorecard does not count.</strong> A record is left out if it has since been reversed or retracted, if it came from an index sweep rather than a vendor announcement, or if it deprecates a different product the same vendor sells — an AWS Lambda runtime reaching end of life is not the AWS free tier narrowing. Each vendor's row in the tables above names every record tracked since it was graded and says which of these applied. ${bandScores.reduce((sum, b) => sum + b.vendorsWithNothingTracked, 0)} of the ${riskEntries.length} graded vendors have had nothing tracked at all since grading, which is the honest limit on how much any of these rates can carry.
+    <strong>What the scorecard does not count.</strong> A record is left out if it has since been reversed or retracted, if it came from an index sweep rather than a vendor announcement, if it deprecates a different product the same vendor sells — an AWS Lambda runtime reaching end of life is not the AWS free tier narrowing — or if its effective window has no day. A window cannot establish whether the change took effect after the grade. Each vendor's row names dated records tracked since it was graded and any undated windows. ${bandScores.reduce((sum, b) => sum + b.vendorsWithNothingTracked, 0)} of the ${riskEntries.length} graded vendors have had no dated record tracked since grading, which is the honest limit on how much any of these rates can carry.
   </div>
 
   <h2 id="scoring">7. Full Scoring Table</h2>
