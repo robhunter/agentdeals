@@ -135,6 +135,24 @@ describe("weekly vendor announcements", () => {
     });
   });
 
+  it("shows the stated window and orders it by its first possible day", async () => {
+    const records = [
+      { ...change("Window Vendor", "2026-12-31", "2026-11-02"), change_type: "product_deprecated", shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } },
+      change("Dated Vendor", "2026-12-31", "2026-11-02"),
+      { ...change("Uncertain Vendor", "2026-12-31", "2026-11-02"), change_type: "product_deprecated", shutdown_window: { label: "November 2026", starts_on: "2026-11-01" } },
+    ];
+    await withServer(records, async get => {
+      for (const route of ["/this-week", "/digest/2026-w45", "/api/digest/weekly?format=markdown", "/api/digest/weekly?format=html"]) {
+        const body = text(await get(route));
+        const section = body.split("Announced this week (2)")[1];
+        assert.ok(section);
+        assert.ok(section.indexOf("Dated Vendor") < section.indexOf("Window Vendor"));
+        assert.ok(section.includes("effective early 2027 (no day is given)"));
+        assert.ok(!section.includes("Uncertain Vendor"));
+      }
+    });
+  });
+
   it("separates headline and announcement sentences on every page description", async () => {
     const records = [
       { ...change("Effective Vendor", "2026-11-03"), change_type: "product_deprecated" },

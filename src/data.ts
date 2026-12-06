@@ -35,6 +35,7 @@ export { sanitizeQuery } from "./search-query.js";
 import { matchingSubject } from "./gate-disclosure.js";
 import { DATE_SOURCES, isEventDated, withDateMeaningDeclared, type DatedChange, changeDateClause, changeEntryDateLabel, isoWeekWindow, weekRangeLabel, changesInWindow, discoveryBatchNote, coveringBracketedChanges, firstReadHeading, hasNotTakenEffect, newestChangeInEffect, type DateWindow } from "./change-dates.js";
 import { PRODUCT_DEPRECATED, deprecationCall, withListingEffectDeclared } from "./product-deprecation.js";
+import { statedShutdownWindowOf } from "./shutdown-date.js";
 import { DEMOTION_FOR_A_DEPRECATION, RISK_DEMOTION } from "./change-demotion.js";
 import { sinceFilterDay } from "./since-parameter.js";
 import { DEFAULT_CHANGE_WINDOW_DAYS, defaultChangeWindow, servedWindowOpens, windowFromSinceParameter, wholeChangeLog, type ChangeWindow } from "./change-window.js";
@@ -448,6 +449,7 @@ export const FREE_TIER_ENDING_TYPES = new Set(["free_tier_removed"]);
 type EndingCandidate = Pick<DealChange, "change_type" | "date"> & {
   resolution?: DealChange["resolution"];
   current_state?: string | null;
+  shutdown_window?: DealChange["shutdown_window"];
 };
 
 function statesAFreePlanItDoesNotDeny(text: string | null | undefined): boolean {
@@ -459,17 +461,18 @@ export function recordRestoringTheFreeTier<T extends EndingCandidate>(
   vendorChanges: readonly T[],
 ): T | null {
   return changesTheVendorMade(recordsStillInForce(vendorChanges))
-    .filter(c => c.date > removal.date && !FREE_TIER_ENDING_TYPES.has(c.change_type))
+    .filter(c => c.date > removal.date && !statedShutdownWindowOf(c) && !FREE_TIER_ENDING_TYPES.has(c.change_type))
     .filter(c => c.change_type === "new_free_tier" || statesAFreePlanItDoesNotDeny(c.current_state))
     .sort((a, b) => a.date.localeCompare(b.date))[0] ?? null;
 }
 
 export function freeTierRestoredOn(
-  removal: { change_type: string; date: string; resolution?: DealChange["resolution"] },
+  removal: { change_type: string; date: string; resolution?: DealChange["resolution"]; shutdown_window?: DealChange["shutdown_window"] },
   vendorChanges: readonly EndingCandidate[],
 ): string | null {
   if (!FREE_TIER_ENDING_TYPES.has(removal.change_type)) return null;
   if (isNoLongerInForce(removal)) return reversedOn(removal);
+  if (statedShutdownWindowOf(removal)) return null;
   return recordRestoringTheFreeTier(removal, vendorChanges)?.date ?? null;
 }
 
@@ -519,7 +522,7 @@ export function demotionInForceAmong<T extends RateableChange & EndingCandidate>
 export function freeTierEndingRecord<T extends EndingCandidate>(vendorChanges: readonly T[]): T | null {
   const inForce = vendorChanges.filter(c => !isNoLongerInForce(c));
   const ending = inForce
-    .filter(c => FREE_TIER_ENDING_TYPES.has(c.change_type))
+    .filter(c => FREE_TIER_ENDING_TYPES.has(c.change_type) && !statedShutdownWindowOf(c))
     .sort((a, b) => b.date.localeCompare(a.date))[0];
   if (!ending) return null;
   return recordRestoringTheFreeTier(ending, vendorChanges) ? null : ending;
@@ -1332,10 +1335,10 @@ export function demotionCanLapse(changeType: string): boolean {
 }
 
 export function verdictHasLapsed(
-  change: Pick<DealChange, "change_type" | "date">,
+  change: Pick<DealChange, "change_type" | "date"> & Partial<Pick<DealChange, "shutdown_window">>,
   nowMs: number = Date.now(),
 ): boolean {
-  if (!demotionCanLapse(change.change_type)) return false;
+  if (!demotionCanLapse(change.change_type) || statedShutdownWindowOf(change)) return false;
   return !insideTheVerdictWindow(change.date, nowMs);
 }
 
@@ -1345,7 +1348,7 @@ function insideTheVerdictWindow(date: string, nowMs: number): boolean {
 }
 
 export function demotionInForce(
-  change: Pick<DealChange, "change_type" | "vendor" | "summary" | "date"> & CitableChange & { resolution?: DealChange["resolution"] },
+  change: Pick<DealChange, "change_type" | "vendor" | "summary" | "date"> & CitableChange & { resolution?: DealChange["resolution"]; shutdown_window?: DealChange["shutdown_window"] },
   nowMs: number = Date.now(),
 ): "risky" | "caution" | null {
   return verdictHasLapsed(change, nowMs) ? null : demotionForChange(change);
@@ -1360,6 +1363,9 @@ export function lapsingDemotionStated(
   cause: DatedChange & { change_type: string; resolution?: DealChange["resolution"] },
   vendorChanges: readonly EndingCandidate[] = [],
 ): string {
+  if (statedShutdownWindowOf(cause) && demotionCanLapse(cause.change_type)) {
+    return `${A_VERDICT_LAPSES_RULE} This one rests on a record ${changeEntryDateLabel(cause)}; without a day, its lapse date cannot be calculated.`;
+  }
   return demotionCanLapse(cause.change_type) || freeTierRestoredOn(cause, vendorChanges) !== null
     ? `${A_VERDICT_LAPSES_RULE} This one rests on a record ${changeEntryDateLabel(cause)}, so it lapses on ${demotionLapsesOn(cause.date)} unless we record something new first.`
     : `${A_VERDICT_LAPSES_RULE} This one rests on a standing condition, so it does not lapse.`;
@@ -1414,13 +1420,13 @@ export function vendorRiskAssessment(vendorChanges: DealChange[], nowMs: number 
   for (const c of vendorChanges) {
     const demotion = demotionInForceAmong(c, vendorChanges, nowMs);
     if (demotion) {
-      const level = atTwelveMonths(demotion, c.date);
+      const level = statedShutdownWindowOf(c) ? demotion : atTwelveMonths(demotion, c.date);
       if (better(best, level, c)) best = { level, cause: c };
       continue;
     }
     const withheld = demotionWithheldAmong(c, vendorChanges, nowMs);
     if (!withheld) continue;
-    const level = atTwelveMonths(withheld.level, c.date);
+    const level = statedShutdownWindowOf(c) ? withheld.level : atTwelveMonths(withheld.level, c.date);
     if (better(withheldAt[withheld.reason], level, c)) withheldAt[withheld.reason] = { level, cause: c };
   }
 
@@ -1444,6 +1450,7 @@ export function riskCauseOf(cause: DealChange | null | undefined): RiskCause | n
   return {
     vendor: cause.vendor,
     date: cause.date,
+    ...(cause.shutdown_window ? { shutdown_window: cause.shutdown_window } : {}),
     date_source: cause.date_source,
     recorded_date: cause.recorded_date,
     change_type: cause.change_type,
@@ -1646,7 +1653,7 @@ export function checkVendorRisk(
       source_check: published.source_check,
       gate,
       free_tier_longevity_days: gate && GATES_WITHOUT_A_LONGEVITY_REFERENT.has(gate.code) ? null : longevityDays,
-      changes: vendorChanges,
+      changes: vendorChanges.map(withDateMeaningDeclared),
       alternatives,
       tie_break: alternativesRanking.tie_break,
       summary,
@@ -2042,7 +2049,8 @@ export function getWeeklyDigest(): {
   const fmt = (d: Date) => d.toISOString().slice(0, 10);
   const today = fmt(now);
 
-  const allDealChanges = changesTheVendorMade(trackedChanges(loadDealChanges()));
+  const allDealChanges = changesTheVendorMade(trackedChanges(loadDealChanges()))
+    .filter(c => !statedShutdownWindowOf(c));
   const weekWindow = isoWeekWindow(now);
   const week = `${weekWindow.start} to ${weekWindow.end}`;
   const inWeek = changesInWindow(allDealChanges, weekWindow);
@@ -2180,7 +2188,7 @@ export function getFormattedWeeklyDigest(weeksAgo: number = 0, limit: number = 2
   const vendorChanges = changesTheVendorMade(allChanges);
   const announced = announcementsInWeek(vendorChanges, week);
   const announcementNote = announced.length ? weeklyAnnouncementNote(announced.length) : "";
-  const { dated: weekChanges, discovered: weekDiscovered } = changesInWindow(vendorChanges, week);
+  const { dated: weekChanges, discovered: weekDiscovered } = changesInWindow(vendorChanges.filter(c => !statedShutdownWindowOf(c)), week);
   const sorted = [...weekChanges].sort((a, b) => scoreChange(b) - scoreChange(a));
   const topChanges = sorted.slice(0, limit);
   const discoveredChanges = [...weekDiscovered].sort((a, b) => scoreChange(b) - scoreChange(a)).slice(0, limit);

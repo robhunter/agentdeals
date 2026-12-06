@@ -1,3 +1,5 @@
+import { hasNotTakenEffect } from "./change-dates.js";
+import type { DealChange } from "./types.js";
 import { assertedVendorSlugs, changeLogAnchorFor, changeLogVendorNamed, isNonVendorSubject, resolveVendorSlug, toSlug, vendorSlugMap } from "./vendor-slug.js";
 import { SOURCE_MARKER_MARKUP, changeSummaryHtml, changeSummaryText } from "./change-citation.js";
 import { ENDED_STATUS_WHEN_THE_TIER_NAMES_NONE, recordedTierSentence } from "./retirement.js";
@@ -15,13 +17,13 @@ function recordDateClause(record: CompiledPageRecord): string {
   return record.dateClause ?? `on ${record.date}`;
 }
 
-export function recordsSinceCompiled<T extends { date: string }>(
+export function recordsSinceCompiled<T extends { date: string; shutdown_window?: DealChange["shutdown_window"]; resolution?: DealChange["resolution"] }>(
   vendorChanges: readonly T[],
   compiledOn: string,
   servedOn: string,
 ): T[] {
   return vendorChanges
-    .filter(change => change.date > compiledOn && change.date <= servedOn)
+    .filter(change => change.date > compiledOn && !hasNotTakenEffect(change, servedOn))
     .sort((a, b) => b.date.localeCompare(a.date));
 }
 

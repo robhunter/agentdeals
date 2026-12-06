@@ -118,6 +118,18 @@ describe("the newest change per vendor", () => {
     assert.strictEqual(newest.get("render"), "2026-08-01");
   });
 
+  it("does not treat a shutdown window's sorting day as a completed change", () => {
+    const newest = newestChangeBySlug([
+      { vendor: "Render", date: "2026-10-01" },
+      { vendor: "Render", date: "2026-12-31", shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } },
+      { vendor: "Neon", date: "2026-12-31", shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } },
+      { vendor: "Supabase", date: "2027-02-01" },
+    ], "2027-04-15", toSlug);
+    assert.strictEqual(newest.get("render"), "2026-10-01");
+    assert.strictEqual(newest.has("neon"), false);
+    assert.strictEqual(newest.get("supabase"), "2027-02-01");
+  });
+
   it("skips a record carrying no vendor or no date", () => {
     const newest = newestChangeBySlug([{ date: "2026-08-01" }, { vendor: "Render" }], "2026-09-02", toSlug);
     assert.strictEqual(newest.size, 0);

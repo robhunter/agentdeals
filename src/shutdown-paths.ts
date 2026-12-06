@@ -12,8 +12,8 @@ function pathPart(value: string): string {
 export function shutdownPath(entry: ShutdownPathEntry): string {
   const vendor = pathPart(entry.vendorSlug);
   const service = pathPart(entry.service);
-  const firstDate = shutdownDates(entry)[0].date;
-  if (!vendor || !service || !/^\d{4}-\d{2}(?:-\d{2})?$/.test(firstDate)) {
+  const firstDate = entry.window ? pathPart(entry.window.label) : shutdownDates(entry)[0].date;
+  if (!vendor || !service || !(entry.window ? firstDate : /^\d{4}-\d{2}(?:-\d{2})?$/.test(firstDate))) {
     throw new Error("Invalid shutdown page identity");
   }
   return `/shutdowns/${vendor}-${firstDate}-${service}`;

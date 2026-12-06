@@ -66,6 +66,21 @@ function withAStandingRemovalReversed(log: LogRecord[]): LogRecord[] {
 }
 
 describe("what makes a recorded removal one that came back", () => {
+  it("does not count a windowed removal or restoration as a completed event", () => {
+    const window = { label: "early 2027", starts_on: "2027-01-01" };
+    const announced = { ...removal("Acme", "2026-12-31"), shutdown_window: window };
+    const dated = removal("Globex", "2026-01-01");
+    const announcedReturn = { ...later("Globex", "2026-12-31", "new_free_tier"), shutdown_window: window };
+    const log = [announced, dated, announcedReturn];
+    const durability = removalDurability(log);
+    assert.deepStrictEqual(durability.recorded, [dated]);
+    assert.deepStrictEqual(durability.stillInForce, [dated]);
+    assert.deepStrictEqual(durability.cameBack, []);
+    assert.strictEqual(theFreeTierCameBackAfter(announced, [announced, later("Acme", "2027-02-01", "new_free_tier")]), null);
+    assert.strictEqual(removalStillLasting("Acme", log), null);
+    const returned = later("Globex", "2027-02-01", "new_free_tier");
+    assert.strictEqual(removalDurability([...log, returned]).cameBack.length, 1);
+  });
   it("reads the log's own reversal as a return", () => {
     const subject = removal("Acme", "2025-01-15", reversedOn("2026-09-06"));
     const evidence = theFreeTierCameBackAfter(subject, [subject]);
@@ -391,6 +406,24 @@ function sentenceStatingRemovalsHeld(text: string, held: number, standBehind: nu
 }
 
 describe("no page tells a reader a removed free tier cannot return", () => {
+  it("excludes an announced window from the served removal history", async () => {
+    const window = { label: "early 2027", starts_on: "2027-01-01" };
+    const log = [...LOG, { ...removal("Window Fixture", "2026-12-31"), shutdown_window: window }];
+    const dir = mkdtempSync(path.join(tmpdir(), "removal-window-"));
+    const changesPath = path.join(dir, "deal_changes.json");
+    writeFileSync(changesPath, JSON.stringify({ changes: log }));
+    const { proc, port } = await startServer(changesPath);
+    try {
+      const text = visibleText(await (await fetch(`http://localhost:${port}/state-of-free-tiers`)).text());
+      const expected = removalDurability(LOG);
+      assert.ok(text.includes(removalReturnRateSentence(expected)));
+      const ifCompleted = removalDurability([...LOG, removal("Window Fixture", "2026-12-31")]);
+      assert.ok(!text.includes(removalReturnRateSentence(ifCompleted)));
+    } finally {
+      proc.kill();
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
   it("finds none on any page in the sitemap, while the log holds removals that came back", async () => {
     const log = withAStandingRemovalReversed(LOG);
     const durability = removalDurability(log);

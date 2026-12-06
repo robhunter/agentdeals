@@ -82,7 +82,7 @@ import { CORRECTION_TO_OUR_OWN_RECORD, isACorrectionToOurOwnRecord, isCancelledA
 import { trackedChanges, howEachRecordWasRead, isTrackedChange, isIndexHousekeeping, recordsOtherThanOurOwnIndexHousekeeping, changeCensus, changeCountPhrase, recordsNotCountedSentence, sliceById, CHANGE_SLICES, CENSUS_NOTE, TRACKED_CHANGE_RULE_ANCHOR, TRACKED_CHANGE_RULE_PATH, TRACKED_CHANGE_NOUN, INDEX_HOUSEKEEPING_CLASS, CORRECTION_TO_OUR_OWN_RECORD_CLASS, INDEX_HOUSEKEEPING_BADGE, INDEX_HOUSEKEEPING_BADGE_COLOR, INDEX_HOUSEKEEPING_NOTE, INCLUDE_INDEX_HOUSEKEEPING_REJECTED, indexHousekeepingHeadline } from "./change-census.js";
 import { SINCE_DEFAULT_SENTENCE } from "./change-window.js";
 import { NAME_MATCH_SENTENCE } from "./name-match.js";
-import { FREE_TIER_STANDING_LABELS, GRADE_FACTORS_WITHOUT_PRICING_HISTORY, NOT_EVIDENCE_LABELS, citesAChangeOlderThanTheGrade, lastChangeShown, freeTierStanding, gradesFirstSet, gradesLastSet, gradingDatesClause, neverTracked, pricingHistoryCoverageAnswer, pricingHistoryCoverageSentence, riskEntries, scorecard, splitByFreeTierStanding, trackedSinceGrading, type RiskEntry } from "./risk-scorecard.js";
+import { FREE_TIER_STANDING_LABELS, GRADE_FACTORS_WITHOUT_PRICING_HISTORY, NOT_EVIDENCE_LABELS, citesAChangeOlderThanTheGrade, lastChangeShown, freeTierStanding, gradesFirstSet, gradesLastSet, gradingDatesClause, neverTracked, pricingHistoryCoverageAnswer, pricingHistoryCoverageSentence, riskEntries, scorecard, splitByFreeTierStanding, trackedSinceGrading, windowedRecordsFor, type RiskEntry } from "./risk-scorecard.js";
 import { CHANGE_DIRECTION, changeDirectionTable, directionRatioLabel } from "./change-direction.js";
 import { removalDurability, removalReturnRateSentence, removalDurabilityPattern, lastingRemovalExamplesFor } from "./removal-durability.js";
 import { cutsByYearAndQuarterNewestFirst, cutsWindow, freeTierCutsWithin, rollingCutsWindow } from "./free-tier-cuts.js";
@@ -114,7 +114,7 @@ import { clauseNaming } from "./quoted-figures.js";
 import { figureProvenanceAgainst, statementsWeHold } from "./figure-provenance.js";
 import { statesNoFreeTier } from "./retired-terms.js";
 import { countsDownTo, shutdownDeadlineHtml, shutdownDates, nextShutdownDate } from "./shutdown-deadline.js";
-import { isShutdownMonth, statedShutdownMonthOf, shutdownDateStart, shutdownDateEnd, shutdownMonthLabel, shutdownMonthDateLabel } from "./shutdown-date.js";
+import { isShutdownMonth, statedShutdownMonthOf, statedShutdownWindowOf, shutdownWindowLabel, shutdownDateStart, shutdownDateEnd, shutdownMonthLabel, shutdownMonthDateLabel } from "./shutdown-date.js";
 import { forecastShutdownsWithoutACard, whatEnds, type RecordACardCovers } from "./forecast-shutdowns.js";
 import { datesNamedIn, deadlineTextsOf, quotesTheWholeDescription, statedDeadlines, statedShutdowns, type StatedDeadline } from "./stated-deadlines.js";
 import { COMING_UP_HEADING, lastDayComingUp } from "./coming-up.js";
@@ -153,7 +153,7 @@ import { buildProductFunctions, functionMembers, functionDefinitions, functionMe
 import { curatedAlternativesFor } from "./curated-alternatives.js";
 import { vendorSubstitutes, substitutesListedFor } from "./vendor-substitutes.js";
 import type { Agent, ChangeDateSource, DealChange, FreePlanExcerpt, RiskCause, RatingWithheld, LinkUnreachable, ListingCondition, Offer, StabilityClass, SubtypeLabel } from "./types.js";
-import { A_DATED_HEADING_MARKER, A_DATED_SECTION_MARKER, archiveBracketOf, datedHeadingNoticeHtml, datedSectionNoticeHtml, namedFromItsDate, namedOnceItsDateArrived, namedWhileAheadOf, statedDatesShownWhileLaterThan, ANNOUNCED_BADGE, ANNOUNCED_HEADING, announcedIntro, changeDateLabel, changeEntryDateLabel, changeEntryLongDateLabel, changeDateClause, changeDatePublished, changeEventStartDate, capListSections, latestEventDate, offerExpiryAfter, feedEntryUpdated, UNDATED_TILE_LABEL, firstReadHeading, discoveryBatchNote, coveringBracketedChanges, changeEntryDateLabelHtml, isoWeekOf, monthlyChangeSeries, changesInWindow, discoveryMonthSeriesHeading, periodComparisonSentence, DISCOVERED_DATE_PREFIX, EFFECTIVE_DATE_PREFIX, UNKNOWN_EFFECTIVE_DATE_MARKER, EFFECTIVE_BY_DATE_MEANING, BRACKETED_DATE_PREFIX, RECORDED_DATE_PREFIX, CORRECTED_DATE_PREFIX, EFFECTIVE_MONTH_SERIES_NOTE, DISCOVERY_MONTH_SERIES_NOTE, weekRangeLabel, isoWeekWindow, newestChangeInEffect, hasNotTakenEffect, vendorPageLastUpdated } from "./change-dates.js";
+import { A_DATED_HEADING_MARKER, A_DATED_SECTION_MARKER, archiveBracketOf, datedHeadingNoticeHtml, datedSectionNoticeHtml, namedFromItsDate, namedOnceItsDateArrived, namedWhileAheadOf, statedDatesShownWhileLaterThan, ANNOUNCED_BADGE, ANNOUNCED_HEADING, announcedIntro, changeDateLabel, changeResourceDateLabel, changeEntryDateLabel, changeEntryLongDateLabel, changeDateClause, changeDatePublished, changeEventStartDate, capListSections, latestEventDate, offerExpiryAfter, feedEntryUpdated, UNDATED_TILE_LABEL, firstReadHeading, discoveryBatchNote, coveringBracketedChanges, changeEntryDateLabelHtml, isoWeekOf, monthlyChangeSeries, changesInWindow, discoveryMonthSeriesHeading, periodComparisonSentence, DISCOVERED_DATE_PREFIX, EFFECTIVE_DATE_PREFIX, UNKNOWN_EFFECTIVE_DATE_MARKER, EFFECTIVE_BY_DATE_MEANING, BRACKETED_DATE_PREFIX, RECORDED_DATE_PREFIX, CORRECTED_DATE_PREFIX, EFFECTIVE_MONTH_SERIES_NOTE, DISCOVERY_MONTH_SERIES_NOTE, weekRangeLabel, isoWeekWindow, newestChangeInEffect, hasNotTakenEffect, vendorPageLastUpdated } from "./change-dates.js";
 import { changeFeedEntries, feedEntryFields, feedUpdatedTimestamp, changeFeedProvenanceNote, CHANGE_FEED_ENTRY_LIMIT, CHANGE_FEED_DESCRIPTION, CHANGE_FEED_NAMESPACE, CHANGE_FEED_NAMESPACE_PREFIX, channelUpdatedTimestamp, WEEKLY_FEED_POPULATION_NOTE, feedLinkTag, feedEntrySourceXml, digestSourceXml, PER_CHANGE_FEED, WEEKLY_DIGEST_FEED } from "./change-feed.js";
 import { changeLogInPageOrder, changeLogSections, changeLogSectionsHtml, monthHeadingLabel } from "./change-log-sections.js";
 import { FEED_CORRECTIONS, correctionEntriesXml } from "./feed-corrections.js";
@@ -604,7 +604,7 @@ const mistralPrices: MistralPrices = readMistralPrices();
 const trackedChangeRecords = trackedChanges(dealChanges);
 const trackedChangeCount = trackedChangeRecords.length;
 
-const q1TrackedChanges = trackedChanges(changesInWindow(dealChanges, { start: "2026-01-01", end: "2026-03-31" }).dated);
+const q1TrackedChanges = trackedChanges(changesInWindow(dealChanges, { start: "2026-01-01", end: "2026-03-31" }).dated.filter(c => !statedShutdownWindowOf(c)));
 const q1ChangeCount = q1TrackedChanges.length;
 const q1FreeTierRemovalCount = q1TrackedChanges.filter(c => c.change_type === "free_tier_removed").length;
 const q1LimitsReducedCount = q1TrackedChanges.filter(c => c.change_type === "limits_reduced").length;
@@ -1119,6 +1119,7 @@ const hasAlreadyTakenEffect = (c: { date: string }) => c.date <= today;
 function newestChangesInEffect<T extends DealChange>(changes: readonly T[]): T[] {
   return changes
     .filter(isEventDated)
+    .filter(c => !statedShutdownWindowOf(c))
     .filter(hasAlreadyTakenEffect)
     .filter(changeTouchesTheListing)
     .sort((a, b) => b.date.localeCompare(a.date));
@@ -1302,17 +1303,18 @@ function buildChangingSoonSection(): string {
     const badge = c.citedRecord
       ? changeTypeBadge[c.citedRecord.change_type] ?? { label: c.citedRecord.change_type, color: "#8b949e" }
       : null;
+    const undatedWindow = c.citedRecord && statedShutdownWindowOf(c.citedRecord) !== null;
     const deadlineDate = new Date(shutdownDateStart(c.date) + "T00:00:00Z");
     const todayDate = new Date(today + "T00:00:00Z");
     const daysLeft = Math.ceil((deadlineDate.getTime() - todayDate.getTime()) / 86400000);
     const relTime = daysLeft === 0 ? "today" : daysLeft === 1 ? "tomorrow" : `in ${daysLeft} days`;
     return `      <div class="cs-entry">
-        ${isShutdownMonth(c.date) ? "" : `<div class="cs-countdown${daysLeft <= 14 ? " cs-urgent" : ""}">${daysLeft}<span class="cs-unit">${daysLeft === 1 ? "day" : "days"}</span></div>`}
+        ${isShutdownMonth(c.date) || undatedWindow ? "" : `<div class="cs-countdown${daysLeft <= 14 ? " cs-urgent" : ""}">${daysLeft}<span class="cs-unit">${daysLeft === 1 ? "day" : "days"}</span></div>`}
         <div class="cs-detail">
           <div class="cs-head">
             ${badge ? `<span class="change-badge" style="background:${badge.color}">${badge.label}</span>` : ""}
             ${changeVendorLinkHtml(c.vendor, ' class="cs-vendor"')}
-            <span class="cs-rel"${isShutdownMonth(c.date) ? ` data-date="${c.date}"` : ""}>${escHtmlServer(c.dateLabel)}${isShutdownMonth(c.date) ? "" : ` · ${relTime}`}</span>
+            <span class="cs-rel"${isShutdownMonth(c.date) ? ` data-date="${c.date}"` : ""}>${escHtmlServer(c.dateLabel)}${isShutdownMonth(c.date) || undatedWindow ? "" : ` · ${relTime}`}</span>
           </div>
           <div class="cs-summary">${c.summaryHtml}</div>
         </div>
@@ -3985,7 +3987,8 @@ function buildComparisonPage(slug: string): string | null {
       vendor,
       recordedChanges,
       rating: rated as StabilityRating | null,
-      ratedOn: risk.risk_cause?.date ?? null,
+      ratedOn: risk.risk_cause && !statedShutdownWindowOf(risk.risk_cause) ? risk.risk_cause.date : null,
+      ratedOnClause: risk.risk_cause && statedShutdownWindowOf(risk.risk_cause) ? changeDateClause(risk.risk_cause) : null,
       ratingWithheldBecause: levelWithheldReason(risk, risk.link_unreachable),
       refusedRead: risk.refused_read,
       unconfirmableSince: levelWithheldSince(risk, risk.link_unreachable),
@@ -4702,6 +4705,7 @@ function parseWeekKey(key: string): { year: number; week: number } | null {
 function getChangesByWeek(): Map<string, typeof dealChanges> {
   const byWeek = new Map<string, typeof dealChanges>();
   for (const c of recordsStillInForce(dealChanges)) {
+    if (statedShutdownWindowOf(c)) continue;
     const d = new Date(c.date + "T00:00:00Z");
     const { year, week } = isoWeekOf(d);
     const key = formatWeekKey(year, week);
@@ -5902,7 +5906,7 @@ function buildVendorPage(slug: string): string | null {
     return `<div class="change-item${isNoLongerInForce(c) ? " change-resolved" : ""}${uncited ? " change-unsourced" : ""}">
         <div class="change-head">
           <span class="badge" style="background:${badge.color}">${badge.label}</span>
-          <span class="change-date"><a href="/pricing-changes#${anchor}" style="color:var(--text-dim);text-decoration:none">${changeEntryDateLabel(c)}</a></span>
+          <span class="change-date"><a href="/pricing-changes#${anchor}" style="color:var(--text-dim);text-decoration:none">${escHtmlServer(shutdownAwareDateLabel(c))}</a></span>
           <span class="impact impact-${changeImpactWord(c.impact)}">${changeImpactWord(c.impact)} impact</span>
           ${uncited ? unsourcedTagHtml() : ""}
         </div>
@@ -5910,8 +5914,8 @@ function buildVendorPage(slug: string): string | null {
         ${printsBeforeAndAfter(c) ? `<div class="change-detail"><span class="state-label">Before:</span> ${escHtmlServer(c.previous_state)}</div><div class="change-detail"><span class="state-label">After:</span> ${escHtmlServer(c.current_state)}</div>` : ""}
       </div>`;
   };
-  const upcomingHistory = vendorChanges.filter(c => c.date > servedOn).sort((a, b) => a.date.localeCompare(b.date));
-  const pastHistory = vendorChanges.filter(c => c.date <= servedOn).sort((a, b) => b.date.localeCompare(a.date));
+  const upcomingHistory = vendorChanges.filter(c => hasNotTakenEffect(atUpcomingDate(c, servedOn), servedOn)).sort((a, b) => upcomingDateOf(a, servedOn).localeCompare(upcomingDateOf(b, servedOn)));
+  const pastHistory = vendorChanges.filter(c => !hasNotTakenEffect(atUpcomingDate(c, servedOn), servedOn)).sort((a, b) => b.date.localeCompare(a.date));
   const changesHtml = vendorChanges.length > 0 ? [
     upcomingHistory.length > 0 ? `<h3>Upcoming, soonest first</h3>${upcomingHistory.map(renderHistoryChange).join("\n")}` : "",
     pastHistory.length > 0 ? `<h3>Past, latest first</h3>${pastHistory.map(renderHistoryChange).join("\n")}` : "",
@@ -5927,15 +5931,15 @@ function buildVendorPage(slug: string): string | null {
 
   const noticeCandidates = citedChanges(changesTheVendorMade(vendorChanges));
   const latestChange = noticeCandidates
-    .filter(c => c.date > servedOn && NEGATIVE_CHANGE_TYPES.has(c.change_type) && !isNoLongerInForce(c))
-    .sort((a, b) => a.date.localeCompare(b.date))[0] ?? noticeCandidates[0];
+    .filter(c => hasNotTakenEffect(atUpcomingDate(c, servedOn), servedOn) && NEGATIVE_CHANGE_TYPES.has(c.change_type) && !isNoLongerInForce(c))
+    .sort((a, b) => upcomingDateOf(a, servedOn).localeCompare(upcomingDateOf(b, servedOn)))[0] ?? noticeCandidates[0];
   const causeAlreadyShown = riskCause !== null && latestChange !== undefined && latestChange !== null
     && latestChange.date === riskCause.date && latestChange.change_type === riskCause.change_type;
   const changeNoticeHtml = latestChange && !causeAlreadyShown && !isNoLongerInForce(latestChange) && NEGATIVE_CHANGE_TYPES.has(latestChange.change_type) ? (() => {
     const badge = changeTypeBadge[latestChange.change_type] ?? { label: latestChange.change_type, color: "#8b949e" };
     const anchor = `${toSlug(latestChange.vendor)}-${latestChange.date}`;
     return `<div class="change-notice" style="margin:1rem 0;padding:.75rem 1rem;border:1px solid ${badge.color}40;border-left:3px solid ${badge.color};border-radius:0 8px 8px 0;background:${badge.color}10">
-      <span style="font-size:.85rem">\u26a0\ufe0f <strong>Pricing change:</strong> ${changeSummaryHtml(latestChange, escHtmlServer)} (${escHtmlServer(changeEntryDateLabel(latestChange))})</span>
+      <span style="font-size:.85rem">\u26a0\ufe0f <strong>Pricing change:</strong> ${changeSummaryHtml(latestChange, escHtmlServer)} (${escHtmlServer(shutdownAwareDateLabel(latestChange))})</span>
       <a href="/pricing-changes#${anchor}" style="display:block;font-size:.8rem;margin-top:.25rem">View in changelog &rarr;</a>
     </div>`;
   })() : "";
@@ -10000,7 +10004,7 @@ function buildEventPage(slug: string): string | null {
     .filter(c => event.vendorFilter(c.vendor))
     .sort((a, b) => b.date.localeCompare(a.date));
 
-  const recentChanges = eventChanges.filter(c => c.date >= "2026-04-01");
+  const recentChanges = eventChanges.filter(c => (statedShutdownWindowOf(c)?.starts_on ?? c.date) >= "2026-04-01");
 
   const today = new Date().toISOString().split("T")[0];
   const isPast = event.endDate < today;
@@ -10227,12 +10231,12 @@ function getMonthName(monthNum: number): string {
 function getAvailableReportMonths(): string[] {
   const allChanges = loadDealChanges();
   const months = new Set<string>();
-  for (const c of allChanges) if (isEventDated(c)) months.add(c.date.slice(0, 7));
+  for (const c of allChanges) if (isEventDated(c) && !statedShutdownWindowOf(c)) months.add(c.date.slice(0, 7));
   return [...months].sort().reverse();
 }
 
 function changesEffectiveIn(changes: DealChange[], yearMonthPrefix: string): DealChange[] {
-  return changes.filter((c) => isEventDated(c) && c.date.startsWith(yearMonthPrefix));
+  return changes.filter((c) => isEventDated(c) && !statedShutdownWindowOf(c) && c.date.startsWith(yearMonthPrefix));
 }
 
 function monthHasNotStarted(yearMonth: string, servedOn: string): boolean {
@@ -20771,7 +20775,7 @@ function buildQ1PricingReportPage(): string {
   const sortedMonths = [...monthlyData.entries()].sort((a, b) => a[0].localeCompare(b[0]));
   const maxMonthTotal = Math.max(...sortedMonths.map(([, v]) => v.total), 1);
 
-  const upcomingDeadlines = changesTheVendorMade(recordsStillInForce(dealChanges)).filter(c => c.date > "2026-03-31").slice(0, 6);
+  const upcomingDeadlines = changesTheVendorMade(recordsStillInForce(dealChanges)).filter(c => !statedShutdownWindowOf(c) && c.date > "2026-03-31" && c.date <= "2026-06-30").slice(0, 6);
 
   const relatedPages = ALTERNATIVES_PAGES.filter(p =>
     ["localstack-alternatives", "postman-alternatives", "hetzner-alternatives", "hetzner-pricing-2026", "firebase-alternatives", "github-actions-alternatives", "hosting-alternatives", "monitoring-alternatives", "ai-ml-alternatives", "database-alternatives", "terraform-alternatives", "gemini-api-pricing-2026"].includes(p.slug)
@@ -21093,7 +21097,7 @@ function buildQ2PricingPreview2026Page(): string {
   const pubDate = "2026-03-25";
   const previewedPeriod: PreviewedPeriod = { from: "2026-04-01", to: "2026-06-30" };
 
-  const confirmed = trackedChanges(dealChanges);
+  const confirmed = trackedChanges(dealChanges).filter(c => !statedShutdownWindowOf(c));
   const q2Changes = confirmed.filter(c => c.date >= previewedPeriod.from && c.date <= previewedPeriod.to);
   const lateQ1Changes = confirmed.filter(c => c.date >= "2026-03-25" && c.date < previewedPeriod.from);
   const timelineChanges = [...lateQ1Changes, ...q2Changes].sort((a, b) => a.date.localeCompare(b.date));
@@ -23717,14 +23721,14 @@ function buildFreeTierRiskPage(): string {
   const gradingDates = gradingDatesClause(riskEntries);
   const safestPicks = ["Cloudflare", "GitHub", "Grafana Cloud", "AWS Free Tier", "Google Cloud (Always Free)"];
   const safestPicksGraded = gradesLastSet(riskEntries.filter(e => safestPicks.includes(e.vendor)));
-  const metaDesc = `Predictive risk scores for ${riskEntries.length} developer tool free tiers — which will disappear next? ${gradingDates}, scored against every change tracked since. Category heatmap, pattern analysis from ${trackedChangeCount} tracked pricing changes, counter-trends.`;
   const slug = "free-tier-risk";
   const pubDate = "2026-03-26";
 
   const changesInForce = recordsStillInForce(dealChanges);
 
   const positiveTypes = POSITIVE_CHANGE_TYPES;
-  const trackedHere = trackedChanges(changesInForce);
+  const trackedHere = trackedChanges(changesInForce).filter(c => !statedShutdownWindowOf(c));
+  const metaDesc = `Predictive risk scores for ${riskEntries.length} developer tool free tiers — which will disappear next? ${gradingDates}, scored against dated changes tracked since. Category heatmap, pattern analysis from ${trackedHere.length} tracked pricing changes, counter-trends.`;
   const negativeChanges = trackedHere.filter(countsAsANegativeChange);
   const positiveChanges = trackedHere.filter(c => positiveTypes.has(c.change_type));
 
@@ -23746,8 +23750,8 @@ function buildFreeTierRiskPage(): string {
       return `No change has ever been tracked for ${escHtmlServer(e.vendor)}. This grade rests on ${GRADE_FACTORS_WITHOUT_PRICING_HISTORY} — not on our deal change data.`;
     }
     const tracked = trackedSinceGrading(e, dealChanges);
-    if (tracked.length === 0) return "Nothing tracked since it was graded.";
-    return tracked.map(t => {
+    const windows = windowedRecordsFor(e, dealChanges);
+    const dated = tracked.map(t => {
       const label = t.notEvidence
         ? ` <span style="color:var(--text-dim)">not counted &mdash; ${escHtmlServer(NOT_EVIDENCE_LABELS[t.notEvidence])}</span>`
         : t.negative
@@ -23755,6 +23759,8 @@ function buildFreeTierRiskPage(): string {
           : ` <span style="color:var(--text-dim)">not a free tier negative</span>`;
       return `<div style="margin-bottom:.5rem"><span style="font-family:var(--mono);color:var(--text-dim)">${escHtmlServer(changeEntryDateLabel(t.change))}</span><div>${escHtmlServer(t.change.change_type)}${label}</div></div>`;
     }).join("");
+    const undated = windows.map(change => `<div style="margin-bottom:.5rem"><span style="font-family:var(--mono);color:var(--text-dim)">${escHtmlServer(shutdownWindowLabel(statedShutdownWindowOf(change)!))}</span><div>${escHtmlServer(change.change_type)} <span style="color:var(--text-dim)">not scored &mdash; no effective day is given</span></div></div>`).join("");
+    return (dated || (windows.length ? "No dated change tracked since it was graded." : "Nothing tracked since it was graded.")) + undated;
   };
 
   const buildRiskRow = (e: RiskEntry) => {
@@ -23816,7 +23822,7 @@ function buildFreeTierRiskPage(): string {
     { q: `Which free tiers are safest to build on in ${currentYearLabel()}?`, a: "Cloudflare, GitHub, Grafana Cloud, AWS Always Free, and Google Cloud Always Free are our lowest-risk picks, graded " + safestPicksGraded + ". They share three traits: backed by profitable companies, the free tier is a strategic acquisition funnel, and strong competitive pressure prevents removal. Section 6 of this page publishes what has happened to each band since." },
     { q: "What are the warning signs that a free tier is about to be removed?", a: "Key signals: (1) acquisition or ownership change (HashiCorp/IBM, Neon/Databricks), (2) end of open-source maintenance (MinIO's AGPLv3 server), (3) credit-based pricing transition (Vercel, Netlify), (4) two or more negative changes within 6 months, and (5) 'sustaining mode' language in announcements." },
     { q: "How do you calculate risk scores?", a: "We weight four factors: pricing history (40%) — has the vendor changed before and how recently; financial signals (25%) — profitable vs VC-subsidized, recent acquisitions; competitive pressure (20%) — intense competition keeps free tiers alive; free tier strategic value (15%) — is the free tier a funnel or a cost center. " + pricingHistoryCoverageAnswer(gradedWithNoRecordAtAll, riskEntries) },
-    { q: "How accurate have the risk grades been?", a: gradingDates + ", and scored against every change tracked since: " + bandScores.map(b => riskLabels[b.grade].toLowerCase() + " " + b.vendorsWithANegative + " of " + b.vendors + " (" + b.rate + "%)").join(", ") + ". A vendor counts if our change log holds a record in force since its grading date that removed a free tier, cut limits, added a restriction, killed an open-source edition, or deprecated the graded product itself. Vendors with nothing tracked stay in the denominator rather than being dropped." },
+    { q: "How accurate have the risk grades been?", a: gradingDates + ", and scored against dated changes tracked since: " + bandScores.map(b => riskLabels[b.grade].toLowerCase() + " " + b.vendorsWithANegative + " of " + b.vendors + " (" + b.rate + "%)").join(", ") + ". A vendor counts if our change log holds a record in force since its grading date that removed a free tier, cut limits, added a restriction, killed an open-source edition, or deprecated the graded product itself. Windows without an effective day cannot establish whether a change followed the grade. Vendors with nothing tracked stay in the denominator rather than being dropped." },
     { q: "What should I do if a tool I depend on is rated high risk?", a: "Start planning your migration now. Use abstractions (ORMs, S3-compatible APIs, OpenTelemetry) to minimize switching cost. Identify 2-3 alternatives and test them in a staging environment. Subscribe to our pricing change feed at /feed.xml for early warning." },
     { q: "Are there any categories where free tiers are expanding?", a: "Yes — AI coding tools (GitHub Copilot Free, Windsurf launch) and cloud infrastructure (Cloudflare Queues, Workers expansion, AWS restructuring). Competition for developer mindshare drives expansion. See the Counter-Trends section for details." },
   ];
@@ -23930,9 +23936,9 @@ ${globalNavCss()}
 
   <div class="executive-summary">
     <p><strong>The question developers should ask isn't "what's free?" — it's "what will still be free in a year?"</strong></p>
-    <p>We track ${trackedChanges(changesInForce).length} pricing changes across the developer tool ecosystem, by the rule at <a href="${TRACKED_CHANGE_RULE_PATH}">what counts as a change</a>. The data shows a clear pattern: <strong>${negativeChanges.length} negative changes</strong> (free tier removals, limit reductions, restrictions) vs <strong>${positiveChanges.length} positive changes</strong> (expansions, new tiers). Free tier erosion is real, but not universal — some vendors are actively expanding.</p>
+    <p>We track ${trackedHere.length} dated pricing changes across the developer tool ecosystem, by the rule at <a href="${TRACKED_CHANGE_RULE_PATH}">what counts as a change</a>. Windows without an effective day are excluded from these pattern and category counts. The data shows a clear pattern: <strong>${negativeChanges.length} negative changes</strong> (free tier removals, limit reductions, restrictions) vs <strong>${positiveChanges.length} positive changes</strong> (expansions, new tiers). Free tier erosion is real, but not universal — some vendors are actively expanding.</p>
     <p>This index scores ${riskEntries.length} major developer tools by free tier sustainability, using our deal change data, company financial signals, and competitive dynamics. <strong>Build on the greens, watch the yellows, plan exits from the reds.</strong></p>
-    <p>The grades are editorial. ${gradingDates}, and each row below carries the date its own grade was set. They do not move on their own, so <a href="#scorecard">section 6 scores them</a> against every change we have tracked since — band by band, with the vendors that took nothing left in the denominator.</p>
+    <p>The grades are editorial. ${gradingDates}, and each row below carries the date its own grade was set. They do not move on their own, so <a href="#scorecard">section 6 scores them</a> against dated changes we have tracked since — band by band, with the vendors that took nothing left in the denominator.</p>
   </div>
 
   <div class="toc">
@@ -24043,7 +24049,7 @@ ${globalNavCss()}
   <div style="overflow-x:auto">
     <table class="risk-table">
       <thead>
-        <tr><th>Band</th><th>Vendors graded</th><th>Took a free tier negative</th><th>Rate</th><th>Negative records</th><th>Nothing tracked since</th></tr>
+        <tr><th>Band</th><th>Vendors graded</th><th>Took a free tier negative</th><th>Rate</th><th>Negative records</th><th>No dated record since</th></tr>
       </thead>
       <tbody>
         ${bandScores.map(b => `<tr>
@@ -24058,7 +24064,7 @@ ${globalNavCss()}
     </table>
   </div>
   <div class="context-box">
-    <strong>What the scorecard does not count.</strong> A record is left out if it has since been reversed or retracted, if it came from an index sweep rather than a vendor announcement, or if it deprecates a different product the same vendor sells — an AWS Lambda runtime reaching end of life is not the AWS free tier narrowing. Each vendor's row in the tables above names every record tracked since it was graded and says which of these applied. ${bandScores.reduce((sum, b) => sum + b.vendorsWithNothingTracked, 0)} of the ${riskEntries.length} graded vendors have had nothing tracked at all since grading, which is the honest limit on how much any of these rates can carry.
+    <strong>What the scorecard does not count.</strong> A record is left out if it has since been reversed or retracted, if it came from an index sweep rather than a vendor announcement, if it deprecates a different product the same vendor sells — an AWS Lambda runtime reaching end of life is not the AWS free tier narrowing — or if its effective window has no day. A window cannot establish whether the change took effect after the grade. Each vendor's row names dated records tracked since it was graded and any undated windows. ${bandScores.reduce((sum, b) => sum + b.vendorsWithNothingTracked, 0)} of the ${riskEntries.length} graded vendors have had no dated record tracked since grading, which is the honest limit on how much any of these rates can carry.
   </div>
 
   <h2 id="scoring">7. Full Scoring Table</h2>
@@ -27020,6 +27026,7 @@ interface ShutdownEntry {
   statedDeadline?: StatedDeadline;
   groupedDeadlines?: StatedDeadline[];
   stages?: DealChange["shutdown_stages"];
+  window?: DealChange["shutdown_window"];
   resolution?: DealChange["resolution"];
   status: "active" | "imminent" | "completed";
 }
@@ -27269,6 +27276,7 @@ function shutdownEntries(todayDay: string): { shutdowns: ShutdownEntry[]; handTy
     deadline,
     dateSource: record.source_url,
     stages: record.shutdown_stages,
+    window: statedShutdownWindowOf(record),
     status: "active",
   }));
 
@@ -27314,6 +27322,7 @@ function shutdownPageInventory(todayDay: string, strictRedirects = false) {
     deadline,
     dateSource: record.source_url,
     stages: record.shutdown_stages,
+    window: statedShutdownWindowOf(record),
     resolution: originals.get(record)!.resolution,
     status: "active",
   }));
@@ -27355,9 +27364,14 @@ function buildShutdownTrackerPage(): string {
   const imminent: ShutdownEntry[] = [];
   const upcoming: ShutdownEntry[] = [];
   const later: ShutdownEntry[] = [];
+  const windows: ShutdownEntry[] = [];
   const completed: ShutdownEntry[] = [];
 
   for (const s of shutdowns) {
+    if (s.window) {
+      windows.push(s);
+      continue;
+    }
     const nextDate = nextShutdownDate(s, todayDay);
     const deadlineDate = new Date(shutdownDateStart(nextDate));
     const daysLeft = Math.ceil((deadlineDate.getTime() - today.getTime()) / (1000 * 60 * 60 * 24));
@@ -27381,7 +27395,7 @@ function buildShutdownTrackerPage(): string {
   const completedEntries: { card_title: string; card_date: string; entry: string }[] = JSON.parse(readFileSync(join(__dirname, "..", "data", "shutdown-completed-entries.json"), "utf8"));
   const completedCopy = new Map(completedEntries.map(entry => [JSON.stringify([entry.card_title, entry.card_date]), entry.entry]));
   const completedSince = new Date(Date.parse(todayDay) - 183 * 86_400_000).toISOString().slice(0, 10);
-  const activeCount = imminent.length + upcoming.length + later.length;
+  const activeCount = imminent.length + upcoming.length + later.length + windows.length;
   const shutdownMonths = new Map<string, { deadline: string; text: string; card?: string }[]>();
   const monthEntries: { deadline: string; text: string; card?: string }[] = [...imminent, ...upcoming, ...later].flatMap(entry => shutdownDates(entry)
     .filter(stage => shutdownDateEnd(stage.date) >= todayDay)
@@ -27410,7 +27424,7 @@ function buildShutdownTrackerPage(): string {
       }).join("\n      ")}
     </ul>
   </section>`;
-  const nextDeadline = shutdowns.find(s => countsDownTo(s) && shutdownDateEnd(nextShutdownDate(s, todayDay)) >= todayDay);
+  const nextDeadline = shutdowns.find(s => !s.window && countsDownTo(s) && shutdownDateEnd(nextShutdownDate(s, todayDay)) >= todayDay);
   const nextDaysLeft = nextDeadline ? Math.max(0, Math.ceil((new Date(nextShutdownDate(nextDeadline, todayDay)).getTime() - today.getTime()) / (1000 * 60 * 60 * 24))) : 0;
 
   function urgencyColor(deadline: string): string {
@@ -27439,14 +27453,14 @@ function buildShutdownTrackerPage(): string {
     const passedStages = stages.filter(stage => shutdownDateEnd(stage.date) < todayDay);
     const headerStages = [...pendingStages, ...passedStages];
     const deadlineHtml = headerStages.map((stage, index) => shutdownDeadlineHtml(s, {
-      date: isShutdownMonth(stage.date) ? shutdownMonthDateLabel(stage.date) : new Date(stage.date + "T00:00:00Z").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }),
-      color: urgencyColor(stage.date),
-      label: stage.label,
-      countdown: isShutdownMonth(stage.date) ? undefined : stage.date < todayDay ? "Completed" : index === 0 ? daysLabel(deadline) : undefined,
+      date: s.window ? shutdownWindowLabel(s.window) : isShutdownMonth(stage.date) ? shutdownMonthDateLabel(stage.date) : new Date(stage.date + "T00:00:00Z").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }),
+      color: s.window ? "var(--text-dim)" : urgencyColor(stage.date),
+      label: s.window ? undefined : stage.label,
+      countdown: s.window || isShutdownMonth(stage.date) ? undefined : stage.date < todayDay ? "Completed" : index === 0 ? daysLabel(deadline) : undefined,
     }, escHtmlServer, s.statedDeadline ? (url, esc) => " " + listingSourceLinkHtml(url, esc) : undefined)).join("\n");
     const stability = stabilityMap.of(s.vendorSlug);
     const stabColor = stability === "volatile" ? "#f85149" : stability === "watch" ? "#d29922" : stability === "improving" ? "#3fb950" : "var(--text-dim)";
-    const color = urgencyColor(deadline);
+    const color = s.window ? "var(--text-dim)" : urgencyColor(deadline);
     const vendorOffer = offers.find(o => toSlug(o.vendor) === s.vendorSlug);
     const editorialLink = ALTERNATIVES_GUIDES.find(p =>
       p.primaryVendor.toLowerCase() === (vendorOffer?.vendor ?? "").toLowerCase() ||
@@ -27644,7 +27658,7 @@ ${buildGlobalNav("guides")}
   </div>
 
   <div class="timeline-bar">
-    ${shutdowns.filter(s => shutdownDateEnd(nextShutdownDate(s, todayDay)) >= todayDay).map(s => {
+    ${shutdowns.filter(s => !s.window && shutdownDateEnd(nextShutdownDate(s, todayDay)) >= todayDay).map(s => {
       const deadline = nextShutdownDate(s, todayDay);
       const color = urgencyColor(deadline);
       return `<div class="timeline-segment" style="background:${color};flex:1" title="${escHtmlServer(s.service)} \u2014 ${escHtmlServer(daysLabel(deadline))}"></div>`;
@@ -27656,6 +27670,8 @@ ${buildGlobalNav("guides")}
   ${buildSection("\u26a0\ufe0f Imminent", "These shutdowns are happening within the next 30 days. Take action now.", imminent, "imminent")}
 
   ${buildSection("\u23f3 Upcoming", "These shutdowns are 30\u201390 days away. Plan your migration now.", upcoming, "upcoming")}
+
+  ${buildSection("Upcoming: date unspecified", "These shutdowns have no stated day.", windows, "upcoming-window")}
 
   ${buildSection("\u2705 Recently Completed", "These shutdowns have already happened. Listed for reference.", recentCompleted, "completed")}
 
@@ -45351,15 +45367,17 @@ function buildStateOfFreeTiersPage(): string {
       <span><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#3fb950;vertical-align:middle;margin-right:.25rem"></span> Positive (new tiers, expansions)</span>
     </div>`;
 
+  const datedChangesInForce = changesInForce.filter(c => !statedShutdownWindowOf(c));
+  const datedTracked = trackedChanges(datedChangesInForce);
   const changeTypeCounts = new Map<string, number>();
-  for (const c of changesInForce) {
+  for (const c of datedChangesInForce) {
     changeTypeCounts.set(c.change_type, (changeTypeCounts.get(c.change_type) ?? 0) + 1);
   }
   const sortedChangeTypes = [...changeTypeCounts.entries()].sort((a, b) => b[1] - a[1]);
   const maxChangeTypeCount = Math.max(...sortedChangeTypes.map(([, v]) => v), 1);
 
   const catChangeCounts = new Map<string, { negative: number; positive: number; total: number }>();
-  for (const c of changesInForce) {
+  for (const c of datedChangesInForce) {
     if (c.category) {
       const entry = catChangeCounts.get(c.category) ?? { negative: 0, positive: 0, total: 0 };
       entry.total++;
@@ -45373,8 +45391,8 @@ function buildStateOfFreeTiersPage(): string {
     .slice(0, 15);
 
   const trackedHere = trackedChanges(changesInForce);
-  const negativeChanges = trackedHere.filter(countsAsANegativeChange).sort((a, b) => b.date.localeCompare(a.date));
-  const positiveChanges = trackedHere.filter(c => positiveTypes.has(c.change_type)).sort((a, b) => b.date.localeCompare(a.date));
+  const negativeChanges = datedTracked.filter(countsAsANegativeChange).sort((a, b) => b.date.localeCompare(a.date));
+  const positiveChanges = datedTracked.filter(c => positiveTypes.has(c.change_type)).sort((a, b) => b.date.localeCompare(a.date));
 
   const durability = removalDurability(dealChanges);
   const lastingExamples = lastingRemovalExamplesFor("/state-of-free-tiers", dealChanges, vendorNameAsPublished);
@@ -45554,7 +45572,7 @@ ${globalNavCss()}
   ${buildGlobalNav("report")}
   <div class="breadcrumb"><a href="/">AgentDeals</a> &rsaquo; <a href="/guides">Guides</a> &rsaquo; State of Free Tiers</div>
   <h1>State of Developer Free Tiers (${currentYearLabel()})</h1>
-  <p class="page-meta">${changeCountPhrase("tracked", changesInForce)} across ${offers.length.toLocaleString()} developer tools, by the rule at <a href="${TRACKED_CHANGE_RULE_PATH}">what counts as a change</a>. ${negativeChanges.length} negative vs ${positiveChanges.length} positive. The ratio tells the story.${dataChangesSegment(changesInForce)}</p>
+  <p class="page-meta">${changeCountPhrase("tracked", changesInForce)} across ${offers.length.toLocaleString()} developer tools, by the rule at <a href="${TRACKED_CHANGE_RULE_PATH}">what counts as a change</a>. ${negativeChanges.length} negative vs ${positiveChanges.length} positive. These direction counts exclude windows with no effective day.${dataChangesSegment(changesInForce)}</p>
 
   <h2>Executive Summary</h2>
   <p class="section-desc">We analyzed ${offers.length.toLocaleString()} developer tool offerings across ${categories.length} categories, tracking ${trackedChanges(changesInForce).length} pricing changes over 2024&ndash;2026. Here&rsquo;s what the data shows:</p>
@@ -45598,7 +45616,7 @@ ${globalNavCss()}
   </div>` : ""}
 
   <h2>Change Type Breakdown</h2>
-  <p class="section-desc">What kinds of pricing changes are we seeing? The breakdown by change type reveals the dominant patterns.</p>
+  <p class="section-desc">What kinds of pricing changes are we seeing? The breakdown excludes windows with no effective day.</p>
   <div style="margin:1.5rem 0">
     ${sortedChangeTypes.map(([type, count]) => {
       const badge = changeTypeBadgeMap[type] ?? { label: type, color: "#8b949e" };
@@ -45614,18 +45632,18 @@ ${globalNavCss()}
   </div>
 
   <h2>The Free Tier Squeeze: Who&rsquo;s Cutting Back</h2>
-  <p class="section-desc">Of ${changeCountPhrase("tracked", changesInForce)}, ${negativeChanges.length} (${Math.round((negativeChanges.length / Math.max(trackedChanges(changesInForce).length, 1)) * 100)}%) are negative for developers &mdash; free tier removals, limit reductions, and new restrictions. The pattern is clear: as companies mature, raise prices, or get acquired, free tiers shrink.</p>
+  <p class="section-desc">Of ${datedTracked.length} tracked changes excluding windows with no effective day, ${negativeChanges.length} (${Math.round((negativeChanges.length / Math.max(datedTracked.length, 1)) * 100)}%) are negative for developers &mdash; free tier removals, limit reductions, and new restrictions. The pattern is clear: as companies mature, raise prices, or get acquired, free tiers shrink.</p>
   <div class="callout callout-warn">
     <strong>Key pattern:</strong> ${escHtmlServer(removalDurabilityPattern(durability, lastingExamples))} Plan your architecture around services with structural commitment to free tiers (open-source alternatives, cloud provider loss leaders, or developer-first companies).
   </div>
   ${squeezeHtml}
 
   <h2>The Bright Spots: Who&rsquo;s Expanding</h2>
-  <p class="section-desc">${positiveChanges.length} of the ${trackedHere.length} ${TRACKED_CHANGE_NOUN} are developer-positive: new free tiers, expanded limits, and improved startup programs. Notable expansions include GitHub Copilot Free, Auth0 tripling MAU limits, and Amazon Aurora PostgreSQL joining the AWS Free Tier.</p>
+  <p class="section-desc">${positiveChanges.length} of the ${datedTracked.length} tracked changes excluding windows with no effective day are developer-positive: new free tiers, expanded limits, and improved startup programs. Notable expansions include GitHub Copilot Free, Auth0 tripling MAU limits, and Amazon Aurora PostgreSQL joining the AWS Free Tier.</p>
   ${brightSpotsHtml}
 
   <h2>Category Erosion: Where Free Tiers Are Disappearing</h2>
-  <p class="section-desc">Which of our ${categories.length} categories have been hit hardest by negative pricing changes? This breakdown shows where developers face the most free tier erosion.</p>
+  <p class="section-desc">Which of our ${categories.length} categories have been hit hardest by negative pricing changes? This breakdown excludes windows with no effective day.</p>
   <div class="cost-table">
   <table>
     <thead><tr><th>Category</th><th style="text-align:right">Negative</th><th style="text-align:right">Positive</th><th style="text-align:right">Total</th><th>Erosion</th></tr></thead>
@@ -45729,7 +45747,7 @@ ${globalNavCss()}
   <p class="section-desc">How we built this dataset:</p>
   <ul style="color:var(--text-muted);font-size:.9rem;padding-left:1.25rem;margin-bottom:1rem">
     <li style="margin-bottom:.4rem"><strong>Verification:</strong> Every offer records the date we read the vendor&rsquo;s public pricing page and the URL we read it from. That is not the same as being able to vouch for it today: ${freeTiers.unconfirmed.toLocaleString()} of the ${freeTiers.recorded.toLocaleString()} recorded free tiers have a source that states no price we can read, cannot be read at all, does not name the vendor, or carried a change on our last read that we refused to record, and those are the ones counted as unconfirmed above.</li>
-    <li style="margin-bottom:.4rem"><strong>Change tracking:</strong> ${trackedChanges(changesInForce).length} pricing changes tracked with date, previous state, current state, impact level, and source documentation.</li>
+    <li style="margin-bottom:.4rem"><strong>Change tracking:</strong> ${trackedChanges(changesInForce).length} pricing changes tracked with a date or stated window, previous state, current state, impact level, and source documentation.</li>
     <li style="margin-bottom:.4rem"><strong>Definition of &ldquo;free tier&rdquo;:</strong> Perpetual free plans, always-free offerings, and generous hobby/starter tiers without time limits. We exclude limited trials (e.g., 14-day, 30-day) and one-time credits.</li>
     <li style="margin-bottom:.4rem"><strong>Update frequency:</strong> Continuous. Our <a href="/freshness">data freshness dashboard</a> shows verification recency by category.</li>
     <li style="margin-bottom:.4rem"><strong>Open data:</strong> All data is accessible via our <a href="/developers">REST API</a> and <a href="/setup">MCP server</a>. Query it from your AI coding assistant.</li>
@@ -47169,6 +47187,10 @@ function buildStackCheckPage(): string {
     var RATED_LEVELS = ${JSON.stringify(RATED_LEVELS)};
     ${isRated.toString()}
     ${gradeForStack.toString()}
+    ${statedShutdownWindowOf.toString()}
+    ${shutdownWindowLabel.toString()}
+    ${isCancelledAnnouncement.toString()}
+    ${changeResourceDateLabel.toString()}
     ${conditionsForTheBrowser(offers.some(offer => conditionsOf(offer).some(condition => condition.operating_detail === true)))}
 
     function usePreset(services) {
@@ -47252,7 +47274,7 @@ function buildStackCheckPage(): string {
         var slug = toSlug(svc.vendor);
         cardsHtml += '<div class="service-card"><div class="card-header"><span class="card-vendor"><a href="/vendor/' + esc(slug) + '">' + esc(svc.vendor) + '</a></span>';
         cardsHtml += '<div style="display:flex;gap:.5rem;align-items:center"><span class="card-category">' + esc(svc.category) + '</span><span class="risk-badge ' + (isRated(rl) ? esc(rl) : 'unrated') + '">' + (isRated(rl) ? esc(rl) : 'Unrated') + '</span></div></div>';
-        if (isRated(rl) && rl !== 'stable' && rc) cardsHtml += '<p class="card-risk-cause"><strong>Why ' + esc(rl) + ':</strong> ' + esc(rc.date) + ' &mdash; ' + esc(rc.summary) + '</p>';
+        if (isRated(rl) && rl !== 'stable' && rc) cardsHtml += '<p class="card-risk-cause"><strong>Why ' + esc(rl) + ':</strong> ' + esc(changeResourceDateLabel(rc)) + ' &mdash; ' + esc(rc.summary) + '</p>';
         if (!isRated(rl)) cardsHtml += '<p class="card-unrated">' + esc(svc.level_withheld_because || '') + '</p>';
         cardsHtml += '<p class="card-tier">' + esc(svc.tier) + '</p>';
 
@@ -47262,7 +47284,7 @@ function buildStackCheckPage(): string {
           for (var j = 0; j < shown; j++) {
             var ch = svc.recent_changes[j];
             var cls = negTypes.indexOf(ch.change_type) >= 0 ? 'change-negative' : posTypes.indexOf(ch.change_type) >= 0 ? 'change-positive' : 'change-neutral';
-            cardsHtml += '<div class="change-item' + (ch.resolved ? ' change-resolved' : '') + '"><span class="change-type ' + cls + '">' + esc(ch.change_type.replace(/_/g, ' ')) + '</span>' + esc(ch.date) + ' — ' + esc(ch.summary) + '</div>';
+            cardsHtml += '<div class="change-item' + (ch.resolved ? ' change-resolved' : '') + '"><span class="change-type ' + cls + '">' + esc(ch.change_type.replace(/_/g, ' ')) + '</span>' + esc(changeResourceDateLabel(ch)) + ' — ' + esc(ch.summary) + '</div>';
           }
           cardsHtml += '</div>';
         }
@@ -47519,8 +47541,16 @@ ${globalNavCss()}
   var CORRECTION_TO_OUR_OWN_RECORD = ${JSON.stringify(CORRECTION_TO_OUR_OWN_RECORD)};
   var OURS_ARCHIVE_OUTCOME = ${JSON.stringify(OURS_ARCHIVE_OUTCOME)};
   ${isNoLongerInForce.toString()}
+  ${statedShutdownWindowOf.toString()}
+  ${shutdownWindowLabel.toString()}
+  ${isCancelledAnnouncement.toString()}
+  ${cancelledOn.toString()}
+  ${hasNotTakenEffect.toString()}
 
   function changeEntryDateLabel(c) {
+    if (isCancelledAnnouncement(c)) return cancelledOn(c);
+    var window = statedShutdownWindowOf(c);
+    if (window && c.date_meaning === EFFECTIVE_DATE_PREFIX) return EFFECTIVE_DATE_PREFIX + ' ' + shutdownWindowLabel(window);
     if (c.date_meaning === EFFECTIVE_DATE_PREFIX) return EFFECTIVE_DATE_PREFIX + ' ' + c.date;
     if (c.change_type === CORRECTION_TO_OUR_OWN_RECORD && c.archive_check && c.archive_check.outcome === OURS_ARCHIVE_OUTCOME) return RECORDED_DATE_PREFIX + ' ' + (c.recorded_date || c.date) + ' \u00b7 ' + CORRECTED_DATE_PREFIX + ' ' + c.archive_check.checked;
     if (c.date_meaning === EFFECTIVE_BY_DATE_MEANING) {
@@ -47613,7 +47643,7 @@ ${globalNavCss()}
     var cls = level === 'stable' ? 'badge-stable' : level === 'caution' ? 'badge-caution' : 'badge-risky';
     var badge = '<span class="badge ' + cls + '">' + level + '</span>';
     if (level === 'stable') return badge;
-    return badge + ' <span class="risk-cause">' + escHtml(cause.date) + ' &mdash; ' + citedSummary(cause) + '</span>';
+    return badge + ' <span class="risk-cause">' + escHtml(statedShutdownWindowOf(cause) && !isCancelledAnnouncement(cause) ? shutdownWindowLabel(statedShutdownWindowOf(cause)) : cause.date) + ' &mdash; ' + citedSummary(cause) + '</span>';
   }
 
   function changeTypeBadge(type) {
@@ -47637,8 +47667,8 @@ ${globalNavCss()}
     html += '<a href="/alternative-to/' + slug + '">Alternatives</a>';
     html += '</div>';
     var servedOn = new Date().toISOString().slice(0, 10);
-    var inEffect = changes.filter(function(c) { return !(c.date > servedOn); });
-    var upcoming = changes.filter(function(c) { return c.date > servedOn; }).sort(function(a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
+    var inEffect = changes.filter(function(c) { return !hasNotTakenEffect(c, servedOn); });
+    var upcoming = changes.filter(function(c) { return hasNotTakenEffect(c, servedOn); }).sort(function(a, b) { var ad = (statedShutdownWindowOf(a) || {}).starts_on || a.date; var bd = (statedShutdownWindowOf(b) || {}).starts_on || b.date; return ad < bd ? -1 : ad > bd ? 1 : 0; });
     var changeItemHtml = function(c) {
       return '<div class="change-item' + (isNoLongerInForce(c) ? ' change-resolved' : '') + '"><span class="change-date">' + escHtml(changeEntryDateLabel(c)) + '</span> ' + changeTypeBadge(c.change_type) + ' ' + citedSummary(c, 120) + '</div>';
     };
@@ -47694,7 +47724,7 @@ ${globalNavCss()}
       risk_level: data.risk_level,
       risk_cause: data.risk_cause,
       verifiedDate: data.verified_date,
-      deal_changes: data.recent_changes || []
+      deal_changes: data.changes || data.recent_changes || []
     });
     if (data.safer_alternatives && data.safer_alternatives.length > 0) {
       html += '<div style="margin-top:1rem;font-size:.85rem;color:var(--text-muted)"><strong>Alternatives:</strong> ';
@@ -49347,6 +49377,13 @@ ${rows}
   </div>`;
 }
 
+function shutdownAwareDateLabel(change: DealChange): string {
+  const window = statedShutdownWindowOf(change);
+  return window && isEventDated(change) && !isCancelledAnnouncement(change)
+    ? `${EFFECTIVE_DATE_PREFIX} ${shutdownWindowLabel(window)}`
+    : changeEntryDateLabel(change);
+}
+
 function changeVendorIndexHtml(sections: ReturnType<typeof changeLogSections<DealChange>>, today: string): string {
   const dated = [...sections.recentMonths, ...sections.olderMonths]
     .flatMap(group => group.changes)
@@ -49354,11 +49391,11 @@ function changeVendorIndexHtml(sections: ReturnType<typeof changeLogSections<Dea
   const vendors = new Map<string, string[]>();
   for (const change of [...dated, ...sections.undated]) {
     const entries = vendors.get(change.vendor) ?? [];
-    const date = isEventDated(change) ? changeEntryDateLabel(change) : "(date unknown)";
+    const date = isEventDated(change) ? shutdownAwareDateLabel(change) : "(date unknown)";
     const label = isIndexHousekeeping(change)
       ? INDEX_HOUSEKEEPING_BADGE
       : changeTypeBadge[change.change_type]?.label ?? change.change_type;
-    entries.push(isCancelledAnnouncement(change) ? changeSummaryHtml(change, escHtmlServer) : `${escHtmlServer(label)} ${escHtmlServer(date)}${isEventDated(change) && change.date > today ? " (upcoming)" : ""}`);
+    entries.push(isCancelledAnnouncement(change) ? changeSummaryHtml(change, escHtmlServer) : `${escHtmlServer(label)} ${escHtmlServer(date)}${isEventDated(change) && hasNotTakenEffect(change, today) ? " (upcoming)" : ""}`);
     vendors.set(change.vendor, entries);
   }
   const lines = [...vendors].sort(([a], [b]) => a.localeCompare(b)).map(([vendor, entries]) =>
@@ -49377,6 +49414,7 @@ type ChangeTimelineEntry = DealChange & { originalRecord?: DealChange };
 function retirementTimelineEntries(changes: DealChange[]): ChangeTimelineEntry[] {
   const vendorChanges = changesTheVendorMade(changes);
   return vendorChanges.filter(isEventDated).flatMap(change => {
+    if (statedShutdownWindowOf(change)) return [];
     const date = upcomingDateOf(change, change.date);
     if (date <= change.date || vendorChanges.some(other => isEventDated(other) && other.vendor === change.vendor && other.change_type === change.change_type && other.date === date)) return [];
     return [{ ...change, date, originalRecord: change }];
@@ -49415,7 +49453,7 @@ function buildPricingChangesPage(upcomingLimit?: number, allChanges = loadDealCh
         : changeTypeBadge[c.change_type] ?? { label: c.change_type, color: "#8b949e" };
     const impactColor = changeImpactColor(c.impact);
     const dated = isEventDated(c);
-    const isUpcoming = dated && c.date > today && !isNoLongerInForce(c);
+    const isUpcoming = dated && hasNotTakenEffect(c, today) && !isNoLongerInForce(c);
     const category = filterCategory[c.change_type] ?? "neutral";
     const altHtml = !compact && c.alternatives && c.alternatives.length > 0
       ? `<div class="pc-alts"><span class="pc-alts-label">Alternatives:</span> ${c.alternatives.map(a => changeVendorLinkHtml(a)).join(", ")}</div>`
@@ -49428,11 +49466,11 @@ function buildPricingChangesPage(upcomingLimit?: number, allChanges = loadDealCh
       : "";
     const vendorCat = (c.category || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
     const changeYear = dated ? c.date.slice(0, 4) : "";
-    const entryAnchor = originalDate === c.date ? changeAnchor(c) : `${changeAnchor(c)}-retirement-${originalDate}`;
+    const entryAnchor = statedShutdownWindowOf(c) ? changeAnchor({ ...c, date: originalDate }) : originalDate === c.date ? changeAnchor(c) : `${changeAnchor(c)}-retirement-${originalDate}`;
     const summary = compact ? compactPricingChangeSummary(c.summary, c.date) : c.summary;
     return `      <div class="${preview ? "pc-preview" : "pc-entry"}${isUpcoming ? " pc-upcoming" : ""}${dated ? "" : " pc-undated"}${isNoLongerInForce(c) ? " pc-resolved" : ""}${changeIsUncited(c) ? " pc-unsourced" : ""}${housekeeping ? ` ${INDEX_HOUSEKEEPING_CLASS}` : ""}" ${originalDate !== c.date || isCancelledAnnouncement(c) ? `data-event-date="${escHtmlServer(originalDate)}" ` : ""}${preview ? "" : `id="${escHtmlServer(entryAnchor)}" `}data-type="${escHtmlServer(c.change_type)}" data-impact="${escHtmlServer(isCancelledAnnouncement(c) ? "none" : c.impact)}" data-category="${category}" data-vendor-cat="${vendorCat}" data-year="${changeYear}">
         <div class="pc-left">
-          <div class="pc-date${dated ? "" : " pc-date-unknown"}">${changeEntryDateLabelHtml(c, escHtmlServer)}</div>
+          <div class="pc-date${dated ? "" : " pc-date-unknown"}">${statedShutdownWindowOf(c) && dated && !isCancelledAnnouncement(c) ? escHtmlServer(shutdownAwareDateLabel(c)) : changeEntryDateLabelHtml(c, escHtmlServer)}</div>
           ${isUpcoming ? `<div class="pc-upcoming-badge">upcoming</div>` : ""}
           ${compact ? "" : `<a href="#${escHtmlServer(entryAnchor)}" class="pc-anchor" title="Link to this change">#</a>`}
         </div>
@@ -49454,13 +49492,13 @@ ${altHtml}
   const countedAll = trackedChanges(allChanges);
   const countable = changesTheVendorMade(trackedChanges(sorted));
   const undatedCounted = trackedChanges(undatedChanges).length;
-  const upcomingCount = countable.filter(c => upcomingDateOf(c, today) > today).length;
+  const upcomingCount = countable.filter(c => hasNotTakenEffect(atUpcomingDate(c, today), today)).length;
   const removedCount = changesTheVendorMade(countedAll).filter(endsAFreeTier).length;
   const thisMonth = today.slice(0, 7);
-  const thisMonthCount = countable.filter(c => c.date.slice(0, 7) === thisMonth).length;
+  const thisMonthCount = countable.filter(c => !statedShutdownWindowOf(c) && c.date.slice(0, 7) === thisMonth).length;
 
   const currentYearStr = String(currentYear);
-  const ytdChanges = countable.filter(c => c.date.startsWith(currentYearStr) && c.date <= today);
+  const ytdChanges = countable.filter(c => c.date.startsWith(currentYearStr) && !hasNotTakenEffect(c, today));
   const ytdRemovals = ytdChanges.filter(endsAFreeTier).length;
   const ytdReductions = ytdChanges.filter(c => c.change_type === "limits_reduced" || c.change_type === "restriction").length;
   const ytdNewFree = ytdChanges.filter(c => c.change_type === "new_free_tier" || c.change_type === "limits_increased" || c.change_type === "startup_program_expanded").length;
@@ -49471,12 +49509,12 @@ ${altHtml}
   const ytdNetLabel = ytdNet > 0 ? "net positive" : ytdNet < 0 ? "net negative" : "neutral";
   const ytdNetColor = ytdNet > 0 ? "#3fb950" : ytdNet < 0 ? "#f85149" : "#8b949e";
 
-  const latest = changesTheVendorMade(trackedChanges<ChangeTimelineEntry>([...sorted, ...retirementEntries])).filter(c => c.date <= today).sort((a, b) => b.date.localeCompare(a.date)).slice(0, LATEST_PRICING_CHANGES_SHOWN);
-  const upcomingChanges = countable.map(c => ({ original: c, shown: atUpcomingDate(c, today) })).filter(c => c.shown.date > today).sort((a, b) => a.shown.date.localeCompare(b.shown.date));
+  const latest = changesTheVendorMade(trackedChanges<ChangeTimelineEntry>([...sorted, ...retirementEntries])).filter(c => !hasNotTakenEffect(c, today)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, LATEST_PRICING_CHANGES_SHOWN);
+  const upcomingChanges = countable.map(c => ({ original: c, shown: atUpcomingDate(c, today) })).filter(c => hasNotTakenEffect(c.shown, today)).sort((a, b) => a.shown.date.localeCompare(b.shown.date));
   if (upcomingLimit === undefined) return renderUpcomingTimeline(upcomingChanges.map(c => c.shown), (limit, overflow, afterUpcoming) => buildPricingChangesPage(limit, allChanges, overflow, afterUpcoming), page => servedPageHtml(page, "/pricing-changes"));
   const shownUpcoming = upcomingChanges.slice(0, upcomingLimit);
   const omitted = new Set(upcomingChanges.slice(shownUpcoming.length).map(c => c.original));
-  const sections = changeLogSections<ChangeTimelineEntry>([...allChanges, ...retirementEntries].filter((c: ChangeTimelineEntry) => !isEventDated(c) || c.date <= today || isOurOwnBookkeeping(c) || isCancelledAnnouncement(c) || omitted.has(c.originalRecord ?? c)), today);
+  const sections = changeLogSections<ChangeTimelineEntry>([...allChanges, ...retirementEntries].filter((c: ChangeTimelineEntry) => !isEventDated(c) || !hasNotTakenEffect(c, today) || isOurOwnBookkeeping(c) || isCancelledAnnouncement(c) || omitted.has(c.originalRecord ?? c)), today);
   const indexSections = changeLogSections(allChanges, today);
 
   const vendorCategories = [...new Set(sorted.map(c => c.category || "").filter(Boolean))].sort();
@@ -49785,9 +49823,11 @@ ${upcomingChanges.length > 0 ? `
     <h2>${UPCOMING_CHANGES_HEADING}</h2>
     <p class="upcoming-intro">${UPCOMING_CHANGES_INTRO}</p>
     ${datedSectionNoticeHtml(
-      `A change is named here only while its effective date is later than ${today}.`,
+      upcomingChanges.some(c => statedShutdownWindowOf(c.original))
+        ? `A dated change is named here while its effective date is later than ${today}. A change with a window and no day stays here until a dated record replaces it.`
+        : `A change is named here only while its effective date is later than ${today}.`,
       [
-        { when: "On that date it stops being upcoming and is listed only under the month it falls in, in the timeline below and in", text: "the full change log", href: "/changes" },
+        { when: upcomingChanges.some(c => statedShutdownWindowOf(c.original)) ? "On its effective date a dated change stops being upcoming and is listed under its month in the timeline below and in" : "On that date it stops being upcoming and is listed only under the month it falls in, in the timeline below and in", text: "the full change log", href: "/changes" },
       ],
       escHtmlServer,
       ' class="upcoming-intro dated-rule"',
@@ -49881,19 +49921,19 @@ function buildChangesPage(upcomingLimit?: number, allChanges = loadDealChanges()
   const { dated: eventDated, discovered: undatedChanges } = partitionByDateProvenance(allChanges);
   const today = new Date().toISOString().slice(0, 10);
   const thirtyDaysAgo = new Date(Date.now() - 30 * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
-  const last30DaysCount = changesTheVendorMade(trackedChanges(eventDated)).filter(c => c.date >= thirtyDaysAgo).length;
+  const last30DaysCount = changesTheVendorMade(trackedChanges(eventDated)).filter(c => !statedShutdownWindowOf(c) && c.date >= thirtyDaysAgo && c.date <= today).length;
   const undatedCounted = trackedChanges(undatedChanges).length;
 
   const sorted = [...eventDated].sort((a, b) => b.date.localeCompare(a.date));
   const retirementEntries = retirementTimelineEntries(allChanges);
   const countable = changesTheVendorMade(trackedChanges(sorted));
-  const latest = changesTheVendorMade(trackedChanges<ChangeTimelineEntry>([...sorted, ...retirementEntries])).filter(c => c.date <= today).sort((a, b) => b.date.localeCompare(a.date)).slice(0, LATEST_PRICING_CHANGES_SHOWN);
-  const upcomingOriginals = changesTheVendorMade(recordsStillInForce(sorted)).filter(c => c.date > today).sort((a, b) => upcomingDateOf(a, today).localeCompare(upcomingDateOf(b, today)));
-  const upcomingChanges = changesTheVendorMade(recordsStillInForce(sorted)).map(c => ({ original: c, shown: atUpcomingDate(c, today) })).filter(c => c.shown.date > today).sort((a, b) => a.shown.date.localeCompare(b.shown.date));
+  const latest = changesTheVendorMade(trackedChanges<ChangeTimelineEntry>([...sorted, ...retirementEntries])).filter(c => !hasNotTakenEffect(c, today)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, LATEST_PRICING_CHANGES_SHOWN);
+  const upcomingOriginals = changesTheVendorMade(recordsStillInForce(sorted)).filter(c => hasNotTakenEffect(c, today)).sort((a, b) => upcomingDateOf(a, today).localeCompare(upcomingDateOf(b, today)));
+  const upcomingChanges = changesTheVendorMade(recordsStillInForce(sorted)).map(c => ({ original: c, shown: atUpcomingDate(c, today) })).filter(c => hasNotTakenEffect(c.shown, today)).sort((a, b) => a.shown.date.localeCompare(b.shown.date));
   if (upcomingLimit === undefined) return renderUpcomingTimeline(upcomingChanges.map(c => c.shown), (limit, overflow, afterUpcoming) => buildChangesPage(limit, allChanges, overflow, afterUpcoming), page => servedPageHtml(page, "/changes"));
   const shownUpcoming = upcomingChanges.slice(0, upcomingLimit);
   const omitted = new Set(upcomingChanges.slice(shownUpcoming.length).map(c => c.original));
-  const sections = changeLogSections<ChangeTimelineEntry>([...allChanges, ...retirementEntries].filter((c: ChangeTimelineEntry) => !isEventDated(c) || c.date <= today || isOurOwnBookkeeping(c) || isCancelledAnnouncement(c) || omitted.has(c.originalRecord ?? c)), today);
+  const sections = changeLogSections<ChangeTimelineEntry>([...allChanges, ...retirementEntries].filter((c: ChangeTimelineEntry) => !isEventDated(c) || !hasNotTakenEffect(c, today) || isOurOwnBookkeeping(c) || isCancelledAnnouncement(c) || omitted.has(c.originalRecord ?? c)), today);
   const indexSections = changeLogSections(allChanges, today);
   const inPageOrder = [...upcomingOriginals.filter(c => !omitted.has(c)), ...changeLogInPageOrder(sections).filter(c => !c.originalRecord)];
 
@@ -49919,7 +49959,7 @@ function buildChangesPage(upcomingLimit?: number, allChanges = loadDealChanges()
         : changeTypeBadge[c.change_type] ?? { label: c.change_type, color: "#8b949e" };
     const impactColor = changeImpactColor(c.impact);
     const dated = isEventDated(c);
-    const isUpcoming = dated && c.date > today && !isNoLongerInForce(c);
+    const isUpcoming = dated && hasNotTakenEffect(c, today) && !isNoLongerInForce(c);
     const anchor = changeLogAnchorFor(c.vendor);
     const anchorAttr = !preview && anchor && anchorHolder.get(anchor) === original ? ` id="${anchor}"` : "";
     const altHtml = c.alternatives && c.alternatives.length > 0
@@ -49944,7 +49984,7 @@ ${altHtml}
       </div>`;
   }
 
-  const upcomingCount = countable.filter(c => upcomingDateOf(c, today) > today).length;
+  const upcomingCount = countable.filter(c => hasNotTakenEffect(atUpcomingDate(c, today), today)).length;
   const removedCount = changesTheVendorMade(counted).filter(endsAFreeTier).length;
   const entriesListed = inPageOrder.length;
 
@@ -50101,12 +50141,14 @@ ${upcomingChanges.length > 0 ? `
     <h2 class="month-heading">${UPCOMING_CHANGES_HEADING}</h2>
     <p class="month-note">${UPCOMING_CHANGES_INTRO}</p>
     ${datedSectionNoticeHtml(
-      `A change is named here only while its effective date is later than ${today}.`,
-      [{ when: "On that date it stops being upcoming and is listed only under the month it falls in, in", text: "the timeline below", href: "/changes" }],
+      upcomingChanges.some(c => statedShutdownWindowOf(c.original))
+        ? `A dated change is named here while its effective date is later than ${today}. A change with a window and no day stays here until a dated record replaces it.`
+        : `A change is named here only while its effective date is later than ${today}.`,
+      [{ when: upcomingChanges.some(c => statedShutdownWindowOf(c.original)) ? "On its effective date a dated change stops being upcoming and is listed under its month in" : "On that date it stops being upcoming and is listed only under the month it falls in, in", text: "the timeline below", href: "/changes" }],
       escHtmlServer,
       ' class="month-note dated-rule"',
     )}
-${shownUpcoming.map(c => buildChangeEntry(c.shown, c.original !== c.shown && c.original.date <= today, c.original)).join("\n")}${overflowHtml ? "\n" + overflowHtml : ""}${UPCOMING_TIMELINE_END}
+${shownUpcoming.map(c => buildChangeEntry(c.shown, !statedShutdownWindowOf(c.original) && c.original !== c.shown && c.original.date <= today, c.original)).join("\n")}${overflowHtml ? "\n" + overflowHtml : ""}${UPCOMING_TIMELINE_END}
   </section>
 ` : ""}${indexAfterUpcoming ? "\n" + changeVendorIndexHtml(indexSections, today) : ""}
 ${changeLogSectionsHtml(sections, allChanges.length, buildChangeEntry, escHtmlServer)}
@@ -50140,18 +50182,20 @@ function buildExpiringPage(): string {
     if (displayedDeadline) upcomingRecords.add(record);
   }
   const recentDate = (c: DealChange) => resolutionOf(c)?.date ?? c.date;
-  const recent = eventDated.filter(c => recentDate(c) < today && recentDate(c) >= thirtyDaysAgo).sort((a, b) => recentDate(b).localeCompare(recentDate(a)));
+  const recent = eventDated.filter(c => !hasNotTakenEffect(c, today) && recentDate(c) < today && recentDate(c) >= thirtyDaysAgo).sort((a, b) => recentDate(b).localeCompare(recentDate(a)));
   const recentlyDiscovered = undatedChanges.filter(c => c.date >= thirtyDaysAgo && !upcomingRecords.has(c)).sort((a, b) => b.date.localeCompare(a.date));
 
   const upcomingByMonth = new Map<string, typeof upcoming>();
   for (const c of upcoming) {
-    const monthKey = c.date.slice(0, 7);
+    const window = c.citedRecord && statedShutdownWindowOf(c.citedRecord);
+    const monthKey = window ? `window:${shutdownWindowLabel(window)}` : c.date.slice(0, 7);
     if (!upcomingByMonth.has(monthKey)) upcomingByMonth.set(monthKey, []);
     upcomingByMonth.get(monthKey)!.push(c);
   }
 
   const monthNames = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   function formatMonth(key: string): string {
+    if (key.startsWith("window:")) return key.slice("window:".length);
     const [y, m] = key.split("-");
     return `${monthNames[parseInt(m, 10) - 1]} ${y}`;
   }
@@ -50175,7 +50219,7 @@ function buildExpiringPage(): string {
     const resolution = showResolution && c ? resolutionOf(c) : null;
     const badge = resolution ? { label: resolution.state, color: "#8b949e" } : c ? changeTypeBadge[c.change_type] ?? { label: c.change_type, color: "#8b949e" } : null;
     const dated = line.datedRecord ? isEventDated(line.datedRecord) : true;
-    const countdown = showCountdown && !isShutdownMonth(line.date) ? countdownLabel(line.date) : null;
+    const countdown = showCountdown && !isShutdownMonth(line.date) && !(line.citedRecord && statedShutdownWindowOf(line.citedRecord)) ? countdownLabel(line.date) : null;
     const urgentClass = countdown?.urgent ? " entry-urgent" : "";
     return `      <div class="exp-entry${urgentClass}${dated ? "" : " exp-undated"}">
         <div class="exp-left">
@@ -50202,7 +50246,7 @@ ${entriesHtml}
   }).join("\n");
 
   const totalUpcoming = upcoming.length;
-  const urgentCount = upcoming.filter(c => !isShutdownMonth(c.date)).filter(c => {
+  const urgentCount = upcoming.filter(c => !isShutdownMonth(c.date) && !(c.citedRecord && statedShutdownWindowOf(c.citedRecord))).filter(c => {
     const diff = Math.ceil((new Date(c.date + "T00:00:00Z").getTime() - todayMs) / 86400000);
     return diff <= 14;
   }).length;
@@ -50232,7 +50276,7 @@ ${entriesHtml}
         "@type": "NewsArticle",
         headline: line.citedRecord ? `${line.vendor}: ${resolution?.state ?? (changeTypeBadge[line.citedRecord.change_type] ?? { label: line.citedRecord.change_type }).label}` : line.vendor,
         description,
-        ...(resolution ? { datePublished: resolution.date } : line.datedRecord ? changeDatePublished(line.datedRecord) : { datePublished: line.date }),
+        ...(resolution ? { datePublished: resolution.date } : line.datedRecord ? changeDatePublished(line.datedRecord) : line.citedRecord && statedShutdownWindowOf(line.citedRecord) ? {} : { datePublished: line.date }),
         ...changeVendorUrlField(line.vendor),
         publisher: { "@type": "Organization", name: "AgentDeals", url: BASE_URL },
       },
@@ -50610,17 +50654,17 @@ ${freshestRows}
 </html>`;
 }
 
-function monthShutdownDeadlines(changes: readonly DealChange[], today: string): StatedDeadline[] {
+function undatedShutdownDeadlines(changes: readonly DealChange[], today: string): StatedDeadline[] {
   return forecastShutdownsWithoutACard(changes, [])
-    .filter(({ deadline }) => isShutdownMonth(deadline) && shutdownDateEnd(deadline) >= today)
+    .filter(({ record, deadline }) => statedShutdownWindowOf(record) !== null || (isShutdownMonth(deadline) && shutdownDateEnd(deadline) >= today))
     .map(({ record, deadline }) => ({ vendor: record.vendor, category: record.category, date: deadline,
       sentence: record.summary, sourceUrl: record.source_url, statedIn: "record", record }));
 }
 
 function deadlinesOurTextStates(changes: readonly DealChange[], listed: readonly DealChange[], today: string): StatedDeadline[] {
-  const recordsBeforeToday = changesTheVendorMade(recordsStillInForce(changes)).filter(c => c.date <= today);
-  const stated = [...statedDeadlines(deadlineTextsOf(offers, recordsBeforeToday), listed, today), ...monthShutdownDeadlines(changes, today)];
-  const stages = forecastShutdownsWithoutACard(changes, []).flatMap(({ record, deadline }) =>
+  const recordsBeforeToday = changesTheVendorMade(recordsStillInForce(changes)).filter(c => c.date <= today && !statedShutdownWindowOf(c));
+  const stated = [...statedDeadlines(deadlineTextsOf(offers, recordsBeforeToday), listed, today), ...undatedShutdownDeadlines(changes, today)];
+  const stages = forecastShutdownsWithoutACard(changes, []).filter(({ record }) => !statedShutdownWindowOf(record)).flatMap(({ record, deadline }) =>
     shutdownDates({ deadline, stages: record.shutdown_stages }).filter(stage => stage.label && stage.date > today && stage.date < deadline)
       .map(stage => ({ vendor: record.vendor, category: record.category, date: stage.date,
         sentence: record.summary, sourceUrl: record.source_url, statedIn: "record" as const, record })));
@@ -50631,9 +50675,9 @@ function deadlinesOurTextStates(changes: readonly DealChange[], listed: readonly
 
 function vendorRecordsDatedAfter(changes: readonly DealChange[], today: string): DealChange[] {
   return changesTheVendorMade(recordsStillInForce(changes))
-    .filter(c => c.date > today)
-    .filter(record => record.change_type !== "product_deprecated" || statedShutdownMonthOf(record) === null)
-    .sort((a, b) => a.date.localeCompare(b.date));
+    .filter(c => c.date > today || statedShutdownWindowOf(c) !== null)
+    .filter(record => record.change_type !== "product_deprecated" || statedShutdownMonthOf(record) === null && statedShutdownWindowOf(record) === null)
+    .sort((a, b) => (statedShutdownWindowOf(a)?.starts_on ?? a.date).localeCompare(statedShutdownWindowOf(b)?.starts_on ?? b.date));
 }
 
 interface DeadlineLine {
@@ -50649,7 +50693,7 @@ interface DeadlineLine {
 
 function recordDeadlineLine(record: DealChange): DeadlineLine {
   return {
-    date: record.date, dateLabel: changeEntryDateLabel(record),
+    date: statedShutdownWindowOf(record)?.starts_on ?? record.date, dateLabel: changeEntryDateLabel(record),
     vendor: record.vendor,
     category: record.category,
     sentence: record.summary,
@@ -50664,7 +50708,7 @@ function statedDeadlineLine(s: StatedDeadline): DeadlineLine {
     date: s.date,
     vendor: s.vendor,
     category: s.category,
-    dateLabel: isShutdownMonth(s.date) ? shutdownMonthDateLabel(s.date) : s.date,
+    dateLabel: s.record && statedShutdownWindowOf(s.record) ? shutdownWindowLabel(statedShutdownWindowOf(s.record)!) : isShutdownMonth(s.date) ? shutdownMonthDateLabel(s.date) : s.date,
     sentence: s.sentence,
     summaryHtml: s.record
       ? changeSummaryHtml({ ...s.record, summary: s.sentence }, escHtmlServer)
@@ -50785,10 +50829,12 @@ function buildDeadlinesPage(): string {
   }
 
   const criticalCount = [...deadlines, ...stated].filter(c => {
+    if ("record" in c && c.record && statedShutdownWindowOf(c.record)) return false;
     const d = new Date(shutdownDateStart(c.date) + "T00:00:00Z").getTime();
     return Math.ceil((d - todayMs) / 86400000) <= 14;
   }).length;
   const warningCount = [...deadlines, ...stated].filter(c => {
+    if ("record" in c && c.record && statedShutdownWindowOf(c.record)) return false;
     const d = new Date(shutdownDateStart(c.date) + "T00:00:00Z").getTime();
     const diff = Math.ceil((d - todayMs) / 86400000);
     return diff > 14 && diff <= 30;
@@ -50806,9 +50852,10 @@ function buildDeadlinesPage(): string {
     summaryHtml: string;
     alternatives: readonly string[];
     guideText: string;
+    window: boolean;
   }): string {
-    const urgency = urgencyBadge(due);
-    const countdown = countdownText(due);
+    const urgency = card.window ? { label: "Upcoming", color: "#3fb950", cssClass: "urgency-upcoming" } : urgencyBadge(due);
+    const countdown = card.window ? "" : countdownText(due);
     const guide = findMigrationGuide(card.vendor, card.guideText);
     const altHtml = card.alternatives.length > 0
       ? `<div class="dl-alts"><span class="dl-alts-label">Alternatives:</span> ${card.alternatives.map(a => changeVendorLinkHtml(a)).join(", ")}</div>`
@@ -50847,6 +50894,7 @@ ${altHtml}${guideHtml}
       summaryHtml: line.summaryHtml,
       alternatives: line.citedRecord?.alternatives ?? [],
       guideText: line.sentence,
+      window: !!line.citedRecord && statedShutdownWindowOf(line.citedRecord) !== null,
     }))
     .join("\n");
 
@@ -50878,7 +50926,7 @@ ${altHtml}${guideHtml}
         "@type": "NewsArticle",
         headline: item.headline,
         description: item.description,
-        datePublished: item.entry.date,
+        ...("record" in item.entry && item.entry.record && statedShutdownWindowOf(item.entry.record) ? {} : { datePublished: item.entry.date }),
         ...changeVendorUrlField(item.entry.vendor),
         publisher: { "@type": "Organization", name: "AgentDeals", url: BASE_URL },
       },
@@ -52481,8 +52529,8 @@ function buildTrendsPage(slug: string): string | null {
   const t = trendEmoji[direction];
 
   const asOf = new Date().toISOString().slice(0, 10);
-  const announced = catTracked.filter(c => c.date > asOf);
-  const history = catTracked.filter(c => c.date <= asOf);
+  const announced = catTracked.filter(c => hasNotTakenEffect(c, asOf));
+  const history = catTracked.filter(c => !hasNotTakenEffect(c, asOf));
   const notCounted = catChanges.length - catTracked.length;
 
   const typeBreakdown = new Map<string, number>();
@@ -52522,9 +52570,11 @@ function buildTrendsPage(slug: string): string | null {
   <div class="section">
     <h2>${ANNOUNCED_HEADING}</h2>
     ${datedSectionNoticeHtml(
-      announcedIntro(announced.length, asOf),
+      announced.some(c => statedShutdownWindowOf(c))
+        ? `These announced changes have not taken effect. Dated changes join the timeline on their effective date; a window with no day stays here until a dated record replaces it.`
+        : announcedIntro(announced.length, asOf),
       [
-        { when: "On its own date a record here joins", text: "the Pricing Change Timeline, below", href: "#timeline" },
+        { when: "On its effective date a dated record here joins", text: "the Pricing Change Timeline, below", href: "#timeline" },
       ],
       escHtmlServer,
       ' class="section-desc dated-rule"',
@@ -54515,7 +54565,8 @@ const dispatchRequest = async (req: IncomingMessage, res: ServerResponse) => {
       .filter(c => !typeFilter || c.change_type === typeFilter)
       .map(c => ({
         ...c,
-        countdown_days: countdownDays(c.date),
+        ...(statedShutdownWindowOf(c) ? { date_label: shutdownWindowLabel(statedShutdownWindowOf(c)!) } : {}),
+        countdown_days: statedShutdownWindowOf(c) ? null : countdownDays(c.date),
       }));
     const statedDeadlineEntries = deadlinesOurTextStates(allChanges, listed, today)
       .filter(s => !typeFilter || s.record?.change_type === typeFilter)
@@ -54527,10 +54578,11 @@ const dispatchRequest = async (req: IncomingMessage, res: ServerResponse) => {
         source_url: s.sourceUrl,
         stated_in: s.record ? "record" : "listing",
         ...(s.record ? { change_type: s.record.change_type, record_date: s.record.date } : {}),
-        countdown_days: isShutdownMonth(s.date) ? null : countdownDays(s.date),
+        ...(s.record && statedShutdownWindowOf(s.record) ? { shutdown_window: statedShutdownWindowOf(s.record), date_label: shutdownWindowLabel(statedShutdownWindowOf(s.record)!) } : {}),
+        countdown_days: isShutdownMonth(s.date) || (s.record && statedShutdownWindowOf(s.record)) ? null : countdownDays(s.date),
       }));
     const deadlines = [...recordDeadlines, ...statedDeadlineEntries]
-      .sort((a, b) => a.date.localeCompare(b.date));
+      .sort((a, b) => (a.shutdown_window?.starts_on ?? a.date).localeCompare(b.shutdown_window?.starts_on ?? b.date));
     logRequest({ ts: new Date().toISOString(), type: "api", endpoint: "/api/deadlines", params: { type: typeFilter }, user_agent: req.headers["user-agent"] ?? "unknown", result_count: deadlines.length });
     res.writeHead(200, { "Content-Type": "application/json", "Access-Control-Allow-Origin": "*" });
     res.end(JSON.stringify(citedAt({ deadlines, count: deadlines.length }, "/deadlines")));

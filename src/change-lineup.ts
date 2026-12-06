@@ -1,5 +1,6 @@
 import { theEventNeverHappened } from "./change-resolution.js";
 import { longDate } from "./change-dates.js";
+import { statedShutdownWindowOf, type ShutdownWindow } from "./shutdown-date.js";
 import type { ChangeResolution } from "./types.js";
 
 export interface LineupClaim {
@@ -9,6 +10,7 @@ export interface LineupClaim {
   summary?: string;
   current_state?: string;
   resolution?: ChangeResolution | null;
+  shutdown_window?: ShutdownWindow | null;
 }
 
 const PRICE_TOKEN = /\$\d[\d,]*(?:\.\d+)?/g;
@@ -30,7 +32,7 @@ export function statesAPlanLineup(change: LineupClaim): boolean {
 export function supersededLineups<T extends LineupClaim>(changes: readonly T[]): Map<T, T> {
   const newestByVendor = new Map<string, T>();
   for (const change of changes) {
-    if (!statesAPlanLineup(change)) continue;
+    if (!statesAPlanLineup(change) || statedShutdownWindowOf(change)) continue;
     const held = newestByVendor.get(change.vendor);
     if (!held || change.date > held.date) newestByVendor.set(change.vendor, change);
   }
@@ -38,8 +40,8 @@ export function supersededLineups<T extends LineupClaim>(changes: readonly T[]):
   const superseded = new Map<T, T>();
   for (const change of changes) {
     if (!statesAPlanLineup(change)) continue;
-    const newest = newestByVendor.get(change.vendor)!;
-    if (newest !== change && newest.date > change.date) superseded.set(change, newest);
+    const newest = newestByVendor.get(change.vendor);
+    if (newest && newest !== change && newest.date > change.date) superseded.set(change, newest);
   }
   return superseded;
 }

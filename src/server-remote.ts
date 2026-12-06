@@ -33,6 +33,7 @@ import { conditionsBesidePublishedTerms, withConditionsAfter } from "./listing-c
 import type { RefusedReadWeHold } from "./change-refusal.js";
 import { NOT_VERIFIED, theReadConfirmedThePrice, publishedTermsEvidence, termsTheVerdictWithholds, termsWithTheReasonWeCannotConfirmThem, unconfirmedTermsFrom } from "./vendor-verdict.js";
 import { reasonWeCannotConfirmTheTerms } from "./vendor-verdict-input.js";
+import { changeResourceDateLabel } from "./change-dates.js";
 import { SINCE_DEFAULT_SENTENCE } from "./change-window.js";
 import { NAME_MATCH_SENTENCE } from "./name-match.js";
 import { LATEST_PRICING_CHANGES_DESCRIPTION, latestPricingChangesText } from "./upcoming-changes.js";
@@ -328,7 +329,7 @@ export function createServer(): McpServer {
         if (!since && !change_type && !vendor && !vendors && !categories && include_expiring === undefined && include_retracted === undefined && include_index_housekeeping === undefined) {
           const data = await fetchWeeklyDigest() as Record<string, unknown>;
           if (response_format === "concise" && Array.isArray(data.deal_changes)) {
-            const conciseDigest = { ...data, deal_changes: (data.deal_changes as Record<string, unknown>[]).map((c) => ({ vendor: c.vendor, change_type: c.change_type, date: c.date, date_source: c.date_source, date_meaning: c.date_meaning, standing: c.standing ?? "in_force", summary: c.summary, ...listingEffectFieldsOf(c) })) };
+            const conciseDigest = { ...data, deal_changes: (data.deal_changes as Record<string, unknown>[]).map((c) => ({ vendor: c.vendor, change_type: c.change_type, date: c.date, date_source: c.date_source, date_meaning: c.date_meaning, standing: c.standing ?? "in_force", summary: c.summary, ...(c.shutdown_window ? { shutdown_window: c.shutdown_window, resolution: c.resolution } : {}), ...listingEffectFieldsOf(c) })) };
             return mcpText(conciseDigest);
           }
           return mcpText(data);
@@ -350,12 +351,12 @@ export function createServer(): McpServer {
 
         if (response_format === "concise") {
           if (Array.isArray(result.changes)) {
-            result = { ...result, changes: result.changes.map((c: Record<string, unknown>) => ({ vendor: c.vendor, change_type: c.change_type, date: c.date, date_meaning: c.date_meaning, standing: c.standing ?? "in_force", summary: c.summary, ...listingEffectFieldsOf(c) })) };
+            result = { ...result, changes: result.changes.map((c: Record<string, unknown>) => ({ vendor: c.vendor, change_type: c.change_type, date: c.date, date_meaning: c.date_meaning, standing: c.standing ?? "in_force", summary: c.summary, ...(c.shutdown_window ? { shutdown_window: c.shutdown_window, resolution: c.resolution } : {}), ...listingEffectFieldsOf(c) })) };
           }
           if (Array.isArray(result.advisory)) {
             result = {
               ...result,
-              advisory: result.advisory.map((c: Record<string, unknown>) => ({ vendor: c.vendor, change_type: c.change_type, date: c.date, date_meaning: c.date_meaning, standing: c.standing ?? "in_force", summary: c.summary, ...listingEffectFieldsOf(c) })),
+              advisory: result.advisory.map((c: Record<string, unknown>) => ({ vendor: c.vendor, change_type: c.change_type, date: c.date, date_meaning: c.date_meaning, standing: c.standing ?? "in_force", summary: c.summary, ...(c.shutdown_window ? { shutdown_window: c.shutdown_window, resolution: c.resolution } : {}), ...listingEffectFieldsOf(c) })),
             };
           }
         }
@@ -726,7 +727,7 @@ Suggested monitoring cadence: run this check weekly to catch pricing changes ear
       if (vendorChanges.length > 0) {
         text += `\n## Pricing Changes\n\n`;
         for (const c of vendorChanges) {
-          text += `- **${c.date}** [${c.change_type}] ${c.summary}\n  Previous: ${c.previous_state}\n  Current: ${c.current_state}\n`;
+          text += `- **${changeResourceDateLabel(c)}** [${c.change_type}] ${c.summary}\n  Previous: ${c.previous_state}\n  Current: ${c.current_state}\n`;
         }
       }
 
@@ -754,7 +755,7 @@ Suggested monitoring cadence: run this check weekly to catch pricing changes ear
         changes: Array<{ date: string; vendor: string; change_type: string; summary: string; current_state?: string }>;
         change_census?: { tracked_pricing_changes?: number };
       };
-      const lines = data.changes.map(c => `- **${c.date}** | ${c.vendor} | ${c.change_type} | ${c.summary}`);
+      const lines = data.changes.map(c => `- **${changeResourceDateLabel(c)}** | ${c.vendor} | ${c.change_type} | ${c.summary}`);
       const tracked = data.change_census?.tracked_pricing_changes ?? trackedChanges(data.changes).length;
       const text = `# AgentDeals Pricing Changes\n\n${tracked} ${TRACKED_CHANGE_NOUN}, by the rule at ${TRACKED_CHANGE_RULE_PATH}. This list holds ${data.changes.length} entries: the tracked changes plus the ones a vendor reversed and our own index housekeeping.\n\n${lines.join("\n")}`;
       return { contents: [{ uri: "agentdeals://changes", text, mimeType: "text/plain" }] };
@@ -771,7 +772,7 @@ Suggested monitoring cadence: run this check weekly to catch pricing changes ear
     async () => {
       const data = (await fetchEveryDealChange({ since: "2020-01-01" })) as { changes: Array<{ date: string; vendor: string; change_type: string; summary: string; previous_state: string; current_state: string }> };
       const text = latestPricingChangesText(data.changes, c =>
-        `- **${c.date}** | ${c.vendor} [${c.change_type}]\n  ${c.summary}\n  Previous: ${c.previous_state}\n  Current: ${c.current_state}`
+        `- **${changeResourceDateLabel(c)}** | ${c.vendor} [${c.change_type}]\n  ${c.summary}\n  Previous: ${c.previous_state}\n  Current: ${c.current_state}`
       );
       return { contents: [{ uri: "agentdeals://changes/latest", text, mimeType: "text/plain" }] };
     }
@@ -843,7 +844,7 @@ Suggested monitoring cadence: run this check weekly to catch pricing changes ear
         if (relatedChanges.length > 0) {
           text += `\n## Related Pricing Changes\n\n`;
           for (const c of relatedChanges.slice(0, 5)) {
-            text += `- **${c.date}** | ${c.vendor} [${c.change_type}] ${c.summary}\n`;
+            text += `- **${changeResourceDateLabel(c)}** | ${c.vendor} [${c.change_type}] ${c.summary}\n`;
           }
         }
       } catch {

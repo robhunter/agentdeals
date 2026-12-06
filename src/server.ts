@@ -5,7 +5,7 @@ import { SINCE_DEFAULT_SENTENCE } from "./change-window.js";
 import { NAME_MATCH_SENTENCE } from "./name-match.js";
 import { gateDisclosureFor } from "./gate-disclosure.js";
 import { standingOf, INCLUDE_RETRACTED_ACCEPTS } from "./change-resolution.js";
-import { dateMeaningOf } from "./change-dates.js";
+import { changeResourceDateLabel, dateMeaningOf } from "./change-dates.js";
 import { listingEffectOf } from "./product-deprecation.js";
 import { changeCountPhrase, trackedChanges, INCLUDE_INDEX_HOUSEKEEPING_ACCEPTS, TRACKED_CHANGE_RULE_PATH } from "./change-census.js";
 import { toSlug, vendorSlugMap, resolveVendorSlug } from "./vendor-slug.js";
@@ -69,7 +69,7 @@ function termsWithTheirConditions(offer: Offer, terms: string, allChanges: reado
 }
 
 function toConciseDealChange(change: DealChange) {
-  return { vendor: change.vendor, change_type: change.change_type, date: change.date, date_source: change.date_source, date_meaning: dateMeaningOf(change), standing: standingOf(change), summary: change.summary, ...listingEffectOf(change) };
+  return { vendor: change.vendor, change_type: change.change_type, date: change.date, date_source: change.date_source, date_meaning: dateMeaningOf(change), standing: standingOf(change), summary: change.summary, ...(change.shutdown_window ? { shutdown_window: change.shutdown_window, resolution: change.resolution } : {}), ...listingEffectOf(change) };
 }
 
 export function createServer(getSessionId?: () => string | undefined, getClientName?: () => string | undefined): McpServer {
@@ -849,7 +849,7 @@ Suggested monitoring cadence: run this check weekly to catch pricing changes ear
       if (changes.length > 0) {
         text += `\n## Pricing Changes\n\n`;
         for (const c of changes) {
-          text += `- **${c.date}** [${c.change_type}] ${c.summary}\n  Previous: ${c.previous_state}\n  Current: ${c.current_state}\n`;
+          text += `- **${changeResourceDateLabel(c)}** [${c.change_type}] ${c.summary}\n  Previous: ${c.previous_state}\n  Current: ${c.current_state}\n`;
         }
       }
 
@@ -876,7 +876,7 @@ Suggested monitoring cadence: run this check weekly to catch pricing changes ear
       const changes = loadDealChanges();
       const sorted = [...changes].sort((a, b) => b.date.localeCompare(a.date));
       const lines = sorted.map(c =>
-        `- **${c.date}** | ${c.vendor} | ${c.change_type} | ${c.summary}`
+        `- **${changeResourceDateLabel(c)}** | ${c.vendor} | ${c.change_type} | ${c.summary}`
       );
       const text = `# AgentDeals Pricing Changes\n\n${changeCountPhrase("tracked", changes)}, by the rule at ${TRACKED_CHANGE_RULE_PATH}. This list holds ${changes.length} entries: the tracked changes plus the records we have withdrawn, the ones a vendor reversed, and our own index housekeeping.\n\n${lines.join("\n")}`;
       return { contents: [{ uri: "agentdeals://changes", text, mimeType: "text/plain" }] };
@@ -894,7 +894,7 @@ Suggested monitoring cadence: run this check weekly to catch pricing changes ear
       const changes = loadDealChanges();
       const newestFirst = [...changes].sort((a, b) => b.date.localeCompare(a.date));
       const text = latestPricingChangesText(newestFirst, c =>
-        `- **${c.date}** | ${c.vendor} [${c.change_type}]\n  ${c.summary}\n  Previous: ${c.previous_state}\n  Current: ${c.current_state}`
+        `- **${changeResourceDateLabel(c)}** | ${c.vendor} [${c.change_type}]\n  ${c.summary}\n  Previous: ${c.previous_state}\n  Current: ${c.current_state}`
       );
       return { contents: [{ uri: "agentdeals://changes/latest", text, mimeType: "text/plain" }] };
     }
@@ -968,7 +968,7 @@ Suggested monitoring cadence: run this check weekly to catch pricing changes ear
       if (relatedChanges.length > 0) {
         text += `\n## Related Pricing Changes\n\n`;
         for (const c of relatedChanges.slice(0, 5)) {
-          text += `- **${c.date}** | ${c.vendor} [${c.change_type}] ${c.summary}\n`;
+          text += `- **${changeResourceDateLabel(c)}** | ${c.vendor} [${c.change_type}] ${c.summary}\n`;
         }
       }
 

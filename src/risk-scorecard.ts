@@ -3,6 +3,7 @@ import { PRODUCT_DEPRECATED, deprecationTouchesTheListing } from "./product-depr
 import { isACorrectionToOurOwnRecord, isNoLongerInForce } from "./change-resolution.js";
 import { isIndexHousekeeping } from "./change-census.js";
 import { newestChangeInEffect } from "./change-dates.js";
+import { statedShutdownWindowOf } from "./shutdown-date.js";
 import { tierRecordsAFreeTier } from "./free-tier-record.js";
 
 export { INDEX_SWEEP_STATE } from "./change-census.js";
@@ -41,6 +42,7 @@ export const NOT_EVIDENCE_LABELS: Record<NotEvidenceReason, string> = {
 
 type GradableChange = Pick<DealChange, "vendor" | "date" | "change_type" | "summary" | "current_state"> & {
   resolution?: DealChange["resolution"];
+  shutdown_window?: DealChange["shutdown_window"];
 };
 
 export function changeLogNamesFor(entry: RiskEntry): string[] {
@@ -73,12 +75,16 @@ export function recordsFor<T extends GradableChange>(entry: RiskEntry, changes: 
   return changes.filter(c => names.has(c.vendor));
 }
 
+export function windowedRecordsFor<T extends GradableChange>(entry: RiskEntry, changes: readonly T[]): T[] {
+  return recordsFor(entry, changes).filter(c => statedShutdownWindowOf(c) !== null);
+}
+
 export function trackedSinceGrading<T extends GradableChange>(
   entry: RiskEntry,
   changes: readonly T[],
 ): TrackedRecord<T>[] {
   return recordsFor(entry, changes)
-    .filter(c => c.date > entry.graded)
+    .filter(c => !statedShutdownWindowOf(c) && c.date > entry.graded)
     .sort((a, b) => a.date.localeCompare(b.date))
     .map(change => ({ change, negative: assertsANegative(change), notEvidence: whyNotEvidence(change) }));
 }
@@ -218,7 +224,7 @@ function recordsTypedAsLastChange<T extends GradableChange>(entry: RiskEntry, ch
 }
 
 function countedByTheScorecard(change: GradableChange): boolean {
-  return whyNotEvidence(change) === null && !isACorrectionToOurOwnRecord(change);
+  return !statedShutdownWindowOf(change) && whyNotEvidence(change) === null && !isACorrectionToOurOwnRecord(change);
 }
 
 function typedLastChangeIsNotCounted(entry: RiskEntry, changes: readonly GradableChange[]): boolean {

@@ -8,6 +8,7 @@ import { conditionsField } from "./conditions-field.js";
 import { partitionRoleCandidates, MEMBERSHIP_GATE_RULES } from "./product-role.js";
 import { supersededTermsRecordFor, type SupersededTermsRecord } from "./superseded-description.js";
 import { freeTierCoverageTotal, reasonNotPricedAtZero } from "./costs.js";
+import { changeResourceDateLabel } from "./change-dates.js";
 
 export interface StackCandidate {
   vendor: string;
@@ -215,7 +216,7 @@ function buildRiskWarnings(roles: StackRole[]): string[] {
         warnings.push(`${c.vendor} (${role.role}): ${d.reason}`);
       }
       for (const disclosure of c.disclosures) {
-        warnings.push(`${c.vendor} (${role.role}): ${disclosure.date} — ${disclosure.summary} (recorded; does not affect rank)`);
+        warnings.push(`${c.vendor} (${role.role}): ${disclosure.shutdown_window ? changeResourceDateLabel(disclosure) : disclosure.date} — ${disclosure.summary} (recorded; does not affect rank)`);
       }
     }
   }
