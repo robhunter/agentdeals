@@ -948,13 +948,13 @@
       "vendor": "Axiom",
       "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-09-30 (states_no_difference) stated the same 5 figures, so the page showed these terms before the date this record gives",
-      "summary": "The Personal plan's free allowance now includes 500 GB/mo data loading compute, 10 GB-hours query compute, 25 GB storage, and 30-day retention, but the stored description's other details (2 datasets, 1 user, 256 fields/dataset, 3 monitors, Email/Discord notifiers only) are no longer stated; the page now lists 'Soft limits' for datasets/fields/query concurrency and says alerting is included, and it no longer mentions a 1-user cap or notifier restrictions.",
+      "detail": "the reading of this page refused on 2026-11-12 (repeats_a_refused_reading) stated the same 5 figures, so the page showed these terms before the date this record gives",
+      "summary": "The Personal plan's free allowance now includes 500 GB/mo data loading compute, 10 GB-hours query compute, and 25 GB storage with 30-day retention, but the stored description's other specifics (2 datasets, 1 user, 256 fields/dataset, 3 monitors, Email/Discord notifiers only) are no longer stated; the page now lists 'Soft limits' for datasets/fields/query concurrency and says alerting is included, and no longer mentions a 1-user cap or notifier restrictions.",
       "previous_state": "Observability platform — 500 GB ingest/month, 25 GB storage, 30-day retention, 2 datasets, 1 user, 10 GB-hrs/mo query compute, 256 fields/dataset, 3 monitors, Email/Discord notifiers only",
       "current_state": "Personal is $0/month permanent, no credit card required, with 500 GB/mo data loading compute, 10 GB-hours query compute, 25 GB storage, 30-day retention, full APL access, all integrations, community support, alerting included, and soft limits (can be lifted on request) for datasets/fields per dataset/query concurrency.",
       "source_url": "https://axiom.co/pricing",
       "category": "Monitoring",
-      "refused_date": "2026-11-12"
+      "refused_date": "2026-12-06"
     },
     {
       "vendor": "Axiom",
@@ -1003,6 +1003,18 @@
       "source_url": "https://basecamp.com/personal",
       "category": "Project Management",
       "refused_date": "2026-11-12"
+    },
+    {
+      "vendor": "Basecamp",
+      "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-12 (repeats_a_refused_claim) stated the same 3 figures, so the page showed these terms before the date this record gives",
+      "summary": "The free plan now allows only 3 users instead of 5, and the free tier is described as 'Basecamp Personal' with one project and 1 GB storage.",
+      "previous_state": "To-do lists, milestone management, forum-like messaging, file sharing, and time tracking — Free plan includes 1 project, 1 GB of storage space, and a maximum of 5 users.",
+      "current_state": "One project, free forever. Invite up to 3 people. 1 GB storage space. 3 users max.",
+      "source_url": "https://basecamp.com/personal",
+      "category": "Project Management",
+      "refused_date": "2026-12-06"
     },
     {
       "vendor": "Basecamp",
@@ -1732,6 +1744,18 @@
       "category": "Error Tracking",
       "refused_date": "2026-09-15",
       "collided_with": "CatchJS.com|limits_reduced|2026-09-01|https://catchjs.com/"
+    },
+    {
+      "vendor": "cDox",
+      "change_type": "pricing_restructured",
+      "reason": "confirmed_unchanged",
+      "detail": "The stored description already said the free plan includes 150 pages and sheets; the report only restates that as 150 documents and adds plan details the stored description never claimed.",
+      "summary": "The Free plan now includes 150 documents (pages, sheets, slides) rather than 150 pages and sheets; the page also lists a Pro plan at CAD $8/month or $49 first year, and a Team plan at $150/month for up to 20 people.",
+      "previous_state": "Private document editor hosted in Canada. Write, format, collaborate, and publish documents with clean public links. Data is never used for AI training. Free plan includes 150 pages and sheets and unlimited public links.",
+      "current_state": "Free plan costs $0 and includes 150 documents, unlimited public links, unlimited sharing and shared folders, real-time collaboration, sync across all devices, export to PDF/Word/Excel/PowerPoint/Markdown/CSV, dark mode, no AI training on content, API access at 100 req/min, and support up to three days. Pro is $8 per month CAD or $49 first year (then $70 a year) and adds unlimited documents, ebooks and print-ready books, guest editing, image uploads up to 1 GB, Pro templates, Pro fonts, and API access at 300 req/min. Team is $150 a month for up to 20 people on one invoice.",
+      "source_url": "https://cdox.studio/pricing",
+      "category": "Team Collaboration",
+      "refused_date": "2026-12-06"
     },
     {
       "vendor": "cDox",
@@ -4944,6 +4968,18 @@
     },
     {
       "vendor": "Gemini CLI",
+      "change_type": "free_tier_removed",
+      "reason": "confirmed_unchanged",
+      "detail": "The report restates the stored description: enterprise-only maintenance, free/Google One moved to Antigravity CLI on June 18, 2026, and not tuned for Gemini 4+ were all already stated.",
+      "summary": "The README now states Gemini CLI is maintained only for enterprise Gemini Code Assist Standard/Enterprise and Code Assist for GitHub on Google Cloud; free individual access and Google AI Pro/Ultra (Google One) moved to Antigravity CLI on June 18, 2026, and it is not tuned for Gemini 4+ models.",
+      "previous_state": "Open-source terminal AI coding agent by Google, Apache 2.0 licensed. Since 2026-06-18, Login with Google no longer works for personal accounts, according to Google's Gemini Code Assist deprecation notice. The README advertised 60 requests a minute and 1,000 a day with a personal Google account until October 16, 2026, when Google removed it. For unpaid-tier and Google One users, Google says Gemini CLI was replaced by Antigravity CLI on June 18, 2026. Google says Gemini CLI is not tuned for the Gemini 4 series and points users to Antigravity CLI for Gemini 4 models. With a Gemini API key, use counts against the Gemini API's own free tier and pricing. Google stopped selling new Gemini Code Assist Standard and Enterprise subscriptions on 2026-10-09, so a team cannot buy one now to use Gemini CLI. Subscriptions bought before then still work with Gemini CLI. Annual Gemini Code Assist Standard and Enterprise subscriptions can be renewed until 2027-01-31 and monthly ones until 2027-12-31. Google points personal users to its Antigravity products, including Antigravity CLI. Supports MCP tools, shell commands and file editing.",
+      "current_state": "README states: 'Enterprise Code Assist only: Designed for Gemini Code Assist Standard / Enterprise licenses and Code Assist for GitHub on Google Cloud (your access remains unchanged). No free tier or Google AI plans: Free individual access and Google AI Pro / Ultra (Google One) moved to Antigravity CLI on June 18, 2026.' It also states Gemini CLI is 'Not optimized for Gemini 4+' and lists Antigravity CLI as the tool for free / Google AI Pro & Ultra accounts.",
+      "source_url": "https://github.com/google-gemini/gemini-cli",
+      "category": "AI Coding",
+      "refused_date": "2026-12-06"
+    },
+    {
+      "vendor": "Gemini CLI",
       "change_type": "product_deprecated",
       "reason": "no_price_signal",
       "detail": "the page read carries no price signal — no amount, named tier or metered rate in 12019 characters, so it states no terms to have changed",
@@ -5049,6 +5085,18 @@
       "source_url": "https://gforge.com",
       "category": "Project Management",
       "refused_date": "2026-11-12"
+    },
+    {
+      "vendor": "GForge",
+      "change_type": "open_source_killed",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-12 (dangling_reference) stated the same 3 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored description says the SaaS free plan offers the first five users free and is free for Open Source Projects. The current page no longer mentions any free-for-Open-Source-Projects benefit; the SaaS plan is now described as starting at $6/user/month with the first 5 users free, and the only free offering is a self-hosted Free edition limited to 5 active users.",
+      "previous_state": "Project Management and issue Tracking toolset for complex projects with self-premises and SaaS options. SaaS free plan offers the first five users free & free for Open Source Projects.",
+      "current_state": "SaaS is priced starting at $6/user/month with the first 5 users free, public and private projects, hosted by GForge. A separate Self-Hosted Free edition supports up to 5 active users with all features included, no time limits, no credit card required.",
+      "source_url": "https://gforge.com",
+      "category": "Project Management",
+      "refused_date": "2026-12-06"
     },
     {
       "vendor": "GitBook",
@@ -6178,6 +6226,18 @@
       "refused_date": "2026-11-12"
     },
     {
+      "vendor": "HiveMQ",
+      "change_type": "product_deprecated",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-12 (confirmed_unchanged) stated the same 8 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored info describes a 'Legacy Free' HiveMQ Cloud Serverless plan being retired on 2026-12-31, but the current pricing page no longer mentions any Serverless plan or its retirement. The page now presents a self-managed Lab free tier (1 broker, 25 connections, 25 msg/sec, community support, 30-day license renewable manually) and paid Launch ($299/mo) and Run ($499/mo) self-managed plans, plus a fully-managed Starter plan from $0.34/hour + $0.80/million messages with a 15-day trial. The Serverless plan and its 2026-12-31 retirement are absent from the page.",
+      "previous_state": "HiveMQ retires the HiveMQ Cloud Serverless plan on 2026-12-31. New Serverless clusters cannot be created. Existing Serverless clusters run until 2026-12-31, after which clients cannot connect and data is deleted. The Lab license is for learning, evaluation, and small-scale testing on your own infrastructure. It is free, allows one broker deployment, requires no credit card, and supports 25 connections and 25 messages per second with community support. The license is valid for 30 days and can be renewed manually at no charge. HiveMQ Cloud Starter costs from $0.34 an hour plus $0.80 per million messages, with a 15-day trial.",
+      "current_state": "The page lists a free self-managed Lab plan (1 broker, 25 connections, 25 messages/sec, community support, 30-day license renewable manually at no charge), paid self-managed Launch ($299/month) and Run ($499/month) plans, and a fully-managed Starter plan from $0.34/hour plus $0.80 per million messages with a 15-day trial. No Serverless plan or its retirement date is mentioned.",
+      "source_url": "https://www.hivemq.com/pricing/",
+      "category": "Messaging",
+      "refused_date": "2026-12-06"
+    },
+    {
       "vendor": "holistic.dev",
       "change_type": "restriction",
       "reason": "no_price_signal",
@@ -6831,6 +6891,18 @@
       "category": "Dev Utilities",
       "refused_date": "2026-09-10",
       "collided_with": "IP Geolocation API by ipwho.org|pricing_restructured|2026-08-28|https://ipwho.org/"
+    },
+    {
+      "vendor": "IP Geolocation API by ipwho.org",
+      "change_type": "pricing_restructured",
+      "reason": "states_no_terms",
+      "detail": "every clause of the summary states absence or bookkeeping rather than a term the page carries, so it reports the reading rather than a change",
+      "summary": "The stored deal info says commercial use requires a paid plan at $2.50/mo, but the current pricing page presents the $2.50/mo Launch tier as a volume upgrade (5,000 requests/day) rather than a commercial-use license, and the free tier is described only as 'Perfect for testing' with no mention of commercial-use restrictions or non-profit/side-project eligibility.",
+      "previous_state": "IP geolocation API. Free forever for side projects, learning and non-profits: 2,000 lookups/day, all features, 100 requests/second burst cap, no card, no support. Commercial use needs a paid plan: $2.50/mo clears you for business use. 16 global data centres.",
+      "current_state": "Free tier: 2,000 requests/day with every field included, no credit card required, described as 'Perfect for testing.' Paid tiers: Launch from $2.50/mo (5,000 requests/day), Startup from $10/mo (250,000 requests/day, email support), Enterprise from $69/mo (unlimited requests, guaranteed throughput, priority routing, dedicated account manager). The page does not state any commercial-use restriction on the free tier.",
+      "source_url": "https://ipwho.org/",
+      "category": "Dev Utilities",
+      "refused_date": "2026-12-06"
     },
     {
       "vendor": "IP Geolocation API by ipwho.org",
@@ -7533,6 +7605,18 @@
       "source_url": "https://liveblocks.io/pricing",
       "category": "Team Collaboration",
       "refused_date": "2026-11-12"
+    },
+    {
+      "vendor": "Liveblocks",
+      "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-12 (repeats_a_refused_claim) stated the same 9 figures, so the page showed these terms before the date this record gives",
+      "summary": "Free tier monthly active rooms dropped from unlimited to 500, and realtime data storage updates are now capped at 3M included (previously not mentioned as a limit).",
+      "previous_state": "Real-time collaboration infrastructure — Free tier includes: Unlimited MAU, Unlimited monthly active rooms, 3,000 realtime collaboration minutes, 200 comments, 1 GB realtime data storage, 512 MB file storage, 3 dashboard seats, 10 projects.",
+      "current_state": "Free plan: Unlimited monthly active users, 500 monthly active rooms, 10 simultaneous connections per room, 3,000 realtime collaboration minutes, 1 GB realtime data stored, 3M realtime data storage updates, 200 comments created, 512 MB file storage, 3 dashboard seats, 10 projects.",
+      "source_url": "https://liveblocks.io/pricing",
+      "category": "Team Collaboration",
+      "refused_date": "2026-12-06"
     },
     {
       "vendor": "Liveblocks",
@@ -9075,15 +9159,15 @@
     },
     {
       "vendor": "Ninja Outreach",
-      "change_type": "product_deprecated",
+      "change_type": "rebranded",
       "reason": "page_does_not_name_vendor",
       "detail": "the page read never names Ninja Outreach and is not served from its domain, so any terms on it belong to somebody else",
-      "summary": "The cited source now redirects to Lime Connect's blog, which contains no mention of Ninja Outreach or any free tier; the page is a Lime Connect (formerly Userlike) marketing/blog page with no Ninja Outreach product or plan information.",
+      "summary": "The stored deal info describes Ninja Outreach, but the current page is for Lime Connect (formerly Userlike) and contains no mention of Ninja Outreach or any Blogger plan. The page shows a rebranded product with a Free Trial and paid platform tiers, not the retired Ninja Outreach offer.",
       "previous_state": "There is no free tier: ninjaoutreach.com no longer serves the product. Checked 2026-09-06, the domain resolves to Cloudflare and returned 522 on three consecutive requests, so the origin is unreachable; the Internet Archive's most recent capture of the site is 2025-09-10. The cited source, userlike.com/en/blog/startup-deals, now redirects to connect.lime-technologies.com/en/blog/ after Userlike's rebrand to Lime Technologies, and the destination does not name Ninja Outreach. The former offer was a 20% lifetime discount on the Blogger plan, which was a discount and not a free tier.",
-      "current_state": "The page is Lime Connect's blog and product marketing page (Userlike rebranded to Lime Connect); it lists Lime Connect products (Connect AI, Message Center, Voice Agents, Workflows, Live Chat & Messaging) and blog articles, with no mention of Ninja Outreach or any Ninja Outreach plan or free tier.",
+      "current_state": "The page is for Lime Connect (Userlike) and lists products, solutions, pricing, resources, and a Free Trial, but does not mention Ninja Outreach or a Blogger plan.",
       "source_url": "https://www.userlike.com/en/blog/startup-deals",
       "category": "Logging",
-      "refused_date": "2026-11-28"
+      "refused_date": "2026-12-06"
     },
     {
       "vendor": "nitropack.io",
@@ -11918,6 +12002,18 @@
       "category": "Design",
       "refused_date": "2026-09-11",
       "collided_with": "Shadcn Studio|pricing_model_change|2026-08-28|https://shadcnstudio.com/theme-editor"
+    },
+    {
+      "vendor": "Shake",
+      "change_type": "limits_increased",
+      "reason": "states_no_difference",
+      "detail": "limits_increased claimed, summary asserts the page matches what we stored, and the two states carry the same quantities",
+      "summary": "The Free plan still exists at $0 forever, but the pricing page now lists the Free plan as including 'All features' (AI debugging, MCP server, limited integrations) and adds many previously paid-only features (Ticket rules, Custom forms, Live chat, Custom SDK UI, Data obfuscation, Screen recording, Export data, Integration payload control, REST API, Direct Slack channel). The stored description said the Free plan had 'limited integrations' and did not mention these additional features.",
+      "previous_state": "In-app bug reporting and feedback tool for mobile apps — The Free plan is $0 forever and includes 20 bug reports per month, unlimited crash reports, unlimited app users, limited integrations, 3 team seats, 1 app on the dashboard, 10,000 app installs, 1 month data retention, 1,000 logs in activity history, AI debugging, MCP server access, and access to the Slack community.",
+      "current_state": "Free plan is $0 forever and includes 20 bug reports per month, unlimited crash reports, unlimited app users, limited integrations, 1 app on Dashboard, 3 team members, 10,000 app installs, 1 month data retention, 1,000 logs in Activity history, AI debugging, MCP server, Slack community, plus Ticket rules, Custom forms, Live chat, Custom SDK UI, Data obfuscation, Screen recording, Export data, Integration payload control, REST API, and Direct Slack channel.",
+      "source_url": "https://www.shakebugs.com/pricing",
+      "category": "Mobile Development",
+      "refused_date": "2026-12-06"
     },
     {
       "vendor": "Shake",

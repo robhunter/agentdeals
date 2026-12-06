@@ -234,6 +234,54 @@
       "detected_by": "reverify-ai",
       "recorded_date": "2026-12-04",
       "restatement": []
+    },
+    {
+      "proposal_id": "2026-12-06/cognee/limits_increased",
+      "proposed_on": "2026-12-06",
+      "vendor": "Cognee",
+      "change_type": "limits_increased",
+      "date": "2026-12-06",
+      "date_source": "discovered",
+      "summary": "Cognee Cloud's free Standard plan now includes 100M tokens (up from the stored 1M/10M) and overage is $0.10 per 1M tokens (down from $1.00 per 1M); the page no longer states 'Free forever' or that tokens don't renew.",
+      "tier": "Standard",
+      "tier_direction": "widened",
+      "previous_state": "Open-source memory engine that turns documents and data into a knowledge graph agents can query. Cognee Cloud's Free plan is $0/month, labelled \"Free forever\", with no card required: 1 workspace, unlimited users and API calls, and 1M tokens included (Cognee's billing docs say 10M). Cognee does not say the tokens renew; when the balance runs out, uploads, graph processing and search are refused. Tokens beyond it cost $1.00 per 1M on every plan, and Standard adds workspaces at $5 a month each. The open-source engine (Apache 2.0) is free to self-host.",
+      "current_state": "Standard is $0/month with 100M tokens included, no card required, plus $0.10 per 1M tokens; 1 workspace included with more at $5 each per month; unlimited users & API calls; agentic integrations (Claude Code, Codex, MCP); data source integrations (Slack, Notion, Linear, Microsoft and Google); answer provenance; scoped agent keys (read-only and write); Trust Center; in-app support.",
+      "impact": "medium",
+      "source_url": "https://www.cognee.ai/pricing",
+      "category": "AI / ML",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-06",
+      "restatement": []
+    },
+    {
+      "proposal_id": "2026-12-06/airtop/record_corrected",
+      "proposed_on": "2026-12-06",
+      "vendor": "Airtop",
+      "change_type": "record_corrected",
+      "date": "2026-12-06",
+      "date_source": "discovered",
+      "summary": "The Free plan's one-time sign-up bonus is now stated as 10,000 credits on the pricing page. The Free plan itself still exists with 1,000 monthly credits, 3 simultaneous sessions, and 1 deployed agent.",
+      "tier": "Free",
+      "tier_direction": "unchanged",
+      "previous_state": "Cloud browsers that AI agents control in plain language. The Free plan gives 1,000 credits a month, which reset and do not roll over; new accounts also get a sign-up bonus for their first billing cycle only (10,000 credits on the pricing page, 30,000 in Airtop's billing help). Free allows 3 simultaneous sessions and 1 deployed agent, with no integrated proxy. Airtop does not publish what a credit buys in browser time, and more credits need a subscription. Starter is $29 a month for 30,000 credits.",
+      "current_state": "Free is $0/mo and includes 1,000 Credits, 3 simultaneous sessions, 1 deployed agent, and a 10,000 one-time credit bonus.",
+      "impact": "low",
+      "source_url": "https://www.airtop.ai/pricing",
+      "category": "Browser Automation",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-06",
+      "restatement": [
+        {
+          "url": "https://www.airtop.ai/pricing",
+          "refused": "reading_drops_a_figure_our_source_check_found",
+          "figures": [
+            "$ 29"
+          ]
+        }
+      ]
     }
   ],
   "dropped": [

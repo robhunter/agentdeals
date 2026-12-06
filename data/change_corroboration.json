@@ -1,26 +1,37 @@
 {
   "held": [
     {
-      "vendor": "IP Geolocation API by ipwho.org",
-      "change_type": "restriction",
+      "vendor": "Corgea",
+      "change_type": "limits_reduced",
       "impact": "medium",
-      "summary": "From $2.50/mo' (5,000 requests/day) rather than a $2.50/mo plan that clears business use. The free tier's stated purpose/terms have shifted.",
-      "previous_state": "IP geolocation API. Free forever for side projects, learning and non-profits: 2,000 lookups/day, all features, 100 requests/second burst cap, no card, no support. Commercial use needs a paid plan: $2.50/mo clears you for business use. 16 global data centres.",
-      "current_state": "Free tier: 'Perfect for testing. No credit card required. 2,000 requests/day with every field included.' Paid plans listed: Launch — from $2.50/mo (5,000 requests/day), Startup — from $10/mo (250,000 requests/day, every field, no gating, email support), Enterprise — from $69/mo (unlimited requests, guaranteed throughput & priority routing, dedicated account manager).",
-      "source_url": "https://ipwho.org/",
-      "category": "Dev Utilities",
-      "first_read_date": "2026-12-05"
+      "summary": "The Free plan still exists at $0, but the page no longer states the 10 PR scans/month or 10 SAST auto fixes limits; it now lists PR Scanning and SAST Auto fixes as Growth-plan features (with Growth autofix limits of 50), and the Free plan's feature list omits PR scanning and autofixes entirely.",
+      "previous_state": "Free autonomous security platform that finds, validates and fixes insecure code and packages across +20 languages and frameworks. Free plan for up to 2 team members and 10 repositories, with 10 PR scans a month and 10 SAST auto fixes. Features: AI SAST, Logic/Auth Scanning, Dependency Scanning, Secrets Detection, Container Scanning, IaC Scanning.",
+      "current_state": "Free is $0 for individual devs and includes AI SAST, Logic and Auth Scanning, Dependency Scanning, Secrets Detection, Container Scanning, and IaC Scanning, for up to 2 team members and 10 repositories. PR Scanning and SAST Auto fixes are listed under Growth ($39/dev/month), not Free.",
+      "source_url": "https://corgea.com/pricing/",
+      "category": "Security",
+      "first_read_date": "2026-12-06"
     },
     {
-      "vendor": "MailerSend.com",
+      "vendor": "Logo.dev",
       "change_type": "restriction",
-      "impact": "low",
-      "summary": "The free plan now lists 500 emails/month and 10 email verification credits.",
-      "previous_state": "Email API and SMTP. Free plan: 500 emails/month, at most 100 a day, for transactional email.",
-      "current_state": "Free plan: 500 emails /month, 10 email verification credits, Email threads support, Drag & Drop email builder.",
-      "source_url": "https://www.mailersend.com",
-      "category": "Email",
-      "first_read_date": "2026-12-05"
+      "impact": "medium",
+      "summary": "The Community free plan now has a hard Logo CDN request limit of 500,000 per month and requires attribution for commercial projects. Paid plan pricing also differs: Startup is shown at $33/mo billed yearly (vs $50/mo or $400/yr) and Pro at $150/mo billed yearly (vs $180/mo or $1,800/yr).",
+      "previous_state": "500K Logo CDN requests a month and $5 of API credits a month for the Brand API and the Logo.dev MCP. Logo images from img.logo.dev count as Logo CDN requests. One credit is 1 cent. A Brand API request costs 5 credits. No credit card is needed. The free plan allows 100 API requests per minute. Paid plans include Startup at $50 a month or $400 a year and Pro at $180 a month or $1,800 a year.",
+      "current_state": "Community is free with 500K Logo CDN requests, $5 API credits, API/MCP access, a hard Logo CDN request limit, attribution required, and community support. Logo CDN requests are limited to 500 per account and 100 per IP per minute. API requests are limited to 100 per minute, search requests to 500 per minute, and 5 concurrent API requests. Webhooks are not included. No attribution required is not included.",
+      "source_url": "https://www.logo.dev/pricing",
+      "category": "Design",
+      "first_read_date": "2026-12-06"
+    },
+    {
+      "vendor": "Stoplight",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The plan cards present Basic as the entry-level paid plan at $44/month (annual) or $56/month (monthly) with a 14-day free trial, and the page's call-to-action is 'Try Stoplight for Free' rather than a permanent free tier.",
+      "previous_state": "API design and documentation platform — free tier: 1 user, 1 project. Includes OpenAPI visual designer, API editor, interactive docs, API console, code generation, Git sync, automatic SSL",
+      "current_state": "The comparison table lists a Free plan with 1 user included, maximum projects 1, and features such as API editor, OpenAPI/JSON schema visual designer, interactive API docs, API console (try it out), code generation, Git sync, and automatic SSL marked as available. The plan cards above the table present Basic ($44/month billed annually, $56/month billed monthly, first 3 users free, 14-day free trial), Startup, Pro Team, and Enterprise, and the page offers 'Try Stoplight for Free' and 'Get Started for Free'.",
+      "source_url": "https://stoplight.io/pricing",
+      "category": "API Development",
+      "first_read_date": "2026-12-06"
     }
   ],
   "resolved": [
@@ -4241,6 +4252,30 @@
       "outcome": "contradicted",
       "detail": "a reading on 2026-12-04 read a change the gate refused as states_no_difference",
       "resolved_date": "2026-12-04"
+    },
+    {
+      "vendor": "IP Geolocation API by ipwho.org",
+      "change_type": "restriction",
+      "impact": "medium",
+      "summary": "From $2.50/mo' (5,000 requests/day) rather than a $2.50/mo plan that clears business use. The free tier's stated purpose/terms have shifted.",
+      "previous_state": "IP geolocation API. Free forever for side projects, learning and non-profits: 2,000 lookups/day, all features, 100 requests/second burst cap, no card, no support. Commercial use needs a paid plan: $2.50/mo clears you for business use. 16 global data centres.",
+      "source_url": "https://ipwho.org/",
+      "first_read_date": "2026-12-05",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-06 read a change the gate refused as states_no_terms",
+      "resolved_date": "2026-12-06"
+    },
+    {
+      "vendor": "MailerSend.com",
+      "change_type": "restriction",
+      "impact": "low",
+      "summary": "The free plan now lists 500 emails/month and 10 email verification credits.",
+      "previous_state": "Email API and SMTP. Free plan: 500 emails/month, at most 100 a day, for transactional email.",
+      "source_url": "https://www.mailersend.com",
+      "first_read_date": "2026-12-05",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-06 read the page as unchanged",
+      "resolved_date": "2026-12-06"
     }
   ]
 }
