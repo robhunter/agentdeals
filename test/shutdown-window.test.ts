@@ -1,6 +1,7 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
 import { statedShutdownWindowOf, shutdownWindowLabel } from "../dist/shutdown-date.js";
+import { invalidShutdownWindows } from "../dist/shutdown-window-validation.js";
 
 describe("shutdown windows", () => {
   it("keeps the stated wording and the first possible day separate", () => {
@@ -17,6 +18,15 @@ describe("shutdown windows", () => {
       assert.equal(statedShutdownWindowOf({ shutdown_window }), null);
     }
   });
+});
+
+it("rejects a window on a discovery date or a hand-written recording date", () => {
+  const window = { label: "early 2027", starts_on: "2027-01-01" };
+  const record = { date: "2026-12-31", recorded_date: "2026-12-31", shutdown_window: window };
+  const discovered = { ...record, date_source: "discovered" };
+  const typed = { ...record, date_source: "hand_written" };
+  const vendor = { ...record, date_source: "vendor_page" };
+  assert.deepEqual(invalidShutdownWindows([discovered, typed, vendor]), [discovered, typed]);
 });
 
 import { shutdownDateOf, recordedBeforeItHappened } from "../dist/forecast-shutdowns.js";

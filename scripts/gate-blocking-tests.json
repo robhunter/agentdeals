@@ -4,7 +4,7 @@
   "tests": [
     {
       "file": "test/shutdown-window-data.test.ts",
-      "reason": "checks each stored shutdown window for the label and valid first possible day its reader needs, and names any record that would otherwise fall back to its stored date."
+      "reason": "checks each stored shutdown window for a label, a valid first possible day and event-date provenance, and names any record whose window would otherwise be lost."
     },
     {
       "file": "test/change-direction-review.test.ts",
