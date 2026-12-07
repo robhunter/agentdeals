@@ -1,37 +1,26 @@
 {
   "held": [
     {
-      "vendor": "Corgea",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The Free plan still exists at $0, but the page no longer states the 10 PR scans/month or 10 SAST auto fixes limits; it now lists PR Scanning and SAST Auto fixes as Growth-plan features (with Growth autofix limits of 50), and the Free plan's feature list omits PR scanning and autofixes entirely.",
-      "previous_state": "Free autonomous security platform that finds, validates and fixes insecure code and packages across +20 languages and frameworks. Free plan for up to 2 team members and 10 repositories, with 10 PR scans a month and 10 SAST auto fixes. Features: AI SAST, Logic/Auth Scanning, Dependency Scanning, Secrets Detection, Container Scanning, IaC Scanning.",
-      "current_state": "Free is $0 for individual devs and includes AI SAST, Logic and Auth Scanning, Dependency Scanning, Secrets Detection, Container Scanning, and IaC Scanning, for up to 2 team members and 10 repositories. PR Scanning and SAST Auto fixes are listed under Growth ($39/dev/month), not Free.",
-      "source_url": "https://corgea.com/pricing/",
-      "category": "Security",
-      "first_read_date": "2026-12-06"
-    },
-    {
-      "vendor": "Logo.dev",
-      "change_type": "restriction",
-      "impact": "medium",
-      "summary": "The Community free plan now has a hard Logo CDN request limit of 500,000 per month and requires attribution for commercial projects. Paid plan pricing also differs: Startup is shown at $33/mo billed yearly (vs $50/mo or $400/yr) and Pro at $150/mo billed yearly (vs $180/mo or $1,800/yr).",
-      "previous_state": "500K Logo CDN requests a month and $5 of API credits a month for the Brand API and the Logo.dev MCP. Logo images from img.logo.dev count as Logo CDN requests. One credit is 1 cent. A Brand API request costs 5 credits. No credit card is needed. The free plan allows 100 API requests per minute. Paid plans include Startup at $50 a month or $400 a year and Pro at $180 a month or $1,800 a year.",
-      "current_state": "Community is free with 500K Logo CDN requests, $5 API credits, API/MCP access, a hard Logo CDN request limit, attribution required, and community support. Logo CDN requests are limited to 500 per account and 100 per IP per minute. API requests are limited to 100 per minute, search requests to 500 per minute, and 5 concurrent API requests. Webhooks are not included. No attribution required is not included.",
-      "source_url": "https://www.logo.dev/pricing",
-      "category": "Design",
-      "first_read_date": "2026-12-06"
-    },
-    {
-      "vendor": "Stoplight",
+      "vendor": "Linkup",
       "change_type": "pricing_restructured",
       "impact": "medium",
-      "summary": "The plan cards present Basic as the entry-level paid plan at $44/month (annual) or $56/month (monthly) with a 14-day free trial, and the page's call-to-action is 'Try Stoplight for Free' rather than a permanent free tier.",
-      "previous_state": "API design and documentation platform — free tier: 1 user, 1 project. Includes OpenAPI visual designer, API editor, interactive docs, API console, code generation, Git sync, automatic SSL",
-      "current_state": "The comparison table lists a Free plan with 1 user included, maximum projects 1, and features such as API editor, OpenAPI/JSON schema visual designer, interactive API docs, API console (try it out), code generation, Git sync, and automatic SSL marked as available. The plan cards above the table present Basic ($44/month billed annually, $56/month billed monthly, first 3 users free, 14-day free trial), Startup, Pro Team, and Enterprise, and the page offers 'Try Stoplight for Free' and 'Get Started for Free'.",
-      "source_url": "https://stoplight.io/pricing",
-      "category": "API Development",
-      "first_read_date": "2026-12-06"
+      "summary": "The pricing page no longer states the $20 monthly credit or the 4,000 free queries tied to a professional email sign-up; it now only advertises 'Run 4,000 queries for free' with no period, and the Research/deep research price is now $0.25–$2.50 per request rather than the stored $0.05–$0.055.",
+      "previous_state": "Web search API for AI agents. Accounts created with a professional email address get $20 of credit, topped back up to $20 each month (Linkup's docs); the pricing page calls this 4,000 free queries and states no period. Linkup's app asks other sign-ups to add a card, with no charge, to unlock the credit. Rate limit: 10 queries a second per organization. Then pay as you go from a prepaid balance: search $0.005 a call ($0.006 with a sourced answer or structured output), deep search $0.05 to $0.055, fetch from $0.001. Top-ups of $1,000 or more earn 10-20% bonus credit.",
+      "current_state": "The page says 'Run 4,000 queries for free' with no stated period or credit terms. Fetch is $0.001–$0.006 per request, Search is $0.005–$0.006 per request, and Research is $0.25–$2.50 per request. SOC 2 Type II is included on all plans, ZDR is available with the Enterprise plan, and Enterprise offers custom pricing, personalized indexes, dedicated refresh rate, private environment, premium features, security/privacy, and dedicated support.",
+      "source_url": "https://www.linkup.so/pricing",
+      "category": "AI / ML",
+      "first_read_date": "2026-12-07"
+    },
+    {
+      "vendor": "Mem0",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The current page shows only Free and Custom plans, with Free now offering 10,000 adds/1,000 retrievals for the first 30 days and 50,000 adds/10,000 retrievals with your own LLM key, plus usage-based billing past limits with a custom cap.",
+      "previous_state": "Memory layer for AI agents and apps. Free plan: unlimited end users and community support. For the first 30 days Mem0 pays for the model calls, with 10,000 adds and 1,000 retrievals a month. After that, adding memories needs your own LLM key (OpenAI, Anthropic, Azure OpenAI or OpenRouter), billed by your provider; Mem0 puts its recommended models at about $3.55 to $5.34 per 1,000 adds. With a key, Free allows 50,000 adds and 10,000 retrievals a month at no charge from Mem0. Without one, stored memories stay and up to 1,000 searches a month still work, but new adds return an error. Calls past a monthly limit return an error until the next month, unless you connect a key and turn on usage-based billing with a monthly cap you set (Mem0 shows the rate when you turn it on). Mem0 Free accounts that signed up before October 26, 2026 have model calls paid by Mem0 until November 25, 2026; after that, adding memories requires their own LLM key. Starter ($19/month), Growth and Pro are no longer sold to new accounts; existing subscribers keep their plans. Graph memory, user profiles, SSO and on-prem deployment are on the Custom plan, priced by Mem0's sales team. Under Mem0's terms (2026-08-03), Free Plan users grant Mem0 a perpetual licence to their content, including to train AI models; paid plans exclude that, apart from aggregated, de-identified data. Mem0 Open-Source (Apache 2.0) can be self-hosted.",
+      "current_state": "Free plan: unlimited end users; first 30 days 10,000 adds and 1,000 retrievals per month with model calls on Mem0; with your own LLM key 50,000 adds and 10,000 retrievals per month; usage-based billing past your limits with a monthly cap you set; community support. Custom plan: unlimited end users, limits set to your volume, graph memory, user profiles, Dream, advanced analytics, private Slack support, SSO/SLA, on-prem deployment, custom integrations, audit logs.",
+      "source_url": "https://mem0.ai/pricing",
+      "category": "AI / ML",
+      "first_read_date": "2026-12-07"
     }
   ],
   "resolved": [
@@ -4276,6 +4265,42 @@
       "outcome": "contradicted",
       "detail": "a reading on 2026-12-06 read the page as unchanged",
       "resolved_date": "2026-12-06"
+    },
+    {
+      "vendor": "Corgea",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "The Free plan still exists at $0, but the page no longer states the 10 PR scans/month or 10 SAST auto fixes limits; it now lists PR Scanning and SAST Auto fixes as Growth-plan features (with Growth autofix limits of 50), and the Free plan's feature list omits PR scanning and autofixes entirely.",
+      "previous_state": "Free autonomous security platform that finds, validates and fixes insecure code and packages across +20 languages and frameworks. Free plan for up to 2 team members and 10 repositories, with 10 PR scans a month and 10 SAST auto fixes. Features: AI SAST, Logic/Auth Scanning, Dependency Scanning, Secrets Detection, Container Scanning, IaC Scanning.",
+      "source_url": "https://corgea.com/pricing/",
+      "first_read_date": "2026-12-06",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-07 read a change the gate refused as states_no_difference",
+      "resolved_date": "2026-12-07"
+    },
+    {
+      "vendor": "Logo.dev",
+      "change_type": "restriction",
+      "impact": "medium",
+      "summary": "The Community free plan now has a hard Logo CDN request limit of 500,000 per month and requires attribution for commercial projects. Paid plan pricing also differs: Startup is shown at $33/mo billed yearly (vs $50/mo or $400/yr) and Pro at $150/mo billed yearly (vs $180/mo or $1,800/yr).",
+      "previous_state": "500K Logo CDN requests a month and $5 of API credits a month for the Brand API and the Logo.dev MCP. Logo images from img.logo.dev count as Logo CDN requests. One credit is 1 cent. A Brand API request costs 5 credits. No credit card is needed. The free plan allows 100 API requests per minute. Paid plans include Startup at $50 a month or $400 a year and Pro at $180 a month or $1,800 a year.",
+      "source_url": "https://www.logo.dev/pricing",
+      "first_read_date": "2026-12-06",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-07 read it as pricing_restructured",
+      "resolved_date": "2026-12-07"
+    },
+    {
+      "vendor": "Stoplight",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The plan cards present Basic as the entry-level paid plan at $44/month (annual) or $56/month (monthly) with a 14-day free trial, and the page's call-to-action is 'Try Stoplight for Free' rather than a permanent free tier.",
+      "previous_state": "API design and documentation platform — free tier: 1 user, 1 project. Includes OpenAPI visual designer, API editor, interactive docs, API console, code generation, Git sync, automatic SSL",
+      "source_url": "https://stoplight.io/pricing",
+      "first_read_date": "2026-12-06",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-07 read it as pricing_restructured too",
+      "resolved_date": "2026-12-07"
     }
   ]
 }

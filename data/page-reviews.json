@@ -4,7 +4,7 @@
     "A": 30,
     "B": 90
   },
-  "measured_on": "2026-12-06",
+  "measured_on": "2026-12-07",
   "pages": [
     {
       "path": "/agent-payments",
@@ -804,8 +804,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 101,
-      "table_figures_from_records": 47,
+      "table_figures": 99,
+      "table_figures_from_records": 45,
       "tables": [
         {
           "label": "Free Trial Credits",
@@ -839,8 +839,8 @@
         },
         {
           "label": "Pricing Change Timeline",
-          "figures": 15,
-          "from_records": 15
+          "figures": 13,
+          "from_records": 13
         },
         {
           "label": "Upcoming Changes",
@@ -2918,8 +2918,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 107,
-      "table_figures_from_records": 72,
+      "table_figures": 103,
+      "table_figures_from_records": 68,
       "tables": [
         {
           "label": "Main Comparison Table",
@@ -2948,8 +2948,8 @@
         },
         {
           "label": "Pricing Change Timeline",
-          "figures": 17,
-          "from_records": 17
+          "figures": 13,
+          "from_records": 13
         },
         {
           "label": "Upcoming Changes",

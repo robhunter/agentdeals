@@ -1590,6 +1590,18 @@
     {
       "vendor": "Bugsink",
       "change_type": "limits_increased",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-13 (unquantified_limit) claimed the same change, limits_increased, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored free tier said 'Free for up to 5,000 errors/month, or unlimited use when self-hosted.' The page now shows a free managed plan of 15K monthly events (single user, 5K events retained) and self-hosted free with unlimited users, so the free managed limit increased from 5,000 to 15,000 events/month.",
+      "previous_state": "Error-tracking with Sentry-SDK compatability. Free for up to 5,000 errors/month, or unlimited use when self-hosted.",
+      "current_state": "Managed Self-Hosted 15K / Evaluation Free: 15K monthly events, single user, 5K events retained, chat/email alerts. Self-hosted Free: unlimited users, all features, volume based on hardware.",
+      "source_url": "https://www.bugsink.com/",
+      "category": "Error Tracking",
+      "refused_date": "2026-12-07"
+    },
+    {
+      "vendor": "Bugsink",
+      "change_type": "limits_increased",
       "reason": "unquantified_limit",
       "detail": "limits_increased claimed, but the current state names no quantity for anything the stored state measured (5,000 error)",
       "summary": "The stored free tier described 'Free for up to 5,000 errors/month, or unlimited use when self-hosted.' The page now shows a free 'Evaluation' plan with 15K monthly events, single user, and 5K events retained, while self-hosted is listed as Free with unlimited users and all features. The free hosted limit increased from 5,000 to 15,000 events/month, and self-hosting remains free.",
@@ -2680,13 +2692,13 @@
       "vendor": "CoinMarketCap",
       "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-09-30 (unquantified_limit) stated the same figure, so the page showed these terms before the date this record gives",
-      "summary": "The free tier's monthly call credits increased from 10K to 15K, and the plan is now named 'Basic Plan' rather than just 'Free'.",
+      "detail": "the reading of this page refused on 2026-11-13 (repeats_a_refused_reading) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "The free tier is now called 'Basic' and offers 15K monthly call credits instead of the stored 10K, with 50 requests per minute and commercial use.",
       "previous_state": "Provides cryptocurrency market data including the latest crypto and fiat currency exchange rates. The free tier offers 10K call credits/month.",
-      "current_state": "Basic Plan is free forever with 15K monthly call credits, 50 requests per minute, historical data, and commercial use, available by signing up for a free Developer Portal account.",
+      "current_state": "Basic Plan is free forever with 15K monthly call credits, 50 requests per minute, historical data, and commercial use.",
       "source_url": "https://coinmarketcap.com/api/",
       "category": "Payments",
-      "refused_date": "2026-11-13"
+      "refused_date": "2026-12-07"
     },
     {
       "vendor": "CoinMarketCap",
@@ -2831,6 +2843,18 @@
       "source_url": "https://www.convex.dev/plans",
       "category": "Databases",
       "refused_date": "2026-09-03"
+    },
+    {
+      "vendor": "Corgea",
+      "change_type": "limits_reduced",
+      "reason": "states_no_difference",
+      "detail": "the summary states that the page agrees with what we hold, and names no figure the stored description did not already carry",
+      "summary": "The Free plan still exists, but the stored description says it includes 10 PR scans a month and 10 SAST auto fixes, while the current pricing page lists PR Scanning and SAST Auto fixes as Growth/paid features and does not list any PR scans or SAST auto fixes under Free.",
+      "previous_state": "Free autonomous security platform that finds, validates and fixes insecure code and packages across +20 languages and frameworks. Free plan for up to 2 team members and 10 repositories, with 10 PR scans a month and 10 SAST auto fixes. Features: AI SAST, Logic/Auth Scanning, Dependency Scanning, Secrets Detection, Container Scanning, IaC Scanning.",
+      "current_state": "Free is $0 for individual devs and includes AI SAST, Logic and Auth Scanning, Dependency Scanning, Secrets Detection, Container Scanning, and IaC Scanning, for up to 2 team members and 10 repositories. PR Scanning and SAST Auto fixes are listed under Growth, not Free.",
+      "source_url": "https://corgea.com/pricing/",
+      "category": "Security",
+      "refused_date": "2026-12-07"
     },
     {
       "vendor": "Cosmic",
@@ -3234,13 +3258,13 @@
       "vendor": "CurrencyScoop",
       "change_type": "rebranded",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-23 (repeats_a_refused_reading) stated the same 2 figures, so the page showed these terms before the date this record gives",
-      "summary": "The stored deal info names the vendor 'CurrencyScoop', but the pricing page is for 'CurrencyBeacon' (HATCHSQUARE Technologies LLC). The free tier itself still exists with 5,000 requests/month, but the vendor/brand has changed.",
+      "detail": "the reading of this page refused on 2026-11-30 (repeats_a_refused_reading) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal info names the vendor CurrencyScoop, but the pricing page is for CurrencyBeacon (HATCHSQUARE Technologies LLC). The free tier itself still exists with 5,000 requests/month, but the vendor identity has changed.",
       "previous_state": "Realtime currency data API for fintech apps. The free plan includes 5,000 calls per month.",
-      "current_state": "The page is branded CurrencyBeacon and offers a Free plan at $0/month with 5,000 API requests per month, hourly updates, REST and MCP calls sharing the quota, latest/historical/conversion rates, and community support.",
+      "current_state": "Free plan at $0/month with 5,000 API requests per month, hourly updates, REST and MCP calls sharing the quota, latest/historical/conversion rates, and community support.",
       "source_url": "https://currencybeacon.com/",
       "category": "Dev Utilities",
-      "refused_date": "2026-11-30"
+      "refused_date": "2026-12-07"
     },
     {
       "vendor": "Cursor",
@@ -6275,15 +6299,15 @@
     },
     {
       "vendor": "Hotjar",
-      "change_type": "limits_increased",
+      "change_type": "rebranded",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-09-30 (confirmed_unchanged) stated the same figure, so the page showed these terms before the date this record gives",
-      "summary": "Hotjar has been rebranded to Contentsquare. The free plan still exists and offers 200k sessions per month, heatmaps, session replay, surveys, error monitoring, funnels, and 10+ integrations. However, the free plan now offers 200k sessions *per month* instead of 35 sessions *per day* as previously stated.",
+      "detail": "the reading of this page refused on 2026-11-13 (repeats_a_refused_claim) stated the same 3 figures, so the page showed these terms before the date this record gives",
+      "summary": "Hotjar has been rebranded/merged into Contentsquare; the free plan is now Contentsquare Free with 200k sessions/month, and it is no longer possible to create a new Hotjar account.",
       "previous_state": "Website Analytics and Reports — The Contentsquare Free plan includes 200k sessions per month, heatmaps, session replay, surveys, error monitoring, funnels, and 10+ integrations. It also includes a 15-day trial of the Growth plan.",
-      "current_state": "Capture up to 200k sessions per month. Get attention maps, funnels, and error monitoring. Connect your favorite AI assistant (MCP).",
+      "current_state": "Contentsquare Free includes 200k sessions per month, heatmaps, session replay, surveys, error monitoring, funnels, and 10+ integrations, plus a 15-day trial of the Growth plan; new users sign up on Contentsquare, not Hotjar.",
       "source_url": "https://hotjar.com",
       "category": "Analytics",
-      "refused_date": "2026-10-23"
+      "refused_date": "2026-12-07"
     },
     {
       "vendor": "Hotjar",
@@ -6725,13 +6749,13 @@
       "vendor": "Imitate Email",
       "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-09-30 (measures_no_change) stated the same figure, so the page showed these terms before the date this record gives",
-      "summary": "The free tier now offers 450 test emails a month, instead of 15 emails a day.",
+      "detail": "the reading of this page refused on 2026-10-23 (repeats_a_refused_reading) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "The free tier's email allowance changed from 15 emails a day forever to 450 test emails a month, free forever.",
       "previous_state": "Sandbox Email Server for testing email functionality across build/qa and ci/cd. Free accounts get 15 emails a day forever.",
-      "current_state": "Get started with 450 test emails a month, free forever",
+      "current_state": "Free accounts get 450 test emails a month, free forever.",
       "source_url": "https://imitate.email",
       "category": "Email",
-      "refused_date": "2026-10-23"
+      "refused_date": "2026-12-07"
     },
     {
       "vendor": "incidenthub.cloud",
@@ -7512,6 +7536,18 @@
     {
       "vendor": "Letta",
       "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-13 (restates_stored_quantities) stated the same 3 figures, so the page showed these terms before the date this record gives",
+      "summary": "The Free plan no longer includes limited use of Letta Auto or a limited number of LLM requests on rotating free models; the page now says the Free plan has no included model usage and requires bringing your own API keys/external coding plan or purchasing credits. Pro now includes $20/month in credits and 50 MiB storage per memory repository, and Teams Pro is $20/seat/month.",
+      "previous_state": "Stateful AI agents that keep their memory across sessions. The Free plan is $0/month for the Letta app, CLI and web app: up to 3 stateful agents, 5 MiB of storage per memory repository, limited use of Letta Auto, a limited number of LLM requests on rotating free models, and your own model API keys or coding plans. Free is a Personal Plan; API-key access to the Letta API is sold as a Developer Plan, the API Plan at $20/month plus $0.10 per active agent a month and pay-as-you-go model usage. Pro is $20/month for up to 20 stateful agents. The Letta agent harness is open source (Apache 2.0) and runs on your own infrastructure with no Letta account.",
+      "current_state": "Free is $0/month with up to 3 stateful agents, 5 MiB of storage per memory repository, bring your own API keys and external coding plans, and the ability to purchase credits for Letta-hosted models and cloud sandboxes. The Free plan has no included model usage.",
+      "source_url": "https://docs.letta.com/pricing",
+      "category": "AI / ML",
+      "refused_date": "2026-12-07"
+    },
+    {
+      "vendor": "Letta",
+      "change_type": "limits_reduced",
       "reason": "restates_stored_quantities",
       "detail": "narrowing claimed, and every quantity the current state names is one the stored description already held at the same value (0 currency/mo, 3 stateful, 5 MIB storage), and drops 5 the stored description carried",
       "summary": "The Free plan no longer includes limited use of Letta Auto or a limited number of LLM requests on rotating free models; the page now says the Free plan has no included model usage and requires bringing your own API keys/external coding plan or purchasing credits.",
@@ -7568,6 +7604,18 @@
       "source_url": "https://lingohub.com/",
       "category": "Localization",
       "refused_date": "2026-10-11"
+    },
+    {
+      "vendor": "linkok.com",
+      "change_type": "pricing_restructured",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-10-23 (repeats_a_refused_reading) claimed the same change, pricing_restructured, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored deal info says paid tiers range from $4/month to $400/month, but the pricing page now shows monthly (non-annual) paid plans starting at $5/month and going up to $400/month, with annual billing offering lower effective monthly rates (e.g., $4/month billed annually). The free tier itself still exists as described.",
+      "previous_state": "Free forever for small sites (up to 100 pages) with monthly scans and email reports. Paid tiers available for weekly and daily scans, ranging from $4/month to $400/month depending on the number of pages scanned.",
+      "current_state": "Free forever for small sites (up to 100 pages) with monthly scans, email reports, unlimited links, public reports, and email support; no credit card required. Paid plans include Weekly scans at $5/month (or $4/month billed annually at $50) and Daily scans at $10/month (or $8/month billed annually at $100) for up to 100 pages, with higher tiers scaling up to $400/month for 100,000 pages.",
+      "source_url": "https://linkok.com",
+      "category": "Monitoring",
+      "refused_date": "2026-12-07"
     },
     {
       "vendor": "linkok.com",
@@ -11434,13 +11482,13 @@
       "vendor": "robusta.dev",
       "change_type": "free_tier_removed",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-23 (repeats_a_refused_claim) claimed the same change, free_tier_removed, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The pricing page no longer describes a Kubernetes monitoring free tier with up to 20 nodes. It now positions Robusta as an AI SRE with per-incident pricing and no free tier or node limits mentioned.",
+      "detail": "the reading of this vendor refused on 2026-11-13 (repeats_a_refused_claim) claimed the same change, free_tier_removed, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The pricing page no longer describes a Kubernetes monitoring free tier with up to 20 nodes. It now presents Robusta as an AI SRE priced per incident, with no free tier or node-based limits mentioned.",
       "previous_state": "Powerful Kubernetes monitoring based on Prometheus. Bring your own Prometheus or install the all-in-one bundle. The free tier includes up to 20 Kubernetes nodes. Alerts via Slack, Microsoft Teams, Discord, and more. Integrations with PagerDuty, OpsGenie, VictorOps, DataDog, and many other tools.",
-      "current_state": "The page describes Robusta as an AI SRE with per-incident pricing ($2.50/investigation benchmark, $3,500/year with grouping example). It mentions self-hosting is available but optional, and offers a 'Try now' trial, but does not state any free tier, node limits, or the previously described free monitoring features.",
+      "current_state": "The page describes Robusta as an AI SRE priced per incident (e.g., $2.50/investigation benchmarks), with grouping to reduce duplicate investigations. It lists alert sources, destinations, integrations, self-hosting options, and SOC 2 compliance, but does not mention a free tier or any Kubernetes node limits.",
       "source_url": "https://home.robusta.dev/",
       "category": "Monitoring",
-      "refused_date": "2026-11-13"
+      "refused_date": "2026-12-07"
     },
     {
       "vendor": "robusta.dev",

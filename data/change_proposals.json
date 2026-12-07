@@ -282,6 +282,56 @@
           ]
         }
       ]
+    },
+    {
+      "proposal_id": "2026-12-07/scrumfast/new_tier",
+      "proposed_on": "2026-12-07",
+      "vendor": "ScrumFast",
+      "change_type": "new_tier",
+      "date": "2026-12-07",
+      "date_source": "discovered",
+      "summary": "The pricing page now advertises a paid option at $4 per person per month, contradicting previously there are no paid options.",
+      "tier": "Free",
+      "tier_direction": "unchanged",
+      "previous_state": "Up to 15 Users Free. No paid options.",
+      "current_state": "Up to 15 Users Free. No paid options. The page also states: 'At only $4 per person per month - no ifs and or buts - it's the best Scrum value out there.'",
+      "impact": "medium",
+      "source_url": "https://www.scrumfast.com",
+      "category": "Project Management",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-07",
+      "restatement": [
+        {
+          "url": "https://www.scrumfast.com",
+          "refused": "reading_describes_the_page_not_the_terms"
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-07/stoplight/pricing_restructured",
+      "proposed_on": "2026-12-07",
+      "vendor": "Stoplight",
+      "change_type": "pricing_restructured",
+      "date": "2026-12-07",
+      "date_source": "discovered",
+      "summary": "The stored free tier (1 user, 1 project) still exists on the page. The page also lists a 14-day free trial for paid plans.",
+      "tier": "Free",
+      "tier_direction": "unchanged",
+      "previous_state": "API design and documentation platform — free tier: 1 user, 1 project. Includes OpenAPI visual designer, API editor, interactive docs, API console, code generation, Git sync, automatic SSL",
+      "current_state": "The page lists a Free plan with 1 user included and a maximum of 1 project, alongside paid Basic ($44/mo annual, $56/mo monthly, 3 users included), Startup ($113/mo annual, $147/mo monthly, 8 users included), Pro Team ($362/mo annual, $453/mo monthly, 15 users included), and Enterprise (custom) plans.",
+      "impact": "low",
+      "source_url": "https://stoplight.io/pricing",
+      "category": "API Development",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-07",
+      "restatement": [
+        {
+          "url": "https://stoplight.io/pricing",
+          "refused": "reading_describes_the_page_not_the_terms"
+        }
+      ]
     }
   ],
   "dropped": [
