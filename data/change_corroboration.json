@@ -1,26 +1,48 @@
 {
   "held": [
     {
-      "vendor": "Linkup",
-      "change_type": "pricing_restructured",
+      "vendor": "MConverter",
+      "change_type": "limits_reduced",
       "impact": "medium",
-      "summary": "The pricing page no longer states the $20 monthly credit or the 4,000 free queries tied to a professional email sign-up; it now only advertises 'Run 4,000 queries for free' with no period, and the Research/deep research price is now $0.25–$2.50 per request rather than the stored $0.05–$0.055.",
-      "previous_state": "Web search API for AI agents. Accounts created with a professional email address get $20 of credit, topped back up to $20 each month (Linkup's docs); the pricing page calls this 4,000 free queries and states no period. Linkup's app asks other sign-ups to add a card, with no charge, to unlock the credit. Rate limit: 10 queries a second per organization. Then pay as you go from a prepaid balance: search $0.005 a call ($0.006 with a sourced answer or structured output), deep search $0.05 to $0.055, fetch from $0.001. Top-ups of $1,000 or more earn 10-20% bonus credit.",
-      "current_state": "The page says 'Run 4,000 queries for free' with no stated period or credit terms. Fetch is $0.001–$0.006 per request, Search is $0.005–$0.006 per request, and Research is $0.25–$2.50 per request. SOC 2 Type II is included on all plans, ZDR is available with the Enterprise plan, and Enterprise offers custom pricing, personalized indexes, dedicated refresh rate, private environment, premium features, security/privacy, and dedicated support.",
-      "source_url": "https://www.linkup.so/pricing",
-      "category": "AI / ML",
-      "first_read_date": "2026-12-07"
+      "summary": "The free tier's daily conversion limit is now stated as 15 files per day (with a possible reduction to 3 conversions depending on use), and the batch limit is 8 files at once, matching previously.",
+      "previous_state": "Convert files in bulk. Supports many formats, including [AVIF](https://mconverter.eu/convert/to/avif/) and JXL. Extract image frames from videos. Compress PDFs. Free for 15 files per 24h, up to 100 MB each, processed in batches of eight.",
+      "current_state": "Our Free Plan allows you to convert up to 15 files per day, with a maximum of 8 files at once and a size limit of 100 MB per file. Note that the daily limit may be reduced to 3 conversions depending on use.",
+      "source_url": "https://mconverter.eu/",
+      "category": "Storage",
+      "first_read_date": "2026-12-08"
     },
     {
-      "vendor": "Mem0",
+      "vendor": "Render",
       "change_type": "pricing_restructured",
       "impact": "medium",
-      "summary": "The current page shows only Free and Custom plans, with Free now offering 10,000 adds/1,000 retrievals for the first 30 days and 50,000 adds/10,000 retrievals with your own LLM key, plus usage-based billing past limits with a custom cap.",
-      "previous_state": "Memory layer for AI agents and apps. Free plan: unlimited end users and community support. For the first 30 days Mem0 pays for the model calls, with 10,000 adds and 1,000 retrievals a month. After that, adding memories needs your own LLM key (OpenAI, Anthropic, Azure OpenAI or OpenRouter), billed by your provider; Mem0 puts its recommended models at about $3.55 to $5.34 per 1,000 adds. With a key, Free allows 50,000 adds and 10,000 retrievals a month at no charge from Mem0. Without one, stored memories stay and up to 1,000 searches a month still work, but new adds return an error. Calls past a monthly limit return an error until the next month, unless you connect a key and turn on usage-based billing with a monthly cap you set (Mem0 shows the rate when you turn it on). Mem0 Free accounts that signed up before October 26, 2026 have model calls paid by Mem0 until November 25, 2026; after that, adding memories requires their own LLM key. Starter ($19/month), Growth and Pro are no longer sold to new accounts; existing subscribers keep their plans. Graph memory, user profiles, SSO and on-prem deployment are on the Custom plan, priced by Mem0's sales team. Under Mem0's terms (2026-08-03), Free Plan users grant Mem0 a perpetual licence to their content, including to train AI models; paid plans exclude that, apart from aggregated, de-identified data. Mem0 Open-Source (Apache 2.0) can be self-hosted.",
-      "current_state": "Free plan: unlimited end users; first 30 days 10,000 adds and 1,000 retrievals per month with model calls on Mem0; with your own LLM key 50,000 adds and 10,000 retrievals per month; usage-based billing past your limits with a monthly cap you set; community support. Custom plan: unlimited end users, limits set to your volume, graph memory, user profiles, Dream, advanced analytics, private Slack support, SSO/SLA, on-prem deployment, custom integrations, audit logs.",
-      "source_url": "https://mem0.ai/pricing",
+      "summary": "The free tier's compute limits and free Postgres/Key Value details have changed: the free tier now lists 512 MB RAM with less than 1 CPU (no free instance hours), and the free Postgres database is 256 MB RAM with 100 connections (no 1 GB storage or 30-day expiry stated), while the free Key Value instance is 25 MB RAM with 50 connections.",
+      "previous_state": "Hobby plan, $0 a month plus compute. Free web services (512 MB RAM, 0.1 CPU) spin down after 15 minutes without traffic, with 750 free instance hours per workspace a month. One free Postgres database (256 MB RAM, 1 GB storage, 30-day expiry) and one free Key Value instance (25 MB, not continuously persisted to disk) per workspace. 5 GB bandwidth/month included then $0.15/GB; without a payment method on file, Render suspends Free services for the rest of the month instead. 500 build minutes/month. Up to 25 services, unlimited projects with 2 environments each. Pro is $25 a month plus compute. New Render customers at Series A or earlier can apply to Render for Startups for credits from $500 to $100,000 by funding stage and investor; credits last one year.",
+      "current_state": "Hobby is $0/month with 512 MB RAM free and less than 1 CPU; Postgres free is $0/month with 256 MB RAM and 100 connections; Key Value free is $0/month with 25 MB RAM and 50 connections; bandwidth is 5 GB included per month then $0.15 per GB; standard build pipeline is 500 mins per month then $5 per 1K mins; maximum services is 25; environments are 2 per project.",
+      "source_url": "https://render.com/pricing",
+      "category": "Cloud Hosting",
+      "first_read_date": "2026-12-08"
+    },
+    {
+      "vendor": "ReportGPT",
+      "change_type": "pricing_restructured",
+      "impact": "high",
+      "summary": "The pricing page now shows a free demo limited to 1 document and paid one-time plans ($5 for 1 AI-Report, $10 for 3, $25 for 10) with access to GPT-5. The FAQ still mentions using your own OpenAI API key without additional cost. The page's pricing section no longer presents the platform as entirely free.",
+      "previous_state": "AI Powered Writing Assistant. The entire platform is free as long as you bring your own API key.",
+      "current_state": "The page offers a free demo of 1 document (0$ one-time) with document structures, chapter generation, and AI-plagiarism checks, plus paid one-time plans: 1 AI-Report for $5, 3 AI-Reports for $10, and 10 AI-Reports for $25, all with access to GPT-5, unlimited document structures, unlimited generated chapters, and unlimited AI-plagiarism checks. The FAQ states a free trial period with full access and that using your own OpenAI API key incurs no additional cost.",
+      "source_url": "https://ReportGPT.app",
       "category": "AI / ML",
-      "first_read_date": "2026-12-07"
+      "first_read_date": "2026-12-08"
+    },
+    {
+      "vendor": "Survicate",
+      "change_type": "pricing_restructured",
+      "impact": "low",
+      "summary": "The pricing page's FAQ now shows the Free plan as 1 active survey, 25 responses/month, 30-day data retention, 300 responses per survey, 1000 responses per organization, and collaboration for up to 3 team members. The free trial is also described as 25 total responses. The free tier is now described as a separate indefinite Free Plan with a 30-day retention and a 10-day trial.",
+      "previous_state": "Email, website, in-product, and mobile surveys with AI survey creator. Free plan: 25 responses/month, up to 1,000 stored responses across all active surveys (300/survey cap), up to 3 collaborators. After the initial 10-day trial, surveys created during trial are disabled. No data export and no premium integrations on Free.",
+      "current_state": "Free Plan: 25 responses per month, 1 active survey, 300 responses per survey, 1000 responses per organization, 30-day data retention, collaboration for up to 3 team members, basic CRM integrations. 10-day free trial with all pro features and 25 responses.",
+      "source_url": "https://survicate.com/pricing/",
+      "category": "Forms",
+      "first_read_date": "2026-12-08"
     }
   ],
   "resolved": [
@@ -4301,6 +4323,30 @@
       "outcome": "corroborated",
       "detail": "a reading on 2026-12-07 read it as pricing_restructured too",
       "resolved_date": "2026-12-07"
+    },
+    {
+      "vendor": "Linkup",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The pricing page no longer states the $20 monthly credit or the 4,000 free queries tied to a professional email sign-up; it now only advertises 'Run 4,000 queries for free' with no period, and the Research/deep research price is now $0.25–$2.50 per request rather than the stored $0.05–$0.055.",
+      "previous_state": "Web search API for AI agents. Accounts created with a professional email address get $20 of credit, topped back up to $20 each month (Linkup's docs); the pricing page calls this 4,000 free queries and states no period. Linkup's app asks other sign-ups to add a card, with no charge, to unlock the credit. Rate limit: 10 queries a second per organization. Then pay as you go from a prepaid balance: search $0.005 a call ($0.006 with a sourced answer or structured output), deep search $0.05 to $0.055, fetch from $0.001. Top-ups of $1,000 or more earn 10-20% bonus credit.",
+      "source_url": "https://www.linkup.so/pricing",
+      "first_read_date": "2026-12-07",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-08 read it as pricing_restructured too",
+      "resolved_date": "2026-12-08"
+    },
+    {
+      "vendor": "Mem0",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The current page shows only Free and Custom plans, with Free now offering 10,000 adds/1,000 retrievals for the first 30 days and 50,000 adds/10,000 retrievals with your own LLM key, plus usage-based billing past limits with a custom cap.",
+      "previous_state": "Memory layer for AI agents and apps. Free plan: unlimited end users and community support. For the first 30 days Mem0 pays for the model calls, with 10,000 adds and 1,000 retrievals a month. After that, adding memories needs your own LLM key (OpenAI, Anthropic, Azure OpenAI or OpenRouter), billed by your provider; Mem0 puts its recommended models at about $3.55 to $5.34 per 1,000 adds. With a key, Free allows 50,000 adds and 10,000 retrievals a month at no charge from Mem0. Without one, stored memories stay and up to 1,000 searches a month still work, but new adds return an error. Calls past a monthly limit return an error until the next month, unless you connect a key and turn on usage-based billing with a monthly cap you set (Mem0 shows the rate when you turn it on). Mem0 Free accounts that signed up before October 26, 2026 have model calls paid by Mem0 until November 25, 2026; after that, adding memories requires their own LLM key. Starter ($19/month), Growth and Pro are no longer sold to new accounts; existing subscribers keep their plans. Graph memory, user profiles, SSO and on-prem deployment are on the Custom plan, priced by Mem0's sales team. Under Mem0's terms (2026-08-03), Free Plan users grant Mem0 a perpetual licence to their content, including to train AI models; paid plans exclude that, apart from aggregated, de-identified data. Mem0 Open-Source (Apache 2.0) can be self-hosted.",
+      "source_url": "https://mem0.ai/pricing",
+      "first_read_date": "2026-12-07",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-08 read the page as unchanged",
+      "resolved_date": "2026-12-08"
     }
   ]
 }

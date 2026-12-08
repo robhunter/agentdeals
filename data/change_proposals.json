@@ -332,6 +332,59 @@
           "refused": "reading_describes_the_page_not_the_terms"
         }
       ]
+    },
+    {
+      "proposal_id": "2026-12-08/postman/record_corrected",
+      "proposed_on": "2026-12-08",
+      "vendor": "Postman",
+      "change_type": "record_corrected",
+      "date": "2026-12-08",
+      "date_source": "discovered",
+      "summary": "The current page shows the Free plan at 100 AI credits/month in both the plan card and the comparison table, and adds a 25 credits/month Flows allowance.",
+      "tier": "Free",
+      "tier_direction": "widened",
+      "previous_state": "Free plan for one user: the API client and core tools, specs and mock servers, native Git, unlimited manual Flows, automated API testing with the Collection Runner (without data files), unlimited local performance testing and 1,000 API monitoring requests a month. Postman's Free plan card lists 100 AI credits; the plan comparison table on the same page lists 50 a month. Credits renew monthly without rolling over. Cloud performance testing is on paid plans only, at $0.04 per virtual-user hour. Team collaboration needs the Team plan ($19 per user a month, billed annually).",
+      "current_state": "Free is $0/month for 1 user, includes 100 AI credits/month (per the plan card and the comparison table), API client & core tools, Specs & mock servers, Native Git, Collection Runner & Performance Testing runs, Unlimited manual Flows, 25 Flows credits/month, 1,000 production API monitoring requests per team per month, up to 5 integrations, 10,000 calls to Postman API monthly, and 1-day collection recovery. Cloud performance testing is $0.04/VuH and is not included on Free.",
+      "impact": "low",
+      "source_url": "https://www.postman.com/pricing/",
+      "category": "Testing",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-08",
+      "restatement": [
+        {
+          "url": "https://www.postman.com/pricing/",
+          "refused": "reading_drops_a_figure_our_source_check_found",
+          "figures": [
+            "$19"
+          ]
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-08/linkup/pricing_restructured",
+      "proposed_on": "2026-12-08",
+      "vendor": "Linkup",
+      "change_type": "pricing_restructured",
+      "date": "2026-12-08",
+      "date_source": "discovered",
+      "summary": "The pricing page no longer mentions the $20 monthly credit for professional email sign-ups or the 10 queries/second rate limit.",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "Web search API for AI agents. Accounts created with a professional email address get $20 of credit, topped back up to $20 each month (Linkup's docs); the pricing page calls this 4,000 free queries and states no period. Linkup's app asks other sign-ups to add a card, with no charge, to unlock the credit. Rate limit: 10 queries a second per organization. Then pay as you go from a prepaid balance: search $0.005 a call ($0.006 with a sourced answer or structured output), deep search $0.05 to $0.055, fetch from $0.001. Top-ups of $1,000 or more earn 10-20% bonus credit.",
+      "current_state": "The page states 'Run 4,000 queries for free' with no period specified. It lists pay-as-you-go pricing: Fetch $0.001-$0.006 per request, Search $0.005-$0.006 per request, Research $0.25-$2.50 per request. SOC 2 Type II is included on all plans; ZDR is available with the Enterprise plan. Enterprise offers custom pricing, personalized indexes, dedicated refresh rate, private environment, premium features, security & privacy, and dedicated support. A startup program offers $20,000 in free credits.",
+      "impact": "medium",
+      "source_url": "https://www.linkup.so/pricing",
+      "category": "AI / ML",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-08",
+      "restatement": [
+        {
+          "url": "https://www.linkup.so/pricing",
+          "refused": "reading_describes_the_page_not_the_terms"
+        }
+      ]
     }
   ],
   "dropped": [

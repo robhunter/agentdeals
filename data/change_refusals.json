@@ -3232,15 +3232,15 @@
     },
     {
       "vendor": "currencylayer",
-      "change_type": "limits_reduced",
+      "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-10-24 (repeats_a_refused_claim) stated the same 2 figures, so the page showed these terms before the date this record gives",
-      "summary": "The free plan's request limit has been reduced from 100 API requests/month to 100 API Calls Daily, and the free plan now explicitly states 'No Support' and 'Non-Commercial Use' restrictions.",
+      "detail": "the reading of this page refused on 2026-11-14 (repeats_a_refused_reading) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "The free tier now lists 100 API Calls Daily instead of 100 API requests/month, and it explicitly restricts use to Non-Commercial Use with No Support.",
       "previous_state": "Reliable Exchange Rates and Currency Conversion for your Business, 100 API requests/month free.",
-      "current_state": "Free $0.00 with 100 API Calls Daily, Updates, Historical Rates, HTTPS Encryption, No Support, Non-Commercial Use.",
+      "current_state": "Free plan is $0.00 with 100 API Calls Daily, Updates, Historical Rates, HTTPS Encryption, No Support, and Non-Commercial Use.",
       "source_url": "https://currencylayer.com/",
       "category": "Payments",
-      "refused_date": "2026-11-14"
+      "refused_date": "2026-12-08"
     },
     {
       "vendor": "CurrencyScoop",
@@ -4287,15 +4287,15 @@
     },
     {
       "vendor": "Figma",
-      "change_type": "limits_reduced",
+      "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-09-19 (same_transition_graded_differently) stated the same 2 figures, so the page showed these terms before the date this record gives",
-      "summary": "The Starter plan now includes unlimited drafts, UI kits and templates, and 150 AI credits/day (up to 500/mo). The previous description mentioned a limit of 3 Figma design files + 3 FigJam files for team projects, which is no longer stated.",
+      "detail": "the reading of this page refused on 2026-10-25 (repeats_a_refused_reading) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "Starter plan AI credits now listed as 150 AI credits/day, up to 500 AI credits/mo, and the page no longer states the 3-file team project limit, team libraries, or branching restrictions; the free Starter plan still exists but its described limits differ from the stored info.",
       "previous_state": "Collaborative design tool — free Starter plan with unlimited personal drafts, unlimited viewers/commenters, unlimited cloud storage, 30-day version history, 150 AI credits/day (500/mo). Team projects limited to 3 Figma design files + 3 FigJam files. No team libraries or branching on free.",
-      "current_state": "Includes: Unlimited drafts UI kits and templates 150 AI credits/day, up to 500 AI credits/mo",
+      "current_state": "Starter is Free with limited access to Figma products, including unlimited drafts, UI kits and templates, and 150 AI credits/day up to 500 AI credits/mo.",
       "source_url": "https://www.figma.com/pricing/",
       "category": "Design",
-      "refused_date": "2026-10-25"
+      "refused_date": "2026-12-08"
     },
     {
       "vendor": "Figma",
@@ -4648,6 +4648,18 @@
       "source_url": "https://formbricks.com/pricing",
       "category": "Forms",
       "refused_date": "2026-09-09"
+    },
+    {
+      "vendor": "Formbricks",
+      "change_type": "free_tier_removed",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-09-09 (dangling_reference) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal info describes a free Formbricks Cloud Hobby plan (250 responses/month, 1 workspace), but the current pricing page no longer mentions any free cloud/Hobby plan. It now presents only the free self-hosted Community Edition (AGPLv3) and paid annual licenses (Self-hosted Experience Suite, Managed by Formbricks), with pricing quoted after a call.",
+      "previous_state": "Open-source survey platform. Self-hosted Community Edition is free under AGPLv3, including for commercial use, with unlimited surveys and responses and no branding. Features include all question types, advanced logic, API access, SDKs, webhooks, and integrations. Enterprise features such as team roles and SSO require a license key. Formbricks Cloud's free Hobby plan allows 250 responses a month in 1 workspace.",
+      "current_state": "The page lists a free Community Edition under AGPLv3 that is self-hosted with community support, plus paid annual licenses: Self-hosted Experience Suite (custom quote) and Experience Suite run by Formbricks (custom quote). No free cloud Hobby plan or 250 responses/month limit is mentioned.",
+      "source_url": "https://formbricks.com/pricing",
+      "category": "Forms",
+      "refused_date": "2026-12-08"
     },
     {
       "vendor": "Formcarry.com",
@@ -6212,6 +6224,18 @@
       "source_url": "https://hex.tech/pricing",
       "category": "Notebooks & Data Science",
       "refused_date": "2026-10-02"
+    },
+    {
+      "vendor": "Hexclave",
+      "change_type": "rebranded",
+      "reason": "states_no_difference",
+      "detail": "the summary states that the page agrees with what we hold, and names no figure the stored description did not already carry",
+      "summary": "The vendor has been rebranded from Stack Auth to Hexclave, and the free tier now includes additional analytics features (100K analytics events/month, 2,500 session replays/month, 10s analytics timeout) not mentioned in the stored description. The core free tier limits (10,000 auth users, 1 dashboard admin, 1,000 emails/month, email/OAuth/magic links, community support, self-hostable) remain the same.",
+      "previous_state": "Open-source user infrastructure, formerly Stack Auth: auth, teams, RBAC, API keys, emails. Free tier is $0 forever: up to 10,000 auth users, 1 dashboard admin, 1,000 emails per month, email/OAuth/magic links, community support. Also self-hostable for free.",
+      "current_state": "Free tier is $0 forever: up to 10,000 auth users, 1 dashboard admin, 1,000 emails per month, email/OAuth/magic links, community support, plus 100K analytics events/month, 2,500 session replays/month, and 10s analytics timeout. Self-hostable for free.",
+      "source_url": "https://www.hexclave.com/pricing",
+      "category": "Auth",
+      "refused_date": "2026-12-08"
     },
     {
       "vendor": "Highlight.io",
@@ -7912,6 +7936,18 @@
     {
       "vendor": "LoginLlama",
       "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-14 (unquantified_limit) stated the same 5 figures, so the page showed these terms before the date this record gives",
+      "summary": "The free tier is now 100 free checks (one-time) rather than 1,000 logins per month; paid plans start at $9/month.",
+      "previous_state": "A login security API to detect fraudulent and suspicious logins and notify your customers. Free for 1,000 logins per month.",
+      "current_state": "Start with 100 free checks. No card. Then from $9/mo. Paid plans: Starter $9/month, Professional $49/month, Enterprise $199/month.",
+      "source_url": "https://loginllama.app",
+      "category": "Security",
+      "refused_date": "2026-12-08"
+    },
+    {
+      "vendor": "LoginLlama",
+      "change_type": "limits_reduced",
       "reason": "unquantified_limit",
       "detail": "limits_reduced claimed, but the current state names no quantity for anything the stored state measured (1,000 login)",
       "summary": "The stored deal info says LoginLlama is free for 1,000 logins per month, but the current pricing page says users start with 100 free checks, then paid plans from $9/mo.",
@@ -8078,6 +8114,18 @@
       "source_url": "https://loops.so/pricing",
       "category": "Email",
       "refused_date": "2026-10-02"
+    },
+    {
+      "vendor": "Loops",
+      "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-10-02 (measures_no_change) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "Free plan now limits sends to the first 1,000 contacts and adds a 10 emails/second rate cap; stored info said 1,000 contacts and 4,000 emails per 30 days with all features included and transactional-only recipients not counting toward the contact limit.",
+      "previous_state": "1,000 contacts, 4,000 emails per 30 days (marketing + transactional). All features included. Transactional-only recipients don't count toward contact limit",
+      "current_state": "Free $0: up to 10 emails per second; up to 1,000 subscribed contacts; 4,000 marketing sends per 30 days; transactional sends included; Powered by Loops footer. Free stores unlimited contacts and includes 4,000 total marketing and transactional sends per rolling 30 days to your first 1,000. Free emails include Loops branding.",
+      "source_url": "https://loops.so/pricing",
+      "category": "Email",
+      "refused_date": "2026-12-08"
     },
     {
       "vendor": "lost-pixel.com",
@@ -8374,13 +8422,13 @@
       "vendor": "MantleDB",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-24 (repeats_a_refused_claim) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "Stored info describes a 1MB free bucket with 72h inactivity scavenging; the page now describes free-tier namespaces with up to 100 entries at 64 KB per entry, 10,000 requests/24h rate limit, and 30-day (unclaimed) or 90-day (claimed) inactivity purge.",
+      "detail": "the reading of this vendor refused on 2026-11-14 (repeats_a_refused_claim) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored free-tier description says the free tier includes 1 bucket with a 1MB limit and a 72h inactivity scavenger policy. The current page describes a different free tier: unclaimed and claimed namespaces allow up to 100 entries at 64 KB per entry, are rate-limited above 10,000 requests/24h, and are kept indefinitely with no inactivity purge. The 1MB payload limit and unlimited entries now require credits/Pro, and there is no mention of a 1-bucket limit or 72h inactivity scavenger policy.",
       "previous_state": "Anonymous JSON storage for scripts and tiny apps. No signup required; uses Master AID for updates and Read-Only RID for public fetching. Free tier includes 1 bucket (1MB limit) with a 72h inactivity scavenger policy.",
-      "current_state": "Free tier: unclaimed namespaces allow anyone to read/write, up to 100 entries, 64 KB per entry, rate-limited above 10,000 requests/24h, purged after 30 days of no writes. Claimed namespaces require X-Mantle-Key for writes, reads private unless marked public_read, up to 100 entries, 64 KB per entry, rate-limited above 10,000 requests/24h, purged after 90 days of inactivity. Claimed + Credits unlocks unlimited entries, 1 MB per entry, export, TTL, version history, webhooks, no rate limit, and paused inactivity clock.",
+      "current_state": "Free tier (unclaimed and claimed namespaces) allows up to 100 entries, 64 KB per entry, and is rate-limited above 10,000 requests/24h; data is kept indefinitely with no inactivity purge. Unlimited entries and 1 MB per entry require credits/Pro.",
       "source_url": "https://mantledb.sh",
       "category": "Storage",
-      "refused_date": "2026-11-14"
+      "refused_date": "2026-12-08"
     },
     {
       "vendor": "Mapbox",
@@ -9633,13 +9681,13 @@
       "vendor": "OnlineOrNot",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-24 (repeats_a_refused_reading) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "Free plan now limited to 2 users (was 3 team members) and 1,000 browser check runs/mo; status page is now 'Limited status page' rather than a full status page, and multi-location checks/SSL monitoring are no longer listed.",
+      "detail": "the reading of this vendor refused on 2026-11-14 (repeats_a_refused_claim) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The free Developer plan no longer matches the stored description: it now lists 1 user (not 2 team members), 3-minute check interval, limited status page, and basic alerting, with no mention of 3 monitors, SSL monitoring, multi-location checks, or email/Slack/Discord alerts.",
       "previous_state": "Uptime and status page monitoring — free plan: 3 monitors (uptime, keyword, heartbeat), 3-minute check interval, 2 team members, 1 status page, SSL monitoring, multi-location checks, email/Slack/Discord alerts",
-      "current_state": "Hobby plan is Free with up to 2 users, 3 minute check interval, 3 uptime monitors, 1,000 browser check runs/mo, 1 included status page (limited status page), basic alerting, email alerts, Slack/Discord/Telegram, authenticated API and MCP access, 14 days data retention, custom logo and favicon, 100 email subscribers, community and email support.",
+      "current_state": "Developer plan is Free, 1 user, 3 minute check interval, Limited status page, Basic alerting.",
       "source_url": "https://onlineornot.com/pricing",
       "category": "Monitoring",
-      "refused_date": "2026-11-14"
+      "refused_date": "2026-12-08"
     },
     {
       "vendor": "OnlineOrNot",
@@ -10303,6 +10351,18 @@
       "source_url": "https://plausible.io/",
       "category": "Analytics",
       "refused_date": "2026-10-02"
+    },
+    {
+      "vendor": "Plausible Analytics",
+      "change_type": "free_tier_removed",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-10-25 (repeats_a_refused_reading) claimed the same change, free_tier_removed, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored info describes Plausible as a free OSS (AGPLv3) self-hosted analytics tool with no limits, and cloud plans starting at $9/mo. The current pricing page no longer mentions self-hosting, AGPLv3, or a free OSS tier at all. It presents only paid traffic-based plans (Starter $9/mo, Growth $14/mo, Business $19/mo, Enterprise custom) with a 30-day free trial, and the open-source mention is limited to 'Our code is open source too' without any free self-hosted tier or license details.",
+      "previous_state": "Free OSS (AGPLv3). Privacy-friendly web analytics. No cookies, GDPR/CCPA compliant, lightweight script (<1KB). Self-hosted with no limits. Cloud plans start at $9/mo",
+      "current_state": "The page lists only paid traffic-based plans: Starter at $9/month (one site, no retention limit), Growth at $14/month (up to 3 sites, up to 3 team members), Business at $19/month (up to 10 sites, up to 10 team members), and Enterprise (custom). A 30-day free trial with no credit card required is offered. The page states 'Our code is open source too, so you're never locked in' but does not describe a free self-hosted OSS tier, AGPLv3 licensing, or unlimited self-hosting.",
+      "source_url": "https://plausible.io/",
+      "category": "Analytics",
+      "refused_date": "2026-12-08"
     },
     {
       "vendor": "Plausible Analytics",
@@ -12223,6 +12283,18 @@
       "refused_date": "2026-10-25"
     },
     {
+      "vendor": "Simplescraper",
+      "change_type": "free_tier_removed",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-10-25 (removal_read_from_root) claimed the same change, free_tier_removed, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored free tier is no longer present on the pricing page; the page now lists paid plans (Plus, Pro, Premium, Scale) and only mentions a free starting credit allowance, not a persistent free plan with 100 cloud scrape credits.",
+      "previous_state": "Trigger your webhook after each operation. The free plan includes 100 cloud scrape credits.",
+      "current_state": "The page describes paid plans: Plus $39/mo with 6,000 credits, Pro $70/mo with 15,000 credits, Premium $150/mo with 40,000 credits, and Scale $249/mo with 100,000 credits. It says browser runs of up to 5 pages are free and you start with 100 free credits, but no ongoing free tier is listed.",
+      "source_url": "https://simplescraper.io",
+      "category": "Web Scraping",
+      "refused_date": "2026-12-08"
+    },
+    {
       "vendor": "Slack",
       "change_type": "limits_increased",
       "reason": "measures_no_change",
@@ -12501,15 +12573,15 @@
     },
     {
       "vendor": "Spacelift",
-      "change_type": "pricing_restructured",
+      "change_type": "limits_reduced",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-10-01 (confirmed_unchanged) stated the same 2 figures, so the page showed these terms before the date this record gives",
-      "summary": "The free plan now includes 2 users and 1 public worker, which matches the stored information. However, the page details several paid plans (Starter+, Business, Enterprise, Enterprise+) with varying features and private worker allocations. The free plan is still available, but the context suggests it's a basic entry point with limited resources, and the page focuses on paid options.",
+      "detail": "the reading of this page refused on 2026-11-14 (measures_the_opposite) stated the same 4 figures, so the page showed these terms before the date this record gives",
+      "summary": "The Free plan no longer lists '1 public worker' as included; the page now lists 'Spaces' and 'Workflow customization' among Free features, while public workers appear only in the Starter plan (2 public workers).",
       "previous_state": "IaC orchestration platform — 2 users, 1 API key, 1 public worker, OIDC integration, credential-less cloud provider integration, cost estimation",
-      "current_state": "The Free plan includes 2 users and 1 public worker.",
+      "current_state": "Free plan includes: 2 users, 1 API key, Spaces, IaC support, Workflow customization, Credential-less integration with major cloud providers, VCS integration, SSO integration with OIDC, Cloud cost estimation, Spacelift Terraform provider, Resource visualization, Dependencies, Cloud integrations, Day 2 automation. Public workers are listed under Starter (2 public workers), not under Free.",
       "source_url": "https://spacelift.io/pricing",
       "category": "Infrastructure",
-      "refused_date": "2026-10-24"
+      "refused_date": "2026-12-08"
     },
     {
       "vendor": "Squash Labs",
@@ -12839,6 +12911,18 @@
       "source_url": "https://stripe.com/atlas",
       "category": "Startup Perks",
       "refused_date": "2026-11-14"
+    },
+    {
+      "vendor": "Stripe Atlas",
+      "change_type": "record_corrected",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-14 (confirmed_unchanged) stated the same 5 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored description says new Atlas users who open a Stripe Treasury bank account on or after 2026-11-01, within 7 days of incorporating, get $500 in cash or USD-backed stablecoins. The current page instead states the $500 offer as a deposit when opening a Stripe Treasury bank account within 7 days of incorporating, with no mention of the 2026-11-01 start date or cash/stablecoin payout.",
+      "previous_state": "$500 one-time incorporation (Delaware filing and fees, tax ID, founder equity issuance, 83(b) filing, document templates, first year of registered agent), $100/year after. Includes $2,500 in Stripe credits and over $200,000 in offers from partners such as AWS, Google and Xero. New Atlas users who open a Stripe Treasury bank account on or after 2026-11-01, within 7 days of incorporating, get $500 in cash or USD-backed stablecoins.",
+      "current_state": "Atlas costs $500, including Delaware filing fees and first year of registered agent service; registered agent service costs $100 per year after the first year. It includes $2.5K in Stripe product credits, more than $200K in partner offers, and a $500 deposit when incorporating and opening a Stripe Treasury bank account within 7 days.",
+      "source_url": "https://stripe.com/atlas",
+      "category": "Startup Perks",
+      "refused_date": "2026-12-08"
     },
     {
       "vendor": "Sublime Text",
@@ -14092,15 +14176,15 @@
     },
     {
       "vendor": "UptimeRobot",
-      "change_type": "limits_increased",
+      "change_type": "limits_reduced",
       "reason": "measures_no_change",
-      "detail": "limits_increased claimed, and every quantity the record compares holds the same value once notation and period are normalised — 50 uptime against 50 monitor",
-      "summary": "The free tier now includes dependency monitoring, HTTP, port & ping monitor, keyword monitor, API monitoring, UDP monitoring, location-specific monitoring, slow response alerts, DNS monitoring, SSL & Domain exp. monitor, and basic status pages. It also states that SMS/Voice call credits are not included and can be added.",
-      "previous_state": "50 uptime monitors, 5-minute check intervals, 3-month log retention, email alerts. Personal/non-commercial use only on free tier",
-      "current_state": "The Free tier offers 50 monitors, 5 min. monitoring interval, Dependency monitoring, HTTP, port & ping monitor, Keyword monitor, API monitoring, UDP monitoring, Location-specific monitoring, Slow response alerts, DNS monitoring, SSL & Domain exp. monitor, and basic status pages.",
+      "detail": "limits_reduced claimed, and every quantity the record compares holds the same value once notation and period are normalised — 50 monitor against 50 monitor, 5 integration against 5 integration",
+      "summary": "The Free plan no longer includes API monitoring, UDP monitoring, location-specific monitoring, slow response alerts, DNS monitoring, or SSL/domain expiry monitoring — these are now listed as paid-plan features. The Free plan also now shows 'Only 5 integrations' and 'Basic status pages' with no login seats, matching the stored description's exclusions.",
+      "previous_state": "Uptime monitoring — 50 monitors, 5-minute check interval. HTTP, port, ping, and keyword monitoring. 1 status page, no customization. 5 integrations. 3-month data retention. Platform API access included. No API monitoring, UDP monitoring, multi-location checks, slow-response alerts, DNS monitoring, SSL/domain expiry monitoring, heartbeat monitoring, custom headers/statuses, maintenance windows, or third-party service monitoring.",
+      "current_state": "Free is $0/month with 50 monitors, 5-minute monitoring interval, dependency monitoring, HTTP/port/ping monitor, keyword monitor, only 5 integrations, basic status pages, no notify seats, and no login seats. API monitoring, UDP monitoring, location-specific monitoring, slow response alerts, DNS monitoring, and SSL & Domain exp. monitoring are not included in Free.",
       "source_url": "https://uptimerobot.com/pricing/",
       "category": "Monitoring",
-      "refused_date": "2026-09-19"
+      "refused_date": "2026-12-08"
     },
     {
       "vendor": "uptimetoolbox.com",
@@ -14941,15 +15025,15 @@
     },
     {
       "vendor": "Zenable",
-      "change_type": "limits_reduced",
+      "change_type": "pricing_model_change",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-09-30 (unquantified_limit) stated the same 3 figures, so the page showed these terms before the date this record gives",
-      "summary": "The free tier now offers 5,000 Zenable Credits/Seat/Week, whereas the stored information states 15 PR reviews/week and 100 agentic reviews/day. The page details a tiered pricing structure with different credit limits for Free, Professional, and Enterprise plans.",
+      "detail": "the reading of this page refused on 2026-11-14 (repeats_a_refused_claim) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "The stored free-tier description says free accounts get 15 PR reviews/week and 100 agentic reviews/day, but the current pricing page describes free accounts as receiving 5,000 Zenable Credits/seat/week, with no mention of the 15 PR reviews/week or 100 agentic reviews/day limits.",
       "previous_state": "Free accounts get 15 PR reviews/week and 100 agentic reviews/day.",
-      "current_state": "Free accounts get 5,000 Zenable Credits/Seat/Week. AI reviews consume 10-25 credits per reviewed file; deterministic Guardrails are free.",
+      "current_state": "Free accounts get 5,000 credits/seat/week, covering PR/MR bot reviews, agentic code reviews (CLI, MCP server, or API), and chat tools; deterministic verifier rules are free.",
       "source_url": "https://zenable.io",
       "category": "AI / ML",
-      "refused_date": "2026-10-23"
+      "refused_date": "2026-12-08"
     },
     {
       "vendor": "Zenable",

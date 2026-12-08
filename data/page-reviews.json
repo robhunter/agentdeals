@@ -4,7 +4,7 @@
     "A": 30,
     "B": 90
   },
-  "measured_on": "2026-12-07",
+  "measured_on": "2026-12-08",
   "pages": [
     {
       "path": "/agent-payments",
@@ -678,13 +678,13 @@
         },
         {
           "label": "Recent Pricing Changes",
-          "figures": 7,
-          "from_records": 7
+          "figures": 8,
+          "from_records": 8
         },
         {
           "label": "Upcoming Changes",
-          "figures": 1,
-          "from_records": 1
+          "figures": 0,
+          "from_records": 0
         }
       ],
       "reads_changes": true,
@@ -767,13 +767,13 @@
         },
         {
           "label": "Pricing Change Timeline",
-          "figures": 9,
-          "from_records": 9
+          "figures": 10,
+          "from_records": 10
         },
         {
           "label": "Upcoming Changes",
-          "figures": 1,
-          "from_records": 1
+          "figures": 0,
+          "from_records": 0
         }
       ],
       "reads_changes": true,
