@@ -385,6 +385,31 @@
           "refused": "reading_describes_the_page_not_the_terms"
         }
       ]
+    },
+    {
+      "proposal_id": "2026-12-09/remote-for-startups/startup_program_expanded",
+      "proposed_on": "2026-12-09",
+      "vendor": "Remote for Startups",
+      "change_type": "startup_program_expanded",
+      "date": "2026-12-09",
+      "date_source": "discovered",
+      "summary": "The current page now publishes a headline startup offer: 15% off Employer of Record and Contractor Management for the first 12 months for startups that have raised pre-seed, seed, or Series A, with no deposit or setup fees and unlimited hires. The page also still mentions the partner path: introducing a potential partner gets an additional 5% off, up to a 20% discount.",
+      "tier": "Startup Discount",
+      "tier_direction": "widened",
+      "previous_state": "A partner-referred discount on Remote's global payroll, benefits and compliance platform. The page states the discount reaches up to 20%, with an additional 5% for introducing an investor who becomes a partner. No headline rate is published for startups without a partner referral.",
+      "current_state": "Startups that have raised pre-seed, seed, or Series A get 15% off Employer of Record and Contractor Management for their first 12 months, with no deposit or setup fees and unlimited hires. Bigger savings are available with VC partners, and referring a potential partner gives an additional 5% off, up to a 20% discount.",
+      "impact": "medium",
+      "source_url": "https://remote.com/global-hr/startups",
+      "category": "Startup Perks",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-09",
+      "restatement": [
+        {
+          "url": "https://remote.com/global-hr/startups",
+          "refused": "tier_is_not_one_we_record_as_free"
+        }
+      ]
     }
   ],
   "dropped": [

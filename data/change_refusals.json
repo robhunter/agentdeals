@@ -981,6 +981,18 @@
       "refused_date": "2026-11-15"
     },
     {
+      "vendor": "Back4App",
+      "change_type": "restriction",
+      "reason": "states_no_narrowing",
+      "detail": "a restriction was recorded by a summary that reports the free tier still standing and names no term that moved",
+      "summary": "Free tier still exists with same limits (25K requests, 250MB database, 1GB transfer, 1GB files), but the stored description says 'up to 5 apps' while the pricing page's feature table lists 'Apps per subscription: 1' for the Free plan; the FAQ separately says up to five projects on the free tier.",
+      "previous_state": "Parse-based backend platform — free tier: 25K API requests/month, 250 MB database, 1 GB file storage, 1 GB transfer, up to 5 apps. REST + GraphQL APIs",
+      "current_state": "Free plan: 25K requests/month, 250MB data storage, 1GB data transfer, 1GB file storage, 1 app per subscription (FAQ states up to five projects on the free tier), 1 cloud code job, 20MB max upload, 1-day access log retention, no credit card required.",
+      "source_url": "https://www.back4app.com/pricing/backend-as-a-service",
+      "category": "Cloud Hosting",
+      "refused_date": "2026-12-09"
+    },
+    {
       "vendor": "BackgroundStyler.com",
       "change_type": "product_deprecated",
       "reason": "page_does_not_name_vendor",
@@ -1719,6 +1731,18 @@
       "source_url": "https://carapi.dev",
       "category": "Dev Utilities",
       "refused_date": "2026-11-15"
+    },
+    {
+      "vendor": "CarAPI.dev",
+      "change_type": "limits_increased",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-15 (confirmed_unchanged) claimed the same change, limits_increased, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The free tier now lists 100 requests/month across all API endpoints, but the page advertises 16 endpoints rather than the 9 endpoints in the stored description.",
+      "previous_state": "Comprehensive automotive data API with VIN decoding, stolen vehicle checks, vehicle valuation, inspection data, and more. Free tier includes 100 requests/month across all 9 endpoints.",
+      "current_state": "Free plan: 100 requests/month, All API endpoints, Basic support. The page advertises 16 endpoints total.",
+      "source_url": "https://carapi.dev",
+      "category": "Dev Utilities",
+      "refused_date": "2026-12-09"
     },
     {
       "vendor": "Carbon.now.sh",
@@ -2799,6 +2823,18 @@
     {
       "vendor": "Conversion Tools",
       "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-15 (states_no_difference) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored description says free registered users get 10 conversions a day (100 a month) and a 20 MB file size limit, and that paid plans support files up to 50 GB. The current page instead states free users can convert files up to 10 MB, or 20 MB with a free account, and that paid plans support files up to 20 GB (100+ GB on request). The daily/monthly free conversion quota is no longer mentioned; the page now advertises 100 free API calls/month plus 100 AI credits/month.",
+      "previous_state": "Online File Converter for documents, images, video, audio, and eBooks. REST API is available. Libraries for Node.js, PHP, Python. Support files up to 50 GB (for paid plans). Registered free users get 10 conversions a day (100 a month) and a 20 MB file size limit.",
+      "current_state": "Free users can convert files up to 10 MB, or 20 MB with a free account. Paid plans support files up to 20 GB, and files of 100 GB and more on request. The API section advertises 100 free API calls/month + 100 AI credits/month. No daily or monthly free conversion count is stated.",
+      "source_url": "https://conversiontools.io/",
+      "category": "Dev Utilities",
+      "refused_date": "2026-12-09"
+    },
+    {
+      "vendor": "Conversion Tools",
+      "change_type": "limits_reduced",
       "reason": "states_no_difference",
       "detail": "limits_reduced claimed, and every figure the summary carried sat in a clause about our own record rather than about the vendor's terms",
       "summary": "The free tier limits have changed. Stored info says 10 conversions a day (100 a month) and 20 MB file size limit. Page says free users can convert files up to 10 MB and does not specify a daily conversion limit for free users, only mentioning '100 free API calls/month' for the API section.",
@@ -3547,15 +3583,15 @@
     },
     {
       "vendor": "deployhq.com",
-      "change_type": "free_tier_removed",
+      "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-10-02 (restates_stored_quantities) stated the same figure, so the page showed these terms before the date this record gives",
-      "summary": "The free plan is no longer explicitly mentioned with the same limits. The page states 'Start deploying free' with no specific limits listed, but then immediately mentions 'Unlimited deployments from $9/month'.",
+      "detail": "the reading of this page refused on 2026-08-29 (measures_no_change) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored free plan terms (1 project, 3 deployments/day, 5 servers, 1 concurrent deployment, 30 build minutes, 1 user) are not stated on the current page. The page now advertises a free tier with 3 projects and unlimited deployments, and paid plans starting at $9/month for unlimited deployments.",
       "previous_state": "Automated deployment platform — free plan: 1 project, 3 deployments per day, 5 servers, 1 concurrent deployment, 30 build minutes, 1 user. Unlimited deployments and 3 projects start at $9/mo (Solo). Open-source projects can ask for a free account with unlimited deployments. Git-based workflow with support for FTP/SFTP/SSH deployment targets",
-      "current_state": "The page states you can 'Start deploying free' but then immediately promotes a $9/month plan with unlimited deployments. No specific limits are given for the free tier.",
+      "current_state": "The page says users can 'Start free with 3 projects and unlimited deployments' and 'Unlimited deployments from $9/month.' It does not state the free plan's server, concurrent deployment, build minute, or user limits.",
       "source_url": "https://www.deployhq.com/",
       "category": "CI/CD",
-      "refused_date": "2026-10-25"
+      "refused_date": "2026-12-09"
     },
     {
       "vendor": "deployhq.com",
@@ -5511,6 +5547,18 @@
     },
     {
       "vendor": "Google Cloud Monitoring",
+      "change_type": "pricing_restructured",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-15 (dangling_reference) claimed the same change, pricing_restructured, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored deal describes 'Always Free' with 'first 1M monitoring API calls/month' and free dashboards/alerting/uptime checks. The current page shows Monitoring API read calls are now billed by time series returned (first 1 million time series returned per billing account free, effective October 2, 2025), and alerting policies will begin charging starting no sooner than September 1, 2027 ($0.35 per metric reference/month plus $0.50 per 1M points returned). Uptime checks still have 1 million free executions per project, but synthetic monitors are now a separate chargeable feature with only 100 free executions per billing account.",
+      "previous_state": "Always Free: all non-chargeable Google Cloud metrics, first 1M monitoring API calls/month. Dashboards, alerting, and uptime checks for GCP resources",
+      "current_state": "Cloud Monitoring charges for metrics by bytes ingested (first 150 MiB per billing account free) or by samples for Managed Service for Prometheus; Monitoring API read calls are free for the first 1 million time series returned per billing account (effective October 2, 2025), with write API calls free; uptime checks have 1 million free executions per Google Cloud project; synthetic monitors have 100 free executions per billing account; alerting policies will be charged starting no sooner than September 1, 2027 at $0.35 per metric reference per month plus $0.50 per 1,000,000 points returned.",
+      "source_url": "https://cloud.google.com/monitoring/pricing",
+      "category": "Monitoring",
+      "refused_date": "2026-12-09"
+    },
+    {
+      "vendor": "Google Cloud Monitoring",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_reading",
       "detail": "the reading of this page refused on 2026-10-02 (unquantified_limit) stated the same 2 figures, so the page showed these terms before the date this record gives",
@@ -7403,6 +7451,18 @@
     {
       "vendor": "LangWatch",
       "change_type": "limits_increased",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-15 (repeats_a_refused_claim) stated the same 7 figures, so the page showed these terms before the date this record gives",
+      "summary": "The free plan is now called 'Developer' at €0 with 50k events/month, 14-day data access, 2 users, and 3 scenarios/simulations/custom evals; the stored description's '1k traces/month' and '1 workflow DSPy optimizers' are not mentioned, and DSPy is only listed as an integration.",
+      "previous_state": "A LLMOps platform helping AI teams measure, monitor, and optimize LLM applications for reliability, cost-efficiency, and performance. With a powerful DSPy component, we enable seamless collaboration between engineers and non-technical teams to fine-tune and productionize GenAI products. Free plan includes all platform features, 1k traces/month and 1 workflow DSPy optimizers. [#opensource](https://github.com/langwatch/langwatch)",
+      "current_state": "Developer plan is €0 free forever with 50k events/month, 14-day data access, 2 users, 3 scenarios, 3 simulations, 3 custom evals, and community support; no credit card required.",
+      "source_url": "https://langwatch.ai/pricing",
+      "category": "AI / ML",
+      "refused_date": "2026-12-09"
+    },
+    {
+      "vendor": "LangWatch",
+      "change_type": "limits_increased",
       "reason": "unquantified_limit",
       "detail": "limits_increased claimed, but the current state names no quantity for anything the stored state measured (1 trac, 1 workflow)",
       "summary": "The free tier now includes 50k events/month and 14-day data access, instead of 1k traces/month as previously stated. The free tier is now called 'Developer' and includes 2 users and 3 scenarios/simulations/custom evals.",
@@ -8502,6 +8562,18 @@
       "category": "Startup Perks",
       "refused_date": "2026-10-30",
       "collided_with": "MATLAB and Simulink for Startups|pricing_restructured|2026-10-04|https://mathworks.com/products/startups.html"
+    },
+    {
+      "vendor": "MConverter",
+      "change_type": "restriction",
+      "reason": "states_no_difference",
+      "detail": "the summary states that the page agrees with what we hold, and names no figure the stored description did not already carry",
+      "summary": "The free plan's daily conversion limit is now stated as 15 files per day (with a note it may be reduced to 3 conversions depending on use), and the batch limit is 8 files at once, matching the stored description's '15 files per 24h' and 'batches of eight'. However, the stored description's 'up to 100 MB each' is not contradicted, but the page's free plan description omits the 100 MB per-file limit and instead states a 100 MB size limit per file. The key discrepancy is that the stored description says 'Free for 15 files per 24h' while the page says 'up to 15 files per day' and adds a caveat that the daily limit may be reduced to 3 conversions depending on use, which is a restriction not present in the stored info.",
+      "previous_state": "Convert files in bulk. Supports many formats, including [AVIF](https://mconverter.eu/convert/to/avif/) and JXL. Extract image frames from videos. Compress PDFs. Free for 15 files per 24h, up to 100 MB each, processed in batches of eight.",
+      "current_state": "Our Free Plan allows you to convert up to 15 files per day, with a maximum of 8 files at once and a size limit of 100 MB per file. Note that the daily limit may be reduced to 3 conversions depending on use.",
+      "source_url": "https://mconverter.eu/",
+      "category": "Storage",
+      "refused_date": "2026-12-09"
     },
     {
       "vendor": "MDBootstrap",
@@ -11298,6 +11370,18 @@
     },
     {
       "vendor": "ReportGPT",
+      "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-14 (states_no_terms) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored deal info says the entire platform is free with your own API key, but the pricing page now shows a free demo limited to 1 document and paid one-time tiers ($5/$10/$25) for additional reports.",
+      "previous_state": "AI Powered Writing Assistant. The entire platform is free as long as you bring your own API key.",
+      "current_state": "The page offers a free demo with 1 free demo document, and paid one-time plans: 1 AI-Report for $5, 3 AI-Reports for $10, and 10 AI-Reports for $25. It also says a free trial gives full access to all features, and that if you have your own OpenAI API key you can use it on the platform without additional cost.",
+      "source_url": "https://ReportGPT.app",
+      "category": "AI / ML",
+      "refused_date": "2026-12-09"
+    },
+    {
+      "vendor": "ReportGPT",
       "change_type": "free_tier_removed",
       "reason": "repeats_a_refused_reading",
       "detail": "the reading of this page refused on 2026-09-30 (removal_read_from_root) stated the same 3 figures, so the page showed these terms before the date this record gives",
@@ -11590,13 +11674,13 @@
       "vendor": "RunMyJob",
       "change_type": "rebranded",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-10-26 (page_does_not_name_vendor) stated the same 9 figures, so the page showed these terms before the date this record gives",
-      "summary": "The vendor has rebranded from RunMyJob to RunJob (runmyjob.io redirects to runjob.eu). The Free tier still exists at €0/m with the same core limits (1 integration, 10 concurrent jobs, 12 vCPU, 32 GB memory, 400 vCPU-minutes, 800 GB-minutes included monthly), but the page now also lists overage pricing (€0.00002 per vCPU-second, €0.000001 per GB-second) and additional details not in the stored description.",
+      "detail": "the reading of this page refused on 2026-11-17 (repeats_a_refused_reading) stated the same 9 figures, so the page showed these terms before the date this record gives",
+      "summary": "The vendor has rebranded from RunMyJob to RunJob (runmyjob.io now redirects to runjob.eu), and the Free plan's included monthly usage is now priced per-second over the included amounts (€0.00002 per vCPU-second and €0.000001 per GB-second), whereas the stored info only said 'usage-priced above that' without rates. The Free plan itself still exists with the same core limits (1 integration, 10 concurrent jobs, 12 vCPU, 32 GB memory, 400 vCPU-minutes, 800 GB-minutes).",
       "previous_state": "Now RunJob — runmyjob.io redirects to runjob.eu, which serves the same product. Cloud runners for GitHub Actions and GitLab CI. Free plan is EUR 0/month: 1 integration with a GitLab or GitHub organisation, 10 concurrent jobs, 12 vCPU and 32 GB of memory per job, 400 vCPU-minutes and 800 GB-minutes included monthly, usage-priced above that. GitHub runners work with organisation accounts only.",
       "current_state": "Free €0/m: 1 integration with your GitLab or GitHub organization, 10 concurrent jobs, 12 vCPU and 32 GB of Memory per Job, 400 vCPU-minutes included monthly (€0.00002 per vCPU-second over included), 800 GB-minutes included monthly (€0.000001 per GB-second over included). GitHub runners work with organisation accounts only.",
       "source_url": "https://runjob.eu/",
       "category": "CI/CD",
-      "refused_date": "2026-11-17"
+      "refused_date": "2026-12-09"
     },
     {
       "vendor": "ruttl.com",
