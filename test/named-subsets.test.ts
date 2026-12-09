@@ -31,6 +31,7 @@ import { NOTHING_CHANGING_SOON_HTML, RECENT_CHANGES_ON_THE_HOME_PAGE, UPCOMING_D
 import { CUTS_THIS_YEAR_HEADING } from "../dist/free-tier-tracker.js";
 import { COMING_UP_HEADING } from "../dist/coming-up.js";
 import { monthHeadingLabel } from "../dist/change-log-sections.js";
+import { currentYearLabel } from "../dist/pricing-guide-title.js";
 import { UPCOMING_CHANGES_INTRO } from "../dist/upcoming-changes.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -84,7 +85,7 @@ interface Surfaces {
   headingsSayingNothingQualifies: string[];
   datesBehindEachDemotion: Record<string, string[]>;
   metaDescription: string | null;
-  itemListNames: string[];
+  itemListEntries: { name: string; url: string | null }[];
   faqAnswers: string[];
   statedCounts: { qualified: number; demoted: number } | null;
   offersHeld: number[];
@@ -449,13 +450,14 @@ function walkJsonLd(body: string, visit: (node: Record<string, unknown>) => void
 }
 
 function surfacesOf(body: string, day = new Date().toISOString().slice(0, 10)): Surfaces {
-  const itemListNames: string[] = [];
+  const itemListEntries: { name: string; url: string | null }[] = [];
   const faqAnswers: string[] = [];
   walkJsonLd(body, node => {
     if (node["@type"] === "ItemList" && Array.isArray(node.itemListElement)) {
       for (const el of node.itemListElement as Array<Record<string, any>>) {
         const name = el?.item?.name ?? el?.name;
-        if (typeof name === "string") itemListNames.push(name);
+        const url = el?.item?.url ?? el?.url;
+        if (typeof name === "string") itemListEntries.push({ name, url: typeof url === "string" ? url : null });
       }
     }
     if (node["@type"] === "Question" && typeof (node.acceptedAnswer as any)?.text === "string") {
@@ -506,7 +508,7 @@ function surfacesOf(body: string, day = new Date().toISOString().slice(0, 10)): 
     headingsSayingNothingQualifies: headingsSayingNothingQualifies(body),
     datesBehindEachDemotion: datesBehindEachDemotion(body),
     metaDescription,
-    itemListNames: itemListNames.sort(),
+    itemListEntries,
     faqAnswers: faqAnswers.sort(),
     statedCounts: counts ? { qualified: asCount(counts[1]!), demoted: asCount(counts[2]!) } : null,
     offersHeld: [...stripTags(body).matchAll(EVERY_HELD_COUNT)].map(m => asCount(m[1]!)),
@@ -754,6 +756,28 @@ function movesWithNoDatedReason(before: Surfaces, after: Surfaces): string[] {
   });
 }
 
+function itemListChangesWithoutReason(before: Surfaces, after: Surfaces): string[] {
+  const normalize = (entries: Surfaces["itemListEntries"], day: string, otherDay: string) => entries.map(entry => ({
+    ...entry, name: normalizeYearLabel(entry.name, day, otherDay),
+  }));
+  const named = normalize(before.itemListEntries, before.day, after.day);
+  const namedTomorrow = normalize(after.itemListEntries, after.day, before.day);
+  const key = (entry: Surfaces["itemListEntries"][number]) => JSON.stringify([entry.name, entry.url]);
+  const beforeKeys = new Set(named.map(key));
+  const afterKeys = new Set(namedTomorrow.map(key));
+  const moved = new Set(vendorsThatChangeHeading(before, after));
+  const headingsThatMoved = new Set(
+    [...Object.keys(before.regions), ...Object.keys(after.regions)]
+      .filter(heading => (heading in before.regions) !== (heading in after.regions)),
+  );
+  const changed = [...named.filter(entry => !afterKeys.has(key(entry))), ...namedTomorrow.filter(entry => !beforeKeys.has(key(entry)))];
+  const notMoved = changed.filter(entry => {
+    const nameStillPresent = named.some(other => other.name === entry.name) && namedTomorrow.some(other => other.name === entry.name);
+    return nameStillPresent || (!moved.has(toSlug(entry.name)) && !headingsThatMoved.has(entry.name));
+  }).map(key);
+  return notMoved;
+}
+
 function sentencesOf(text: string): string[] {
   return (text.match(A_SENTENCE) ?? [])
     .map(sentence => sentence.trim())
@@ -770,14 +794,23 @@ function withoutItsFigures(sentence: string): string {
   return sentence.replace(A_RUN_OF_DIGITS, "#");
 }
 
+function normalizeYearLabel(text: string, day: string, otherDay: string): string {
+  const label = currentYearLabel(new Date(`${day}T00:00:00Z`));
+  if (label === currentYearLabel(new Date(`${otherDay}T00:00:00Z`))) return text;
+  return text.replace(new RegExp(`(?<![\\d–-])${label}(?![\\d–-])`, "g"), "YEAR_LABEL");
+}
+
 function sentencesItChangedWithoutSayingWhy(before: Surfaces, after: Surfaces): string[] {
   const [beforeMeta, afterMeta] = metadataAfterDatedRetirements(before, after);
-  const said = [beforeMeta, ...before.faqAnswers];
-  const says = [afterMeta, ...after.faqAnswers];
-  const differing = sentencesThatDiffer(said, says);
-  if (differing.length === 0) return [];
-  if (differing.some(sentence => A_DATE.test(sentence) || A_RANGE_OF_DAYS.test(sentence) || A_ROLLING_WINDOW.test(sentence))) return [];
-  return sentencesThatDiffer(said.map(withoutItsFigures), says.map(withoutItsFigures));
+  const normalize = (texts: string[], day: string, otherDay: string) => texts
+    .map(text => normalizeYearLabel(text, day, otherDay))
+    .flatMap(sentencesOf)
+    .filter(sentence => !A_DATE.test(sentence) && !A_RANGE_OF_DAYS.test(sentence) && !A_ROLLING_WINDOW.test(sentence))
+    .map(withoutItsFigures);
+  return sentencesThatDiffer(
+    normalize([beforeMeta, ...before.faqAnswers], before.day, after.day),
+    normalize([afterMeta, ...after.faqAnswers], after.day, before.day),
+  );
 }
 
 function metadataAfterDatedRetirements(before: Surfaces, after: Surfaces): [string, string] {
@@ -1518,16 +1551,7 @@ describe("what a page names changes overnight only where the page itself says wh
     for (const pagePath of inventory) {
       const [before, after] = bothDays(pagePath);
       if (coversADifferentDay(before, after)) continue;
-      const named = before.itemListNames;
-      const namedTomorrow = after.itemListNames;
-      if (named.join("|") === namedTomorrow.join("|")) continue;
-      const moved = new Set(vendorsThatChangeHeading(before, after));
-      const headingsThatMoved = new Set(
-        [...Object.keys(before.regions), ...Object.keys(after.regions)]
-          .filter(heading => (heading in before.regions) !== (heading in after.regions)),
-      );
-      const changed = [...named.filter(n => !namedTomorrow.includes(n)), ...namedTomorrow.filter(n => !named.includes(n))];
-      const notMoved = changed.filter(name => !moved.has(toSlug(name)) && !headingsThatMoved.has(name));
+      const notMoved = itemListChangesWithoutReason(before, after);
       if (notMoved.length > 0) unaccounted.push(`${pagePath}: ${notMoved.slice(0, 4).join(", ")}`);
     }
     assert.deepEqual(
@@ -1823,6 +1847,27 @@ describe("what counts as a page saying why, on pages built to test it", () => {
     const gone = surfacesOf(aPage({ title: TITLE, sections: [listing(["alfa"])] }));
     assert.deepEqual(vendorsNoLongerNamed(demotedWithADate, gone), []);
     assert.deepEqual(vendorsNoLongerNamed(gone, demotedWithADate), ["bravo"]);
+  });
+
+  it("compares structured names with their destinations through a year-label transition", () => {
+    const page = (name: string, url: string | null, day: string) => surfacesOf(`<script type="application/ld+json">${JSON.stringify({
+      "@type": "ItemList", itemListElement: [{ item: { name, ...(url === null ? {} : { url }) } }],
+    })}</script>`, day);
+    const before = page("Guide 2026", "/a", "2026-12-09");
+    assert.deepEqual(itemListChangesWithoutReason(before, page("Guide 2026–2027", "/a", "2026-12-10")), []);
+    assert.notEqual(itemListChangesWithoutReason(before, page("Guide 2026–2027", "/b", "2026-12-10")).length, 0);
+    assert.notEqual(itemListChangesWithoutReason(before, page("Other 2026–2027", "/a", "2026-12-10")).length, 0);
+    assert.notEqual(itemListChangesWithoutReason(before, page("Guide 2026–2027", null, "2026-12-10")).length, 0);
+    assert.notEqual(itemListChangesWithoutReason(before, page("Guide 2026–2028", "/a", "2026-12-10")).length, 0);
+  });
+
+  it("keeps an unrelated FAQ rewrite visible alongside a dated sentence", () => {
+    const page = (description: string, answer: string, day: string) => surfacesOf(`<meta name="description" content="${description}"><script type="application/ld+json">${JSON.stringify({
+      "@type": "Question", name: "Which?", acceptedAnswer: { text: answer },
+    })}</script>`, day);
+    const before = page("Read on 2026-12-08.", "Use alfa.", "2026-12-09");
+    const after = page("Read on 2026-12-09.", "Use bravo.", "2026-12-10");
+    assert.deepEqual(sentencesItChangedWithoutSayingWhy(before, after), [":: Use alfa.", ":: Use bravo."]);
   });
 
   it("reads a sentence that changes with a date in it as the page dating the change", () => {
