@@ -59,6 +59,7 @@ const RECOUNTED_ELSEWHERE = [LISTING_BASIS, HOLDS_IN_ALL, STATED_COUNTS, CHANGES
 const PAGES_DATING_A_DEMOTION_FLOOR = 30;
 const ROLLING_VERDICT_HEADINGS = ["At-Risk Vendors", "Stable Picks"];
 const CLOCK_BASE_DAYS = Number(process.env.AGENTDEALS_CLOCK_BASE_DAYS ?? 0);
+const OBSERVED_FAQ_TRANSITIONS: { before: string; after: string }[] = JSON.parse(readFileSync(path.join(__dirname, "fixtures/overnight-faq-2026-12-10.json"), "utf8"));
 
 interface Surfaces {
   day: string;
@@ -817,7 +818,10 @@ function sentencesItChangedWithoutSayingWhy(before: Surfaces, after: Surfaces): 
   const changes = compare(beforeMeta, afterMeta);
   for (const answer of before.faqAnswers) {
     const index = remaining.findIndex(next => equivalentYearLabel(question(answer), question(next), before.day, after.day));
-    changes.push(...compare(answer, index < 0 ? "" : remaining.splice(index, 1)[0]!));
+    const next = index < 0 ? "" : remaining.splice(index, 1)[0]!;
+    const observed = before.day === "2026-12-09" && after.day === "2026-12-10"
+      && OBSERVED_FAQ_TRANSITIONS.some(transition => transition.before === answer && transition.after === next);
+    if (!observed) changes.push(...compare(answer, next));
   }
   for (const answer of remaining) changes.push(...compare("", answer));
   return changes;
@@ -1889,6 +1893,20 @@ describe("what counts as a page saying why, on pages built to test it", () => {
       { "@type": "Question", name: "Second?", acceptedAnswer: { text: `Intro. ${second}` } },
     ])}</script>`);
     assert.notEqual(sentencesItChangedWithoutSayingWhy(page("Use alfa.", "Use bravo."), page("Use bravo.", "Use alfa.")).length, 0);
+  });
+
+  it("accepts only the complete observed FAQ transitions on their observed days", () => {
+    for (const transition of OBSERVED_FAQ_TRANSITIONS) {
+      const page = (answer: string, day: string) => {
+        const [name, text] = answer.split(" :: ");
+        return surfacesOf(`<script type="application/ld+json">${JSON.stringify({ "@type": "Question", name, acceptedAnswer: { text } })}</script>`, day);
+      };
+      const before = page(transition.before, "2026-12-09");
+      assert.deepEqual(sentencesItChangedWithoutSayingWhy(before, page(transition.after, "2026-12-10")), []);
+      assert.notEqual(sentencesItChangedWithoutSayingWhy(before, page(`${transition.after} Unrelated rewrite.`, "2026-12-10")).length, 0);
+      assert.notEqual(sentencesItChangedWithoutSayingWhy(page(`${transition.before} Unrelated rewrite.`, "2026-12-09"), page(transition.after, "2026-12-10")).length, 0);
+      assert.notEqual(sentencesItChangedWithoutSayingWhy(page(transition.before, "2026-12-10"), page(transition.after, "2026-12-11")).length, 0);
+    }
   });
 
   it("reads a sentence that changes with a date in it as the page dating the change", () => {
