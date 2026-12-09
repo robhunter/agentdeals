@@ -804,14 +804,23 @@ function equivalentYearLabel(before: string, after: string, day: string, otherDa
 
 function sentencesItChangedWithoutSayingWhy(before: Surfaces, after: Surfaces): string[] {
   const [beforeMeta, afterMeta] = metadataAfterDatedRetirements(before, after);
-  const said = [beforeMeta, ...before.faqAnswers].flatMap(sentencesOf);
-  const says = [afterMeta, ...after.faqAnswers].flatMap(sentencesOf);
   const unexplained = (sentence: string) => !A_DATE.test(sentence) && !A_RANGE_OF_DAYS.test(sentence) && !A_ROLLING_WINDOW.test(sentence);
-  const first = said.filter(unexplained);
-  const next = says.filter(unexplained);
   const matches = (a: string, b: string) => equivalentYearLabel(a, b, before.day, after.day)
     || withoutItsFigures(a) === withoutItsFigures(b);
-  return [...first.filter(a => !next.some(b => matches(a, b))), ...next.filter(b => !first.some(a => matches(a, b)))].map(withoutItsFigures);
+  const compare = (said: string, says: string) => {
+    const first = sentencesOf(said).filter(unexplained);
+    const next = sentencesOf(says).filter(unexplained);
+    return [...first.filter(a => !next.some(b => matches(a, b))), ...next.filter(b => !first.some(a => matches(a, b)))].map(withoutItsFigures);
+  };
+  const remaining = [...after.faqAnswers];
+  const question = (answer: string) => answer.slice(0, answer.indexOf(" :: "));
+  const changes = compare(beforeMeta, afterMeta);
+  for (const answer of before.faqAnswers) {
+    const index = remaining.findIndex(next => equivalentYearLabel(question(answer), question(next), before.day, after.day));
+    changes.push(...compare(answer, index < 0 ? "" : remaining.splice(index, 1)[0]!));
+  }
+  for (const answer of remaining) changes.push(...compare("", answer));
+  return changes;
 }
 
 function metadataAfterDatedRetirements(before: Surfaces, after: Surfaces): [string, string] {
@@ -1872,6 +1881,14 @@ describe("what counts as a page saying why, on pages built to test it", () => {
     const after = page("Read on 2026-12-09.", "Use bravo.", "2026-12-10");
     assert.deepEqual(sentencesItChangedWithoutSayingWhy(before, after), [":: Use alfa.", ":: Use bravo."]);
     assert.deepEqual(sentencesItChangedWithoutSayingWhy(page("History 2026.", "Use alfa.", "2026-12-09"), page("History 2026.", "Use alfa.", "2026-12-10")), []);
+  });
+
+  it("detects FAQ sentences exchanged between questions", () => {
+    const page = (first: string, second: string) => surfacesOf(`<script type="application/ld+json">${JSON.stringify([
+      { "@type": "Question", name: "First?", acceptedAnswer: { text: `Intro. ${first}` } },
+      { "@type": "Question", name: "Second?", acceptedAnswer: { text: `Intro. ${second}` } },
+    ])}</script>`);
+    assert.notEqual(sentencesItChangedWithoutSayingWhy(page("Use alfa.", "Use bravo."), page("Use bravo.", "Use alfa.")).length, 0);
   });
 
   it("reads a sentence that changes with a date in it as the page dating the change", () => {
