@@ -757,20 +757,17 @@ function movesWithNoDatedReason(before: Surfaces, after: Surfaces): string[] {
 }
 
 function itemListChangesWithoutReason(before: Surfaces, after: Surfaces): string[] {
-  const normalize = (entries: Surfaces["itemListEntries"], day: string, otherDay: string) => entries.map(entry => ({
-    ...entry, name: normalizeYearLabel(entry.name, day, otherDay),
-  }));
-  const named = normalize(before.itemListEntries, before.day, after.day);
-  const namedTomorrow = normalize(after.itemListEntries, after.day, before.day);
+  const named = before.itemListEntries;
+  const namedTomorrow = after.itemListEntries;
   const key = (entry: Surfaces["itemListEntries"][number]) => JSON.stringify([entry.name, entry.url]);
-  const beforeKeys = new Set(named.map(key));
-  const afterKeys = new Set(namedTomorrow.map(key));
+  const sameEntry = (first: Surfaces["itemListEntries"][number], next: Surfaces["itemListEntries"][number]) =>
+    first.url === next.url && equivalentYearLabel(first.name, next.name, before.day, after.day);
   const moved = new Set(vendorsThatChangeHeading(before, after));
   const headingsThatMoved = new Set(
     [...Object.keys(before.regions), ...Object.keys(after.regions)]
       .filter(heading => (heading in before.regions) !== (heading in after.regions)),
   );
-  const changed = [...named.filter(entry => !afterKeys.has(key(entry))), ...namedTomorrow.filter(entry => !beforeKeys.has(key(entry)))];
+  const changed = [...named.filter(entry => !namedTomorrow.some(next => sameEntry(entry, next))), ...namedTomorrow.filter(entry => !named.some(first => sameEntry(first, entry)))];
   const notMoved = changed.filter(entry => {
     const nameStillPresent = named.some(other => other.name === entry.name) && namedTomorrow.some(other => other.name === entry.name);
     return nameStillPresent || (!moved.has(toSlug(entry.name)) && !headingsThatMoved.has(entry.name));
@@ -794,23 +791,27 @@ function withoutItsFigures(sentence: string): string {
   return sentence.replace(A_RUN_OF_DIGITS, "#");
 }
 
-function normalizeYearLabel(text: string, day: string, otherDay: string): string {
+function equivalentYearLabel(before: string, after: string, day: string, otherDay: string): boolean {
+  if (before === after) return true;
   const label = currentYearLabel(new Date(`${day}T00:00:00Z`));
-  if (label === currentYearLabel(new Date(`${otherDay}T00:00:00Z`))) return text;
-  return text.replace(new RegExp(`(?<![\\d–-])${label}(?![\\d–-])`, "g"), "YEAR_LABEL");
+  const nextLabel = currentYearLabel(new Date(`${otherDay}T00:00:00Z`));
+  if (label === nextLabel) return false;
+  const pattern = new RegExp(`(?<![\\d–-])${label}(?![\\d–-])`, "g");
+  return [...before.matchAll(pattern)].some(match =>
+    before.slice(0, match.index) + nextLabel + before.slice(match.index! + label.length) === after,
+  );
 }
 
 function sentencesItChangedWithoutSayingWhy(before: Surfaces, after: Surfaces): string[] {
   const [beforeMeta, afterMeta] = metadataAfterDatedRetirements(before, after);
-  const normalize = (texts: string[], day: string, otherDay: string) => texts
-    .map(text => normalizeYearLabel(text, day, otherDay))
-    .flatMap(sentencesOf)
-    .filter(sentence => !A_DATE.test(sentence) && !A_RANGE_OF_DAYS.test(sentence) && !A_ROLLING_WINDOW.test(sentence))
-    .map(withoutItsFigures);
-  return sentencesThatDiffer(
-    normalize([beforeMeta, ...before.faqAnswers], before.day, after.day),
-    normalize([afterMeta, ...after.faqAnswers], after.day, before.day),
-  );
+  const said = [beforeMeta, ...before.faqAnswers].flatMap(sentencesOf);
+  const says = [afterMeta, ...after.faqAnswers].flatMap(sentencesOf);
+  const unexplained = (sentence: string) => !A_DATE.test(sentence) && !A_RANGE_OF_DAYS.test(sentence) && !A_ROLLING_WINDOW.test(sentence);
+  const first = said.filter(unexplained);
+  const next = says.filter(unexplained);
+  const matches = (a: string, b: string) => equivalentYearLabel(a, b, before.day, after.day)
+    || withoutItsFigures(a) === withoutItsFigures(b);
+  return [...first.filter(a => !next.some(b => matches(a, b))), ...next.filter(b => !first.some(a => matches(a, b)))].map(withoutItsFigures);
 }
 
 function metadataAfterDatedRetirements(before: Surfaces, after: Surfaces): [string, string] {
@@ -1859,6 +1860,8 @@ describe("what counts as a page saying why, on pages built to test it", () => {
     assert.notEqual(itemListChangesWithoutReason(before, page("Other 2026–2027", "/a", "2026-12-10")).length, 0);
     assert.notEqual(itemListChangesWithoutReason(before, page("Guide 2026–2027", null, "2026-12-10")).length, 0);
     assert.notEqual(itemListChangesWithoutReason(before, page("Guide 2026–2028", "/a", "2026-12-10")).length, 0);
+    assert.deepEqual(itemListChangesWithoutReason(before, page("Guide 2026", "/a", "2026-12-10")), []);
+    assert.deepEqual(itemListChangesWithoutReason(page("Guide 2026: Changes in 2026", "/a", "2026-12-09"), page("Guide 2026–2027: Changes in 2026", "/a", "2026-12-10")), []);
   });
 
   it("keeps an unrelated FAQ rewrite visible alongside a dated sentence", () => {
@@ -1868,6 +1871,7 @@ describe("what counts as a page saying why, on pages built to test it", () => {
     const before = page("Read on 2026-12-08.", "Use alfa.", "2026-12-09");
     const after = page("Read on 2026-12-09.", "Use bravo.", "2026-12-10");
     assert.deepEqual(sentencesItChangedWithoutSayingWhy(before, after), [":: Use alfa.", ":: Use bravo."]);
+    assert.deepEqual(sentencesItChangedWithoutSayingWhy(page("History 2026.", "Use alfa.", "2026-12-09"), page("History 2026.", "Use alfa.", "2026-12-10")), []);
   });
 
   it("reads a sentence that changes with a date in it as the page dating the change", () => {
