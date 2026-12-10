@@ -32,6 +32,7 @@ import { CUTS_THIS_YEAR_HEADING } from "../dist/free-tier-tracker.js";
 import { COMING_UP_HEADING } from "../dist/coming-up.js";
 import { monthHeadingLabel } from "../dist/change-log-sections.js";
 import { UPCOMING_CHANGES_INTRO } from "../dist/upcoming-changes.js";
+import { pricingGuideTitle } from "../dist/pricing-guide-title.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO = path.join(__dirname, "..");
@@ -217,7 +218,7 @@ function withoutItsDate(heading: string): string {
 
 interface SectionGroupedByADate {
   page: string;
-  heading: string;
+  heading: string | ((day: string) => string);
   served: "always" | "when it holds one";
 }
 
@@ -226,7 +227,7 @@ const SECTIONS_GROUPED_BY_A_DATE: SectionGroupedByADate[] = [
   { page: "/ci-cd-pricing", heading: "Category Breakdown", served: "always" },
   { page: "/deadlines", heading: "Developer Tool Deadline Tracker", served: "always" },
   { page: "/expiring", heading: "Upcoming Free Tier Changes", served: "always" },
-  { page: "/shutdowns", heading: "Developer Tool Shutdown Tracker 2026", served: "always" },
+  { page: "/shutdowns", heading: day => pricingGuideTitle("shutdowns", "Developer Tool Shutdown Tracker 2026", new Date(`${day}T12:00:00Z`)), served: "always" },
   { page: "/free-tier-tracker", heading: CUTS_THIS_YEAR_HEADING, served: "always" },
   { page: "/", heading: "Upcoming deal changes", served: "when it holds one" },
   { page: "/pricing-changes", heading: "Upcoming Changes", served: "when it holds one" },
@@ -521,8 +522,9 @@ function dateRulesStated(pages: Map<string, Surfaces>, sections: SectionGroupedB
   const silent: string[] = [];
   const rendered: string[] = [];
   const gone: string[] = [];
-  for (const { page, heading, served } of sections) {
+  for (const { page, heading: expectedHeading, served } of sections) {
     const surfaces = pages.get(page)!;
+    const heading = typeof expectedHeading === "function" ? expectedHeading(surfaces.day) : expectedHeading;
     const actualHeading = surfaces.headings.find(h => h === heading || h.replace(/ \([\d,]+\)$/, "") === heading);
     if (!actualHeading) {
       if (served === "always") gone.push(`${page} "${heading}"`);
@@ -1418,17 +1420,19 @@ describe("what a page names changes overnight only where the page itself says wh
       [],
       "a page this reads for a stated date rule is not served on both clocks, so the rule below is read on fewer sections than it names",
     );
-    const { gone, rendered, silent } = dateRulesStated(today, SECTIONS_GROUPED_BY_A_DATE);
-    assert.deepEqual(
-      gone,
-      [],
-      `${gone.length} sections this reads for a stated date rule are not on the page at all, so it reads fewer than it names`,
-    );
-    assert.deepEqual(
-      silent,
-      [],
-      `${silent.length} of ${rendered.length} sections re-group a record when a date passes and state no rule that would tell a reader it was going to`,
-    );
+    for (const pages of [today, tomorrow]) {
+      const { gone, rendered, silent } = dateRulesStated(pages, SECTIONS_GROUPED_BY_A_DATE);
+      assert.deepEqual(
+        gone,
+        [],
+        `${gone.length} sections this reads for a stated date rule are not on the page at all, so it reads fewer than it names`,
+      );
+      assert.deepEqual(
+        silent,
+        [],
+        `${silent.length} of ${rendered.length} sections re-group a record when a date passes and state no rule that would tell a reader it was going to`,
+      );
+    }
   });
 
   it("gives two different headings two different names, so nothing is exempted by being confused with something else", () => {
@@ -1738,6 +1742,21 @@ describe("what counts as a page saying why, on pages built to test it", () => {
   const changingSoon = (note: string, vendors: string[]): Map<string, Surfaces> =>
     new Map([["/", surfacesOf(aPage({ title: TITLE, sections: [{ heading: "Upcoming deal changes", note, vendors }] }))]]);
   const A_STATED_DATE_RULE = `${A_DATED_SECTION_MARKER} A change is named here only while the date we hold for it is later than 2026-10-30. On the day its date arrives it moves to <a href="#recent-changes">Recent pricing changes, below</a>.`;
+
+  it("reads the shutdown heading for the captured day and still requires its date rule", () => {
+    const section = SECTIONS_GROUPED_BY_A_DATE.filter(entry => entry.page === "/shutdowns");
+    for (const [day, heading] of [
+      ["2026-12-09", "Developer Tool Shutdown Tracker 2026"],
+      ["2026-12-10", "Developer Tool Shutdown Tracker 2026–2027"],
+      ["2027-01-01", "Developer Tool Shutdown Tracker 2027"],
+      ["2027-12-10", "Developer Tool Shutdown Tracker 2027–2028"],
+    ]) {
+      const page = (name: string, note: string) => new Map([["/shutdowns", surfacesOf(aPage({ title: TITLE, sections: [{ heading: name, note, vendors: ["alfa"] }] }), day)]]);
+      assert.deepEqual(dateRulesStated(page(heading, A_STATED_DATE_RULE), section), { gone: [], rendered: [`/shutdowns "${heading}"`], silent: [] });
+      assert.deepEqual(dateRulesStated(page(heading, "No date rule."), section).silent, [`/shutdowns "${heading}"`]);
+      assert.deepEqual(dateRulesStated(page(`${heading} other`, A_STATED_DATE_RULE), section).gone, [`/shutdowns "${heading}"`]);
+    }
+  });
 
   it("reads a section served while it holds a record as owing no date rule on a day it says nothing qualifies and lists nothing", () => {
     assert.deepEqual(dateRulesStated(changingSoon(NOTHING_CHANGING_SOON_HTML, []), CHANGING_SOON), { gone: [], rendered: [], silent: [] });
