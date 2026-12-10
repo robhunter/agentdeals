@@ -1,3 +1,4 @@
+import { fetchGuide } from "./helpers/guide-response.ts";
 import { describe, it, before, after } from "node:test";
 import assert from "node:assert";
 import { spawn, type ChildProcess } from "node:child_process";
@@ -39,11 +40,8 @@ const WITHDRAWN: Record<string, RegExp> = {
 const CLOUDWATCH_DETAILS = "Basic monitoring is free (5-minute intervals). Detailed monitoring (1-minute) costs $0.30 per metric a month for the first 10,000 metrics. An instance sending 7 metrics costs about $2.10 a month; the number of metrics varies by instance type. EC2 auto-enables it in some launch configs.";
 
 const META = "AWS Free plan: up to $200 in credits over 6 months, 30+ always-free services, short-term trials, hidden costs, cheaper alternatives.";
-const now = new Date();
-const year = now.getUTCFullYear();
-const label = now.getUTCMonth() === 11 && now.getUTCDate() >= 10 ? `${year}–${year + 1}` : `${year}`;
-const TITLE = "AWS Free Tier 2026 — Free Plan Credits, Always-Free Services, Limits, and Hidden Costs".replace("2026", label);
-const HEADING = "AWS Free Tier 2026".replace("2026", label);
+const title = (label: string) => `AWS Free Tier ${label} — Free Plan Credits, Always-Free Services, Limits, and Hidden Costs`;
+const heading = (label: string) => `AWS Free Tier ${label}`;
 
 const STATS = ["Up to $200 Credits", "6 months Free plan", "30+ Always free", "90+ Services on the Free plan"];
 
@@ -92,6 +90,7 @@ const LIGHTSAIL_ROW: [string, string] = [
 let server: ChildProcess;
 let base = "";
 let html = "";
+let labels: string[] = [];
 
 function decode(text: string): string {
   return text
@@ -158,9 +157,7 @@ describe("the AWS free tier guide describes the 6-month Free plan as AWS's own p
         reject(err);
       });
     });
-    const response = await fetch(`${base}${PAGE}`);
-    assert.strictEqual(response.status, 200);
-    html = await response.text();
+    ({ html, labels } = await fetchGuide(`${base}${PAGE}`));
   });
   after(() => {
     server?.kill();
@@ -186,11 +183,11 @@ describe("the AWS free tier guide describes the 6-month Free plan as AWS's own p
       html.match(/<meta property="og:title" content="([^"]*)">/)?.[1],
       html.match(/"@type":"Article","headline":"([^"]*)"/)?.[1],
     ].map((title) => (title === undefined ? title : decode(title)));
-    assert.deepStrictEqual(titles, [TITLE, TITLE, TITLE]);
+    assert.ok(labels.some((label) => titles.every((actual) => actual === title(label))));
   });
 
   it("is headed by its title's name, without calling itself complete", () => {
-    assert.strictEqual(decode(html.match(/<h1>([^<]*)<\/h1>/)?.[1] ?? ""), HEADING);
+    assert.ok(labels.some((label) => decode(html.match(/<h1>([^<]*)<\/h1>/)?.[1] ?? "") === heading(label)));
   });
 
   it("gives AWS's own figures in the stat cards", () => {
