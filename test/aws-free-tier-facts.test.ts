@@ -39,8 +39,11 @@ const WITHDRAWN: Record<string, RegExp> = {
 const CLOUDWATCH_DETAILS = "Basic monitoring is free (5-minute intervals). Detailed monitoring (1-minute) costs $0.30 per metric a month for the first 10,000 metrics. An instance sending 7 metrics costs about $2.10 a month; the number of metrics varies by instance type. EC2 auto-enables it in some launch configs.";
 
 const META = "AWS Free plan: up to $200 in credits over 6 months, 30+ always-free services, short-term trials, hidden costs, cheaper alternatives.";
-const TITLE = "AWS Free Tier 2026 — Free Plan Credits, Always-Free Services, Limits, and Hidden Costs";
-const HEADING = "AWS Free Tier 2026";
+const now = new Date();
+const year = now.getUTCFullYear();
+const label = now.getUTCMonth() === 11 && now.getUTCDate() >= 10 ? `${year}–${year + 1}` : `${year}`;
+const TITLE = "AWS Free Tier 2026 — Free Plan Credits, Always-Free Services, Limits, and Hidden Costs".replace("2026", label);
+const HEADING = "AWS Free Tier 2026".replace("2026", label);
 
 const STATS = ["Up to $200 Credits", "6 months Free plan", "30+ Always free", "90+ Services on the Free plan"];
 
@@ -187,7 +190,7 @@ describe("the AWS free tier guide describes the 6-month Free plan as AWS's own p
   });
 
   it("is headed by its title's name, without calling itself complete", () => {
-    assert.strictEqual(html.match(/<h1>([^<]*)<\/h1>/)?.[1], HEADING);
+    assert.strictEqual(decode(html.match(/<h1>([^<]*)<\/h1>/)?.[1] ?? ""), HEADING);
   });
 
   it("gives AWS's own figures in the stat cards", () => {

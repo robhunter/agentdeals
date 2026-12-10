@@ -112,8 +112,11 @@ const CONSUMPTION_PLAN_PAGE = "https://learn.microsoft.com/en-us/azure/azure-fun
 const CONSUMPTION_PLAN_PAGE_LABEL = "learn.microsoft.com/en-us/azure/azure-functions/consumption-plan";
 const LINUX_CONSUMPTION_RETIREMENT = "Microsoft retires the Consumption plan on Linux on 2028-09-30 and says to move Linux apps to Flex Consumption before then. Linux Consumption apps still on the v3 runtime stopped running after 2026-09-30; Microsoft's fix is to migrate them to the v4 runtime. Windows Consumption apps are not currently affected.";
 
-const TITLE = "Azure Free Tier 2026 — Always-Free and 12-Month Services, Limits, and Billing Rules";
-const HEADING = "Azure Free Tier 2026";
+const now = new Date();
+const year = now.getUTCFullYear();
+const label = now.getUTCMonth() === 11 && now.getUTCDate() >= 10 ? `${year}–${year + 1}` : `${year}`;
+const TITLE = "Azure Free Tier 2026 — Always-Free and 12-Month Services, Limits, and Billing Rules".replace("2026", label);
+const HEADING = "Azure Free Tier 2026".replace("2026", label);
 const META = "Microsoft lists 65+ always-free Azure services. This page covers the main ones, the 12-month offers, the $200 credit, and billing rules.";
 
 const STATED_ON_THE_PAGE = [
@@ -355,7 +358,7 @@ describe("the Azure free tier guide states Microsoft's terms as Microsoft's own 
   });
 
   it("is headed by its title's name, without calling itself complete", () => {
-    assert.strictEqual(html.match(/<h1>([^<]*)<\/h1>/)?.[1], HEADING);
+    assert.strictEqual(decode(html.match(/<h1>([^<]*)<\/h1>/)?.[1] ?? ""), HEADING);
   });
 
   it("says in the Functions row that Linux Consumption hosting retires on 2028-09-30, that v3 apps on it stopped after 2026-09-30, and that Windows Consumption apps are not affected, citing Microsoft's page and the day it was read", () => {
