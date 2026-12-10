@@ -61,8 +61,10 @@ export function pricingGuideTitle(slug: string, title: string, now: Date = new D
 
 export function pricingGuideDescription(slug: string, description: string, now: Date = new Date()): string {
   if (slug === "aws-app-runner-migration") return description;
-  if (slug === "free-tier-tracker" && now.getUTCFullYear() >= 2027) {
-    return "A list of developer tool free tiers that were removed or cut in the last 12 months, grouped by quarter, with dates and what changed.";
+  if (slug === "free-tier-tracker") {
+    return now.getUTCFullYear() >= 2027
+      ? "A list of developer tool free tiers that were removed or cut in the last 12 months, grouped by quarter, with dates and what changed."
+      : description;
   }
   return currentYearComparisons.has(slug) ? description.replace("2026", currentYearLabel(now)) : description;
 }

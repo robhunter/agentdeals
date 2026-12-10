@@ -299,7 +299,7 @@ it("updates guide metadata when a running server crosses the year boundaries", a
       assert.ok(tracker.includes(`<title>Free Tier Tracker ${label} — Developer Tool Changes — AgentDeals</title>`), `${instant}: tracker title`);
       assert.ok(tracker.includes(`<h1>Free Tier Tracker ${label}</h1>`), `${instant}: tracker heading`);
       assert.ok(list.includes(`Free Tier Tracker ${label}`), `${instant}: tracker guide title`);
-      const coverage = recent ? "the last 12 months" : label;
+      const coverage = recent ? "the last 12 months" : "2026";
       assert.ok(tracker.includes(`removed or cut in ${coverage}, grouped by quarter`), `${instant}: tracker description`);
       const saas = await (await fetch(`${base}/free-saas-stack`)).text();
       assert.ok(saas.includes(`<h1>The Complete Free SaaS Starter Stack for ${label}</h1>`), `${instant}: SaaS heading`);
