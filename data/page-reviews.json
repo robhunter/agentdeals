@@ -4,7 +4,7 @@
     "A": 30,
     "B": 90
   },
-  "measured_on": "2026-12-09",
+  "measured_on": "2026-12-10",
   "pages": [
     {
       "path": "/agent-payments",
@@ -1139,7 +1139,7 @@
           "from_records": 0
         },
         {
-          "label": "2026 Pricing Highlights",
+          "label": "2026–2027 Pricing Highlights",
           "figures": 27,
           "from_records": 0
         },

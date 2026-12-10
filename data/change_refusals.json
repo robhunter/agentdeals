@@ -1965,6 +1965,18 @@
     },
     {
       "vendor": "CircleCI",
+      "change_type": "record_corrected",
+      "reason": "confirmed_unchanged",
+      "detail": "The report explicitly finds no discrepancy; the page matches the stored terms, with only an added build-minutes detail the stored description never claimed.",
+      "summary": "The key discrepancy is the Free plan now shows 'Up to 6,000 build minutes' and '30,000 credits/month' with '5 active users'. All consistent. Wait, re-checking: stored says 30,000 credits/month and 5 active users. Page confirms. Stored says 30 concurrent jobs on Docker/Linux/Arm/Windows and 1 on macOS. Page confirms 30 and 1. Stored says 5 concurrent self-hosted runner tasks. Page confirms 5. No discrepancy found.",
+      "previous_state": "The Free plan includes 30,000 credits a month and 5 active users. Free runs up to 30 jobs at once on Docker, Linux VM, Arm VM and Windows VM, and 1 at a time on macOS VM. It allows 5 concurrent self-hosted runner tasks.",
+      "current_state": "Free plan: 30,000 free credits/month, 5 active users, up to 6,000 build minutes, 30 concurrent job runs on Docker/Linux VM/Arm VM/Windows VM, 1 on macOS VM, 5 concurrent self-hosted runner tasks.",
+      "source_url": "https://circleci.com/pricing/",
+      "category": "CI/CD",
+      "refused_date": "2026-12-10"
+    },
+    {
+      "vendor": "CircleCI",
       "change_type": "limits_reduced",
       "reason": "measures_no_change",
       "detail": "limits_reduced claimed, and every quantity the record compares holds the same value once notation and period are normalised — 30 credit/mo against 30,000 credit/mo, 6,000 build against 6,000 build, 5 user against 5 active",
@@ -3802,15 +3814,15 @@
     },
     {
       "vendor": "Docker Hub",
-      "change_type": "limits_reduced",
+      "change_type": "record_corrected",
       "reason": "confirmed_unchanged",
-      "detail": "The descriptions both refer to pull limits, and the current page's limit of 100 pulls/hr is equivalent to the stored description's 200 pulls per 6-hour window (100/3 hours = ~33 pulls/hr, but the report incorrectly states a reduction).",
-      "summary": "The free tier now has a pull rate limit of 100 pulls/hr per user, down from 200 pulls per 6-hour window.",
-      "previous_state": "1 private repository, unlimited public repositories. 200 pulls per 6-hour window (authenticated). No automated builds on free tier",
-      "current_state": "Includes: 100 Docker Hub pulls/hr* 1 private Docker Hub repo",
+      "detail": "The stored description already stated 100 pulls/hr per user, 1 private repo, and unlimited public repos; the page's omission of unauthenticated rate limits and automated builds is not a change in stated terms.",
+      "summary": "Docker Hub's free tier is now named 'Personal' and the page states 100 pulls/hr per user, 1 private repo, and unlimited public repos, but it no longer mentions the unauthenticated 100 pulls/hr per IP address rate limit or the absence of automated builds on the free tier.",
+      "previous_state": "1 private repository, unlimited public repositories. 100 pulls an hour when logged in (Docker's pricing page); without logging in, 100 an hour per IP address (Docker Hub's rate-limit header, 2026-11-02). No automated builds on free tier",
+      "current_state": "Personal is $0/mo, 1 user, includes Docker Hub with 100 pulls/hr per user, 1 private repo, unlimited public repos (fair use), and Docker Scout-enabled repositories: 1.",
       "source_url": "https://www.docker.com/pricing/",
       "category": "Container Registry",
-      "refused_date": "2026-08-28"
+      "refused_date": "2026-12-10"
     },
     {
       "vendor": "Docker Hub",
@@ -3937,13 +3949,13 @@
       "vendor": "Dropbox",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-09-20 (confirmed_unchanged) stated the same figure, so the page showed these terms before the date this record gives",
-      "summary": "The free Basic plan is still listed, but the page no longer states the 3-device limit, 100 MB max file size via web, or Dropbox Transfer up to 100 MB; it only says '2 GB to store and share your files.'",
+      "detail": "the reading of this page refused on 2026-11-15 (repeats_a_refused_reading) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "The free Basic plan is still listed with 2 GB of storage, but the page no longer mentions the 3-device limit, 30-day version history, Dropbox Paper, 100 MB web upload cap, or Dropbox Transfer limits for Basic; the page only states '2 GB to store and share your files.'",
       "previous_state": "2 GB storage. Up to 3 devices linked. File sharing. 30-day version history. Dropbox Paper access. 100 MB max file size via web (larger via desktop app). Dropbox Transfer up to 100 MB.",
-      "current_state": "Basic Free: 2 GB to store and share your files.",
+      "current_state": "Basic (Free) is listed as '2 GB to store and share your files.'",
       "source_url": "https://www.dropbox.com/plans",
       "category": "Cloud Storage",
-      "refused_date": "2026-11-15"
+      "refused_date": "2026-12-10"
     },
     {
       "vendor": "Dub.co",
@@ -5220,6 +5232,18 @@
     },
     {
       "vendor": "GitDailies",
+      "change_type": "free_tier_removed",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-16 (repeats_a_refused_claim) stated the same 11 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored free tier no longer exists. The pricing page now lists only paid plans (Pro $59/mo, Team $149/mo, Max $349/mo) with 14-day free trials; there is no free tier with unlimited users, three repos, and 3 alert configs.",
+      "previous_state": "Daily reports of your team's Commit and Pull Request activity on GitHub. Includes Push visualizer, peer recognition system, and custom alert builder. The free tier has unlimited users, three repos, and 3 alert configs.",
+      "current_state": "Pricing lists Pro at $59/month (up to 15 contributors, unlimited repos and PRs, 3 months history, daily digests, up to 50 alert rules), Team at $149/month (up to 60 contributors, 6 months history, unlimited alert rules), and Max at $349/month (up to 200 contributors, 18 months history, Metrics API). Pro and Team include a 14-day free trial; no free tier is offered.",
+      "source_url": "https://gitdailies.com",
+      "category": "Team Collaboration",
+      "refused_date": "2026-12-10"
+    },
+    {
+      "vendor": "GitDailies",
       "change_type": "limits_reduced",
       "reason": "unquantified_limit",
       "detail": "limits_reduced claimed, but the current state names no quantity for anything the stored state measured (3 alert)",
@@ -6005,6 +6029,18 @@
       "source_url": "https://gtmetrix.com/free-plan-features.html",
       "category": "Code Quality",
       "refused_date": "2026-09-14"
+    },
+    {
+      "vendor": "gtmetrix.com",
+      "change_type": "free_tier_removed",
+      "reason": "no_removal_evidence",
+      "detail": "a free tier was recorded as removed on the evidence that the page did not mention it, and the summary states no price, ending or replacement where the free tier was",
+      "summary": "The stored deal info describes a free account with specific features (Seattle/London testing, dashboard filters/tags, daily/weekly/monthly monitoring, email alerts, 1-month CrUX history) and a $5.99/mo Lite plan with 50 on-demand tests and 1 monitored slot. The current pricing page no longer describes a free account with those features; instead it offers a 'free Trial' with no commitment or credit card, and states that PRO plans unlock more frequent testing, more test locations, monitoring, and historical tracking. The page does not mention the Lite plan, its $5.99/mo price, 50 monthly on-demand tests, or 1 monitored slot.",
+      "previous_state": "Website performance testing — Lighthouse-based reports with Core Web Vitals, waterfall charts, and optimization recommendations. Free account: testing from Seattle and London, dashboard with filters and tags, daily/weekly/monthly monitoring, e-mail alerts, and 1-month CrUX history. GTmetrix states no on-demand test or monitored-slot quantity for the free account; the cheapest paid plan (Lite, $5.99/mo) lists 50 monthly on-demand tests and 1 monitored slot.",
+      "current_state": "The page offers a free Trial with no commitment or credit card. It states that PRO plans unlock more frequent testing, more test locations, monitoring, and historical tracking. It does not describe a permanent free account with Seattle/London testing, dashboard filters and tags, daily/weekly/monthly monitoring, email alerts, or 1-month CrUX history.",
+      "source_url": "https://gtmetrix.com/free-plan-features.html",
+      "category": "Code Quality",
+      "refused_date": "2026-12-10"
     },
     {
       "vendor": "gtmetrix.com",
@@ -9065,13 +9101,13 @@
       "vendor": "mockupmark.com",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-09-14 (no_price_signal) stated the same figure, so the page showed these terms before the date this record gives",
-      "summary": "The number of free mockups has been reduced from 40 to 30+.",
+      "detail": "the reading of this page refused on 2026-10-28 (repeats_a_refused_reading) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "The free mockup count changed from 40 to 30+ free apparel mockups.",
       "previous_state": "Create realistic t-shirt and clothing mockups for social media and E-commerce, 40 free mockups.",
-      "current_state": "Start today with one of our 30+ free apparel mockups!",
+      "current_state": "Start today with one of our 30+ free apparel mockups.",
       "source_url": "https://mockupmark.com/create/free",
       "category": "Design",
-      "refused_date": "2026-10-28"
+      "refused_date": "2026-12-10"
     },
     {
       "vendor": "Modal",
@@ -9252,6 +9288,18 @@
       "source_url": "https://neocities.org/supporter",
       "category": "Cloud Hosting",
       "refused_date": "2026-10-24"
+    },
+    {
+      "vendor": "Neon",
+      "change_type": "pricing_model_change",
+      "reason": "confirmed_unchanged",
+      "detail": "The page still says AI Gateway is available on Free with prepaid credits and a card required ($5 minimum); 'Free during beta' is a label, not a change in the stored terms.",
+      "summary": "The current page states AI Gateway is 'Free during beta' on the Free plan (and on paid plans), with prepaid credits listed only as a future/optional mechanism. The Free plan's AI Gateway terms have widened from a card-required prepaid-credit model to free during beta.",
+      "previous_state": "Serverless Postgres with branching — free tier includes 100 CU-hours/month per project, 1 GB of Postgres storage per project (20 GB total across all projects), 5 GB of public network transfer per project per month, up to 100 projects, 10 branches per project, Managed Better Auth (formerly Neon Auth, 60K monthly active users per project), auto-scaling up to 2 CU, scale-to-zero, 5 GB of Object Storage, and Functions (10 active capacity-hours, 400 waiting capacity-hours, 1M invocations). No credit card is required. The AI Gateway (one Neon credential for models from OpenAI, Anthropic, Google and others) is available on every plan, including Free. It requires a card and a $5 minimum purchase of prepaid credits in the Neon Console. The Free plan otherwise remains unchanged. Model prices match each provider's list price with no markup.",
+      "current_state": "On the Free plan, AI Gateway is listed as 'Free during beta' with 'Prepaid credits, card required' noted alongside it; the FAQ says AI Gateway is available on every plan including Free, pricing matches the model provider's list prices with no markup and draws down prepaid credits, and on Free you add a card to buy credits ($5 minimum) without upgrading.",
+      "source_url": "https://neon.com/pricing",
+      "category": "Databases",
+      "refused_date": "2026-12-10"
     },
     {
       "vendor": "Neptune.ai",
@@ -10860,6 +10908,18 @@
       "source_url": "https://www.pubnub.com/",
       "category": "Messaging",
       "refused_date": "2026-09-11"
+    },
+    {
+      "vendor": "Pullflow",
+      "change_type": "pricing_restructured",
+      "reason": "no_price_signal",
+      "detail": "the page read carries no price signal — no amount, named tier or metered rate in 11257 characters, so it states no terms to have changed",
+      "summary": "The page no longer describes Pullflow's Free plan for code review collaboration. It now presents Lit Factory (by PullFlow) with Cloud and Enterprise editions priced by usage credits ('Sparks'), not a $0-forever free plan with unlimited public repos/users and 5 private-repo users.",
+      "previous_state": "Pullflow offers an AI-enhanced platform for code review collaboration across GitHub, Slack, and VS Code. — The Free plan is $0 forever for open source projects, startups, and small dev teams. It includes unlimited public repos, unlimited public users, and 5 private-repo users.",
+      "current_state": "The page describes two editions: a Cloud Edition hosted by Lit Factory that starts with 1,000 free Sparks and uses a shared Spark balance with no seat fees, and an Enterprise Edition for organizations with 100+ engineers deployed on the customer's own infrastructure with a Spark budget plus tailored commercial terms. No $0-forever free plan, unlimited public repos/users, or 5 private-repo users are mentioned.",
+      "source_url": "https://pullflow.com",
+      "category": "Code Quality",
+      "refused_date": "2026-12-10"
     },
     {
       "vendor": "Pullflow",
@@ -12985,6 +13045,18 @@
       "refused_date": "2026-12-03"
     },
     {
+      "vendor": "StreamBackdrops",
+      "change_type": "rebranded",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-12-03 (repeats_a_refused_claim) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "The vendor name on the page is MeetBackdrops, not StreamBackdrops, and the free sample offer is still present but the page now also lists HD editions from $4.99, matching the stored description. The stored vendor name appears to be incorrect/rebranded.",
+      "previous_state": "HD editions are available from $4.99. Free samples are available with no signup.",
+      "current_state": "Free samples are available with no signup; HD editions are available from $4.99.",
+      "source_url": "https://meetbackdrops.com/",
+      "category": "Dev Utilities",
+      "refused_date": "2026-12-10"
+    },
+    {
       "vendor": "Stripe Atlas",
       "change_type": "record_corrected",
       "reason": "confirmed_unchanged",
@@ -13110,13 +13182,13 @@
       "vendor": "Supportivekoala",
       "change_type": "product_deprecated",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-16 (page_does_not_name_vendor) claimed the same change, product_deprecated, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The domain now serves an unrelated Indonesian online gambling site (QQEMAS) instead of Supportivekoala; the product is gone and no free tier or image-generation service exists.",
+      "detail": "the reading of this vendor refused on 2026-12-03 (repeats_a_refused_reading) claimed the same change, product_deprecated, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored deal info says supportivekoala.com is retired and redirects to an unrelated gambling site. The current page is a completely different product: an Indonesian online gambling platform called QQemas, with no mention of Supportivekoala or its image autogeneration service.",
       "previous_state": "There is no free tier: supportivekoala.com no longer serves the product. Checked 2026-09-01, the domain redirects to buyingpropertysingapore.com, which serves an online gambling site, so the expired domain has been taken over by an unrelated party. The former offer was template-based image autogeneration with 50 images per month on the free plan.",
-      "current_state": "The page is an Indonesian online gambling site called QQEMAS selling a 'QQEMAS - Gerai Situs QQ Online Permainan Penuh Jackpot Hari Ini' product for Rp. 10.000, with login/register links and no mention of Supportivekoala or any image-generation service.",
+      "current_state": "The page is for QQemas, an online gambling platform with a promo for New Year 2027, priced at Rp. 10.000, with login/registration and no free tier mentioned.",
       "source_url": "https://supportivekoala.com/",
       "category": "Dev Utilities",
-      "refused_date": "2026-11-26"
+      "refused_date": "2026-12-10"
     },
     {
       "vendor": "Supportivekoala",
@@ -13141,6 +13213,18 @@
       "source_url": "https://www.suprsend.com/",
       "category": "Messaging",
       "refused_date": "2026-09-01"
+    },
+    {
+      "vendor": "SurrealDB Cloud",
+      "change_type": "pricing_restructured",
+      "reason": "states_no_difference",
+      "detail": "the summary states that the page agrees with what we hold, and names no figure the stored description did not already carry",
+      "summary": "The stored description says SurrealDB Cloud's free plan is on SurrealDB Earth with 3M requests, 10GB storage and 100 database active hours, and that Cloud no longer lists a free instance. The page confirms Earth Free at $0/mo with 3M requests, 10GB storage, no card, and 100 database active hours, and confirms Cloud is billed from $0.021/hr with no free instance. However, the page now also lists a Pro plan at $15/mo launch price with 10M requests, 25GB and 1,000 database hours, matching the stored description. The discrepancy is that the stored description frames the free plan as being on SurrealDB Earth, while the page presents Earth as a separate product surface alongside Cloud, and the free tier terms themselves are unchanged.",
+      "previous_state": "Multi-model cloud database. SurrealDB's free plan is on SurrealDB Earth, its serverless service on Cloudflare: $0 a month with no card, 3 million requests, 10 GB storage and 100 database active hours a month. A free database pauses at a limit and keeps its data. Pro is $15 a month at a launch price, for 10 million requests, 25 GB and 1,000 database hours. SurrealDB Cloud instances are billed by the node hour from $0.021 an hour, and Cloud no longer lists a free instance.",
+      "current_state": "Earth Free is $0/mo with 3M requests, 10GB storage, no card, and 100 database active hours; it pauses at its limits and keeps data. Earth Pro is $15/mo launch price with 10M requests, 25GB, and 1,000 database hours included. Cloud is billed from $0.021/hr per node hour and lists no free instance.",
+      "source_url": "https://surrealdb.com/pricing",
+      "category": "Databases",
+      "refused_date": "2026-12-10"
     },
     {
       "vendor": "SurveyMonkey.com",
@@ -14152,13 +14236,13 @@
       "vendor": "UniRateAPI",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-26 (repeats_a_refused_reading) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The Free Tier now lists a 30 requests/minute limit and IBAN validation API, while the stored description says 200 requests/day and does not mention IBAN validation; the page also states 593 currencies in the hero/endpoints but 870+ currencies in the pricing/features sections.",
+      "detail": "the reading of this vendor refused on 2026-11-16 (repeats_a_refused_claim) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "Free tier now lists a 30 requests/minute rate limit and IBAN validation API, while the stored description says 200 requests/day; the page's FAQ also states the free tier includes 30 requests per minute, so the daily request allowance is no longer stated as 200/day.",
       "previous_state": "Free Tier $0 /month Perfect for testing and personal projects 870+ currencies (FIAT + Crypto) Historical forex data 200 requests/day EU VAT rates included Precious metals API",
-      "current_state": "Free Tier $0 /month, described as perfect for testing and personal projects, with 870+ currencies (FIAT + Crypto), historical forex data, 200 requests/day, EU VAT rates included, IBAN validation API, and Precious metals API. The FAQ also says the free tier includes 30 requests per minute.",
+      "current_state": "Free Tier $0/month, described as perfect for testing and personal projects, with 870+ currencies (FIAT + Crypto), historical forex data, 200 requests/day, EU VAT rates included, IBAN validation API, and Precious metals API; elsewhere the page states the free tier limit is 30 req/min and the FAQ says free tier includes 30 requests per minute.",
       "source_url": "https://unirateapi.com",
       "category": "Dev Utilities",
-      "refused_date": "2026-11-16"
+      "refused_date": "2026-12-10"
     },
     {
       "vendor": "UniRateAPI",

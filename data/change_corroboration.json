@@ -1,37 +1,26 @@
 {
   "held": [
     {
-      "vendor": "Cloudflare R2",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "Cloudflare R2 Standard storage price is increasing from $0.015/GB-month to $0.0185/GB-month (new subscriptions from Jan 1, 2027; existing pay-as-you-go from Mar 15, 2027). Free tier limits (10 GB-month storage, 1M Class A, 10M Class B, free egress) remain the same.",
-      "previous_state": "Object storage with zero egress fees — 10 GB storage, 1M writes, 10M reads/month free. Standard storage beyond the free tier is $0.015 per GB-month, Class A operations $4.50 per million, Class B $0.36 per million. Standard has no egress or retrieval fee. Infrequent Access is $0.01 per GB-month, Class A $9.00 per million, Class B $0.90 per million, and retrieval $0.01 per GB. The free tier does not apply to Infrequent Access.",
-      "current_state": "Standard storage is $0.0185/GB-month (changing from $0.015/GB-month; new pay-as-you-go subscriptions on or after January 1, 2027 pay $0.0185 from the start, existing subscriptions keep $0.015 until March 15, 2027). Class A $4.50/million, Class B $0.36/million, no data retrieval fee, egress free. Free tier: 10 GB-month storage, 1 million Class A requests, 10 million Class B requests per month, applies only to Standard storage.",
-      "source_url": "https://developers.cloudflare.com/r2/pricing/",
-      "category": "Storage",
-      "first_read_date": "2026-12-09"
-    },
-    {
-      "vendor": "Currencyapi",
-      "change_type": "pricing_restructured",
+      "vendor": "Firebase",
+      "change_type": "limits_reduced",
       "impact": "low",
-      "summary": "The page no longer mentions the 10 requests/minute limit, private-use-only restriction, or that the convert endpoint is excluded from the free plan. Paid plans now start at $10.83/month billed yearly ($129.90) or $12.99 monthly, and the page states paid plans add commercial use, more requests, and faster updates.",
-      "previous_state": "300 requests a month for $0 on the Free plan, up to 10 requests a minute. The Free plan is for private use only. Currencyapi is a currency exchange rate API. The free plan has daily updates and historical rates back to 1999. Commercial use needs a paid plan. Paid plans start at $12.99 a month. The convert endpoint is not on the free plan.",
-      "current_state": "Free plan offers 300 free requests every month with daily rate updates and historical rates back to 1999. Paid plans add commercial use, more requests and faster updates, starting at $10.83/month billed yearly ($129.90) or $12.99 monthly.",
-      "source_url": "https://currencyapi.com",
-      "category": "Payments",
-      "first_read_date": "2026-12-09"
+      "summary": "Realtime Database Spark plan download limit is now stated as 360 MB/day (equivalent to ~10 GB/month). Previously 10 GB/month downloaded.",
+      "previous_state": "Spark plan, no payment method needed: Auth (50K MAU), Firestore Standard edition (1 GiB stored, 50K reads/day, 20K writes/day, 20K deletes/day), Realtime Database (100 simultaneous connections, 1 GB stored, 10 GB/month downloaded), Hosting (10 GB storage, 360 MB/day transfer), and no-cost Analytics, Crashlytics and Cloud Messaging. Firestore Enterprise on Spark includes 1 GiB stored, 10 GiB/month network egress, 40K write units/day, 50K read units/day, 50K real-time update units/day. Cloud Functions and Cloud Storage need the Blaze plan.",
+      "current_state": "Realtime Database on the no-cost Spark plan: 100 simultaneous connections, 1 GB stored, and 10 GB/month downloaded, with the page noting no-cost up to 360 MB/day (equivalent to ~10 GB/month).",
+      "source_url": "https://firebase.google.com/pricing",
+      "category": "Databases",
+      "first_read_date": "2026-12-10"
     },
     {
-      "vendor": "Doppler",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "The Developer (free) plan now lists 25 users. Instead of the stored 'free for 3 users, $8/mo per additional user' and no longer shows the $8/mo per-additional-user price.",
-      "previous_state": "Secrets management — free for 3 users, $8 a month per additional user (Doppler: \"AI agents and non-human identities ride free\"). 10 projects, 4 environments per project, 3 days of activity logs. CLI, SDKs, and integrations included",
-      "current_state": "Developer plan: Free for 3 users, $8/mo per additional user; Integrations, Doppler CLI for local development, Service tokens, Email alerts and recurring reminders, 3 days of activity logs, Secrets referencing, Secret value types, API and webhooks access, Config syncs (5); comparison table lists Users 25, Service tokens 50, Projects 10, Environments 4, Configs per environment 10, Config sync limits 5, Webhook limits 5, CLI tokens per user 5.",
-      "source_url": "https://www.doppler.com/pricing",
-      "category": "Secrets Management",
-      "first_read_date": "2026-12-09"
+      "vendor": "Fireworks AI",
+      "change_type": "free_tier_removed",
+      "impact": "high",
+      "summary": "The page now describes Serverless as pay-per-token drawing down prepaid credits, with no free tier or free-credit offer stated.",
+      "previous_state": "Inference platform for open models, with serverless per-token pricing and on-demand GPU deployments billed per GPU second. Fireworks offers $1 in free credits to get started. Accounts with no payment method, or with no credits, are limited to 10 requests per minute, and an account without a payment method is suspended when the $1 credit runs out until one is added. Serverless prices: OpenAI GPT OSS 120B $0.15/$0.60 (per 1M tokens); MiniMax M3 $0.30/$1.20 (per 1M tokens); GLM 5.3 $1.40/$4.40 (per 1M tokens); Kimi K3 $3.00/$15.00 (per 1M tokens); Kimi K3.1 Pro $2.00/$10.00 (per 1M tokens). Batch inference costs 50% of serverless prices. Image generation and audio inference were deprecated on June 10, 2026. Fireworks removed these models from serverless in 2026, so serverless requests for them fail (dedicated deployments are unaffected), according to its changelog (docs.fireworks.ai/updates/changelog): DeepSeek V4 Pro (0813) (accounts/fireworks/models/deepseek-v4-pro-0813) on 2026-09-25, replaced by DeepSeek V4.1 Flash $0.30/$1.20 (deepseek-v4p1-flash); DeepSeek V4 Flash (0731) (deepseek-v4-flash-0731) on 2026-09-25, replaced by DeepSeek V4.1 Flash; GLM 5.2 (glm-5p2) on 2026-09-25, replaced by GLM 5.3 (glm-5p3); Kimi K2.6 (kimi-k2p6) on 2026-09-25, replaced by GLM 5.3 or Kimi K3 (kimi-k3); Kimi K2.7 Code (kimi-k2p7-code) on 2026-09-25, replaced by GLM 5.3 or Kimi K3; Muse Glimmer 30B (muse-glimmer-30b) on 2026-09-25, replaced by NVIDIA Nemotron 3.5 Lightning 30B A3B $0.05/$0.20 (nemotron-lightning-3p5-30b-a3b); GPT OSS 20B (gpt-oss-20b) on 2026-08-27, replaced by GPT OSS 120B or Qwen3 8B; MiniMax M2.7 (minimax-m2p7) on 2026-08-27, replaced by MiniMax M3; Kimi K2.5 (kimi-k2p5) on 2026-06-26; Qwen 3.6 Plus (qwen3p6-plus) on 2026-06-26, replaced by Qwen 3.7 Plus; MiniMax M2.5 (minimax-m2p5) on 2026-06-17. Fireworks serverless serves Kimi K3 (kimi-k3) at $3.00/$15.00 and Kimi K3.1 Pro (kimi-k3p1-pro) at $2.00/$10.00.",
+      "current_state": "Serverless is pay per token from $0.05 / 1M input tokens; usage draws down prepaid credits; no free credits or free-tier offer is mentioned.",
+      "source_url": "https://fireworks.ai/pricing",
+      "category": "AI / ML",
+      "first_read_date": "2026-12-10"
     },
     {
       "vendor": "Middleware.io",
@@ -45,15 +34,26 @@
       "first_read_date": "2026-12-09"
     },
     {
-      "vendor": "Stategraph",
-      "change_type": "restriction",
+      "vendor": "Upstash",
+      "change_type": "limits_reduced",
       "impact": "medium",
-      "summary": "The Free tier's limits and features are still present, but the plan now includes a 30-day Pro trial on new accounts and the product page confirms the rebrand from Terrateam to Stategraph. The description is largely accurate, but the free plan's feature set has changed (e.g., RBAC, CODEOWNERS, Centralized config, and API access tokens are now only on Cloud, not self-hosted), and the self-hosted free edition now has a 3 active users per month limit rather than unlimited.",
-      "previous_state": "Stategraph, formerly Terrateam: terrateam.io redirects to stategraph.com. Infrastructure-as-code orchestration for GitHub and GitLab, with Terraform, OpenTofu, Terragrunt, Pulumi, CDKTF or any CLI. Free hosted plan: 3 users, 50 runs (plans or applies) a month, 1 concurrent worker, 30-day audit retention and community support, with every Orchestration feature, including SSO, RBAC, drift detection, cost estimation and OPA, Conftest and Checkov policies. No credit card. The self-hosted open-source edition (MPL-2.0) is free for up to 3 active users a month per GitHub or GitLab installation, with unlimited runs and concurrent workers.",
-      "current_state": "Free plan: 3 users, 50 plans or applies a month, 1 concurrent worker, 30-day audit retention, community support. All Orchestration features, RBAC, CODEOWNERS, Gatekeeper, and centralized config are on Cloud only; self-hosted Free does not include RBAC, CODEOWNERS, centralized config, or API access tokens. Self-hosted Free is 3 active users a month per installation, unlimited runs and concurrent workers.",
-      "source_url": "https://stategraph.com/pricing",
-      "category": "CI/CD",
-      "first_read_date": "2026-12-09"
+      "summary": "The current pricing page only documents the Redis free tier (250MB data, 500K commands/month, 10GB bandwidth).",
+      "previous_state": "Serverless Redis — 500K commands/month (250MB data). Vector: 200M vectors × dimensions and 10K queries a day free. QStash: 1,000 messages/day free",
+      "current_state": "Free plan is $0/month with 250 MB data size, 10 GB monthly bandwidth, and 500K monthly commands; a free account can have 1 database. The page does not mention any Vector or QStash free allowances.",
+      "source_url": "https://upstash.com/pricing",
+      "category": "Databases",
+      "first_read_date": "2026-12-10"
+    },
+    {
+      "vendor": "windmill.dev",
+      "change_type": "pricing_restructured",
+      "impact": "high",
+      "summary": "The current pricing page no longer shows any cloud Free or Team plan with execution limits. It presents a self-hosted 'Free and Open-source' edition with unlimited executions, max 10 users with SSO, 3 workspaces, 50 max users, and 100 free app guests per 30 days, plus Enterprise from $120/mo and Pro at $170/mo per builder.",
+      "previous_state": "Windmill is an open-source developer platform for building multi-step automations and internal apps from Python and TypeScript scripts. Windmill Cloud's Free plan is $0 with no credit card: 1,000 executions a month, unlimited scripts, flows, apps, variables and resources, Google, GitHub and GitLab sign-in, and community support on Discord. A free user can create and be a member of at most three non-premium workspaces. Cloud's Team plan is $10 a month per developer, with 10,000 executions a month per seat and at most 10 seats. The self-hosted open-source edition is free with unlimited executions and at most 10 users with SSO.",
+      "current_state": "The page lists a 'Free and Open-source' self-hosted edition at $0/mo with unlimited executions, easy deployment on Fargate/Docker/Kubernetes, community support on Discord, max 10 users with SSO, and 100 free app guests per 30 days. It also lists Enterprise from $120/mo and Pro at $170/mo per builder, with non-builders at $10/mo and 100 app guests free. No cloud Free or Team plan with 1,000 or 10,000 executions/month is shown.",
+      "source_url": "https://www.windmill.dev/pricing",
+      "category": "Low-Code Platforms",
+      "first_read_date": "2026-12-10"
     }
   ],
   "resolved": [
@@ -4406,6 +4406,54 @@
       "outcome": "contradicted",
       "detail": "a reading on 2026-12-09 read it as limits_reduced",
       "resolved_date": "2026-12-09"
+    },
+    {
+      "vendor": "Cloudflare R2",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "Cloudflare R2 Standard storage price is increasing from $0.015/GB-month to $0.0185/GB-month (new subscriptions from Jan 1, 2027; existing pay-as-you-go from Mar 15, 2027). Free tier limits (10 GB-month storage, 1M Class A, 10M Class B, free egress) remain the same.",
+      "previous_state": "Object storage with zero egress fees — 10 GB storage, 1M writes, 10M reads/month free. Standard storage beyond the free tier is $0.015 per GB-month, Class A operations $4.50 per million, Class B $0.36 per million. Standard has no egress or retrieval fee. Infrequent Access is $0.01 per GB-month, Class A $9.00 per million, Class B $0.90 per million, and retrieval $0.01 per GB. The free tier does not apply to Infrequent Access.",
+      "source_url": "https://developers.cloudflare.com/r2/pricing/",
+      "first_read_date": "2026-12-09",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-10 read it as pricing_restructured too",
+      "resolved_date": "2026-12-10"
+    },
+    {
+      "vendor": "Currencyapi",
+      "change_type": "pricing_restructured",
+      "impact": "low",
+      "summary": "The page no longer mentions the 10 requests/minute limit, private-use-only restriction, or that the convert endpoint is excluded from the free plan. Paid plans now start at $10.83/month billed yearly ($129.90) or $12.99 monthly, and the page states paid plans add commercial use, more requests, and faster updates.",
+      "previous_state": "300 requests a month for $0 on the Free plan, up to 10 requests a minute. The Free plan is for private use only. Currencyapi is a currency exchange rate API. The free plan has daily updates and historical rates back to 1999. Commercial use needs a paid plan. Paid plans start at $12.99 a month. The convert endpoint is not on the free plan.",
+      "source_url": "https://currencyapi.com",
+      "first_read_date": "2026-12-09",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-10 read the page as unchanged",
+      "resolved_date": "2026-12-10"
+    },
+    {
+      "vendor": "Doppler",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The Developer (free) plan now lists 25 users. Instead of the stored 'free for 3 users, $8/mo per additional user' and no longer shows the $8/mo per-additional-user price.",
+      "previous_state": "Secrets management — free for 3 users, $8 a month per additional user (Doppler: \"AI agents and non-human identities ride free\"). 10 projects, 4 environments per project, 3 days of activity logs. CLI, SDKs, and integrations included",
+      "source_url": "https://www.doppler.com/pricing",
+      "first_read_date": "2026-12-09",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-10 read the page as unchanged",
+      "resolved_date": "2026-12-10"
+    },
+    {
+      "vendor": "Stategraph",
+      "change_type": "restriction",
+      "impact": "medium",
+      "summary": "The Free tier's limits and features are still present, but the plan now includes a 30-day Pro trial on new accounts and the product page confirms the rebrand from Terrateam to Stategraph. The description is largely accurate, but the free plan's feature set has changed (e.g., RBAC, CODEOWNERS, Centralized config, and API access tokens are now only on Cloud, not self-hosted), and the self-hosted free edition now has a 3 active users per month limit rather than unlimited.",
+      "previous_state": "Stategraph, formerly Terrateam: terrateam.io redirects to stategraph.com. Infrastructure-as-code orchestration for GitHub and GitLab, with Terraform, OpenTofu, Terragrunt, Pulumi, CDKTF or any CLI. Free hosted plan: 3 users, 50 runs (plans or applies) a month, 1 concurrent worker, 30-day audit retention and community support, with every Orchestration feature, including SSO, RBAC, drift detection, cost estimation and OPA, Conftest and Checkov policies. No credit card. The self-hosted open-source edition (MPL-2.0) is free for up to 3 active users a month per GitHub or GitLab installation, with unlimited runs and concurrent workers.",
+      "source_url": "https://stategraph.com/pricing",
+      "first_read_date": "2026-12-09",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-10 read the page as unchanged",
+      "resolved_date": "2026-12-10"
     }
   ]
 }

@@ -410,6 +410,61 @@
           "refused": "tier_is_not_one_we_record_as_free"
         }
       ]
+    },
+    {
+      "proposal_id": "2026-12-10/netlify/limits_increased",
+      "proposed_on": "2026-12-10",
+      "vendor": "Netlify",
+      "change_type": "limits_increased",
+      "date": "2026-12-10",
+      "date_source": "discovered",
+      "summary": "The Free plan's credit limit and credit costs have changed: the page now shows a 300 credit limit (matching previously) but the cost calculator lists production deploys at 10 credits each (stored: 15), compute at 10 credits per GB-hour (matching), bandwidth at 20 credits per GB (matching), and web requests at 2 credits per 10k (matching). The Personal plan is still $9/month with 1,000 credits. The page also introduces a new Pro plan at $20/month with 3,000+ credits, and the Free plan now includes a built-in database, storage, and AI. Previously's claim that the Free plan allows 1.5 million web requests per month if no other feature uses credits. The deploy credit cost has decreased from 15 to 10 credits each.",
+      "tier": "Free",
+      "tier_direction": "widened",
+      "previous_state": "The Free plan is $0 with a limit of 300 credits per month, covering production deploys (15 credits each), compute (10 credits per GB-hour), bandwidth (20 credits per GB) and web requests (2 credits per 10k requests). Netlify's Free plan allows 1.5 million web requests a month if no other feature uses credits. Netlify says the Free plan is always free, with hard monthly limits that cannot be exceeded or incur costs; extra credits need a paid plan. Personal is $9 a month with 1,000 credits.",
+      "current_state": "The Free plan is $0 forever with a 300 credit limit per month. Production deploys cost 10 credits each, compute 10 credits per GB-hour, bandwidth 20 credits per GB, and web requests 2 credits per 10k requests. The Free plan includes a built-in database, storage, and AI, unlimited deploy previews, a custom domain, and a global CDN. The Personal plan is $9/month with 1,000 included credits. The Pro plan starts at $20/month with 3,000 credits.",
+      "impact": "low",
+      "source_url": "https://www.netlify.com/pricing/",
+      "category": "Cloud Hosting",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-10",
+      "restatement": [
+        {
+          "url": "https://www.netlify.com/pricing/",
+          "description": "The Free plan is $0 forever with a 300 credit limit per month. Production deploys cost 10 credits each, compute 10 credits per GB-hour, bandwidth 20 credits per GB, and web requests 2 credits per 10k requests. The Free plan includes a built-in database, storage, and AI, unlimited deploy previews, a custom domain, and a global CDN. The Personal plan is $9/month with 1,000 included credits. The Pro plan starts at $20/month with 3,000 credits."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-10/cloudflare-r2/pricing_restructured",
+      "proposed_on": "2026-12-10",
+      "vendor": "Cloudflare R2",
+      "change_type": "pricing_restructured",
+      "date": "2027-01-01",
+      "date_source": "vendor_page",
+      "summary": "Standard storage price increased from $0.015/GB-month to $0.0185/GB-month (new subscriptions from Jan 1, 2027; existing pay-as-you-go from Mar 15, 2027). Free tier limits unchanged.",
+      "tier": "Standard storage",
+      "tier_direction": "narrowed",
+      "previous_state": "Object storage with zero egress fees — 10 GB storage, 1M writes, 10M reads/month free. Standard storage beyond the free tier is $0.015 per GB-month, Class A operations $4.50 per million, Class B $0.36 per million. Standard has no egress or retrieval fee. Infrequent Access is $0.01 per GB-month, Class A $9.00 per million, Class B $0.90 per million, and retrieval $0.01 per GB. The free tier does not apply to Infrequent Access.",
+      "current_state": "Standard storage is $0.0185/GB-month; Class A $4.50/million, Class B $0.36/million, no data retrieval fee, egress free. Free tier: 10 GB-month storage, 1M Class A, 10M Class B per month, applies only to Standard storage.",
+      "impact": "medium",
+      "source_url": "https://developers.cloudflare.com/r2/pricing/",
+      "category": "Storage",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-10",
+      "restatement": [
+        {
+          "url": "https://developers.cloudflare.com/r2/pricing/",
+          "refused": "reading_drops_a_figure_our_source_check_found",
+          "figures": [
+            "$0.015",
+            "$0.01",
+            "$9.00"
+          ]
+        }
+      ]
     }
   ],
   "dropped": [
