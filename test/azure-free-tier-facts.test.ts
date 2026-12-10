@@ -355,7 +355,9 @@ describe("the Azure free tier guide states Microsoft's terms as Microsoft's own 
   });
 
   it("is headed by its title's name, without calling itself complete", () => {
-    assert.ok(labels.some((label) => decode(html.match(/<h1>([^<]*)<\/h1>/)?.[1] ?? "") === heading(label)));
+    const pageTitle = decode(html.match(/<title>([^<]*) — AgentDeals<\/title>/)?.[1] ?? "");
+    const pageHeading = decode(html.match(/<h1>([^<]*)<\/h1>/)?.[1] ?? "");
+    assert.ok(labels.some((label) => pageTitle === title(label) && pageHeading === heading(label)));
   });
 
   it("says in the Functions row that Linux Consumption hosting retires on 2028-09-30, that v3 apps on it stopped after 2026-09-30, and that Windows Consumption apps are not affected, citing Microsoft's page and the day it was read", () => {

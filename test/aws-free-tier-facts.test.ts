@@ -187,7 +187,9 @@ describe("the AWS free tier guide describes the 6-month Free plan as AWS's own p
   });
 
   it("is headed by its title's name, without calling itself complete", () => {
-    assert.ok(labels.some((label) => decode(html.match(/<h1>([^<]*)<\/h1>/)?.[1] ?? "") === heading(label)));
+    const pageTitle = decode(html.match(/<title>([^<]*) — AgentDeals<\/title>/)?.[1] ?? "");
+    const pageHeading = decode(html.match(/<h1>([^<]*)<\/h1>/)?.[1] ?? "");
+    assert.ok(labels.some((label) => pageTitle === title(label) && pageHeading === heading(label)));
   });
 
   it("gives AWS's own figures in the stat cards", () => {
