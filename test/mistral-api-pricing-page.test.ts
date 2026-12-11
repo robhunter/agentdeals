@@ -169,7 +169,13 @@ describe("the Mistral API pricing guide, built from data/mistral_api_prices.json
     const ledger = JSON.parse(readFileSync(path.join(REPO, "data", "page-lastmod.json"), "utf8"));
     const entry = ledger.pages[ROUTE];
     assert.ok(entry, `${ROUTE} has no entry in data/page-lastmod.json`);
-    assert.match(entry.hash, /^[0-9a-f]{16}$/);
+    if (entry.daily === true) {
+      assert.strictEqual(entry.hash, undefined);
+      assert.strictEqual(entry.changed, undefined);
+    } else {
+      assert.match(entry.hash, /^[0-9a-f]{16}$/);
+      assert.match(entry.changed, /^\d{4}-\d{2}-\d{2}$/);
+    }
   });
 
   it("states its headline, description and publication day in its JSON-LD", () => {
