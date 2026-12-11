@@ -145,6 +145,18 @@
       "refused_date": "2026-11-18"
     },
     {
+      "vendor": "addy.io",
+      "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-18 (confirmed_unchanged) stated the same 4 figures, so the page showed these terms before the date this record gives",
+      "summary": "Free plan now lists 10 random aliases (like x481n904@anonaddy.me) instead of the stored '10 Active Shared Domain Aliases', and the free plan's alias domains are now @anonaddy.com and @anonaddy.me; the stored description's '2 Available Alias Domains' and '1 Recipient' are not stated the same way, and the free plan is described as including unlimited standard aliases on your username.",
+      "previous_state": "Open-source email alias/forwarding — Free $ 0 /month Sign Up Unlimited Standard Aliases 10 Active Shared Domain Aliases 1 Recipient (real email address) 2 Available Alias Domains 10MB Monthly Bandwidth Limit",
+      "current_state": "Free plan: $0/month, free forever; unlimited aliases on your username; 10 random aliases like x481n904@anonaddy.me; forwards to 1 inbox; alias domains @anonaddy.com and @anonaddy.me; 10MB of forwarded email a month.",
+      "source_url": "https://addy.io/",
+      "category": "Email",
+      "refused_date": "2026-12-11"
+    },
+    {
       "vendor": "aikido.dev",
       "change_type": "pricing_restructured",
       "reason": "states_no_terms",
@@ -208,15 +220,15 @@
     },
     {
       "vendor": "Aiven",
-      "change_type": "pricing_restructured",
+      "change_type": "limits_reduced",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-08-29 (measures_no_change) stated the same 5 figures, so the page showed these terms before the date this record gives",
-      "summary": "The free tier now offers 1 dedicated VM with 1 CPU, 1 GB RAM, and 1 GB storage, and does not allow selection of a specific cloud or region. The stored information stated no credit card was required and no time limit, which is still true. The stored information also mentioned specific limits for PostgreSQL, MySQL, Valkey, Kafka, and OpenSearch, which are no longer explicitly listed for the free tier.",
+      "detail": "the reading of this page refused on 2026-10-30 (repeats_a_refused_reading) stated the same 5 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal info describes a free tier with one free service of each type (PostgreSQL, MySQL, Valkey, Kafka, OpenSearch) and specific resource limits. The current pricing page shows the Free plan now only lists PostgreSQL, OpenSearch, Kafka, and Valkey (MySQL is no longer mentioned as a free plan option), and the free plan resource details have changed: it now shows 1 dedicated VM, 1 CPU per VM, 1 GB RAM per VM, 1 GB total storage, cannot select a specific cloud or region, and no integrations or connection pooling. The detailed per-service free tier limits (e.g., PostgreSQL 20 connections, Kafka 250 KiB/s ingress/egress and 5 topics with two partitions, OpenSearch 4 GB RAM/20 GB storage, Valkey 1 CPU/1 GB RAM) are no longer present on the page.",
       "previous_state": "Managed PostgreSQL, MySQL, Valkey (Redis-compatible), Apache Kafka, or OpenSearch — one free service of each type per organization. PostgreSQL and MySQL: 1 CPU, 1 GB RAM, 1 GB disk; PostgreSQL has 20 connections and no connection pooling. Valkey: 1 CPU, 1 GB RAM. Apache Kafka: 250 KiB/s ingress and 250 KiB/s egress, up to 5 topics with two partitions each. OpenSearch: 4 GB RAM, 20 GB storage. No credit card, no time limit. Developer plan for PostgreSQL is $5 a month with 8 GB storage.",
-      "current_state": "The Free tier costs $0 / month and includes 1 dedicated VM, 1 CPU per VM, 1 GB RAM per VM, and 1 GB total storage. It does not allow selection of a specific cloud or region.",
+      "current_state": "Free plan is $0/month with 1 dedicated VM, 1 CPU per VM, 1 GB RAM per VM, 1 GB total storage, cannot select a specific cloud or region, and no integrations or connection pooling. Free plans are available for PostgreSQL, OpenSearch, Kafka, and Valkey.",
       "source_url": "https://aiven.io/pricing",
       "category": "Databases",
-      "refused_date": "2026-10-30"
+      "refused_date": "2026-12-11"
     },
     {
       "vendor": "Algolia",
@@ -2207,6 +2219,18 @@
     },
     {
       "vendor": "cloudconvert.com",
+      "change_type": "limits_increased",
+      "reason": "confirmed_unchanged",
+      "detail": "The stored description's 10 conversions per day matches the current 10 conversion credits per day; the missing marketing claims (+200 formats, convert anything) are not changed terms, and the report otherwise restates the same free-tier offer.",
+      "summary": "The free tier now offers 10 conversions per day instead of the stored 10 conversions per day, but the page no longer mentions the +200 supported formats or 'convert anything to anything' claim; the free tier is still free for personal use, testing and hobby projects.",
+      "previous_state": "Convert anything to anything. +200 supported formats including videos and gifs. Free for up to 10 conversions per day.",
+      "current_state": "Free plan: €0, 10 conversion credits per day, daily reset, all API features, all bandwidth included, low processing priority, max file size 1 GB, max processing time 5 minutes, 5 concurrent tasks.",
+      "source_url": "https://cloudconvert.com/pricing",
+      "category": "Design",
+      "refused_date": "2026-12-11"
+    },
+    {
+      "vendor": "cloudconvert.com",
       "change_type": "limits_reduced",
       "reason": "measures_no_change",
       "detail": "limits_reduced claimed, and every quantity the record compares holds the same value once notation and period are normalised — 10 conversion/day against 10 conversion/day, 10 \"instead of\" 10",
@@ -2476,13 +2500,13 @@
       "vendor": "CMYK Pantone",
       "change_type": "rebranded",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-11-12 (repeats_a_refused_reading) claimed the same change, rebranded, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The stored deal describes a free CMYK-to-Pantone converter from 'CMYK Pantone', but the current page is for a different product called 'Color Mapper' with no Pantone conversion feature and no mention of CMYK Pantone.",
+      "detail": "the reading of this vendor refused on 2026-12-03 (repeats_a_refused_reading) claimed the same change, rebranded, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored deal is for 'CMYK Pantone' but the current page is for 'Color Mapper' by Yuurrific, a different product/brand. The page describes a free browser-based color toolkit with no signup, but it does not mention CMYK Pantone or a Pantone conversion tool.",
       "previous_state": "Easily convert CMYK values to the closest Pantone colors and other color models in seconds for free.",
-      "current_state": "Color Mapper is a free browser-based color toolkit with 10 color tools, 18 format converters (RGB, CMYK, HEX, HSL, HSV), palette/gradient generators, WCAG contrast checker, print gamut checker, and no signup required. Pantone conversion is not mentioned anywhere on the page.",
+      "current_state": "Color Mapper is a free color toolkit with 10 color tools, 18 format converters, and 5 color model guides; all tools run in the browser with no signup, and images never upload to a server.",
       "source_url": "https://www.cmyktopantone.com/",
       "category": "Design",
-      "refused_date": "2026-11-19"
+      "refused_date": "2026-12-11"
     },
     {
       "vendor": "CMYK Pantone",
@@ -3679,15 +3703,15 @@
     },
     {
       "vendor": "DhiWise",
-      "change_type": "free_tier_removed",
+      "change_type": "rebranded",
       "reason": "page_does_not_name_vendor",
       "detail": "the page read never names DhiWise and is not served from its domain, so any terms on it belong to somebody else",
-      "summary": "The page does not mention a free tier. It focuses on a product called Rocket that generates full-stack applications from prompts, offering features like backend setup, database schemas, and deployment. The page highlights the capabilities of the platform and includes testimonials, but does not detail any free plans or tiers.",
+      "summary": "The pricing page is now for Rocket.new, a plain-text-to-app builder, and contains no mention of DhiWise or its Figma-to-Flutter/React conversion product. The stored vendor/product appears to have been rebranded or replaced.",
       "previous_state": "Converts Figma designs into dynamic Flutter and React applications. Its code generation technology is designed to optimize workflows for building production-ready mobile and web experiences.",
-      "current_state": "The page does not mention a free tier or any associated features. It focuses on the capabilities of the Rocket platform, which appears to be a paid service based on usage or subscription.",
+      "current_state": "The page describes Rocket.new, which builds production-ready apps and websites from plain text prompts, with no coding required. It mentions templates, backend setup, deployment, and a FAQ that includes 'Do you offer free plans?' but does not state any free tier terms or limits.",
       "source_url": "https://www.dhiwise.com/",
       "category": "IDE & Code Editors",
-      "refused_date": "2026-09-17"
+      "refused_date": "2026-12-11"
     },
     {
       "vendor": "DhiWise",
@@ -4588,6 +4612,18 @@
       "source_url": "https://flock.com",
       "category": "Team Collaboration",
       "refused_date": "2026-10-10"
+    },
+    {
+      "vendor": "Flows",
+      "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-18 (repeats_a_refused_reading) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The free tier now caps usage at 100 monthly tracked users (MTUs) instead of 250, and the paid Pro plan starts at $30/month for 600 MTUs.",
+      "previous_state": "A fully customizable product adoption platform for building onboarding and user engagement experiences. Free for up to 250 monthly tracked users.",
+      "current_state": "Hobby plan is free with 100 MTUs, no credit card required, custom components preview, unlimited workflows, and community support. Pro is $30/month for 600 MTUs with Flows branding removed, custom components, and priority support.",
+      "source_url": "https://flows.sh/",
+      "category": "Design",
+      "refused_date": "2026-12-11"
     },
     {
       "vendor": "Flows",
@@ -6675,13 +6711,13 @@
       "vendor": "Hypertune",
       "change_type": "product_deprecated",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-29 (repeats_a_refused_reading) claimed the same change, product_deprecated, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The pricing page no longer describes a feature-flag SaaS with a free tier; it now presents Hypertune as a PC/gaming performance optimization app with only paid Yearly ($69.99/year) and Monthly ($9.99/month) plans and a 7-day free trial.",
+      "detail": "the reading of this vendor refused on 2026-11-18 (repeats_a_refused_claim) claimed the same change, product_deprecated, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The Hypertune pricing page no longer describes a feature-flag/CDN free tier at all; it now presents a PC gaming performance optimizer with paid yearly ($69.99/year) and monthly ($9.99/month) plans and a 7-day free trial.",
       "previous_state": "Free: $0 / month, 1m CDN requests, 1m analytics events, Up to 3 team members, Unlimited CDN bandwidth and service connections, Unlimited MAUs / MTUs, Unlimited environments and projects, Unlimited feature flags and experiments. The service will shut down on 10th August 2026.",
-      "current_state": "The page describes Hypertune as a PC performance optimization app with Yearly ($69.99/year) and Monthly ($9.99/month) plans, a 7-day free trial, and no free tier or feature-flag/CDN/analytics offerings.",
+      "current_state": "The page describes Hypertune as a PC gaming performance optimizer with Yearly $69.99/year (Save 42%, amounts to $5.83/mo) and Monthly $9.99/month plans, a 7-day free trial, cancel anytime, and a 7-day money-back guarantee. No free feature-flag tier, CDN requests, analytics events, team members, MAUs/MTUs, environments, projects, or feature flags/experiments are mentioned.",
       "source_url": "https://www.hypertune.com/pricing",
       "category": "Feature Flags",
-      "refused_date": "2026-11-18"
+      "refused_date": "2026-12-11"
     },
     {
       "vendor": "Hypertune",
@@ -10133,6 +10169,18 @@
       "source_url": "https://pagure.io",
       "category": "Source Control",
       "refused_date": "2026-10-01"
+    },
+    {
+      "vendor": "PandaStack",
+      "change_type": "restriction",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-09-11 (same_transition_graded_differently) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "The free tier's card requirement changed: the stored info says 'No card', but the page now says 'One card to verify, never charged on Free.'",
+      "previous_state": "Free tier with $5.40/mo usage credit. No card.",
+      "current_state": "Free tier with $5.40/mo usage credit. One card to verify, never charged on Free.",
+      "source_url": "https://www.pandastack.io/",
+      "category": "Cloud Hosting",
+      "refused_date": "2026-12-11"
     },
     {
       "vendor": "PandaStack",
@@ -14308,15 +14356,15 @@
     },
     {
       "vendor": "Upstash",
-      "change_type": "pricing_restructured",
+      "change_type": "limits_reduced",
       "reason": "confirmed_unchanged",
-      "detail": "The report only notes that Vector and QStash details are absent from the current page, but the stored description never claimed those terms were on this page; the Redis free-tier terms match.",
-      "summary": "The current pricing page only documents Redis free-tier terms (250MB data, 500K commands/month, 10GB bandwidth). The Vector and QStash free-tier details (200M vectors × dimensions, 10K queries/day, 1,000 messages/day) are not present on this page.",
+      "detail": "The stored description's Redis terms (250MB data, 500K commands/month) match the current page; the report only notes that Vector and QStash terms are absent, which the stored description never claimed were on this page.",
+      "summary": "The current pricing page only documents the Redis free tier (250MB data, 500K commands/month, 10GB bandwidth).",
       "previous_state": "Serverless Redis — 500K commands/month (250MB data). Vector: 200M vectors × dimensions and 10K queries a day free. QStash: 1,000 messages/day free",
-      "current_state": "Free plan is $0/month with 250 MB data size, 10 GB monthly bandwidth, and 500K monthly commands.",
+      "current_state": "Free tier: $0/month, 250 MB data size, 10 GB monthly bandwidth, 500K monthly commands, 1 database. FAQ confirms free tier includes 250MB data size and 500K commands per month. No Vector or QStash free-tier terms appear on this page.",
       "source_url": "https://upstash.com/pricing",
       "category": "Databases",
-      "refused_date": "2026-11-17"
+      "refused_date": "2026-12-11"
     },
     {
       "vendor": "Upstash",
@@ -14438,6 +14486,18 @@
       "source_url": "https://userforge.com/",
       "category": "Design",
       "refused_date": "2026-09-12"
+    },
+    {
+      "vendor": "userforge.com",
+      "change_type": "limits_reduced",
+      "reason": "restates_stored_quantities",
+      "detail": "narrowing claimed, and every quantity the current state names is one the stored description already held at the same value (3 persona), and drops 3 the stored description carried",
+      "summary": "The free plan's limits changed: the stored deal info says 3 personas with portraits & scenes, 3 pages & 5 persona reviews a month, and 10 context sources; the current page only states the free account can keep up to 3 personas and share them by one link and print them, with no mention of the 3 pages, 5 persona reviews, or 10 context sources.",
+      "previous_state": "Interconnected online personas, user stories and context mapping — Free gets you started — you meet your personas and hear their first feedback. ✓ 3 personas with portraits & scenes ✓ 3 pages & 5 persona reviews a month ✓ 10 context sources to ground them ✓ Live share links & clean printing ✓ Bring a collaborator",
+      "current_state": "The page says a free account can keep up to 3 personas, share them by one link and print them; it does not mention pages, persona reviews, or context sources.",
+      "source_url": "https://userforge.com/",
+      "category": "Design",
+      "refused_date": "2026-12-11"
     },
     {
       "vendor": "UXtweak.com",
@@ -14973,6 +15033,18 @@
       "category": "Email",
       "refused_date": "2026-09-11",
       "collided_with": "Wraps|new_free_tier|2026-08-28|https://wraps.dev"
+    },
+    {
+      "vendor": "Wraps",
+      "change_type": "record_corrected",
+      "reason": "states_no_terms",
+      "detail": "every clause of the summary states absence or bookkeeping rather than a term the page carries, so it reports the reading rather than a change",
+      "summary": "The stored deal info describes the Free tier as including '5,000 custom events a month' and '1 AWS account.' The current pricing page's Free plan lists 'Unlimited sends, domains and contacts,' 'Newsletters to all contacts,' '2 automations,' and '30-day history' — it does not mention custom events or an AWS account limit. The page also now shows a 'Pro' plan at $29/month and a 'Business' plan at $199/month, and states 'Every plan includes unlimited sends, contacts, domains and team members.' The custom events allowance and the 1-AWS-account limit from the stored description are no longer stated on the page.",
+      "previous_state": "Free forever: Get started — no credit card required. Unlimited sends, domains and contacts, 5,000 custom events a month, 2 workflows, 30 days of history and 1 AWS account. Sending costs go straight to AWS — $0.10/1K on à la carte, or $0.16/1K on the new default Essentials plan.",
+      "current_state": "Free plan: $0, you pay AWS directly. Includes unlimited sends, domains and contacts; newsletters to all contacts; 2 automations; 30-day history. Paid plans: Pro $29/month (unlimited automations, segments and scheduling, 250 AI-written templates a month, 90-day history) and Business $199/month (unlimited AWS accounts, SSO and audit log, 1-year history, priority support).",
+      "source_url": "https://wraps.dev",
+      "category": "Email",
+      "refused_date": "2026-12-11"
     },
     {
       "vendor": "Wufoo",

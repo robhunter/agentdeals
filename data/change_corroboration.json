@@ -1,15 +1,15 @@
 {
   "held": [
     {
-      "vendor": "Firebase",
+      "vendor": "Apidog",
       "change_type": "limits_reduced",
-      "impact": "low",
-      "summary": "Realtime Database Spark plan download limit is now stated as 360 MB/day (equivalent to ~10 GB/month). Previously 10 GB/month downloaded.",
-      "previous_state": "Spark plan, no payment method needed: Auth (50K MAU), Firestore Standard edition (1 GiB stored, 50K reads/day, 20K writes/day, 20K deletes/day), Realtime Database (100 simultaneous connections, 1 GB stored, 10 GB/month downloaded), Hosting (10 GB storage, 360 MB/day transfer), and no-cost Analytics, Crashlytics and Cloud Messaging. Firestore Enterprise on Spark includes 1 GiB stored, 10 GiB/month network egress, 40K write units/day, 50K read units/day, 50K real-time update units/day. Cloud Functions and Cloud Storage need the Blaze plan.",
-      "current_state": "Realtime Database on the no-cost Spark plan: 100 simultaneous connections, 1 GB stored, and 10 GB/month downloaded, with the page noting no-cost up to 360 MB/day (equivalent to ~10 GB/month).",
-      "source_url": "https://firebase.google.com/pricing",
-      "category": "Databases",
-      "first_read_date": "2026-12-10"
+      "impact": "medium",
+      "summary": "The Free plan's API change history is now 7 days (matching previously). The page shows the Free tier is limited to under 5 team members and 5 team projects. It lists 5 team projects.",
+      "previous_state": "API design, debugging, testing, and documentation platform — free tier: up to 4 users, unlimited projects, unlimited APIs, unlimited requests. API mocking included. 7-day change history",
+      "current_state": "Free plan: $0 per user/month, up to 4 users, all core features for up to 4 users, full API client support, all core mocking and testing features, unlimited test/collection runs, basic documentation features with unlimited views, real-time collaboration, unlimited sprint branches/versions per project, SQL database operations, scheduled import every 3 hours, 7-day API change history, 1 comment per resource, 10K cloud mock calls/month, 100MB test reports cloud storage, 180-day test scenario change history, 5 team projects, team members <5.",
+      "source_url": "https://apidog.com/pricing/",
+      "category": "API Development",
+      "first_read_date": "2026-12-11"
     },
     {
       "vendor": "Fireworks AI",
@@ -20,39 +20,6 @@
       "current_state": "Serverless is pay per token from $0.05 / 1M input tokens; usage draws down prepaid credits; no free credits or free-tier offer is mentioned.",
       "source_url": "https://fireworks.ai/pricing",
       "category": "AI / ML",
-      "first_read_date": "2026-12-10"
-    },
-    {
-      "vendor": "Middleware.io",
-      "change_type": "restriction",
-      "impact": "medium",
-      "summary": "The page now shows a Free Forever plan with 100GB data, 1k RUM sessions, 20k synthetic checks, 10 browser test runs, 2 million OpsAI tokens, unlimited users, and 14-day retention.",
-      "previous_state": "Full-stack observability platform — free forever plan: 100 GB/month data (APM, logs, infrastructure, traces, RUM, synthetics, database, serverless), 1,000 RUM sessions/month, 20,000 synthetic checks/month, 14-day data retention, unlimited users",
-      "current_state": "Free Forever $0 includes up to 100GB data, up to 1k RUM sessions, up to 20k synthetic checks, 10 browser test runs, 2 million OpsAI tokens, unlimited users, community-based support, and 14-day retention. The FAQ says 'We provide 14 days free trial with unlimited data ingestion' and describes tiers as 'Free trial, pay as you go, and custom.'",
-      "source_url": "https://middleware.io/pricing/",
-      "category": "Monitoring",
-      "first_read_date": "2026-12-09"
-    },
-    {
-      "vendor": "Upstash",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The current pricing page only documents the Redis free tier (250MB data, 500K commands/month, 10GB bandwidth).",
-      "previous_state": "Serverless Redis — 500K commands/month (250MB data). Vector: 200M vectors × dimensions and 10K queries a day free. QStash: 1,000 messages/day free",
-      "current_state": "Free plan is $0/month with 250 MB data size, 10 GB monthly bandwidth, and 500K monthly commands; a free account can have 1 database. The page does not mention any Vector or QStash free allowances.",
-      "source_url": "https://upstash.com/pricing",
-      "category": "Databases",
-      "first_read_date": "2026-12-10"
-    },
-    {
-      "vendor": "windmill.dev",
-      "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "The current pricing page no longer shows any cloud Free or Team plan with execution limits. It presents a self-hosted 'Free and Open-source' edition with unlimited executions, max 10 users with SSO, 3 workspaces, 50 max users, and 100 free app guests per 30 days, plus Enterprise from $120/mo and Pro at $170/mo per builder.",
-      "previous_state": "Windmill is an open-source developer platform for building multi-step automations and internal apps from Python and TypeScript scripts. Windmill Cloud's Free plan is $0 with no credit card: 1,000 executions a month, unlimited scripts, flows, apps, variables and resources, Google, GitHub and GitLab sign-in, and community support on Discord. A free user can create and be a member of at most three non-premium workspaces. Cloud's Team plan is $10 a month per developer, with 10,000 executions a month per seat and at most 10 seats. The self-hosted open-source edition is free with unlimited executions and at most 10 users with SSO.",
-      "current_state": "The page lists a 'Free and Open-source' self-hosted edition at $0/mo with unlimited executions, easy deployment on Fargate/Docker/Kubernetes, community support on Discord, max 10 users with SSO, and 100 free app guests per 30 days. It also lists Enterprise from $120/mo and Pro at $170/mo per builder, with non-builders at $10/mo and 100 app guests free. No cloud Free or Team plan with 1,000 or 10,000 executions/month is shown.",
-      "source_url": "https://www.windmill.dev/pricing",
-      "category": "Low-Code Platforms",
       "first_read_date": "2026-12-10"
     }
   ],
@@ -4454,6 +4421,54 @@
       "outcome": "contradicted",
       "detail": "a reading on 2026-12-10 read the page as unchanged",
       "resolved_date": "2026-12-10"
+    },
+    {
+      "vendor": "Firebase",
+      "change_type": "limits_reduced",
+      "impact": "low",
+      "summary": "Realtime Database Spark plan download limit is now stated as 360 MB/day (equivalent to ~10 GB/month). Previously 10 GB/month downloaded.",
+      "previous_state": "Spark plan, no payment method needed: Auth (50K MAU), Firestore Standard edition (1 GiB stored, 50K reads/day, 20K writes/day, 20K deletes/day), Realtime Database (100 simultaneous connections, 1 GB stored, 10 GB/month downloaded), Hosting (10 GB storage, 360 MB/day transfer), and no-cost Analytics, Crashlytics and Cloud Messaging. Firestore Enterprise on Spark includes 1 GiB stored, 10 GiB/month network egress, 40K write units/day, 50K read units/day, 50K real-time update units/day. Cloud Functions and Cloud Storage need the Blaze plan.",
+      "source_url": "https://firebase.google.com/pricing",
+      "first_read_date": "2026-12-10",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-11 read it as limits_reduced too",
+      "resolved_date": "2026-12-11"
+    },
+    {
+      "vendor": "Middleware.io",
+      "change_type": "restriction",
+      "impact": "medium",
+      "summary": "The page now shows a Free Forever plan with 100GB data, 1k RUM sessions, 20k synthetic checks, 10 browser test runs, 2 million OpsAI tokens, unlimited users, and 14-day retention.",
+      "previous_state": "Full-stack observability platform — free forever plan: 100 GB/month data (APM, logs, infrastructure, traces, RUM, synthetics, database, serverless), 1,000 RUM sessions/month, 20,000 synthetic checks/month, 14-day data retention, unlimited users",
+      "source_url": "https://middleware.io/pricing/",
+      "first_read_date": "2026-12-09",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-11 read it as limits_increased",
+      "resolved_date": "2026-12-11"
+    },
+    {
+      "vendor": "Upstash",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "The current pricing page only documents the Redis free tier (250MB data, 500K commands/month, 10GB bandwidth).",
+      "previous_state": "Serverless Redis — 500K commands/month (250MB data). Vector: 200M vectors × dimensions and 10K queries a day free. QStash: 1,000 messages/day free",
+      "source_url": "https://upstash.com/pricing",
+      "first_read_date": "2026-12-10",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-11 read a change the gate refused as confirmed_unchanged",
+      "resolved_date": "2026-12-11"
+    },
+    {
+      "vendor": "windmill.dev",
+      "change_type": "pricing_restructured",
+      "impact": "high",
+      "summary": "The current pricing page no longer shows any cloud Free or Team plan with execution limits. It presents a self-hosted 'Free and Open-source' edition with unlimited executions, max 10 users with SSO, 3 workspaces, 50 max users, and 100 free app guests per 30 days, plus Enterprise from $120/mo and Pro at $170/mo per builder.",
+      "previous_state": "Windmill is an open-source developer platform for building multi-step automations and internal apps from Python and TypeScript scripts. Windmill Cloud's Free plan is $0 with no credit card: 1,000 executions a month, unlimited scripts, flows, apps, variables and resources, Google, GitHub and GitLab sign-in, and community support on Discord. A free user can create and be a member of at most three non-premium workspaces. Cloud's Team plan is $10 a month per developer, with 10,000 executions a month per seat and at most 10 seats. The self-hosted open-source edition is free with unlimited executions and at most 10 users with SSO.",
+      "source_url": "https://www.windmill.dev/pricing",
+      "first_read_date": "2026-12-10",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-11 read it as pricing_restructured too",
+      "resolved_date": "2026-12-11"
     }
   ]
 }

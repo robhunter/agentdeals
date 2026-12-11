@@ -4,7 +4,7 @@
     "A": 30,
     "B": 90
   },
-  "measured_on": "2026-12-10",
+  "measured_on": "2026-12-11",
   "pages": [
     {
       "path": "/agent-payments",
@@ -2607,8 +2607,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": false,
-      "table_figures": 44,
-      "table_figures_from_records": 17,
+      "table_figures": 42,
+      "table_figures_from_records": 15,
       "tables": [
         {
           "label": "Cost Comparison by Usage Tier",
@@ -2627,8 +2627,8 @@
         },
         {
           "label": "OpenAI Pricing Changes Timeline",
-          "figures": 14,
-          "from_records": 14
+          "figures": 12,
+          "from_records": 12
         },
         {
           "label": "Upcoming Changes",
@@ -2976,13 +2976,13 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": false,
-      "table_figures": 79,
-      "table_figures_from_records": 79,
+      "table_figures": 75,
+      "table_figures_from_records": 75,
       "tables": [
         {
           "label": "Related Pricing Changes",
-          "figures": 37,
-          "from_records": 37
+          "figures": 33,
+          "from_records": 33
         },
         {
           "label": "Upcoming Changes",

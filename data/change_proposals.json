@@ -465,6 +465,106 @@
           ]
         }
       ]
+    },
+    {
+      "proposal_id": "2026-12-11/middleware-io/limits_increased",
+      "proposed_on": "2026-12-11",
+      "vendor": "Middleware.io",
+      "change_type": "limits_increased",
+      "date": "2026-12-11",
+      "date_source": "discovered",
+      "summary": "The Free Forever plan now includes 10 Browser Test Runs and 2 million OpsAI Tokens. The core limits (100GB data, 1k RUM sessions, 20k synthetic checks, 14-day retention, unlimited users) remain the same.",
+      "tier": "Free Forever",
+      "tier_direction": "widened",
+      "previous_state": "Full-stack observability platform — free forever plan: 100 GB/month data (APM, logs, infrastructure, traces, RUM, synthetics, database, serverless), 1,000 RUM sessions/month, 20,000 synthetic checks/month, 14-day data retention, unlimited users",
+      "current_state": "Free Forever $0: Up to 100GB Data, Up to 1k RUM Sessions, Up to 20k Synthetic Checks, 10 Browser Test Runs, 2 million OpsAI Tokens, Unlimited Users, Community Based Support, 14 day retention.",
+      "impact": "low",
+      "source_url": "https://middleware.io/pricing/",
+      "category": "Monitoring",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-11",
+      "restatement": [
+        {
+          "url": "https://middleware.io/pricing/",
+          "description": "Full-stack observability platform — Free Forever $0: Up to 100GB Data, Up to 1k RUM Sessions, Up to 20k Synthetic Checks, 10 Browser Test Runs, 2 million OpsAI Tokens, Unlimited Users, Community Based Support, 14 day retention."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-11/formkeep-com/limits_increased",
+      "proposed_on": "2026-12-11",
+      "vendor": "FormKeep.com",
+      "change_type": "limits_increased",
+      "date": "2026-12-11",
+      "date_source": "discovered",
+      "summary": "The stored Free tier description says 50 monthly submissions, but the current pricing page states the Free plan includes 100 submissions a month.",
+      "tier": "Free",
+      "tier_direction": "widened",
+      "previous_state": "Unlimited forms with 50 monthly submissions, spam protection, email notification, and a drag-and-drop designer that can export HTML. Additional features include custom field rules, teams, and integrations to Google Sheets, Slack, ActiveCampaign, and Zapier.",
+      "current_state": "Free forever $0, for trying FormKeep, testing and small sites: 100 submissions a month, 1 seat, 30 days of history. No card needed. Unlimited forms, form builder and hosted pages, instant email notifications in your own templates, spam filtering (Turnstile, hCaptcha, reCAPTCHA), file uploads 100 MB, AI agents for forms/stats/submissions, and CSV export.",
+      "impact": "low",
+      "source_url": "https://www.formkeep.com/",
+      "category": "Forms",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-11",
+      "restatement": [
+        {
+          "url": "https://www.formkeep.com/",
+          "description": "Free forever $0, for trying FormKeep, testing and small sites: 100 submissions a month, 1 seat, 30 days of history. No card needed. Unlimited forms, form builder and hosted pages, instant email notifications in your own templates, spam filtering (Turnstile, hCaptcha, reCAPTCHA), file uploads 100 MB, AI agents for forms/stats/submissions, and CSV export."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-11/firebase/limits_reduced",
+      "proposed_on": "2026-12-11",
+      "vendor": "Firebase",
+      "change_type": "limits_reduced",
+      "date": "2026-12-11",
+      "date_source": "discovered",
+      "summary": "Realtime Database Spark plan download limit is now stated as 360 MB/day (equivalent to ~10 GB/month) instead of the stored 10 GB/month, and the Spark plan's simultaneous connections limit is now shown as 100 (with 200K per database listed for Blaze).",
+      "tier": "Spark",
+      "tier_direction": "narrowed",
+      "previous_state": "Spark plan, no payment method needed: Auth (50K MAU), Firestore Standard edition (1 GiB stored, 50K reads/day, 20K writes/day, 20K deletes/day), Realtime Database (100 simultaneous connections, 1 GB stored, 10 GB/month downloaded), Hosting (10 GB storage, 360 MB/day transfer), and no-cost Analytics, Crashlytics and Cloud Messaging. Firestore Enterprise on Spark includes 1 GiB stored, 10 GiB/month network egress, 40K write units/day, 50K read units/day, 50K real-time update units/day. Cloud Functions and Cloud Storage need the Blaze plan.",
+      "current_state": "Realtime Database on the no-cost Spark plan: 100 simultaneous connections, 1 GB stored, 10 GB/month downloaded (shown as no-cost up to 360 MB/day, equivalent to ~10 GB/month).",
+      "impact": "low",
+      "source_url": "https://firebase.google.com/pricing",
+      "category": "Databases",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-11",
+      "restatement": [
+        {
+          "url": "https://firebase.google.com/pricing",
+          "refused": "tier_is_not_one_we_record_as_free"
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-11/windmill-dev/pricing_restructured",
+      "proposed_on": "2026-12-11",
+      "vendor": "windmill.dev",
+      "change_type": "pricing_restructured",
+      "date": "2026-12-11",
+      "date_source": "discovered",
+      "summary": "The current pricing page no longer shows any Cloud Free or Cloud Team plan. The page now presents 'Free and Open-source' (self-hosted) with unlimited executions, max 3 workspaces, max 50 users, 10 SSO users, and 100 guest app users per 30 days. Enterprise from $120/mo (Pro/Nonprofit/Enterprise) with $170/mo for 1 builder, $20/mo per additional builder, $10/mo per non-builder, and 100 free guests then 4 guests = 1 seat. The cloud Free plan's 1,000 executions/month and the Team plan's $10/dev/month with 10,000 executions/seat and 10-seat cap are not present on the page.",
+      "tier": "Cloud Free and Team plans",
+      "tier_direction": "narrowed",
+      "previous_state": "Windmill is an open-source developer platform for building multi-step automations and internal apps from Python and TypeScript scripts. Windmill Cloud's Free plan is $0 with no credit card: 1,000 executions a month, unlimited scripts, flows, apps, variables and resources, Google, GitHub and GitLab sign-in, and community support on Discord. A free user can create and be a member of at most three non-premium workspaces. Cloud's Team plan is $10 a month per developer, with 10,000 executions a month per seat and at most 10 seats. The self-hosted open-source edition is free with unlimited executions and at most 10 users with SSO.",
+      "current_state": "The page lists 'Free and Open-source' (self-hosted) with unlimited executions, 3 workspaces, max 50 users, 10 SSO users, 100 guest app users per 30 days, and community Discord support; and 'Enterprise' from $120/mo with Pro/Nonprofit/Enterprise options, priced at $170/mo for 1 builder, $20/mo per additional builder, $10/mo per non-builder, 100 free guests then 4 guests = 1 seat, unlimited executions, unlimited workspaces, and unlimited users. No Cloud Free or Cloud Team plan is shown.",
+      "impact": "high",
+      "source_url": "https://www.windmill.dev/pricing",
+      "category": "Low-Code Platforms",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-11",
+      "restatement": [
+        {
+          "url": "https://www.windmill.dev/pricing",
+          "refused": "reading_describes_the_page_not_the_terms"
+        }
+      ]
     }
   ],
   "dropped": [
