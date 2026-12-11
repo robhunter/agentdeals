@@ -7,6 +7,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const { parseMistralPrices } = await import("../dist/mistral-prices.js");
+const { pricingGuideTitle } = await import("../dist/pricing-guide-title.js");
 
 type MistralPrices = import("../src/mistral-prices.ts").MistralPrices;
 
@@ -91,18 +92,24 @@ function figuresHeld(prices: MistralPrices): Set<string> {
 }
 
 function servedFrom(dataFile: string | null) {
-  const state = { page: "", status: 0, sitemap: "", guides: "", hub: "", llms: "", vendor: "" };
+  const state = { page: "", status: 0, pageTitles: [] as string[], llmsTitles: [] as string[], sitemap: "", guides: "", hub: "", llms: "", vendor: "" };
   let server: ChildProcess | null = null;
   before(async () => {
     const { child, base } = await startServer(dataFile ? { AGENTDEALS_MISTRAL_PRICES_PATH: dataFile } : {});
     server = child;
+    const pageStart = new Date();
     const res = await fetch(`${base}${ROUTE}`);
     state.status = res.status;
     state.page = await res.text();
+    const pageEnd = new Date();
+    state.pageTitles = [pageStart, pageEnd].map((day) => pricingGuideTitle(ROUTE.slice(1), committed.title, day));
     state.sitemap = await (await fetch(`${base}/sitemap-pages.xml`)).text();
     state.guides = await (await fetch(`${base}/guides`)).text();
     state.hub = await (await fetch(`${base}/alternatives`)).text();
+    const llmsStart = new Date();
     state.llms = await (await fetch(`${base}/llms.txt`)).text();
+    const llmsEnd = new Date();
+    state.llmsTitles = [llmsStart, llmsEnd].map((day) => pricingGuideTitle(ROUTE.slice(1), committed.title, day));
     state.vendor = await (await fetch(`${base}/vendor/mistral-ai`)).text();
   });
   after(() => { if (server) server.kill(); });
@@ -114,10 +121,11 @@ describe("the Mistral API pricing guide, built from data/mistral_api_prices.json
 
   it("answers 200 with the title, meta description and lead the data file gives", () => {
     assert.strictEqual(served.status, 200);
-    assert.ok(served.page.includes(`<title>${committed.title} — AgentDeals</title>`));
+    const heading = cellText(articleOf(served.page).match(/<h1>([\s\S]*?)<\/h1>/)?.[1] ?? "");
+    assert.ok(served.pageTitles.includes(heading));
+    assert.ok(served.page.includes(`<title>${heading} — AgentDeals</title>`));
     const meta = decoded(served.page.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? "");
     assert.strictEqual(meta, committed.meta_description);
-    assert.strictEqual(cellText(articleOf(served.page).match(/<h1>([\s\S]*?)<\/h1>/)?.[1] ?? ""), committed.title);
     assert.strictEqual(cellText(articleOf(served.page).match(/<\/h1>\s*<p class="section-intro">([\s\S]*?)<\/p>/)?.[1] ?? ""), committed.lead);
   });
 
@@ -140,7 +148,10 @@ describe("the Mistral API pricing guide, built from data/mistral_api_prices.json
 
   it("prints no dollar amount, percentage, count or date that the data file does not hold", () => {
     const held = figuresHeld(committed);
-    const printed = prose(articleOf(served.page)).match(FIGURE) ?? [];
+    const article = articleOf(served.page);
+    const heading = cellText(article.match(/<h1>([\s\S]*?)<\/h1>/)?.[1] ?? "");
+    assert.ok(served.pageTitles.includes(heading));
+    const printed = prose(article.replace(/<h1>[\s\S]*?<\/h1>/, `<h1>${committed.title}</h1>`)).match(FIGURE) ?? [];
     assert.ok(printed.length > 0, "the scan read no figure off the page");
     assert.deepStrictEqual(printed.filter((figure) => !held.has(figure)), []);
   });
@@ -161,7 +172,7 @@ describe("the Mistral API pricing guide, built from data/mistral_api_prices.json
     assert.ok(served.sitemap.includes(`<loc>http://localhost${ROUTE}</loc>`), "not in /sitemap-pages.xml");
     assert.ok(served.guides.includes(`href="${ROUTE}"`), "not on /guides");
     assert.ok(served.hub.includes(`href="${ROUTE}"`), "not on /alternatives");
-    assert.ok(served.llms.includes(`- [${committed.title}](http://localhost${ROUTE})`), "not in /llms.txt");
+    assert.ok(served.llmsTitles.some((title) => served.llms.includes(`- [${title}](http://localhost${ROUTE})`)), "not in /llms.txt");
     assert.ok(served.vendor.includes(`href="${ROUTE}"`), "/vendor/mistral-ai does not link the guide");
   });
 
@@ -169,16 +180,48 @@ describe("the Mistral API pricing guide, built from data/mistral_api_prices.json
     const ledger = JSON.parse(readFileSync(path.join(REPO, "data", "page-lastmod.json"), "utf8"));
     const entry = ledger.pages[ROUTE];
     assert.ok(entry, `${ROUTE} has no entry in data/page-lastmod.json`);
-    assert.match(entry.hash, /^[0-9a-f]{16}$/);
+    if (entry.daily === true) {
+      assert.strictEqual(entry.hash, undefined);
+      assert.strictEqual(entry.changed, undefined);
+    } else {
+      assert.match(entry.hash, /^[0-9a-f]{16}$/);
+      assert.match(entry.changed, /^\d{4}-\d{2}-\d{2}$/);
+    }
   });
 
   it("states its headline, description and publication day in its JSON-LD", () => {
     const jsonLd = JSON.parse(served.page.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1] ?? "{}");
     assert.strictEqual(jsonLd["@type"], "Article");
-    assert.strictEqual(jsonLd.headline, committed.title);
+    const heading = cellText(articleOf(served.page).match(/<h1>([\s\S]*?)<\/h1>/)?.[1] ?? "");
+    assert.ok(served.pageTitles.includes(heading));
+    assert.strictEqual(jsonLd.headline, heading);
     assert.strictEqual(jsonLd.description, committed.meta_description);
     assert.strictEqual(jsonLd.datePublished, committed.published);
   });
+});
+
+describe("the Mistral guide year label", () => {
+  for (const [instant, label] of [
+    ["2026-12-09T12:00:00Z", "2026"],
+    ["2026-12-10T12:00:00Z", "2026–2027"],
+    ["2027-01-01T12:00:00Z", "2027"],
+  ]) {
+    it(`uses ${label} on ${instant} in the page and guide index`, async () => {
+      const { child, base } = await startServer({}, instant);
+      try {
+        const page = await (await fetch(`${base}${ROUTE}`)).text();
+        const llms = await (await fetch(`${base}/llms.txt`)).text();
+        const title = committed.title.replace("2026", label);
+        assert.strictEqual(cellText(articleOf(page).match(/<h1>([\s\S]*?)<\/h1>/)?.[1] ?? ""), title);
+        assert.ok(page.includes(`<title>${title} — AgentDeals</title>`));
+        const jsonLd = JSON.parse(page.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1] ?? "{}");
+        assert.strictEqual(jsonLd.headline, title);
+        assert.ok(llms.includes(`- [${title}](http://localhost${ROUTE})`));
+      } finally {
+        child.kill();
+      }
+    });
+  }
 });
 
 describe("the pages that link a vendor's alternatives guide", () => {
