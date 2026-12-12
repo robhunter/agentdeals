@@ -1,0 +1,14 @@
+[
+  {
+    "before": "Is Oracle Cloud's free tier good for production? :: Oracle Cloud's free tier is usable for prototyping and development, but we rate it caution because of one recorded limit reduction, on 2026-06-12. Consider alternatives with more stable pricing for critical services.",
+    "after": "Is Oracle Cloud's free tier good for production? :: Oracle Cloud's free tier can be suitable for small production workloads and side projects. We rate it stable and it offers Always Free includes 2 AMD VMs (1/8 OCPU, 1 GB each), Arm Ampere A1 at 2 OCPUs and 12 GB total across 1-2 VMs, 200 GB…, so it's a reasonable starting point. One recorded limit reduction narrowed the terms, on 2026-06-12. Monitor your usage against the limits and have an upgrade plan ready."
+  },
+  {
+    "before": "Is Oracle Cloud's free tier reliable? :: Oracle Cloud's free tier requires caution because of one specific recorded change, on 2026-06-12: Oracle halved the Always Free Ampere A1 allowance. Oracle's Always Free documentation changed between 2026-06-05 and 2026-06-12, and Oracle announced the new allocation on 2026-07-21. The AMD micro VMs, storage and databases did not change. Source: https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm",
+    "after": "Is Oracle Cloud's free tier reliable? :: Oracle Cloud's free tier is considered stable. One recorded limit reduction narrowed the terms, on 2026-06-12. See the pricing history below."
+  },
+  {
+    "before": "What changed in Firecrawl's pricing? :: Firecrawl has had 3 recorded pricing changes. Most recently: The free tier now offers 1,000 credits/month instead of a one-time 500. Source: https://www.firecrawl.dev/pricing (effective between 2026-04-28 and 2026-05-07).",
+    "after": "What changed in Firecrawl's pricing? :: Firecrawl has had 3 recorded pricing changes. Most recently: On December 10, 2026 at 15:00 UTC, Firecrawl's v1 API stops working and returns HTTP 410, and so does /extract on both v1 and v2, including /v2/extract. The v2 endpoints /v2/scrape, /v2/crawl, /v2/batch/scrape, /v2/search and /v2/map keep running. The replacements for /extract are /v2/scrape with a JSON format and /v2/agent. firecrawl-py 2.x calls the v1 API despite its version number. Old SDK versions that call v1 are firecrawl-py 1.x and 2.x, @mendable/firecrawl-js 1.x and firecrawl-mcp 1.x. Upgrade to the latest SDK release. Moving a v1 REST call to v2 means changing the base URL from https://api.firecrawl.dev/v1 to https://api.firecrawl.dev/v2. Source: https://docs.firecrawl.dev/migrate-to-v2 (2026-12-10)."
+  }
+]
