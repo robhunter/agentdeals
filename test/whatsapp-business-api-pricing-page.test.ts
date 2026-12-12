@@ -6,6 +6,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
+const { pricingGuideTitle } = await import("../dist/pricing-guide-title.js");
 const { centsFor, dollarsAndCents, formatCount, parseWhatsAppPrices, whatsAppPageUrls } = await import("../dist/whatsapp-prices.js");
 
 type WhatsAppPrices = import("../src/whatsapp-prices.ts").WhatsAppPrices;
@@ -15,11 +16,13 @@ const ROUTE = "/whatsapp-business-api-pricing-2026";
 const DATA_FILE = path.join(REPO, "data", "whatsapp_prices.json");
 const committed: WhatsAppPrices = JSON.parse(readFileSync(DATA_FILE, "utf8"));
 
-function startServer(env: Record<string, string> = {}): Promise<{ child: ChildProcess; base: string }> {
+function startServer(env: Record<string, string> = {}, clockAt?: string): Promise<{ child: ChildProcess; base: string }> {
   return new Promise((resolve, reject) => {
-    const child = spawn("node", [path.join(REPO, "dist", "serve.js")], {
+    const preload = clockAt === undefined ? [] : ["--import", path.join(REPO, "scripts", "shifted-clock.mjs")];
+    const shift = clockAt === undefined ? {} : { AGENTDEALS_CLOCK_SHIFT_MS: String(Date.parse(clockAt) - Date.now()) };
+    const child = spawn("node", [...preload, path.join(REPO, "dist", "serve.js")], {
       stdio: ["pipe", "pipe", "pipe"],
-      env: { ...process.env, PORT: "0", BASE_URL: "http://localhost", TZ: "UTC", ...env },
+      env: { ...process.env, PORT: "0", BASE_URL: "http://localhost", TZ: "UTC", ...env, ...shift },
     });
     const timeout = setTimeout(() => { child.kill(); reject(new Error("Server startup timeout")); }, 30000);
     child.stderr!.on("data", (data: Buffer) => {
@@ -111,17 +114,21 @@ function figuresComputedOrHeld(prices: WhatsAppPrices): Set<string> {
 }
 
 function servedFrom(dataFile: string | null) {
-  const state = { page: "", status: 0, sitemap: "", guides: "", llms: "" };
+  const state = { page: "", status: 0, pageTitles: [] as string[], llmsTitles: [] as string[], sitemap: "", guides: "", llms: "" };
   let server: ChildProcess | null = null;
   before(async () => {
     const { child, base } = await startServer(dataFile ? { AGENTDEALS_WHATSAPP_PRICES_PATH: dataFile } : {});
     server = child;
+    const pageStart = new Date();
     const res = await fetch(`${base}${ROUTE}`);
     state.status = res.status;
     state.page = await res.text();
+    state.pageTitles = [pageStart, new Date()].map((day) => pricingGuideTitle(ROUTE.slice(1), committed.title, day));
     state.sitemap = await (await fetch(`${base}/sitemap-pages.xml`)).text();
     state.guides = await (await fetch(`${base}/guides`)).text();
+    const llmsStart = new Date();
     state.llms = await (await fetch(`${base}/llms.txt`)).text();
+    state.llmsTitles = [llmsStart, new Date()].map((day) => pricingGuideTitle(ROUTE.slice(1), committed.title, day));
   });
   after(() => { if (server) server.kill(); });
   return state;
@@ -132,10 +139,11 @@ describe("the WhatsApp Business API pricing guide, built from data/whatsapp_pric
 
   it("answers 200 with the title, meta description, lead and read line the data file gives", () => {
     assert.strictEqual(served.status, 200);
-    assert.ok(served.page.includes(`<title>${committed.title} — AgentDeals</title>`));
+    const heading = cellText(articleOf(served.page).match(/<h1>([\s\S]*?)<\/h1>/)?.[1] ?? "");
+    assert.ok(served.pageTitles.includes(heading));
+    assert.ok(served.page.includes(`<title>${heading} — AgentDeals</title>`));
     assert.strictEqual(decoded(served.page.match(/<meta name="description" content="([^"]*)">/)?.[1] ?? ""), committed.meta_description);
     const article = articleOf(served.page);
-    assert.strictEqual(cellText(article.match(/<h1>([\s\S]*?)<\/h1>/)?.[1] ?? ""), committed.title);
     const paragraphs = [...article.matchAll(/<p class="([^"]+)">([\s\S]*?)<\/p>/g)].map(([, cls, inner]) => [cls, cellText(inner)]);
     assert.deepStrictEqual(paragraphs.slice(0, 2), [["section-intro", committed.lead], ["pub-date", committed.read_line]]);
   });
@@ -258,7 +266,9 @@ describe("the WhatsApp Business API pricing guide, built from data/whatsapp_pric
 
   it("prints no dollar amount, count or date that the data file does not hold or compute", () => {
     const allowed = figuresComputedOrHeld(committed);
-    const printed = prose(articleOf(served.page)).match(FIGURE) ?? [];
+    const heading = cellText(articleOf(served.page).match(/<h1>([\s\S]*?)<\/h1>/)?.[1] ?? "");
+    assert.ok(served.pageTitles.includes(heading));
+    const printed = prose(articleOf(served.page).replace(/<h1>[\s\S]*?<\/h1>/, `<h1>${committed.title}</h1>`)).match(FIGURE) ?? [];
     assert.deepStrictEqual(printed.filter((figure) => !allowed.has(figure)), []);
     const dollarsPrinted = new Set(printed.filter((figure) => figure.startsWith("$")));
     const inTheTables = [
@@ -280,24 +290,55 @@ describe("the WhatsApp Business API pricing guide, built from data/whatsapp_pric
   it("is listed in the pages sitemap, on /guides and in /llms.txt", () => {
     assert.ok(served.sitemap.includes(`<loc>http://localhost${ROUTE}</loc>`), "not in /sitemap-pages.xml");
     assert.ok(served.guides.includes(`href="${ROUTE}"`), "not on /guides");
-    assert.ok(served.llms.includes(`- [${committed.title}](http://localhost${ROUTE})`), "not in /llms.txt");
+    assert.ok(served.llmsTitles.some((title) => served.llms.includes(`- [${title}](http://localhost${ROUTE})`)), "not in /llms.txt");
   });
 
   it("is dated by the page-dates ledger like every other page", () => {
     const ledger = JSON.parse(readFileSync(path.join(REPO, "data", "page-lastmod.json"), "utf8"));
     const entry = ledger.pages[ROUTE];
     assert.ok(entry, `${ROUTE} has no entry in data/page-lastmod.json`);
-    assert.match(entry.hash, /^[0-9a-f]{16}$/);
-    assert.match(entry.changed, /^\d{4}-\d{2}-\d{2}$/);
+    if (entry.daily === true) {
+      assert.strictEqual(entry.hash, undefined);
+      assert.strictEqual(entry.changed, undefined);
+    } else {
+      assert.match(entry.hash, /^[0-9a-f]{16}$/);
+      assert.match(entry.changed, /^\d{4}-\d{2}-\d{2}$/);
+    }
   });
 
   it("states its headline, description and publication day in its JSON-LD", () => {
     const jsonLd = JSON.parse(served.page.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1] ?? "{}");
     assert.strictEqual(jsonLd["@type"], "Article");
-    assert.strictEqual(jsonLd.headline, committed.title);
+    const heading = cellText(articleOf(served.page).match(/<h1>([\s\S]*?)<\/h1>/)?.[1] ?? "");
+    assert.ok(served.pageTitles.includes(heading));
+    assert.strictEqual(jsonLd.headline, heading);
     assert.strictEqual(jsonLd.description, committed.meta_description);
     assert.strictEqual(jsonLd.datePublished, committed.published);
   });
+});
+
+describe("the WhatsApp guide year label", () => {
+  for (const [instant, label] of [
+    ["2026-12-09T12:00:00Z", "2026"],
+    ["2026-12-10T12:00:00Z", "2026–2027"],
+    ["2027-01-01T12:00:00Z", "2027"],
+  ]) {
+    it(`uses ${label} on ${instant} in the page and guide index`, async () => {
+      const { child, base } = await startServer({}, instant);
+      try {
+        const page = await (await fetch(`${base}${ROUTE}`)).text();
+        const llms = await (await fetch(`${base}/llms.txt`)).text();
+        const title = committed.title.replace("2026", label);
+        assert.strictEqual(cellText(articleOf(page).match(/<h1>([\s\S]*?)<\/h1>/)?.[1] ?? ""), title);
+        assert.ok(page.includes(`<title>${title} — AgentDeals</title>`));
+        const jsonLd = JSON.parse(page.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)?.[1] ?? "{}");
+        assert.strictEqual(jsonLd.headline, title);
+        assert.ok(llms.includes(`- [${title}](http://localhost${ROUTE})`));
+      } finally {
+        child.kill();
+      }
+    });
+  }
 });
 
 describe("the WhatsApp Business API pricing guide, built from another data file", () => {
