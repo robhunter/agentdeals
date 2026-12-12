@@ -145,7 +145,7 @@ describe("what a record we no longer stand behind is counted in", () => {
     {
       route: "/free-tier-risk",
       figure: "the tracked-change total the index is derived from",
-      pattern: /We track (\d[\d,]*) pricing changes across the developer tool ecosystem/,
+      pattern: /We track (\d[\d,]*) dated pricing changes across the developer tool ecosystem/,
     },
     { route: "/reports", figure: "the archive subtitle", pattern: /across (\d[\d,]*) tracked changes/ },
     {

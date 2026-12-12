@@ -4,6 +4,7 @@ import { changeCitesASource } from "./change-citation.js";
 import { changeIsUnconfirmed } from "./change-confirmation.js";
 import { archiveBracketOf, isEventDated, withinWindow, type DateWindow } from "./change-dates.js";
 import { PRODUCT_DEPRECATED, changeTouchesTheListing } from "./product-deprecation.js";
+import { statedShutdownWindowOf } from "./shutdown-date.js";
 
 export const FREE_TIER_CUT_TYPES: ReadonlySet<string> = new Set(["free_tier_removed", "limits_reduced", PRODUCT_DEPRECATED]);
 
@@ -27,6 +28,7 @@ function newestFirst(a: DealChange, b: DealChange): number {
 
 function tookEffectWithin(window: DateWindow): (record: DealChange) => boolean {
   return (record) => {
+    if (statedShutdownWindowOf(record)) return false;
     if (isEventDated(record)) return true;
     const bracket = archiveBracketOf(record);
     return bracket !== null && bracket.from >= window.start;

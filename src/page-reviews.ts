@@ -576,13 +576,13 @@ export function verdictsOutdatedBy(status: ReviewStatus, changeDateFor: (slug: s
 }
 
 export function newestChangeBySlug(
-  changes: Array<{ vendor?: string; date?: string }>,
+  changes: Array<{ vendor?: string; date?: string; shutdown_window?: { label: string; starts_on: string } | null }>,
   notAfter: string,
   slugFor: (vendor: string) => string
 ): Map<string, string> {
   const newest = new Map<string, string>();
   for (const c of changes) {
-    if (!c.vendor || !c.date || c.date > notAfter) continue;
+    if (!c.vendor || !c.date || c.shutdown_window || c.date > notAfter) continue;
     const slug = slugFor(c.vendor);
     const current = newest.get(slug);
     if (!current || c.date > current) newest.set(slug, c.date);

@@ -27,6 +27,10 @@ function record(vendor: string, date: string, over: Record<string, unknown> = {}
 const vendorsOf = (records: readonly DealChange[]) => records.map((r) => r.vendor);
 
 describe("rolling free tier cuts", () => {
+  it("does not count an announced window as a completed cut", () => {
+    const changes = [record("Window Fixture", "2026-12-31", { shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } }), record("Dated Fixture", "2026-12-31")];
+    assert.deepStrictEqual(vendorsOf(freeTierCutsWithin(rollingCutsWindow("2027-04-15"), changes)), ["Dated Fixture"]);
+  });
   it("covers the previous twelve months through today, including leap-day boundaries", () => {
     assert.deepStrictEqual(rollingCutsWindow("2027-01-01"), { start: "2026-01-02", end: "2027-01-01" });
     assert.deepStrictEqual(rollingCutsWindow("2028-02-29"), { start: "2027-03-01", end: "2028-02-29" });

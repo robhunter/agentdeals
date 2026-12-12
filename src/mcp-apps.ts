@@ -1,6 +1,9 @@
 import { registerAppTool, registerAppResource, RESOURCE_MIME_TYPE } from "@modelcontextprotocol/ext-apps/server";
 import type { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { POSITIVE_CHANGE_TYPES } from "./change-direction.js";
+import { statedShutdownWindowOf, shutdownWindowLabel } from "./shutdown-date.js";
+import { isCancelledAnnouncement } from "./change-resolution.js";
+import { hasNotTakenEffect } from "./change-dates.js";
 import { UPCOMING_CHANGES_HEADING } from "./upcoming-changes.js";
 
 const SHARED_STYLES = `
@@ -259,6 +262,11 @@ function compareVendorsHtml(): string {
 ${APP_BRIDGE_SCRIPT}
 
 function render(args, data) {
+  ${statedShutdownWindowOf.toString()}
+  ${shutdownWindowLabel.toString()}
+  ${isCancelledAnnouncement.toString()}
+  ${hasNotTakenEffect.toString()}
+  const dateLabel = c => statedShutdownWindowOf(c) && !isCancelledAnnouncement(c) ? shutdownWindowLabel(statedShutdownWindowOf(c)) : c.date;
   const el = document.getElementById("app");
   if (!data) { el.innerHTML = '<div class="empty">Loading...</div>'; return; }
 
@@ -271,12 +279,12 @@ function render(args, data) {
     const riskBadge = risk === "stable" || risk === "low" ? "badge-green" : risk === "watch" || risk === "medium" ? "badge-yellow" : risk === "unknown" ? "badge-gray" : "badge-red";
     const changes = data.changes || data.recent_changes || [];
     const servedOn = new Date().toISOString().slice(0, 10);
-    const inEffect = changes.filter(c => !(c.date > servedOn));
-    const upcoming = changes.filter(c => c.date > servedOn).sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
+    const inEffect = changes.filter(c => !hasNotTakenEffect(c, servedOn));
+    const upcoming = changes.filter(c => hasNotTakenEffect(c, servedOn)).sort((a, b) => ((statedShutdownWindowOf(a)?.starts_on || a.date).localeCompare(statedShutdownWindowOf(b)?.starts_on || b.date)));
     const changeTable = list => \`
         <table>
           <thead><tr><th>Date</th><th>Type</th><th>Summary</th></tr></thead>
-          <tbody>\${list.map(c => \`<tr><td style="white-space:nowrap">\${esc(c.date)}</td><td><span class="badge \${c.change_type?.includes("removed") || c.change_type?.includes("reduced") ? "badge-red" : c.change_type?.includes("increased") || c.change_type?.includes("new") ? "badge-green" : "badge-yellow"}">\${esc(c.change_type)}</span></td><td style="font-size:13px">\${esc(c.summary)}</td></tr>\`).join("")}</tbody>
+          <tbody>\${list.map(c => \`<tr><td style="white-space:nowrap">\${esc(dateLabel(c))}</td><td><span class="badge \${c.change_type?.includes("removed") || c.change_type?.includes("reduced") ? "badge-red" : c.change_type?.includes("increased") || c.change_type?.includes("new") ? "badge-green" : "badge-yellow"}">\${esc(c.change_type)}</span></td><td style="font-size:13px">\${esc(c.summary)}</td></tr>\`).join("")}</tbody>
         </table>\`;
     el.innerHTML = \`
       <div class="card">
@@ -284,7 +292,7 @@ function render(args, data) {
           <h2>\${esc(vendor)} Risk Assessment</h2>
           <span class="badge \${riskBadge}">\${esc(risk)}</span>
         </div>
-        \${cause && risk !== "stable" ? \`<p style="margin-top:8px;font-size:13px;color:#94a3b8"><strong>Why \${esc(risk)}:</strong> \${esc(cause.date)} \u2014 \${esc(cause.summary)}</p>\` : ""}
+        \${cause && risk !== "stable" ? \`<p style="margin-top:8px;font-size:13px;color:#94a3b8"><strong>Why \${esc(risk)}:</strong> \${esc(dateLabel(cause))} \u2014 \${esc(cause.summary)}</p>\` : ""}
         \${data.summary ? \`<p style="margin-top:8px;font-size:14px">\${esc(data.summary)}</p>\` : ""}
       </div>
       \${inEffect.length > 0 ? \`
@@ -383,6 +391,11 @@ function render(args, data) {
   const summary = isPersonalized ? data.summary : null;
   const expiring = data.expiring_deals || data.expiring || [];
 
+  ${statedShutdownWindowOf.toString()}
+  ${shutdownWindowLabel.toString()}
+  ${isCancelledAnnouncement.toString()}
+  const dateLabel = c => statedShutdownWindowOf(c) && !isCancelledAnnouncement(c) ? shutdownWindowLabel(statedShutdownWindowOf(c)) : c.date;
+
   const endsAFreeTier = (c) => c.ends_a_free_tier === true;
   const reducesAFreeTier = (c) => c.change_type === "limits_reduced" || c.change_type === "restriction" || (c.change_type === "product_deprecated" && c.listing_effect === "narrows");
   const removals = changes.filter(endsAFreeTier);
@@ -417,7 +430,7 @@ function render(args, data) {
   function renderTimelineItem(c, isPersonalItem) {
     return \`
       <div class="timeline-item \${timelineClass(c)}\${isPersonalItem ? " personal" : ""}">
-        <div class="change-date">\${esc(c.date)}</div>
+        <div class="change-date">\${esc(dateLabel(c))}</div>
         <div><span class="change-vendor">\${esc(c.vendor)}</span> <span class="badge \${changeBadge(c)}">\${esc((c.change_type || "").replace(/_/g, " "))}</span></div>
         <div class="change-summary">\${esc(c.summary)}</div>
         \${c.previous_state ? \`<div style="margin-top:4px;font-size:12px"><span style="color:#64748b">Before:</span> \${esc(c.previous_state)}</div>\` : ""}

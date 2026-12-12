@@ -8,6 +8,7 @@ export interface ComparisonSide {
   recordedChanges: number;
   rating: StabilityRating | null;
   ratedOn?: string | null;
+  ratedOnClause?: string | null;
   ratingWithheldBecause: LevelWithheldReason | null;
   refusedRead?: RefusedReadWeHold | null;
   unconfirmableSince: string;
@@ -192,7 +193,7 @@ export function comparisonVerdictText(
 }
 
 export function stabilityFaqAnswer(a: ComparisonSide, b: ComparisonSide): string {
-  const restingOn = (side: ComparisonSide) => (side.ratedOn ? ` on a record dated ${side.ratedOn}` : "");
+  const restingOn = (side: ComparisonSide) => side.ratedOnClause ? ` on a record ${side.ratedOnClause}` : (side.ratedOn ? ` on a record dated ${side.ratedOn}` : "");
   const stated = (side: ComparisonSide) =>
     `${side.vendor} has ${recordedChangesPhrase(side.recordedChanges)}${side.rating ? ` and is rated ${side.rating}${restingOn(side)}` : ""}.`;
   const clause = stabilityVerdictClause(a, b);

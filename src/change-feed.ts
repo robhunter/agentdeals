@@ -14,6 +14,7 @@ import {
   partitionByDateProvenance,
 } from "./change-dates.js";
 import { punctuated } from "./terms-opening.js";
+import { statedShutdownWindowOf, shutdownWindowLabel } from "./shutdown-date.js";
 
 export interface FeedDescriptor {
   title: string;
@@ -69,7 +70,7 @@ export function changeTypeFeedLabel(changeType: string): string {
   );
 }
 
-type FeedChange = Pick<DealChange, "date" | "date_source" | "recorded_date" | "archive_check"> & { change_type?: string };
+type FeedChange = Pick<DealChange, "date" | "date_source" | "recorded_date" | "archive_check" | "shutdown_window" | "resolution"> & { change_type?: string };
 
 export function recordedOn(change: FeedChange): string {
   return change.recorded_date ?? change.date;
@@ -84,11 +85,13 @@ export function changeFeedEntries<T extends FeedChange>(changes: T[], limit: num
 }
 
 export function effectiveDateOf(change: FeedChange): string | null {
-  return isEventDated(change) ? change.date : null;
+  return isEventDated(change) && !statedShutdownWindowOf(change) ? change.date : null;
 }
 
 export function feedEntryDateSentence(change: FeedChange): string {
   const recorded = recordedOn(change);
+  const window = statedShutdownWindowOf(change);
+  if (window && isEventDated(change) && !isCancelledAnnouncement(change)) return `${EFFECTIVE_DATE_PREFIX} ${shutdownWindowLabel(window)} · recorded ${recorded}.`;
   if (isEventDated(change)) return `${EFFECTIVE_DATE_PREFIX} ${change.date} · recorded ${recorded}.`;
   const corrected = dayWeCorrectedIt(change);
   if (corrected) return `${correctedDateLabel(recorded, corrected)}.`;

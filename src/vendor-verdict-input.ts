@@ -1,6 +1,7 @@
 import type { DealChange, Offer, RiskCause } from "./types.js";
 import { A_VERDICT_LAPSES_RULE, changesByVendor, demotionCanLapse, demotionLapsesOn, enrichOffers, freeTierEndingRecord, freeTierRestoredOn, lapsingDemotionStated, publishedRisk, refusalsForVendor, riskCauseOf, changesRatingTheListedTier, withheldRecordCounts } from "./data.js";
 import { changeEntryDateLabel } from "./change-dates.js";
+import { statedShutdownWindowOf } from "./shutdown-date.js";
 
 type EnrichedOfferRow = ReturnType<typeof enrichOffers>[number];
 import { gateFor, utcDate, type Gate } from "./ranking.js";
@@ -36,12 +37,18 @@ export function verdictLapseSentence(context: VendorVerdictContext): string | nu
   const cause = endingStatedInPlaceOfARating(context.input) ?? demotionTheVerdictNames(context.input);
   if (!cause) return null;
   const grading = changesRatingTheListedTier(context.primary, context.vendorChanges);
-  if (demotionCanLapse(cause.change_type) || freeTierRestoredOn(cause, grading) !== null) {
+  if (!statedShutdownWindowOf(cause) && (demotionCanLapse(cause.change_type) || freeTierRestoredOn(cause, grading) !== null)) {
     const lapsesOn = demotionLapsesOn(cause.date);
     const remainingRisk = publishedRisk(context.primary, context.vendorChanges, lapsesOn, Date.parse(`${lapsesOn}T00:00:00Z`));
     const remaining = remainingRisk.cause;
+    if (remaining && statedShutdownWindowOf(remaining) && demotionCanLapse(remaining.change_type)) {
+      return `${A_VERDICT_LAPSES_RULE} The record ${changeEntryDateLabel(cause)} stops counting on ${lapsesOn}, but the rating stays ${remainingRisk.history_level} because of the ${changeKindNoun(remaining.change_type)} ${changeEntryDateLabel(remaining)}. Without a day, its lapse date cannot be calculated.`;
+    }
     if (remaining && !demotionCanLapse(remaining.change_type) && freeTierRestoredOn(remaining, grading) === null) {
-      return `${A_VERDICT_LAPSES_RULE} This rating does not lapse: it also rests on the ${changeKindNoun(remaining.change_type)} recorded ${remaining.date}, a standing condition. The record ${changeEntryDateLabel(cause)} stops counting on ${lapsesOn}, and the rating stays ${remainingRisk.history_level} after that date.`;
+      const remainingDescription = statedShutdownWindowOf(remaining)
+        ? `${changeEntryDateLabel(remaining)}, an announced change with no day`
+        : `recorded ${remaining.date}, a standing condition`;
+      return `${A_VERDICT_LAPSES_RULE} This rating does not lapse: it also rests on the ${changeKindNoun(remaining.change_type)} ${remainingDescription}. The record ${changeEntryDateLabel(cause)} stops counting on ${lapsesOn}, and the rating stays ${remainingRisk.history_level} after that date.`;
     }
   }
   return lapsingDemotionStated(cause, grading);

@@ -2,6 +2,7 @@ import type { DealChange } from "./types.js";
 import { statedQuantities } from "./quoted-figures.js";
 import { isTrackedChange } from "./change-census.js";
 import { CHANGE_IS_A_CONDITION } from "./data.js";
+import { statedShutdownWindowOf } from "./shutdown-date.js";
 
 const FIGURES_FOLLOW = " and states ";
 const QUOTED = /"([^"]*)"/g;
@@ -14,7 +15,7 @@ export function figuresOurCheckQuotes(finding: string): string[] {
 
 export type EndingRecord = Pick<
   DealChange,
-  "change_type" | "date" | "date_source" | "recorded_date" | "reports" | "previous_state" | "current_state" | "resolution"
+  "change_type" | "date" | "date_source" | "recorded_date" | "reports" | "previous_state" | "current_state" | "resolution" | "shutdown_window"
 >;
 
 export interface FiguresWhoseTermsEnded<T extends EndingRecord = EndingRecord> {
@@ -48,7 +49,7 @@ export function quotedFiguresWhoseTermsEnded<T extends EndingRecord>(
   vendorChanges: readonly T[],
   servedOn: string,
 ): FiguresWhoseTermsEnded<T>[] {
-  const records = vendorChanges.filter(record => isTrackedChange(record) && record.date <= servedOn);
+  const records = vendorChanges.filter(record => isTrackedChange(record) && !statedShutdownWindowOf(record) && record.date <= servedOn);
   const byRecord = new Map<T, string[]>();
   for (const figure of figuresOurCheckQuotes(finding)) {
     const record = recordEndingTheFigure(figure, records);

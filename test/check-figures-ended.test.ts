@@ -86,6 +86,16 @@ describe("a figure our check quotes from terms our change log records as ended",
     assert.deepStrictEqual(quotedFiguresWhoseTermsEnded(FINDING, [ahead], SERVED_ON), []);
   });
 
+  it("does not treat a window as a completed ending after its first possible day", () => {
+    const window = record({ shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } });
+    for (const servedOn of ["2026-12-01", "2027-01-15", "2027-04-15"]) {
+      assert.deepStrictEqual(quotedFiguresWhoseTermsEnded(FINDING, [window], servedOn), []);
+    }
+    assert.deepStrictEqual(quotedFiguresWhoseTermsEnded(FINDING, [{ ...window, shutdown_window: undefined }], "2027-04-15"), [
+      { figures: ["60 requests/min"], record: { ...window, shutdown_window: undefined } },
+    ]);
+  });
+
   it("dates the ending the way the change log does, including a record dated the day we found it", () => {
     assert.strictEqual(
       checkFiguresEndedSentence({ figures: ["60 requests/min"], record: record({}) }),

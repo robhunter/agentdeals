@@ -5,6 +5,7 @@ import { sliceById } from "./change-census.js";
 import { isACorrectionToOurOwnRecord, isCancelledAnnouncement } from "./change-resolution.js";
 import { reportsOurIndex } from "./change-reporting.js";
 import { OURS_ARCHIVE_OUTCOME } from "./change-confirmation.js";
+import { statedShutdownWindowOf, shutdownWindowLabel } from "./shutdown-date.js";
 
 export interface DatedChange {
   date: string;
@@ -14,6 +15,7 @@ export interface DatedChange {
   change_type?: string;
   reports?: string | null;
   archive_check?: Pick<ArchiveCheck, "checked" | "outcome" | "brackets"> | null;
+  shutdown_window?: DealChange["shutdown_window"];
 }
 
 type ExpiringChange = DatedChange & Pick<DealChange, "change_type" | "vendor" | "summary">;
@@ -124,12 +126,12 @@ export function groupByMonth<T extends Pick<DealChange, "date">>(changes: T[]): 
 export function monthlyChangeSeries<T extends DatedChange>(
   changes: T[]
 ): { effective: Map<string, T[]>; discovered: Map<string, T[]> } {
-  const { dated, discovered } = partitionByDateProvenance(changes);
+  const { dated, discovered } = partitionByDateProvenance(changes.filter(change => !statedShutdownWindowOf(change)));
   return { effective: groupByMonth(dated), discovered: groupByMonth(discovered) };
 }
 
 export const EFFECTIVE_MONTH_SERIES_NOTE =
-  "Each change is counted in the month its terms took effect. A change we hold no effective date for is not counted here; those are below, by the month we recorded it.";
+  "Each change is counted in the month its terms took effect. Changes with no known effective date are below, by the month we recorded them. Changes with an effective window but no day are excluded from both series.";
 
 export function discoveryMonthSeriesHeading(count: number): string {
   return `Changes With No Known Effective Date (${count})`;
@@ -218,7 +220,14 @@ export function undatedGroupHeading(count: number, heldTotal: number): string {
   return `Effective date unknown (${count} ${count === 1 ? "change" : "changes"}, of ${heldTotal.toLocaleString("en-US")} ${noun})`;
 }
 
+export function changeResourceDateLabel(c: DatedChange): string {
+  const window = statedShutdownWindowOf(c);
+  return window && !isCancelledAnnouncement(c) ? shutdownWindowLabel(window) : c.date;
+}
+
 export function changeDateLabel(c: DatedChange): string {
+  const window = statedShutdownWindowOf(c);
+  if (window && isEventDated(c) && !isCancelledAnnouncement(c)) return shutdownWindowLabel(window);
   if (isEventDated(c)) return c.date;
   const bracket = archiveBracketOf(c);
   return bracket ? bracketedDateLabel(bracket) : `${DISCOVERED_DATE_PREFIX} ${c.date}`;
@@ -226,6 +235,8 @@ export function changeDateLabel(c: DatedChange): string {
 
 export function changeEntryDateLabelFor(c: DatedChange, render: (date: string) => string): string {
   if (isCancelledAnnouncement(c)) return render(c.resolution!.date);
+  const window = statedShutdownWindowOf(c);
+  if (window && isEventDated(c)) return `${EFFECTIVE_DATE_PREFIX} ${shutdownWindowLabel(window)}`;
   if (isEventDated(c)) return `${EFFECTIVE_DATE_PREFIX} ${render(c.date)}`;
   const corrected = dayWeCorrectedIt(c);
   if (corrected) return correctedDateLabel(c.recorded_date ?? c.date, corrected, render);
@@ -261,17 +272,19 @@ export function changeEntryLongDateLabel(c: DatedChange): string {
 }
 
 export function changeDateClause(c: DatedChange): string {
+  const window = statedShutdownWindowOf(c);
+  if (window && isEventDated(c) && !isCancelledAnnouncement(c)) return `effective ${shutdownWindowLabel(window)}`;
   if (isEventDated(c)) return `on ${c.date}`;
   const bracket = archiveBracketOf(c);
   return bracket ? bracketedDateLabel(bracket) : `${DISCOVERED_DATE_PREFIX} ${c.date}`;
 }
 
 export function changeDatePublished(c: DatedChange): { datePublished: string } | Record<string, never> {
-  return isEventDated(c) ? { datePublished: c.date } : {};
+  return isEventDated(c) && !statedShutdownWindowOf(c) ? { datePublished: c.date } : {};
 }
 
 export function changeEventStartDate(c: DatedChange): { startDate: string } | Record<string, never> {
-  return isEventDated(c) ? { startDate: c.date } : {};
+  return isEventDated(c) && !statedShutdownWindowOf(c) ? { startDate: c.date } : {};
 }
 
 export function capListSections<T>(sections: T[][], cap: number): T[] {
@@ -305,7 +318,7 @@ export function endsTheListedOffer(change: ExpiringChange): boolean {
 export function offerExpiryAfter(changes: ExpiringChange[], onDate: string): string | null {
   let earliest: string | null = null;
   for (const c of changes) {
-    if (!c.date || c.date <= onDate) continue;
+    if (!c.date || c.date <= onDate || statedShutdownWindowOf(c)) continue;
     if (!isEventDated(c)) continue;
     if (!endsTheListedOffer(c)) continue;
     if (earliest === null || c.date < earliest) earliest = c.date;
@@ -316,7 +329,7 @@ export function offerExpiryAfter(changes: ExpiringChange[], onDate: string): str
 export function latestEventDate(changes: DatedChange[], notAfter: string = new Date().toISOString().slice(0, 10)): string | null {
   let latest: string | null = null;
   for (const c of changes) {
-    if (!c.date || !isEventDated(c)) continue;
+    if (!c.date || !isEventDated(c) || statedShutdownWindowOf(c)) continue;
     if (c.date > notAfter) continue;
     if (latest === null || c.date > latest) latest = c.date;
   }
@@ -332,8 +345,8 @@ export const ANNOUNCED_HEADING = "Announced, not yet in effect";
 
 export const ANNOUNCED_BADGE = "Announced";
 
-export function hasNotTakenEffect(change: Pick<DealChange, "date">, asOf: string): boolean {
-  return change.date > asOf;
+export function hasNotTakenEffect(change: Pick<DealChange, "date"> & Partial<Pick<DealChange, "shutdown_window" | "resolution">>, asOf: string): boolean {
+  return (!isCancelledAnnouncement(change) && statedShutdownWindowOf(change) !== null) || change.date > asOf;
 }
 
 export function newestChangeInEffect<T extends Pick<DealChange, "date">>(changes: readonly T[], asOf: string): T | null {

@@ -50,7 +50,10 @@ function change(spec: { vendor: string; date: string; type: string; source: stri
 }
 
 function fixtureChanges() {
-  return [...FUTURE, EFFECTIVE_TODAY, ...PAST].map(change);
+  return [...FUTURE, EFFECTIVE_TODAY, ...PAST].map(change).concat({
+    ...change({ vendor: "Windowfixture", date: dayOffset(-1), type: "limits_reduced", source: "vendor_page" }),
+    shutdown_window: { label: "early 2027", starts_on: dayOffset(-1) },
+  } as ReturnType<typeof change>);
 }
 
 function sliceSection(html: string, startMarker: string, endMarker: string, label: string): string {
@@ -212,6 +215,10 @@ describe("the home page's past-tense change lists carry only changes that have t
       EXPECTED_RECENT,
       "Recent pricing changes is not the five newest changes that have taken effect"
     );
+  });
+
+  it("does not treat a window's sorting day as a completed change", () => {
+    assert.ok(!vendorsIn(recentChanges()).includes("Windowfixture"));
   });
 });
 

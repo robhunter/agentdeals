@@ -233,8 +233,10 @@ describe("every surface that dates a record the archive check settled as ours", 
     const tool = await (await get("/compare-tool")).text();
     const constants = [...tool.matchAll(COMPARE_TOOL_CONSTANTS)];
     const labeller = tool.match(/function changeEntryDateLabel\(c\) \{[\s\S]*?\n  \}/);
+    const helpers = ["isCancelledAnnouncement", "cancelledOn", "statedShutdownWindowOf", "shutdownWindowLabel"].map(name => tool.match(new RegExp(`function ${name}\\([^]*?\\n\\}`))?.[0]);
     assert.ok(labeller && constants.length === 9, "the compare tool no longer labels dates in the browser");
-    const label = new Function(`${constants.map((m) => m[0]).join("\n")}\n${labeller![0]}\nreturn changeEntryDateLabel;`)();
+    assert.ok(helpers.every(Boolean));
+    const label = new Function(`${constants.map((m) => m[0]).join("\n")}\n${helpers.join("\n")}\n${labeller![0]}\nreturn changeEntryDateLabel;`)();
     const compared = await (await get(`/api/compare?a=${encodeURIComponent(OURS)}&b=${encodeURIComponent(CONTROL)}`)).json();
     const served = compared.vendor_a.deal_changes.find((c: { change_type: string }) => c.change_type === "record_corrected");
     assert.ok(served, JSON.stringify(compared).slice(0, 300));

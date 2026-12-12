@@ -1,9 +1,13 @@
 import { hasNotTakenEffect } from "./change-dates.js";
-import { statedShutdownDateOf } from "./shutdown-date.js";
+import { statedShutdownDateOf, statedShutdownWindowOf } from "./shutdown-date.js";
+import type { DealChange } from "./types.js";
+import { isCancelledAnnouncement } from "./change-resolution.js";
 
-type ChangeWithShutdownDate = { date: string; discontinued_date?: string | null };
+type ChangeWithShutdownDate = { date: string; discontinued_date?: string | null; shutdown_window?: DealChange["shutdown_window"]; resolution?: DealChange["resolution"] };
 
 export function upcomingDateOf(change: ChangeWithShutdownDate, servedOn: string): string {
+  const window = statedShutdownWindowOf(change);
+  if (window && !isCancelledAnnouncement(change)) return window.starts_on;
   const stated = statedShutdownDateOf(change);
   return stated !== null && (stated > servedOn || change.date <= servedOn) ? stated : change.date;
 }

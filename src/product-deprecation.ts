@@ -1,5 +1,6 @@
 import type { DealChange } from "./types.js";
 import { NEGATIVE_CHANGE_TYPES } from "./change-direction.js";
+import { statedShutdownWindowOf } from "./shutdown-date.js";
 
 export const PRODUCT_DEPRECATED = "product_deprecated";
 
@@ -210,7 +211,7 @@ const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 export type DeprecationText = Pick<DealChange, "change_type" | "vendor" | "summary" | "current_state">;
 
-export type DeprecationRecord = DeprecationText & Pick<DealChange, "discontinued_date">;
+export type DeprecationRecord = DeprecationText & Pick<DealChange, "discontinued_date" | "shutdown_window">;
 
 export function discontinuationDateStatedInText(change: DeprecationText): string | null {
   if (!deprecationEndsTheListedProduct(change)) return null;
@@ -223,7 +224,7 @@ export function discontinuationDateStatedInText(change: DeprecationText): string
 }
 
 export function discontinuationDate(change: DeprecationRecord): string | null {
-  if (!deprecationEndsTheListedProduct(change)) return null;
+  if (!deprecationEndsTheListedProduct(change) || statedShutdownWindowOf(change)) return null;
   const stated = change.discontinued_date;
   if (stated === DISCONTINUATION_DATE_UNRESOLVED) return null;
   if (typeof stated === "string" && ISO_DATE.test(stated)) return stated;

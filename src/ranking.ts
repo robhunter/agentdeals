@@ -7,6 +7,7 @@ import { discontinuedClause, discontinuedOnOrBefore, endsAFreeTier } from "./pro
 import { lastReadingWeHoldFor, type LastReading, type ReadingLookup } from "./read-date.js";
 import { listEndedTiers, offerEnded, recordedTierSentence, THE_PAGE_STAYS_UP_UNRANKED } from "./retirement.js";
 import { LAST_RESOLVED, withheldLevelSentence } from "./source-check.js";
+import { statedShutdownWindowOf } from "./shutdown-date.js";
 import type { ChangeDateSource, DealChange, LinkUnreachable, Offer } from "./types.js";
 
 export const CRITERIA_PATH = "/criteria";
@@ -245,6 +246,7 @@ export interface Disclosure {
   date: string;
   date_source?: ChangeDateSource;
   recorded_date?: string;
+  shutdown_window?: DealChange["shutdown_window"];
   summary: string;
   source_url: string | null;
 }
@@ -621,10 +623,11 @@ export function evaluate<T extends Offer>(
 
   let withdrawal: { change: DealChange; label: string } | null = null;
   for (const change of recordsStillInForce(changesForVendor)) {
-    if (change.date < adverseCutoff) continue;
+    const window = statedShutdownWindowOf(change);
+    if (!window && change.date < adverseCutoff) continue;
     const label = WITHDRAWAL_CHANGE_TYPES[change.change_type];
     if (label) {
-      if (endsAFreeTier(change) && (!withdrawal || change.date > withdrawal.change.date)) withdrawal = { change, label };
+      if (!window && endsAFreeTier(change) && (!withdrawal || change.date > withdrawal.change.date)) withdrawal = { change, label };
       continue;
     }
     if (DISCLOSURE_CHANGE_TYPES.has(change.change_type)) {
@@ -634,6 +637,7 @@ export function evaluate<T extends Offer>(
         date: change.date,
         date_source: change.date_source,
         recorded_date: change.recorded_date,
+        ...(window ? { shutdown_window: window } : {}),
         summary: change.summary,
         source_url: change.source_url?.trim() ? change.source_url.trim() : null,
       });

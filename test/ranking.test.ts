@@ -299,6 +299,17 @@ describe("demerits", () => {
     assert.deepStrictEqual(e.demerits.map((d) => d.code), ["free_tier_withdrawn"]);
   });
 
+  it("a shutdown window does not establish that a withdrawal happened", () => {
+    const window = { label: "early 2027", starts_on: "2027-01-01" };
+    for (const date of ["2026-11-14", "2027-01-15", "2028-04-15"]) {
+      const e = evaluate(offer({ verifiedDate: date }), {
+        date,
+        changesForVendor: [change({ change_type: "product_deprecated", date: "2026-12-31", listing_effect: "ends", shutdown_window: window })],
+      });
+      assert.ok(!e.demerits.some(d => d.code === "free_tier_withdrawn"));
+    }
+  });
+
   it("every published demerit weight is a positive integer, so the tie band is exactly zero", () => {
     for (const d of DEMERIT_TABLE) {
       assert.ok(Number.isInteger(d.points) && d.points > 0, `${d.code} weight must be a positive integer`);
@@ -321,6 +332,18 @@ describe("demerits", () => {
 });
 
 describe("recorded changes that must not move rank", () => {
+  it("retains a shutdown window on a disclosure after the stored day ages out", async () => {
+    const window = { label: "early 2027", starts_on: "2027-01-01" };
+    const e = evaluate(offer({ verifiedDate: "2028-04-15" }), {
+      date: "2028-04-15",
+      changesForVendor: [change({ date: "2026-12-31", date_source: "vendor_page", shutdown_window: window })],
+    });
+    assert.deepStrictEqual(e.disclosures[0].shutdown_window, window);
+    const { changeEntryDateLabel, changeResourceDateLabel } = await import("../dist/change-dates.js");
+    assert.strictEqual(changeEntryDateLabel(e.disclosures[0]), "effective early 2027 (no day is given)");
+    assert.strictEqual(changeResourceDateLabel(e.disclosures[0]), "early 2027 (no day is given)");
+  });
+
   for (const change_type of ["limits_reduced", "pricing_restructured", "restriction"] as const) {
     it(`${change_type} is disclosed but costs nothing`, () => {
       const e = evaluate(offer(), { date: TODAY, changesForVendor: [change({ change_type })] });

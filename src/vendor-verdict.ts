@@ -4,6 +4,7 @@ import { CHANGE_DIRECTION, freeTierRestoredOn, isACorrectionToOurOwnRecord, isOu
 import { changeRatesTheListedTier, type GradedOffer } from "./change-tier.js";
 import { cancellationStatementOf, isCancelledAnnouncement, isNoLongerInForce, reversedOn, theEventNeverHappened } from "./change-resolution.js";
 import { changeIsUncited, changeSummaryText, ratingWithheldSentence, type WithheldRecordCounts } from "./change-citation.js";
+import { statedShutdownWindowOf, shutdownWindowLabel } from "./shutdown-date.js";
 import { changeDateClause, hasNotTakenEffect } from "./change-dates.js";
 import { PRODUCT_DEPRECATED, deprecationTouchesTheListing } from "./product-deprecation.js";
 import {
@@ -76,7 +77,7 @@ export interface VendorVerdictInput {
   historyLevel: PublishedRiskLevel;
   cause: RiskCause | null;
   endingTheListingConfirms?: RiskCause | null;
-  changes: Array<Pick<DealChange, "date" | "date_source" | "change_type"> & { source_url?: string | null } & { tier?: string | null; current_state?: string | null } & { resolution?: DealChange["resolution"] } & { vendor?: string; summary?: string; listing_effect?: DealChange["listing_effect"] }>;
+  changes: Array<Pick<DealChange, "date" | "date_source" | "change_type"> & { source_url?: string | null } & { tier?: string | null; current_state?: string | null } & { resolution?: DealChange["resolution"]; shutdown_window?: DealChange["shutdown_window"] } & { vendor?: string; summary?: string; listing_effect?: DealChange["listing_effect"] }>;
   levelWithheld: LevelWithheldReason | null;
   unconfirmableSince: string;
   ratingWithheld?: RatingWithheld | null;
@@ -799,15 +800,17 @@ export function announcedNarrowings(
   return narrowingChanges(
     changes.filter(c => hasNotTakenEffect(c, asOf) && !changeIsUncited(c) && !isOurOwnBookkeeping(c)),
     offer,
-  ).sort((a, b) => a.date.localeCompare(b.date));
+  ).sort((a, b) => (statedShutdownWindowOf(a)?.starts_on ?? a.date).localeCompare(statedShutdownWindowOf(b)?.starts_on ?? b.date));
 }
 
 function announcedNarrowingSentence(announced: VendorVerdictInput["changes"]): string {
   if (announced.length === 0) return "";
   const first = announced[0];
+  const window = statedShutdownWindowOf(first);
+  const date = window ? shutdownWindowLabel(window) : first.date;
   return announced.length === 1
-    ? `A ${changeKindNoun(first.change_type)} is announced for ${first.date} and has not taken effect.`
-    : `${announced.length} narrowing changes are announced and have not taken effect; the first is a ${changeKindNoun(first.change_type)} on ${first.date}.`;
+    ? `A ${changeKindNoun(first.change_type)} is announced for ${date} and has not taken effect.`
+    : `${announced.length} narrowing changes are announced and have not taken effect; the first is a ${changeKindNoun(first.change_type)} ${window ? "in" : "on"} ${date}.`;
 }
 
 function narrowingSentenceOverRecords(

@@ -172,6 +172,12 @@ describe("#1103 a change record that quotes our stored terms as the previous one
     assert.strictEqual(storedTermsAreSuperseded(A_RECORD, [retracted]), false);
   });
 
+  it("does not replace stored terms with an undated future window", () => {
+    const window = { ...A_CHANGE_QUOTING_IT, date: "2027-01-01", shutdown_window: { label: "early 2027", starts_on: "2027-01-01" } };
+    assert.strictEqual(supersedingChange(A_RECORD, [window]), null);
+    assert.strictEqual(supersedingChange(A_RECORD, [window, A_CHANGE_QUOTING_IT]), A_CHANGE_QUOTING_IT);
+  });
+
   it("takes the newest of several", () => {
     const older = { ...A_CHANGE_QUOTING_IT, date: "2026-08-02" };
     const newer = { ...A_CHANGE_QUOTING_IT, date: "2026-09-04" };

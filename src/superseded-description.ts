@@ -5,6 +5,7 @@ import { changeGradesTheListedTier, comparableTerms } from "./change-tier.js";
 import { tierRecordsAFreeTier } from "./free-tier-record.js";
 import { describesOnlyATrial, openingOfAReading } from "./superseding-reading.js";
 import { punctuated } from "./terms-opening.js";
+import { statedShutdownWindowOf } from "./shutdown-date.js";
 import { carriesAnUnrenderedExpression } from "./unrendered-text.js";
 import type { ChangeResolution, DealChange } from "./types.js";
 
@@ -17,6 +18,7 @@ export interface QuotingChange extends Pick<DealChange, "date" | "date_source" |
   source_url?: string | null;
   recorded_date?: string | null;
   resolution?: ChangeResolution | null;
+  shutdown_window?: DealChange["shutdown_window"];
 }
 
 export interface StoredTerms {
@@ -41,7 +43,7 @@ export function supersedesTheStoredTerms(
   change: QuotingChange,
   offer: Pick<StoredTerms, "vendor" | "description" | "tier">,
 ): boolean {
-  if (isNoLongerInForce(change)) return false;
+  if (isNoLongerInForce(change) || statedShutdownWindowOf(change)) return false;
   if (!changeGradesTheListedTier(change, offer)) return false;
   return quotesTheStoredTermsAsPrevious(change, offer.description);
 }

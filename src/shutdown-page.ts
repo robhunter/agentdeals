@@ -1,5 +1,5 @@
 import { shutdownDates, type ShutdownDate } from "./shutdown-deadline.js";
-import { isShutdownMonth, shutdownDateEnd, shutdownMonthLabel } from "./shutdown-date.js";
+import { isShutdownMonth, shutdownDateEnd, shutdownMonthLabel, shutdownWindowLabel } from "./shutdown-date.js";
 import type { StatedDeadline } from "./stated-deadlines.js";
 import type { ChangeResolution } from "./types.js";
 
@@ -38,9 +38,9 @@ export function shutdownPageContent(entry: ShutdownPageEntry, today: string, opt
     const vendor = options.vendorPath ? `<a href="${escapeHtml(options.vendorPath)}">Vendor</a> · ` : "";
     return { title, body: `<h1>${escapeHtml(title)}</h1><p>${escapeHtml(dateLabel(resolution.date))}</p>${resolution.detail ? `<p>${escapeHtml(resolution.detail)}</p>` : ""}${source}<p>${vendor}<a href="/shutdowns">Shutdown tracker</a></p>` };
   }
-  const stageText = stages.map(stage => `${stage.label ? `${stage.label} on ` : ""}${dateLabel(stage.date)}`).join(", ");
+  const stageText = entry.window ? shutdownWindowLabel(entry.window) : stages.map(stage => `${stage.label ? `${stage.label} on ` : ""}${dateLabel(stage.date)}`).join(", ");
   const title = `${entry.service}: ${stageText}`;
-  const completed = shutdownDateEnd(stages[stages.length - 1].date) < today;
+  const completed = !entry.window && shutdownDateEnd(stages[stages.length - 1].date) < today;
   const source = entry.dateSource && /^https?:\/\//i.test(entry.dateSource)
     ? `<p><a href="${escapeHtml(entry.dateSource)}">Source</a></p>` : "";
   const description = entry.groupedDeadlines
@@ -52,6 +52,6 @@ export function shutdownPageContent(entry: ShutdownPageEntry, today: string, opt
   const migration = entry.migrationLink && /^\/(?!\/)/.test(entry.migrationLink)
     ? `<p><a href="${escapeHtml(entry.migrationLink)}">Migration guide</a></p>` : "";
   const vendor = options.vendorPath ? `<a href="${escapeHtml(options.vendorPath)}">Vendor</a> · ` : "";
-  const body = `<h1>${escapeHtml(title)}</h1><p>${completed ? "Completed" : "Upcoming"}</p>${description}<ul>${stages.map(stage => `<li>${escapeHtml(stage.label ? `${stage.label}: ${dateLabel(stage.date)}` : dateLabel(stage.date))}${shutdownDateEnd(stage.date) < today ? " — Completed" : ""}</li>`).join("")}</ul>${source}${details}${migration}<p>${vendor}<a href="/shutdowns">Shutdown tracker</a></p>`;
+  const body = `<h1>${escapeHtml(title)}</h1><p>${completed ? "Completed" : "Upcoming"}</p>${description}<ul>${entry.window ? `<li>${escapeHtml(shutdownWindowLabel(entry.window))}</li>` : stages.map(stage => `<li>${escapeHtml(stage.label ? `${stage.label}: ${dateLabel(stage.date)}` : dateLabel(stage.date))}${shutdownDateEnd(stage.date) < today ? " — Completed" : ""}</li>`).join("")}</ul>${source}${details}${migration}<p>${vendor}<a href="/shutdowns">Shutdown tracker</a></p>`;
   return { title, body };
 }
