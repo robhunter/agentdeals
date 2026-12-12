@@ -89,7 +89,7 @@ function assertCountdowns(rows: ReturnType<typeof entries>) {
 function qualifyingDeadlineRows(html: string, records: Array<Parameters<typeof changeTouchesTheListing>[0] & { date: string; summary?: string }>, stated: ReturnType<typeof statedDeadlines>) {
   const lines = [
     ...records.map(record => ({ vendor: record.vendor, date: record.date, summary: record.summary ?? "", qualifies: changeTouchesTheListing(record) })),
-    ...stated.map(deadline => ({ vendor: deadline.vendor, date: deadline.date, summary: deadline.sentence, qualifies: !deadline.record || changeTouchesTheListing(deadline.record) })),
+    ...[...stated].sort((a, b) => a.date.localeCompare(b.date) || a.vendor.localeCompare(b.vendor)).map(deadline => ({ vendor: deadline.vendor, date: deadline.date, summary: deadline.sentence, qualifies: !deadline.record || changeTouchesTheListing(deadline.record) })),
   ].sort((a, b) => a.date.localeCompare(b.date));
   const rows = entries(html, "dl");
   assert.equal(rows.length, lines.length);
@@ -103,6 +103,24 @@ function qualifyingDeadlineRows(html: string, records: Array<Parameters<typeof c
 }
 
 describe("the home page includes stated deadlines in its soonest five", () => {
+  it("orders tied listing deadlines and shutdown stages by vendor", async () => {
+    for (const [listingVendor, stageVendor] of [["Alpha", "Zeta"], ["Zeta", "Alpha"]]) {
+      const offers = [offer(listingVendor, `The free plan ends on ${dateIn(3)}.`), offer(stageVendor, "The free plan includes hosting.")];
+      const change = record(stageVendor, -1, "The service is shutting down.", {
+        discontinued_date: dateIn(10), recorded_date: TODAY,
+        shutdown_stages: [{ date: dateIn(3), label: "Read-only" }, { date: dateIn(10), label: "Ends" }],
+      });
+      const stated = statedDeadlines(deadlineTextsOf(offers, [change]), [], TODAY);
+      stated.push({ vendor: stageVendor, category: change.category, date: dateIn(3),
+        sentence: change.summary, sourceUrl: change.source_url, statedIn: "record", record: change });
+      await withPages(offers, [change], (home, deadlines) => {
+        const expected = qualifyingDeadlineRows(deadlines, [], stated);
+        assert.deepEqual(expected.map(row => row.vendor), ["Alpha", "Zeta"]);
+        assert.deepEqual(entries(section(home), "cs").map(pair), expected.map(pair));
+      });
+    }
+  });
+
   it("matches the deadline tracker's first five qualifying vendor/date pairs on live data", async () => {
     const changes = JSON.parse(readFileSync(path.join(REPO, "data/deal_changes.json"), "utf8")).changes;
     const offers = JSON.parse(readFileSync(path.join(REPO, "data/index.json"), "utf8")).offers;
