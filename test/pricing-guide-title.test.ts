@@ -90,6 +90,8 @@ it("renders the same title in the page and guide list across the boundary", asyn
         server.on("exit", (code) => { clearTimeout(timer); reject(new Error(`Server exited: ${code}`)); });
       });
       const llms = await (await fetch(`${base}/llms.txt`)).text();
+      const digitalOcean = await (await fetch(`${base}/digitalocean-free-tier-2026`)).text();
+      assert.ok(digitalOcean.includes(`<h2 id="pricing">${label} Pricing Highlights</h2>`), `${instant}: DigitalOcean pricing heading`);
       for (const [slug, original, future] of guides) {
         const expected = recent ? future.replace("YEAR", label) : original.replace("2026", label);
         const page = await (await fetch(`${base}/${slug}`)).text();
@@ -164,6 +166,20 @@ it("updates guide metadata when a running server crosses the year boundaries", a
           assert.ok(section.includes(`<a href="/${target}">${title}</a>`), `${instant}: ${source} link to ${target}`);
         }
       }
+      for (const [slug, name, suffix] of [
+        ["aws-free-tier-2026", "AWS", "Free Plan Credits, Always-Free Services, Limits, and Hidden Costs"],
+        ["azure-free-tier-2026", "Azure", "Always-Free and 12-Month Services, Limits, and Billing Rules"],
+      ]) {
+        const page = await (await fetch(`${base}/${slug}`)).text();
+        const heading = `${name} Free Tier ${label}`;
+        const title = `${heading} — ${suffix}`;
+        assert.ok(page.includes(`<h1>${heading}</h1>`), `${instant}: ${slug} heading`);
+        assert.ok(page.includes(`<title>${title} — AgentDeals</title>`), `${instant}: ${slug} title`);
+        assert.ok(page.includes(`property="og:title" content="${title}"`), `${instant}: ${slug} social title`);
+        assert.ok(page.includes(`"@type":"Article","headline":"${title}"`), `${instant}: ${slug} headline`);
+      }
+      const aws = await (await fetch(`${base}/aws-free-tier-2026`)).text();
+      assert.ok(aws.includes(`<div class="link-title">Azure Free Tier ${label} — Always-Free and 12-Month Services, Limits, and Billing Rules</div>`), `${instant}: AWS link to Azure`);
       const cloudComparison = await (await fetch(`${base}/cloud-free-tier-comparison-2026`)).text();
       const deepDives = cloudComparison.match(/<strong>Deep-dive guides:<\/strong>(.*?)<br>/)?.[1];
       assert.ok(deepDives, `${instant}: cloud deep-dive guides`);
