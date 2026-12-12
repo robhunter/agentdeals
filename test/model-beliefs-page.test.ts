@@ -6,6 +6,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
+const { pricingGuideTitle } = await import("../dist/pricing-guide-title.js");
 const { findingOf, withoutQuotedModelBeliefs } = await import("../dist/model-beliefs.js");
 
 const REPO = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -197,7 +198,7 @@ function spawnServer(env: Record<string, string>): Promise<{ child: ChildProcess
 }
 
 function servedFrom(fixture: Fixture | null) {
-  const state = { page: "", sitemap: "", guides: "", status: 0 };
+  const state = { page: "", sitemap: "", guides: "", status: 0, pageWindow: [] as Date[] };
   let scratch = "";
   let child: ChildProcess | null = null;
   before(async () => {
@@ -209,9 +210,11 @@ function servedFrom(fixture: Fixture | null) {
     }
     const server = await spawnServer(env);
     child = server.child;
+    const start = new Date();
     const response = await fetch(`${server.base}${ROUTE}`);
     state.status = response.status;
     state.page = await response.text();
+    state.pageWindow = [start, new Date()];
     state.sitemap = await (await fetch(`${server.base}/sitemap-pages.xml`)).text();
     state.guides = await (await fetch(`${server.base}/guides`)).text();
   });
@@ -389,7 +392,7 @@ describe("the page served from the committed run", () => {
 
   it("answers 200 with the title, heading and closing it was given", () => {
     assert.strictEqual(served.status, 200);
-    assert.ok(served.page.includes("<title>Free-Tier Facts AI Models Get Wrong (2026) — AgentDeals</title>"));
+    assert.ok(served.pageWindow.some((day) => served.page.includes(`<title>${pricingGuideTitle(ROUTE.slice(1), "Free-Tier Facts AI Models Get Wrong (2026)", day)} — AgentDeals</title>`)));
     assert.ok(served.page.includes("<h1>AI models give old free-tier terms</h1>"));
     assert.ok(visible(served.page).includes("Check the vendor's page before relying on a figure an AI model gives from memory."));
   });

@@ -4,6 +4,8 @@ import { spawn, type ChildProcess } from "node:child_process";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
+const { pricingGuideDescription } = await import("../dist/pricing-guide-title.js");
+
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO = path.join(__dirname, "..");
 const { FIGURE_SOURCE_CLASS } = await import("../dist/source-citation.js");
@@ -106,6 +108,7 @@ function descriptions(html: string): string[] {
 
 let proc: ChildProcess | null = null;
 const served = new Map<string, string>();
+const descriptionWindows = new Map<string, Date[]>();
 
 before(async () => {
   const child = spawn("node", [path.join(REPO, "dist", "serve.js")], {
@@ -121,9 +124,11 @@ before(async () => {
     });
   });
   for (const page of [...PAGES, "/hetzner-pricing-2026"]) {
+    const start = new Date();
     const response = await fetch(`http://localhost:${port}${page}`);
     assert.strictEqual(response.status, 200, page);
     served.set(page, await response.text());
+    descriptionWindows.set(page, [start, new Date()]);
   }
 });
 
@@ -141,7 +146,7 @@ describe("the DigitalOcean guides state the $5 signup credit for 90 days", () =>
     for (const [page, opening] of Object.entries(DESCRIBED)) {
       const found = descriptions(served.get(page)!);
       assert.strictEqual(found.length, 2, `${page} carries a description and an og:description`);
-      for (const description of found) assert.ok(description.startsWith(opening), description);
+      for (const description of found) assert.ok(descriptionWindows.get(page)!.some((day) => description.startsWith(pricingGuideDescription(page.slice(1), opening, day))), description);
     }
   });
 
