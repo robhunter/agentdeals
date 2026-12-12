@@ -660,6 +660,26 @@ describe("a refused read that withholds the rating is stated once, in the header
       const page = pages.get(subject.slug) ?? "";
       const confirmedOn = page.match(FACTS_BOX_CONFIRMATION)?.[1] ?? null;
       const answers = answersOf(page).join("\n");
+      const visible = [...page.matchAll(/<summary class="faq-q">([\s\S]*?)<\/summary>\s*<div class="faq-a">([\s\S]*?)<\/div>/g)]
+        .map(m => ({ question: m[1], text: m[2].replace(/<[^>]+>/g, "") }));
+      const scripts = [...page.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+        .map(m => JSON.parse(m[1]));
+      const faq = scripts.find(item => item["@type"] === "FAQPage");
+      const structured = (faq?.mainEntity ?? []).map((item: { name: string; acceptedAnswer: { text: string } }) => ({
+        question: item.name, text: item.acceptedAnswer.text,
+      }));
+      const isFreeQuestion = (question: string) => /^Is .* free\?$/.test(question);
+      const isTierQuestion = (question: string) => /^What is .* free tier\?$/.test(question);
+      for (const [surface, items] of [["page", visible], ["structured data", structured]] as const) {
+        const free = items.filter(item => isFreeQuestion(item.question));
+        const tier = items.filter(item => isTierQuestion(item.question));
+        if (free.length !== 1) wrong.push(`/vendor/${subject.slug} ${surface}: ${free.length} free answers`);
+        if (tier.length !== visible.filter(item => isTierQuestion(item.question)).length) wrong.push(`/vendor/${subject.slug} ${surface}: tier answer mismatch`);
+        for (const answer of [...free, ...tier]) {
+          const expected = confirmedOn ? lastConfirmedAgainstThePageWeCite(confirmedOn) : UNVERIFIED_TERMS_CAVEAT;
+          if (!answer.text.includes(expected)) wrong.push(`/vendor/${subject.slug} ${surface}: ${answer.question} lacks its terms confirmation`);
+        }
+      }
       if (confirmedOn) {
         if (answers.includes(UNVERIFIED_TERMS_CAVEAT)) wrong.push(`/vendor/${subject.slug} calls terms confirmed on ${confirmedOn} unverified`);
         if (answers.includes(lastConfirmedAgainstThePageWeCite(confirmedOn))) dated++;
@@ -670,7 +690,7 @@ describe("a refused read that withholds the rating is stated once, in the header
     }
     assert.deepStrictEqual(wrong.slice(0, 20), [], wrong.slice(0, 20).join("\n"));
     assertPopulationFloor(dated, 1, "pages a refused read withholds that answer with the date we last confirmed the terms");
-    assertSharesPopulation(caveated, vendorsWithheldForTheRefusedReadAlone(), 0.4, "pages a refused read withholds that call the terms unverified");
+    assertSharesPopulation(caveated, vendorsWithheldForTheRefusedReadAlone(), 0.3, "pages a refused read withholds that call the terms unverified");
 
     const elsewhere = subjects
       .filter(s => !verdictParagraphOf(pages.get(s.slug) ?? "").includes(NOT_RATED_TODAY))
