@@ -20,6 +20,7 @@ import { assertCoversPopulation, assertSharesPopulation, rowsCarryingAVendorSlug
 const { resolveVendorSlug } = await import("../dist/vendor-slug.js");
 const { toSlug } = await import("../dist/slug.js");
 const { loadOffers } = await import("../dist/data.js");
+const { currentYearLabel } = await import("../dist/pricing-guide-title.js");
 
 type Offer = import("../src/types.ts").Offer;
 type Resolution = ReturnType<typeof resolveVendorSlug>;
@@ -241,6 +242,10 @@ function claimsNaming(text: string, vendor: string): string[] {
   return (text.match(CLAUSE) ?? []).filter(clause => clause.includes(vendor)).map(s => s.trim());
 }
 
+function isFreeTierClaim(claim: string): boolean {
+  return STATES_FREENESS.test(claim) && !statesThereIsNoFreeTier(claim) && !asksRatherThanStates(claim);
+}
+
 let port = 0;
 let server: ChildProcess | null = null;
 
@@ -272,27 +277,31 @@ function startServer(): Promise<ChildProcess> {
 interface NamedSubject {
   page: string;
   vendor: string;
-  claim: string;
+  claims: string[];
   because: string;
 }
+
+const year = currentYearLabel();
+const databaseComparisonTitle = `Database Free Tier Comparison ${year} — Supabase vs Neon vs Firebase vs Turso vs PlanetScale`;
+const databasePricingTitle = `Database Pricing Comparison ${year} — Free Tiers, Storage Limits & Costs Compared`;
 
 const NAMES_A_SUBJECT_RATHER_THAN_CLAIMING: NamedSubject[] = [
   {
     page: "/database-free-tier-comparison-2026",
     vendor: "PlanetScale",
-    claim: "Database Free Tier Comparison 2026 — Supabase vs Neon vs Firebase vs Turso vs PlanetScale",
+    claims: [databaseComparisonTitle, `${databaseComparisonTitle} — AgentDeals Side-by-side comparison of 10+ database free tiers in ${year}.`],
     because: "the page's own title lists the vendors it compares, and one of them is the subject of the comparison rather than an offer it sells",
   },
   {
     page: "/database-pricing",
     vendor: "PlanetScale",
-    claim: "Database Free Tier Comparison 2026 — Supabase vs Neon vs Firebase vs Turso vs PlanetScale",
+    claims: [`${databaseComparisonTitle}.`],
     because: "the label on a link to that comparison, which is the title above",
   },
   {
     page: "/database-pricing",
     vendor: "PlanetScale",
-    claim: "Database Pricing Comparison 2026 — Free Tiers, Storage Limits & Costs Compared",
+    claims: [`${databasePricingTitle} — AgentDeals Compare 25+ database services: Supabase, Neon, PlanetScale, MongoDB Atlas, Firebase, CockroachDB, Turso, Upstash, Redis Cloud, DynamoDB and more.`],
     because: "the page's own title, followed by the meta description listing the services it compares",
   },
 ];
@@ -300,7 +309,7 @@ const NAMES_A_SUBJECT_RATHER_THAN_CLAIMING: NamedSubject[] = [
 function namedAsASubject(page: string, vendor: string, claim: string): NamedSubject | null {
   return (
     NAMES_A_SUBJECT_RATHER_THAN_CLAIMING.find(
-      exemption => exemption.page === page && exemption.vendor === vendor && claim.includes(exemption.claim),
+      exemption => exemption.page === page && exemption.vendor === vendor && exemption.claims.includes(claim),
     ) ?? null
   );
 }
@@ -308,20 +317,20 @@ function namedAsASubject(page: string, vendor: string, claim: string): NamedSubj
 describe("the claims this rule is declared not to read", () => {
   const declared = NAMES_A_SUBJECT_RATHER_THAN_CLAIMING[0]!;
 
-  it("suppresses only a claim carrying the text it names, on the page and the vendor it names", () => {
-    assert.ok(namedAsASubject(declared.page, declared.vendor, `${declared.claim} — AgentDeals`) !== null);
-    assert.strictEqual(namedAsASubject("/database-alternatives", declared.vendor, declared.claim), null);
-    assert.strictEqual(namedAsASubject(declared.page, "Supabase", declared.claim), null);
-    assert.strictEqual(
-      namedAsASubject(declared.page, declared.vendor, `${declared.vendor} offers 5 GB of free storage.`),
-      null,
-    );
+  it("exempts only the complete named clauses for the specified page and vendor", () => {
+    for (const claim of declared.claims) {
+      assert.ok(namedAsASubject(declared.page, declared.vendor, claim) !== null);
+      assert.strictEqual(namedAsASubject(declared.page, declared.vendor, `${claim} offers free storage`), null);
+      assert.strictEqual(namedAsASubject(declared.page, declared.vendor, `Free storage: ${claim}`), null);
+      assert.strictEqual(namedAsASubject("/database-alternatives", declared.vendor, claim), null);
+      assert.strictEqual(namedAsASubject(declared.page, "Supabase", claim), null);
+    }
   });
 
   it("names a page and a reason on every one of them", () => {
     for (const exemption of NAMES_A_SUBJECT_RATHER_THAN_CLAIMING) {
       assert.match(exemption.page, /^\/[a-z0-9-]+$/);
-      assert.ok(exemption.claim.length > 20, `${exemption.page} names too little text to be a claim`);
+      assert.ok(exemption.claims.every(claim => claim.length > 20), `${exemption.page} names too little text to be a claim`);
       assert.ok(exemption.because.length > 20, `${exemption.page} gives no reason`);
     }
   });
@@ -364,9 +373,7 @@ describe("a page naming a vendor whose offer has ended does not present it as fr
         ),
       ];
       for (const surface of surfaces) {
-        if (!STATES_FREENESS.test(surface.claim)) continue;
-        if (statesThereIsNoFreeTier(surface.claim)) continue;
-        if (asksRatherThanStates(surface.claim)) continue;
+        if (!isFreeTierClaim(surface.claim)) continue;
         found.push({ pair, ...surface });
       }
     }
@@ -384,6 +391,17 @@ describe("a page naming a vendor whose offer has ended does not present it as fr
     );
   });
 
+  it("detects a free-offer claim appended to the served title", async () => {
+    const page = "/database-free-tier-comparison-2026";
+    const html = await (await fetch(`http://localhost:${port}${page}`)).text();
+    const altered = html.replace(databaseComparisonTitle, `${databaseComparisonTitle} offers free storage`);
+    assert.notStrictEqual(altered, html);
+    const claims = claimsNaming(visibleText(altered), "PlanetScale")
+      .filter(isFreeTierClaim)
+      .filter(claim => namedAsASubject(page, "PlanetScale", claim) === null);
+    assert.ok(claims.some(claim => claim.includes("PlanetScale offers free storage")));
+  });
+
   it("holds every declared exemption to a claim the sweep still finds on the page it names", async () => {
     const live = new Set(pairs.map(pair => `${pair.page}|${pair.vendor}`));
     const found = await claimsOnEveryPair();
@@ -393,9 +411,9 @@ describe("a page naming a vendor whose offer has ended does not present it as fr
         claim =>
           claim.pair.page === exemption.page
           && claim.pair.vendor === exemption.vendor
-          && claim.claim.includes(exemption.claim),
+          && namedAsASubject(claim.pair.page, claim.pair.vendor, claim.claim) === exemption,
       );
-    }).map(exemption => `  ${exemption.page} — ${exemption.vendor} — ${exemption.claim}`);
+    }).map(exemption => `  ${exemption.page} — ${exemption.vendor} — ${exemption.claims.join(" | ")}`);
     assert.deepStrictEqual(
       stale,
       [],
