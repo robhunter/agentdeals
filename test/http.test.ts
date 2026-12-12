@@ -4182,10 +4182,12 @@ describe("HTTP transport", () => {
   it("GET /digitalocean-free-tier-2026 renders DigitalOcean free tier guide", async () => {
     proc = await startHttpServer();
 
+    const start = new Date();
     const response = await fetch(`http://localhost:${serverPort}/digitalocean-free-tier-2026`);
     assert.strictEqual(response.status, 200);
     assert.ok(response.headers.get("content-type")?.includes("text/html"));
     const html = await response.text();
+    const labels = guideLabelsBetween(start, new Date());
     assert.ok(html.includes("DigitalOcean Free Tier Complete Guide"), "Should have title");
     assert.ok(html.includes("application/ld+json"), "Should have JSON-LD");
     assert.ok(html.includes('"Article"'), "Should use Article schema");
@@ -4193,7 +4195,7 @@ describe("HTTP transport", () => {
     assert.ok(html.includes("global-nav"), "Should have global nav");
     assert.ok(html.includes("$5 Signup Credit"), "Should have signup credit section");
     assert.ok(html.includes("Free Services"), "Should have free services section");
-    assert.ok(html.includes("2026 Pricing Highlights"), "Should have pricing section");
+    assert.ok(labels.some((label) => html.includes(`<h2 id="pricing">${label} Pricing Highlights</h2>`)), "Should have pricing section");
     assert.ok(html.includes("App Platform"), "Should include App Platform");
     assert.ok(html.includes("Functions"), "Should include Functions");
     assert.ok(html.includes("Droplet"), "Should include Droplets");

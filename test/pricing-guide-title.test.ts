@@ -90,6 +90,8 @@ it("renders the same title in the page and guide list across the boundary", asyn
         server.on("exit", (code) => { clearTimeout(timer); reject(new Error(`Server exited: ${code}`)); });
       });
       const llms = await (await fetch(`${base}/llms.txt`)).text();
+      const digitalOcean = await (await fetch(`${base}/digitalocean-free-tier-2026`)).text();
+      assert.ok(digitalOcean.includes(`<h2 id="pricing">${label} Pricing Highlights</h2>`), `${instant}: DigitalOcean pricing heading`);
       for (const [slug, original, future] of guides) {
         const expected = recent ? future.replace("YEAR", label) : original.replace("2026", label);
         const page = await (await fetch(`${base}/${slug}`)).text();
