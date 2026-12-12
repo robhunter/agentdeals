@@ -565,6 +565,56 @@
           "refused": "reading_describes_the_page_not_the_terms"
         }
       ]
+    },
+    {
+      "proposal_id": "2026-12-12/apidog/limits_reduced",
+      "proposed_on": "2026-12-12",
+      "vendor": "Apidog",
+      "change_type": "limits_reduced",
+      "date": "2026-12-12",
+      "date_source": "discovered",
+      "summary": "The Free plan's API change history is now 7 days (matching previously). The page shows the Free tier is limited to under 5 team members and 5 team projects. It lists 5 team projects.",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "API design, debugging, testing, and documentation platform — free tier: up to 4 users, unlimited projects, unlimited APIs, unlimited requests. API mocking included. 7-day change history",
+      "current_state": "Free plan: $0 per user/month, up to 4 users, all core features for up to 4 users, full API client support, all core mocking and testing features, unlimited test/collection runs, basic documentation features with unlimited views, real-time collaboration, unlimited sprint branches/versions per project, SQL database operations, scheduled import every 3 hours, 7-day API change history, 1 comment per resource, 10K cloud mock calls/month, 100MB test reports cloud storage, 180-day test scenario change history, team members <5, 5 team projects.",
+      "impact": "medium",
+      "source_url": "https://apidog.com/pricing/",
+      "category": "API Development",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-12",
+      "restatement": [
+        {
+          "url": "https://apidog.com/pricing/",
+          "description": "API design, debugging, testing, and documentation platform — Free plan: $0 per user/month, up to 4 users, all core features for up to 4 users, full API client support, all core mocking and testing features, unlimited test/collection runs, basic documentation features with unlimited views, real-time collaboration, unlimited sprint branches/versions per project, SQL database operations, scheduled import every 3 hours, 7-day API change history, 1 comment per resource, 10K cloud mock calls/month, 100MB test reports cloud storage, 180-day test scenario change history, team members <5, 5 team projects."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-12/fireworks-ai/free_tier_removed",
+      "proposed_on": "2026-12-12",
+      "vendor": "Fireworks AI",
+      "change_type": "free_tier_removed",
+      "date": "2026-12-12",
+      "date_source": "discovered",
+      "summary": "The page now describes Serverless as pay-per-token with usage drawing down prepaid credits, and offers paid Nexus plans (Pro $8/month, Team $10/seat/month) plus free training through January 7.",
+      "tier": "Free Credits",
+      "tier_direction": "narrowed",
+      "previous_state": "Inference platform for open models, with serverless per-token pricing and on-demand GPU deployments billed per GPU second. Fireworks offers $1 in free credits to get started. Accounts with no payment method, or with no credits, are limited to 10 requests per minute, and an account without a payment method is suspended when the $1 credit runs out until one is added. Serverless prices: OpenAI GPT OSS 120B $0.15/$0.60 (per 1M tokens); MiniMax M3 $0.30/$1.20 (per 1M tokens); GLM 5.3 $1.40/$4.40 (per 1M tokens); Kimi K3 $3.00/$15.00 (per 1M tokens); Kimi K3.1 Pro $2.00/$10.00 (per 1M tokens). Batch inference costs 50% of serverless prices. Image generation and audio inference were deprecated on June 10, 2026. Fireworks removed these models from serverless in 2026, so serverless requests for them fail (dedicated deployments are unaffected), according to its changelog (docs.fireworks.ai/updates/changelog): DeepSeek V4 Pro (0813) (accounts/fireworks/models/deepseek-v4-pro-0813) on 2026-09-25, replaced by DeepSeek V4.1 Flash $0.30/$1.20 (deepseek-v4p1-flash); DeepSeek V4 Flash (0731) (deepseek-v4-flash-0731) on 2026-09-25, replaced by DeepSeek V4.1 Flash; GLM 5.2 (glm-5p2) on 2026-09-25, replaced by GLM 5.3 (glm-5p3); Kimi K2.6 (kimi-k2p6) on 2026-09-25, replaced by GLM 5.3 or Kimi K3 (kimi-k3); Kimi K2.7 Code (kimi-k2p7-code) on 2026-09-25, replaced by GLM 5.3 or Kimi K3; Muse Glimmer 30B (muse-glimmer-30b) on 2026-09-25, replaced by NVIDIA Nemotron 3.5 Lightning 30B A3B $0.05/$0.20 (nemotron-lightning-3p5-30b-a3b); GPT OSS 20B (gpt-oss-20b) on 2026-08-27, replaced by GPT OSS 120B or Qwen3 8B; MiniMax M2.7 (minimax-m2p7) on 2026-08-27, replaced by MiniMax M3; Kimi K2.5 (kimi-k2p5) on 2026-06-26; Qwen 3.6 Plus (qwen3p6-plus) on 2026-06-26, replaced by Qwen 3.7 Plus; MiniMax M2.5 (minimax-m2p5) on 2026-06-17. Fireworks serverless serves Kimi K3 (kimi-k3) at $3.00/$15.00 and Kimi K3.1 Pro (kimi-k3p1-pro) at $2.00/$10.00.",
+      "current_state": "Serverless is pay-per-token from $0.05/1M input tokens with no commitment, and usage draws down prepaid credits. Nexus offers a Pro plan at $8/month and a Team plan at $10 per seat/month. Training for Inkling 2 Small and GLM-5.3-Flash is free through January 7. No free credits, $1 credit, 10 requests/minute limit, or payment-method suspension terms are stated.",
+      "impact": "high",
+      "source_url": "https://fireworks.ai/pricing",
+      "category": "AI / ML",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-12",
+      "restatement": [
+        {
+          "url": "https://fireworks.ai/pricing",
+          "refused": "tier_is_not_one_we_record_as_free"
+        }
+      ]
     }
   ],
   "dropped": [

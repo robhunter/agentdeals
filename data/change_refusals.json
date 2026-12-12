@@ -1723,6 +1723,18 @@
     {
       "vendor": "Canva",
       "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-10-31 (states_no_difference) stated the same 6 figures, so the page showed these terms before the date this record gives",
+      "summary": "Canva Free tier still exists, but the AI allowance description has changed: the stored info says 'Up to 20 Standard or Premium AI uses' while the current page says 'Limited AI allowance to try Canva's AI tools' with no specific number.",
+      "previous_state": "With Free, get: Easy drag-and-drop editor and 1,000+ design types 1.6M+ templates to start fast 4.7M+ photos, videos, graphics, and audio 1 Brand Kit (3 colors only) Ad insights and AI ad creation^ Access to Affinity 5GB of cloud storage AI usage Up to 20 Standard or Premium AI uses^",
+      "current_state": "Canva Free includes: 1.6M+ templates and 4.7M+ elements, easy-to-use editor with 1000+ design types, 1 Brand Kit (maximum of 3 colors only), Limited AI allowance to try Canva's AI tools, create ads with AI and creative insights, access to Affinity, and 5GB of cloud storage.",
+      "source_url": "https://www.canva.com/pricing/",
+      "category": "Design",
+      "refused_date": "2026-12-12"
+    },
+    {
+      "vendor": "Canva",
+      "change_type": "limits_reduced",
       "reason": "states_no_difference",
       "detail": "the summary states that the page agrees with what we hold, and names no figure the stored description did not already carry",
       "summary": "The free tier still exists, but the AI access is more limited than previously stated. The stored information indicates 'AI usage' and 'Up to 20 Standard or Premium AI uses', while the current pricing page states 'Limited access to Standard and Premium AI'. Additionally, the page details various AI tools with different access levels depending on the plan, and introduces the 'AI Pass' add-on for increased AI usage.",
@@ -7387,6 +7399,18 @@
       "refused_date": "2026-11-19"
     },
     {
+      "vendor": "KillBait API",
+      "change_type": "limits_increased",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-19 (measures_the_opposite) claimed the same change, limits_increased, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "Stored info says 1 submission per hour and 10 per day; the page now states a maximum of 10 submissions within a 24-hour period and documents a 24-slot-per-key/action/UTC-day quota, with no hourly limit mentioned.",
+      "previous_state": "KillBait API allows users to submit URLs for content evaluation, detecting potential clickbait and categorizing articles. The API is designed for moderate publishing frequency, with limits of 1 submission per hour and 10 per day. Media partners can request higher limits.",
+      "current_state": "Regular users: €0 (free tier). The API is designed for websites and blogs with a moderate publishing frequency, with a maximum limit of 10 submissions within a 24-hour period, including URLs already present in the system. Media outlets/news aggregators can contact info@killbait.com to increase limits. The API documentation also states the limit stays at 24 slots per effective key, action and UTC day, with ONLY_24_URLS_BY_DAY returned on proven exhaustion.",
+      "source_url": "https://killbait.com/api/doc",
+      "category": "Dev Utilities",
+      "refused_date": "2026-12-12"
+    },
+    {
       "vendor": "Knock",
       "change_type": "pricing_restructured",
       "reason": "confirmed_unchanged",
@@ -7591,6 +7615,18 @@
       "source_url": "https://launchdarkly.com/pricing/",
       "category": "Feature Flags",
       "refused_date": "2026-11-19"
+    },
+    {
+      "vendor": "LaunchDarkly",
+      "change_type": "limits_increased",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-19 (repeats_a_refused_claim) stated the same 8 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal info describes the Developer free tier as including 'A/B Tests and Experiments includes 100K experimentation MAU per month,' but the current pricing page says 'A/B tests on flags & configs — No limit on experimentation usage.' The page also adds new free-tier items not in the stored description (Agent configs, Release Autopilot, 5 service connections, 1 project & 3 environments) and omits the 100K experimentation MAU figure entirely.",
+      "previous_state": "Feature management — $0 / mo, forever. Unlimited seats. A/B Tests and Experiments includes 100K experimentation MAU per month. 10M logs and 10M traces /mo. 5K session replays and 5K errors /mo. 5K AI runs/mo included. 1K client-side MAU /mo.",
+      "current_state": "Developer is $0 per mo, forever, with no credit card required. It includes unlimited seats with no per-seat fees, unlimited flags with targeting and evaluations, Agent configs & online/offline evaluations, observability for apps & LLMs, and A/B tests on flags & configs with no limit on experimentation usage. Usage included free every month: 5 service connections, 1K client-side MAU, 5K AI runs, 5K session replays, 5K errors captured, 10M trace spans, and 10M log lines.",
+      "source_url": "https://launchdarkly.com/pricing/",
+      "category": "Feature Flags",
+      "refused_date": "2026-12-12"
     },
     {
       "vendor": "LaunchDarkly",
@@ -12656,6 +12692,18 @@
       "refused_date": "2026-10-29"
     },
     {
+      "vendor": "snappify",
+      "change_type": "pricing_restructured",
+      "reason": "states_no_terms",
+      "detail": "every clause of the summary states absence or bookkeeping rather than a term the page carries, so it reports the reading rather than a change",
+      "summary": "The Free plan's AI Explanations limit changed from 5 per month to 5 (no longer stated as monthly), and the page now shows a 'Starter' paid tier at $5/month. The stored description's other Free limits (3 snaps, 5 slides with watermark, 1 code editor per slide, 100MB image upload, 0 folder storage) still match the page.",
+      "previous_state": "Enables developers to create stunning visuals — The Free plan includes 3 snaps, 5 slides per presentation (with watermark), 1 code editor per slide, 100MB image upload limit, and 0 folder storage. It also includes 5 AI explanations per month.",
+      "current_state": "Free plan: $0, image upload limit 100 MB, snap storage limit 3, folder storage limit 0, slides per presentation 5 (incl. watermark), AI Explanations 5, code editor per slide 1, text elements per slide 5, library images per slide 1, custom images per slide 0, arrows elements 3, share as public URL 100 views/month, embedding 100 views/month. Paid tiers: Starter $5/month ($60 yearly), Professional $9/month ($108 yearly), Team $32/month ($384 yearly).",
+      "source_url": "https://snappify.com",
+      "category": "Dev Utilities",
+      "refused_date": "2026-12-12"
+    },
+    {
       "vendor": "Snyk",
       "change_type": "record_corrected",
       "reason": "states_no_terms",
@@ -15556,13 +15604,13 @@
       "vendor": "Zoho Meeting",
       "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-10-31 (repeats_a_refused_reading) stated the same 2 figures, so the page showed these terms before the date this record gives",
-      "summary": "The free tier now lists 100 meeting participants and up to 60 minutes of meetings, while the stored deal info says free meetings are limited to 3 participants and 10 webinar attendees.",
+      "detail": "the reading of this page refused on 2026-11-20 (repeats_a_refused_reading) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "The free tier now lists up to 60 minutes of meetings and 100 meeting participants, with no mention of the stored 3-participant meeting limit or 10-webinar-attendee limit.",
       "previous_state": "Meetings with upto 3 meeting participants & 10 Webinar attendees.",
-      "current_state": "Free plan includes up to 60 minutes of meetings, 100 meeting participants, seamless video conferencing, and secure screen sharing.",
+      "current_state": "Free plan includes up to 60 minutes of meetings and 100 meeting participants, with seamless video conferencing and secure screen sharing.",
       "source_url": "https://zoho.com/meeting",
       "category": "Video",
-      "refused_date": "2026-11-20"
+      "refused_date": "2026-12-12"
     },
     {
       "vendor": "Zoho Projects",
