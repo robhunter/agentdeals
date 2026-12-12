@@ -9,6 +9,7 @@ import { A_DATED_SECTION_MARKER } from "../dist/change-dates.js";
 import { trackedChanges } from "../dist/change-census.js";
 import { quarterOf } from "../dist/free-tier-cuts.js";
 import { getGuideBySlug } from "../dist/guides.js";
+import { pricingGuideTitle, pricingGuideDescription } from "../dist/pricing-guide-title.js";
 import {
   CHANGE_TIMELINE_PATH,
   CUTS_THIS_YEAR_ANCHOR,
@@ -281,14 +282,18 @@ describe("/free-tier-tracker's hand-typed cards say when their figures were true
   it("is named for the year, not the first quarter, wherever another page links it by name", async () => {
     const linking = ["/guides", "/alternatives", "/state-of-free-tiers", "/pricing-changes", "/vendor/localstack", "/alternative-to/localstack", "/shutdowns"];
     const names: string[] = [];
+    const expectedHeadings = new Set<string>();
     for (const route of linking) {
+      const before = new Date();
       const body = await (await fetch(`http://localhost:${port}${route}`)).text();
+      const after = new Date();
+      for (const instant of [before, after]) expectedHeadings.add(pricingGuideTitle("free-tier-tracker", FREE_TIER_TRACKER_HEADING, instant));
       for (const link of body.matchAll(/<a href="\/free-tier-tracker"[^>]*>([\s\S]*?)<\/a>/g)) names.push(`${route}: ${textOf(link[1]!)}`);
       for (const card of body.matchAll(/<h[23][^>]*>(Free Tier Tracker[^<]*)<\/h[23]>/g)) names.push(`${route}: ${textOf(card[1]!)}`);
     }
     assert.ok(names.length >= linking.length, `only ${names.length} links to the page were read`);
     assert.deepStrictEqual(names.filter((name) => /\bQ1\b/.test(name)), []);
-    assert.ok(names.some((name) => name.endsWith(FREE_TIER_TRACKER_HEADING)), "no page names it by its heading");
+    assert.ok(names.some((name) => [...expectedHeadings].some((heading) => name.endsWith(heading))), "no page names it by its heading");
   });
 
   const cards = (html = page): { vendor: string; date: string; text: string; note: string; noteHtml: string }[] =>
@@ -474,9 +479,10 @@ describe("/free-tier-tracker's API Monetization Wave", () => {
 
 describe("the guide list the MCP servers return names /free-tier-tracker for the year", () => {
   it("gives it the page's heading and meta description", () => {
+    const before = new Date();
     const guide = getGuideBySlug("free-tier-tracker");
+    const after = new Date();
     assert.ok(guide, "the guide list has no entry for the page");
-    assert.strictEqual(guide.title, FREE_TIER_TRACKER_HEADING);
-    assert.strictEqual(guide.description, FREE_TIER_TRACKER_META_DESCRIPTION);
+    assert.ok([before, after].some((instant) => guide.title === pricingGuideTitle("free-tier-tracker", FREE_TIER_TRACKER_HEADING, instant) && guide.description === pricingGuideDescription("free-tier-tracker", FREE_TIER_TRACKER_META_DESCRIPTION, instant)));
   });
 });
