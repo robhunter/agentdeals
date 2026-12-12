@@ -49387,13 +49387,17 @@ function servedPageHtml(html: string, pathname: string): string {
   return withLedeBeforeNav(withPageGenerosityAnswer(withPageFreshness(withReviewByline(html, pathname), pathname)));
 }
 
-function compactPricingChangeSummary(summary: string, date: string): string {
+function compactPricingChangeSummary(summary: string, date: string, includeCustomerSentence = false): string {
   const sentences = [...new Intl.Segmenter("en", { granularity: "sentence" }).segment(summary)].map(part => part.segment);
   const count = /\bkeeps running\.\s*$/.test(sentences[0] ?? "") ? 2 : 1;
   const opening = sentences.slice(0, count).join("").trimEnd();
-  if (datesNamedIn(opening).includes(date)) return opening;
-  const dated = sentences.slice(count).find(sentence => datesNamedIn(sentence).includes(date));
-  return dated ? `${opening} ${dated.trim()}` : opening;
+  const dated = datesNamedIn(opening).includes(date) ? undefined : sentences.slice(count).find(sentence => datesNamedIn(sentence).includes(date));
+  const short = dated ? `${opening} ${dated.trim()}` : opening;
+  if (!includeCustomerSentence) return short;
+  const customer = /\b(?:new|existing|inactive)\s+(?:(?:and|or)\s+\w+\s+|\w+\s+(?:or|and)\s+\w+(?:\s+\w+)?\s+)?(?:customers?|users?|projects?|accounts?|sign-?ups?|subscriptions?|subscribers?|stores?|teams?|organi[sz]ations?|apps?|applications?|functions?|boxes|registries|resources?|tenants?|deployments?|workspaces?|caches?|instances?|clusters?)\b|\bclosed to new\b|\bno new (?:customers?|users?|projects?|accounts?|sign-?ups?|subscriptions?|subscribers?|stores?|teams?|organi[sz]ations?|apps?|applications?|functions?|boxes|registries|resources?|tenants?|deployments?|workspaces?|caches?|instances?|clusters?)\b|\b(?:has|have) been blocked\b|\bno longer accept(?:s|ing)? new\b|\b(?:organi[sz]ations?|customers?|users?|accounts?|projects?|tenants?)\s+(?:that|who|which|without)\s+(?:have\s+|has\s+|had\s+)?(?:never|not|no|an?\b|any\b|actively|previously|already)/i;
+  if (customer.test(short)) return short;
+  const additional = sentences.slice(count).find(sentence => sentence !== dated && customer.test(sentence));
+  return additional ? `${short} ${additional.trim()}` : short;
 }
 
 function buildPricingChangesPage(upcomingLimit?: number, allChanges = loadDealChanges(), overflowHtml = "", indexAfterUpcoming = false): string {
@@ -49429,7 +49433,7 @@ function buildPricingChangesPage(upcomingLimit?: number, allChanges = loadDealCh
     const vendorCat = (c.category || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
     const changeYear = dated ? c.date.slice(0, 4) : "";
     const entryAnchor = originalDate === c.date ? changeAnchor(c) : `${changeAnchor(c)}-retirement-${originalDate}`;
-    const summary = compact ? compactPricingChangeSummary(c.summary, c.date) : c.summary;
+    const summary = compact ? compactPricingChangeSummary(c.summary, c.date, true) : c.summary;
     return `      <div class="${preview ? "pc-preview" : "pc-entry"}${isUpcoming ? " pc-upcoming" : ""}${dated ? "" : " pc-undated"}${isNoLongerInForce(c) ? " pc-resolved" : ""}${changeIsUncited(c) ? " pc-unsourced" : ""}${housekeeping ? ` ${INDEX_HOUSEKEEPING_CLASS}` : ""}" ${originalDate !== c.date || isCancelledAnnouncement(c) ? `data-event-date="${escHtmlServer(originalDate)}" ` : ""}${preview ? "" : `id="${escHtmlServer(entryAnchor)}" `}data-type="${escHtmlServer(c.change_type)}" data-impact="${escHtmlServer(isCancelledAnnouncement(c) ? "none" : c.impact)}" data-category="${category}" data-vendor-cat="${vendorCat}" data-year="${changeYear}">
         <div class="pc-left">
           <div class="pc-date${dated ? "" : " pc-date-unknown"}">${changeEntryDateLabelHtml(c, escHtmlServer)}</div>

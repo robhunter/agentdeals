@@ -112,8 +112,7 @@ const restrictions: readonly ShutdownIndexRestriction[] = [
     "service": "Claude Opus 4.1 on Amazon Bedrock",
     "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "sourceText": [
-      "It has been Legacy on Bedrock since July 8, 2026.",
-      "New customers cannot use it.",
+      "New customers have not been able to use Claude Opus 4.1 on Bedrock since July 8, 2026, when it became Legacy.",
       "Accounts that leave it unused for 15 days may lose access.",
       "Since October 8, 2026 it has been in public extended access."
     ],
@@ -162,8 +161,7 @@ const restrictions: readonly ShutdownIndexRestriction[] = [
     "service": "26 Amazon Bedrock models from DeepSeek, Google, Meta, Mistral AI, Qwen and others",
     "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "sourceText": [
-      "They have been Legacy on Bedrock since September 30, 2026.",
-      "New customers cannot use them.",
+      "New customers have not been able to use these 26 models on Bedrock since September 30, 2026, when they became Legacy.",
       "Accounts that leave one unused for 15 days may lose access.",
       "No new Provisioned Throughput can be created."
     ],
@@ -211,8 +209,7 @@ const restrictions: readonly ShutdownIndexRestriction[] = [
     "service": "Claude Sonnet 4.5 on Amazon Bedrock",
     "sourceUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "sourceText": [
-      "It has been Legacy on Bedrock since October 8, 2026.",
-      "New customers cannot use it.",
+      "New customers have not been able to use Claude Sonnet 4.5 on Bedrock since October 8, 2026, when it became Legacy.",
       "Accounts that leave it unused for 15 days may lose access."
     ],
     "knownOn": "2026-11-16",

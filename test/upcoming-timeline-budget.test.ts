@@ -118,7 +118,17 @@ const extra = Array.from({ length: 40 }, (_, i) => ({
   previous_state: "b".repeat(150), current_state: "c".repeat(300), impact: "high", category: "APIs",
   source_url: "https://example.com/pricing", alternatives: [],
 }));
-const records = { live: stored.changes, expanded: [...stored.changes, ...extra] };
+const customerFixtures = [
+  { vendor: "Customer Boundary One", summary: `The service retires on ${day(2)}. Existing functionality continues. New customers cannot sign up. Existing users retain access.` },
+  { vendor: "Customer Boundary Two", summary: `Existing customers keep access until ${day(3)}. New customers cannot sign up.` },
+  { vendor: "Customer Boundary Three", summary: `The service is changing. New customers cannot sign up. The service retires on ${day(4)}.` },
+].map((fixture, i) => ({
+  ...fixture, date: day(i + 2), date_source: "vendor_page", recorded_date: today,
+  change_type: "product_deprecated", discontinued_date: day(i + 2), what_ends: "The service",
+  previous_state: "Available", current_state: "Retiring", impact: "high", category: "APIs",
+  source_url: "https://example.com/pricing", alternatives: [],
+}));
+const records = { live: stored.changes, expanded: [...stored.changes, ...customerFixtures, ...extra] };
 
 async function readPages(name: keyof typeof records) {
   const filename = path.join(scratch, `${name}.json`);
@@ -156,6 +166,13 @@ after(async () => {
 });
 
 describe("upcoming timeline budget on served pages", () => {
+  it("adds only the first customer sentence when the compact summary has none", () => {
+    const upcoming = section(pages.get("expanded /pricing-changes")!, "upcoming");
+    const summaries = new Map([...upcoming.querySelectorAll(".pc-entry")].map(row => [row.querySelector(".pc-vendor")!.textContent!, row.querySelector(".pc-summary")!.textContent!.replace(/ Source ↗$/, "")]));
+    assert.equal(summaries.get("Customer Boundary One"), `The service retires on ${day(2)}. New customers cannot sign up.`);
+    assert.equal(summaries.get("Customer Boundary Two"), `Existing customers keep access until ${day(3)}.`);
+    assert.equal(summaries.get("Customer Boundary Three"), `The service is changing. The service retires on ${day(4)}. New customers cannot sign up.`);
+  });
   for (const name of ["live", "expanded"]) it(`${name} feed entries retain their dated target in the complete timeline`, () => {
     const document = createDocument(pages.get(`${name} /pricing-changes`)!);
     const targets = feedTargets.get(name)!;

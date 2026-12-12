@@ -111,7 +111,6 @@ describe("upcoming continuing-service summaries", () => {
         assert.ok(sentences.length >= 2, `${record.vendor} ${record.date}`);
         const expected = sentences.slice(0, 2).join("").trimEnd();
         assert.ok(summaryFor(record).startsWith(expected), `${record.vendor} ${record.date}: ${expected}`);
-        if (sentences.length > 2 && !namesDate(sentences[2], record.date)) assert.ok(!summaryFor(record).includes(sentences[2].trim()));
       }
     }
   });
@@ -147,7 +146,13 @@ describe("upcoming continuing-service summaries", () => {
       assert.ok(node, `${record.vendor} ${record.date}`);
       const summary = node.querySelector(".pc-summary")!.cloneNode(true) as Element;
       for (const citation of summary.querySelectorAll(".change-source, .unsourced-note")) citation.remove();
-      assert.equal(summary.textContent!.trimEnd(), expected, `${record.vendor} ${record.date}`);
+      const actual = summary.textContent!.trimEnd();
+      assert.ok(actual.startsWith(expected), `${record.vendor} ${record.date}`);
+      const remainder = actual.slice(expected.length).trim();
+      if (remainder) {
+        const sentences = [...new Intl.Segmenter("en", { granularity: "sentence" }).segment(record.summary)].map(part => part.segment.trim());
+        assert.ok(sentences.includes(remainder), `${record.vendor} ${record.date}: ${remainder}`);
+      }
     }
   });
 
