@@ -68,7 +68,7 @@ const STUDENT_OFFER =
 const STUDENT_OFFER_TERMS = "https://one.google.com/offer/studentoffer8";
 
 const GEMINI_25_ACCESS =
-  "Since September 18, 2026, Google limits the Gemini 2.5 models to users who have used them before. New projects should use Gemini 3.5 Flash-Lite or 3.8 Flash. See our Free LLM APIs comparison for full details.";
+  "Since September 18, 2026, Google limits the Gemini 2.5 models to users who have used them before. Google points new projects to Gemini 4 Hydrogen or 3.5 Flash-Lite. See our Free LLM APIs comparison for full details.";
 
 const GEMINI_API_CHANGELOG = "https://aistudio.google.com/docs/changelog";
 
@@ -260,7 +260,7 @@ describe("the Google Developer Program guide states Google's, Microsoft's, Appwr
     assert.ok(stopped >= 0, text);
     const retired = new Date().toISOString().slice(0, 10) >= "2026-12-01";
     const expected = retired
-      ? "Google shut down Gemini 2.5 Pro and 2.5 Flash on the Gemini API on 2026-12-01; requests that name them are answered by 3.8 Flash and 3.5 Flash-Lite. Gemini 2.5 Flash-Lite, a separate model, still runs. New projects use 3.5 Flash-Lite or 3.8 Flash. Source &nearr; See our Free LLM APIs comparison for full details."
+      ? "Google shut down Gemini 2.5 Pro and 2.5 Flash on the Gemini API on 2026-12-01; requests that name them are answered by 3.8 Flash and 3.5 Flash-Lite. Gemini 2.5 Flash-Lite, a separate model, still runs. Google points new projects to Gemini 4 Hydrogen or 3.5 Flash-Lite. Source &nearr; See our Free LLM APIs comparison for full details."
       : GEMINI_25_ACCESS;
     const source = retired ? "https://aistudio.google.com/docs/deprecations" : GEMINI_API_CHANGELOG;
     assert.ok(text.endsWith(expected), text);
