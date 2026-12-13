@@ -1,28 +1,5 @@
 {
-  "held": [
-    {
-      "vendor": "Devin",
-      "change_type": "pricing_model_change",
-      "impact": "medium",
-      "summary": "The current page says Teams is a flat $80/month for up to 100 members with no per-seat price.",
-      "previous_state": "Autonomous AI software engineer by Cognition. Cognition replaced its Core and Team plans on 2026-04-14 with Free, Pro, Max, Teams and Enterprise. Free ($0) includes a \"Light quota to code with agents\", \"Limited model availability\", \"Unlimited inline edits\" and \"Unlimited Tab completions\". Pro ($20/month) adds cloud agents, Max ($200/month) has \"Significantly higher quotas\", and Teams is \"$80/month for team plan + $40/mo per full dev seat\". Paid plans include a usage allowance, and extra usage is billed in dollars at API pricing. Enterprise is custom-priced, with VPC deployment and SAML/OIDC SSO, and is billed in Agent Compute Units (ACUs).",
-      "current_state": "Teams is a flat $80/month for up to 100 members, with no per-seat price; the subscription is added to the team's shared on-demand credits each month, and usage beyond that draws from on-demand credits admins top up as needed.",
-      "source_url": "https://devin.ai/pricing",
-      "category": "AI Coding",
-      "first_read_date": "2026-12-12"
-    },
-    {
-      "vendor": "Replit",
-      "change_type": "free_tier_removed",
-      "impact": "high",
-      "summary": "The current pricing page no longer lists a Stored 'Starter' free plan. It shows a Core plan at $18/month billed annually (or $20/month) and a Pro plan at $90/month billed annually; no free Starter tier with daily Agent credits, published-app cap, or 'Made with Replit' badge is described.",
-      "previous_state": "Cloud IDE with AI agent — The Starter plan includes daily Agent credits up to a monthly cap, and monthly credits for databases, storage and publishing. It uses Lite build only. Starter supports one published app; the link goes down after 30 days and shows a \"Made with Replit\" badge. Full build, Plan Mode, third-party connectors and slide decks require Core ($20 a month).",
-      "current_state": "The pricing page lists Core at $18/month billed annually (up to 30 hours of chat on Free Mode, up to 60 projects on Free Mode, $20 towards more powerful models, unlimited workspaces, AI integrations) and Pro at $90/month billed annually (everything in Core plus more Free Mode usage, $100 towards most powerful models, premium support, up to 15 collaborators, database rollback up to 28 days, $100 credits). Enterprise is custom. No free Starter plan is listed.",
-      "source_url": "https://replit.com/pricing",
-      "category": "IDE & Code Editors",
-      "first_read_date": "2026-12-12"
-    }
-  ],
+  "held": [],
   "resolved": [
     {
       "vendor": "CatchJS.com",
@@ -4493,6 +4470,30 @@
       "outcome": "corroborated",
       "detail": "a reading on 2026-12-12 read it as free_tier_removed too",
       "resolved_date": "2026-12-12"
+    },
+    {
+      "vendor": "Devin",
+      "change_type": "pricing_model_change",
+      "impact": "medium",
+      "summary": "The current page says Teams is a flat $80/month for up to 100 members with no per-seat price.",
+      "previous_state": "Autonomous AI software engineer by Cognition. Cognition replaced its Core and Team plans on 2026-04-14 with Free, Pro, Max, Teams and Enterprise. Free ($0) includes a \"Light quota to code with agents\", \"Limited model availability\", \"Unlimited inline edits\" and \"Unlimited Tab completions\". Pro ($20/month) adds cloud agents, Max ($200/month) has \"Significantly higher quotas\", and Teams is \"$80/month for team plan + $40/mo per full dev seat\". Paid plans include a usage allowance, and extra usage is billed in dollars at API pricing. Enterprise is custom-priced, with VPC deployment and SAML/OIDC SSO, and is billed in Agent Compute Units (ACUs).",
+      "source_url": "https://devin.ai/pricing",
+      "first_read_date": "2026-12-12",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-13 read it as pricing_restructured",
+      "resolved_date": "2026-12-13"
+    },
+    {
+      "vendor": "Replit",
+      "change_type": "free_tier_removed",
+      "impact": "high",
+      "summary": "The current pricing page no longer lists a Stored 'Starter' free plan. It shows a Core plan at $18/month billed annually (or $20/month) and a Pro plan at $90/month billed annually; no free Starter tier with daily Agent credits, published-app cap, or 'Made with Replit' badge is described.",
+      "previous_state": "Cloud IDE with AI agent — The Starter plan includes daily Agent credits up to a monthly cap, and monthly credits for databases, storage and publishing. It uses Lite build only. Starter supports one published app; the link goes down after 30 days and shows a \"Made with Replit\" badge. Full build, Plan Mode, third-party connectors and slide decks require Core ($20 a month).",
+      "source_url": "https://replit.com/pricing",
+      "first_read_date": "2026-12-12",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-13 read it as free_tier_removed too",
+      "resolved_date": "2026-12-13"
     }
   ]
 }

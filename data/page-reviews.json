@@ -4,7 +4,7 @@
     "A": 30,
     "B": 90
   },
-  "measured_on": "2026-12-12",
+  "measured_on": "2026-12-13",
   "pages": [
     {
       "path": "/agent-payments",
@@ -2347,8 +2347,8 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 141,
-      "table_figures_from_records": 140,
+      "table_figures": 140,
+      "table_figures_from_records": 139,
       "tables": [
         {
           "label": "Pricing Comparison Table",
@@ -2367,8 +2367,8 @@
         },
         {
           "label": "Recent Pricing Changes",
-          "figures": 40,
-          "from_records": 40
+          "figures": 39,
+          "from_records": 39
         }
       ],
       "reads_changes": true,

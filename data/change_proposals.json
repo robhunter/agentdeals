@@ -615,6 +615,31 @@
           "refused": "tier_is_not_one_we_record_as_free"
         }
       ]
+    },
+    {
+      "proposal_id": "2026-12-13/replit/free_tier_removed",
+      "proposed_on": "2026-12-13",
+      "vendor": "Replit",
+      "change_type": "free_tier_removed",
+      "date": "2026-12-13",
+      "date_source": "discovered",
+      "summary": "The page now lists Core ($18/month billed annually, or $20/month monthly), Pro ($90/month billed annually), and Enterprise, with no free tier described.",
+      "tier": "Starter",
+      "tier_direction": "narrowed",
+      "previous_state": "Cloud IDE with AI agent — The Starter plan includes daily Agent credits up to a monthly cap, and monthly credits for databases, storage and publishing. It uses Lite build only. Starter supports one published app; the link goes down after 30 days and shows a \"Made with Replit\" badge. Full build, Plan Mode, third-party connectors and slide decks require Core ($20 a month).",
+      "current_state": "The pricing page lists Core at $18/month billed annually (up to 30 hours of chat on Free Mode, up to 60 projects on Free Mode, $20 towards more powerful models, unlimited workspaces, AI integrations), Pro at $90/month billed annually (everything in Core plus more Free Mode usage, $100 towards most powerful models, premium support, up to 15 collaborators, database rollback up to 28 days), and Enterprise (custom pricing). No free Starter plan or its limits are described.",
+      "impact": "high",
+      "source_url": "https://replit.com/pricing",
+      "category": "IDE & Code Editors",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-13",
+      "restatement": [
+        {
+          "url": "https://replit.com/pricing",
+          "refused": "reading_describes_the_page_not_the_terms"
+        }
+      ]
     }
   ],
   "dropped": [

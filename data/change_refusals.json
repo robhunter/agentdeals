@@ -157,6 +157,18 @@
       "refused_date": "2026-12-11"
     },
     {
+      "vendor": "AhaSend",
+      "change_type": "limits_reduced",
+      "reason": "null_comparison",
+      "detail": "summary states \"previously\" between two values of 7 and no stored quantity is absent from the current state",
+      "summary": "The Free tier now lists 1-7 day retention (previously described as 7-day data retention) and support is now 'Community + best effort' rather than 'basic support'; the description's other features (1,000 emails/month, 3 domains, REST API, SMTP relay, sandbox mode, SDKs, scheduling, tracking, webhooks) remain present.",
+      "previous_state": "Transactional email service, free for 1,000 emails per month, 3 sending domains, 7-day data retention, basic support. Includes REST API, SMTP relay, sandbox mode, SDKs, scheduling, open/link tracking, webhooks.",
+      "current_state": "Free €0: 1000 emails per month, 3 sending domains, 1-7 day log retention, 1-7 message retention, Community + best effort support, RESTful APIs, SMTP relay, Sandbox Mode, Official SDKs, AhaSend CLI, Schedule emails, Open tracking, Link click tracking, Recipient Variables, Webhooks, Inbound Email Routing, Campaign Builder, Management API, Platform Partner features.",
+      "source_url": "https://ahasend.com/pricing",
+      "category": "Email",
+      "refused_date": "2026-12-13"
+    },
+    {
       "vendor": "aikido.dev",
       "change_type": "pricing_restructured",
       "reason": "states_no_terms",
@@ -7411,6 +7423,18 @@
       "refused_date": "2026-12-12"
     },
     {
+      "vendor": "Kinde",
+      "change_type": "limits_reduced",
+      "reason": "confirmed_unchanged",
+      "detail": "The stored description's 'multi-tenancy (5 organizations)' matches the current page's '5 included free Monthly Active Organizations'; the other listed items are added detail, not contradictions, and the stored description never claimed OAuth/OIDC/SAML were absent.",
+      "summary": "The Free plan no longer includes multi-tenancy with 5 organizations as described. The page now lists 5 included free Monthly Active Organizations (MAO) and states organizations containing a single active user are not counted. The Free plan also now lists 1 webhook per environment, 5 custom roles and 10 permissions, 10 feature flags, and 5 custom properties, and no longer mentions OAuth 2.0/OIDC/SAML explicitly in the Free tier feature list (SAML & Enterprise SSO is listed as Included. OAuth 2.0/OIDC is not separately named).",
+      "previous_state": "10,500 MAU, OAuth 2.0/OIDC/SAML, MFA (email/SMS/app), passwordless, multi-tenancy (5 organizations), feature flags (10 max). No credit card required",
+      "current_state": "Free plan: $0 forever, 10,500 MAU, no credit card required. Includes subscriptions & billing, email/SMS/social login, MFA, B2B management with organizations, custom domain, internationalization, custom UI, workflows/actions, attack protection, M2M applications, 5 custom roles and 10 permissions, 10 feature flags, 5 custom properties, 1 webhook per environment, customizable session duration, 2 environments. Monthly Active Organizations: 5 included free.",
+      "source_url": "https://www.kinde.com/pricing/",
+      "category": "Auth",
+      "refused_date": "2026-12-13"
+    },
+    {
       "vendor": "Knock",
       "change_type": "pricing_restructured",
       "reason": "confirmed_unchanged",
@@ -7760,6 +7784,18 @@
       "source_url": "https://libraries.io/",
       "category": "Dev Utilities",
       "refused_date": "2026-10-11"
+    },
+    {
+      "vendor": "lil'bots",
+      "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-20 (repeats_a_refused_reading) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored deal info says the Free tier includes 10,000 execution credits/month, but the current pricing page lists the Free Plan at 3,600s/month and reserves 10,000s/month for the Pro Plan.",
+      "previous_state": "write and run scripts online utilizing free built-in APIs like OpenAI, Anthropic, Firecrawl and others. Great for building AI agents / internal tooling and sharing with team. Free-tier includes full access to APIs, AI coding assistant and 10,000 execution credits / month.",
+      "current_state": "Free Plan is $0/month and includes creating unlimited bots, thousands of prebuilt bots from the bot hub, and 3,600s/month execution credits. Pro Plan is $9.99/month with 10,000s/month execution credits and additional credits at $2/1,000. Team Plan is $24.99/user/month with 20,000s/month execution credits and additional credits at $1.5/1,000.",
+      "source_url": "https://www.lilbots.io/",
+      "category": "Low-Code Platforms",
+      "refused_date": "2026-12-13"
     },
     {
       "vendor": "lil'bots",
@@ -10922,15 +10958,15 @@
     },
     {
       "vendor": "PromoProxy",
-      "change_type": "product_deprecated",
+      "change_type": "pricing_postponed",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-10-30 (repeats_a_refused_reading) stated the same 3 figures, so the page showed these terms before the date this record gives",
-      "summary": "PromoProxy has paused service for a renewal; new sign-ups and use of the service are suspended, so the Free plan cannot currently be obtained.",
+      "detail": "the reading of this page refused on 2026-11-20 (repeats_a_refused_reading) stated the same 3 figures, so the page showed these terms before the date this record gives",
+      "summary": "PromoProxy has paused its service for renewal; new sign-ups and use of the service are suspended, so the Free plan cannot currently be obtained.",
       "previous_state": "The Free plan is ¥0 /month, includes up to 5 users, and 3 GB of data per day.",
-      "current_state": "PromoProxy is currently paused for a service renewal. New sign-ups and use of the service are suspended. The page still lists a Free plan at ¥0 /month with up to 5 users and 3 GB of data per day, but sign-ups are suspended.",
+      "current_state": "The page states PromoProxy is currently paused for a service renewal, and new sign-ups and use of the service are suspended. The Free plan is still listed at ¥0 /month with up to 5 users and 3 GB of data per day, and Pro and Enterprise are marked Coming Soon.",
       "source_url": "https://promoproxy.net/",
       "category": "CDN",
-      "refused_date": "2026-11-20"
+      "refused_date": "2026-12-13"
     },
     {
       "vendor": "PromoProxy",
@@ -14173,6 +14209,18 @@
     {
       "vendor": "Tweek",
       "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this vendor refused on 2026-11-20 (repeats_a_refused_claim) stated the same current state, word for word",
+      "summary": "The stored deal info says the API is available in the free version, but the pricing page now states the REST API and MCP server work on the free plan only with a lower monthly limit, and that subtasks, reminders and repeating tasks need Premium.",
+      "previous_state": "Simple Weekly To-Do Calendar & Task Management. — Tweek is free for unlimited users. Share your calendars along with all todo lists and tasks with your friends, family or teammates. Collaborate, add new tasks, set reminders, create notes and checklists for your colleagues and family. The API is available in the free version.",
+      "current_state": "Tweek is free for unlimited users, with shared calendars, todo lists and tasks, collaboration, notes and checklists. Everyday task actions work on the free plan too; subtasks, reminders and repeating tasks need Premium. The REST API and the MCP server work on the free plan too, with a lower monthly limit.",
+      "source_url": "https://tweek.so/",
+      "category": "Project Management",
+      "refused_date": "2026-12-13"
+    },
+    {
+      "vendor": "Tweek",
+      "change_type": "limits_reduced",
       "reason": "states_no_difference",
       "detail": "limits_reduced claimed, summary asserts the page matches what we stored, and the two states carry the same quantities",
       "summary": "While the free tier still exists and allows unlimited users, the API has a lower monthly limit on the free plan. Premium is required for Google/Outlook calendar sync and Apple Reminders via Siri. Subtasks, checklists, and attachments are now Premium features.",
@@ -14728,6 +14776,18 @@
       "source_url": "https://we.team/",
       "category": "Storage",
       "refused_date": "2026-10-12"
+    },
+    {
+      "vendor": "We.Team",
+      "change_type": "pricing_restructured",
+      "reason": "no_terms_to_narrow",
+      "detail": "pricing_restructured claimed against \"Cloud storage sync and collaboration platform. Rebranded to We.Team.\", a stored description that states no price, no allowance and nothing free, so there is nothing for the terms to have narrowed from",
+      "summary": "The page now presents We.Team as a free collaboration and video conferencing tool with a paid 'TeamSpace Business' upgrade, and no longer describes a free storage/sync tier as a standalone product; the stored description is outdated.",
+      "previous_state": "Cloud storage sync and collaboration platform. Rebranded to We.Team.",
+      "current_state": "Free use of We.Team with no obligations, and an optional upgrade to TeamSpace Business for additional benefits; We.Team Meet is free of charge and without registration.",
+      "source_url": "https://we.team/",
+      "category": "Storage",
+      "refused_date": "2026-12-13"
     },
     {
       "vendor": "WeatherXu",
@@ -15466,6 +15526,18 @@
       "source_url": "https://zilore.com/en/dns",
       "category": "DNS & Domain Management",
       "refused_date": "2026-09-13"
+    },
+    {
+      "vendor": "zilore.com",
+      "change_type": "limits_reduced",
+      "reason": "zero_allowance",
+      "detail": "limits_reduced claimed on a state that grants zero of a resource — \"000 resource records\", \"000\", \"000 DNS queries\". A vendor states a withdrawn allowance by dropping the row, not by publishing a zero, so a literal zero reads as a widget or plan configurator that had not populated when the page was fetched",
+      "summary": "The free plan's resource records and DNS queries are no longer as described: the page now lists 'Resource Records 1 000/domain' and 'DNS Queries 10 000 000' for the free tier, while the stored info says 1000 resource records per domain and 10,000,000 DNS queries. The page also states 'Unlimited records and requests' for all plans, contradicting the stored limits.",
+      "previous_state": "The free plan costs $0/month or $0/year and includes 5 domains, 1000 resource records per domain, and 10,000,000 DNS queries.",
+      "current_state": "Free plan is $0/month and $0/year, includes 5 domains, 1 000 resource records per domain, and 10 000 000 DNS queries; the page also says all plans include an unlimited number of DNS records and DNS requests.",
+      "source_url": "https://zilore.com/en/dns",
+      "category": "DNS & Domain Management",
+      "refused_date": "2026-12-13"
     },
     {
       "vendor": "Zipcodestack",
