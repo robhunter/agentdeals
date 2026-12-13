@@ -515,7 +515,7 @@ describe(`${PAGE} on how a paid project moves up a tier`, () => {
     assert.doesNotMatch(readable(page), /Auto-upgraded at spend threshold/i);
   });
 
-  it("states the spend-based rate limit of $10, $50 and $200 per rolling 10 minutes right after the spend-cap paragraph", () => {
+  it("states the spend-based rate limit of $10, $200 and $200 per rolling 10 minutes right after the spend-cap paragraph", () => {
     const section = readable(tierSection(page));
     const spendCap = section.indexOf('What "spend cap" means in practice:');
     const spendRate = section.indexOf(SPEND_BASED_RATE_LIMIT);
