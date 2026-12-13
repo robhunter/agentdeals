@@ -21654,7 +21654,7 @@ ${gdpChanges.map(c => `      <li><strong>${escHtmlServer(changeEntryLongDateLabe
       </tbody>
     </table>
   </div>
-  ${geminiChange ? `<div class="context-box"><strong>Context — Gemini API free tier reduction:</strong> ${changeSummaryHtml(geminiChange, escHtmlServer)} ${geminiRetired() ? `${geminiRetirementText} <a href="https://aistudio.google.com/docs/deprecations" target="_blank" rel="noopener">Source &nearr;</a>` : `<a href="https://aistudio.google.com/docs/changelog" target="_blank" rel="noopener">Since September 18, 2026</a>, Google limits the Gemini 2.5 models to users who have used them before. New projects should use Gemini 3.5 Flash-Lite or 3.8 Flash.`} See our <a href="/free-llm-apis">Free LLM APIs</a> comparison for full details.</div>` : ""}
+  ${geminiChange ? `<div class="context-box"><strong>Context — Gemini API free tier reduction:</strong> ${changeSummaryHtml(geminiChange, escHtmlServer)} ${geminiRetired() ? `${geminiRetirementText} <a href="https://aistudio.google.com/docs/deprecations" target="_blank" rel="noopener">Source &nearr;</a>` : `<a href="https://aistudio.google.com/docs/changelog" target="_blank" rel="noopener">Since September 18, 2026</a>, Google limits the Gemini 2.5 models to users who have used them before. Google points new projects to Gemini 4 Hydrogen or 3.5 Flash-Lite.`} See our <a href="/free-llm-apis">Free LLM APIs</a> comparison for full details.</div>` : ""}
 
   <h2 id="firebase-alts">7. Firebase Alternatives</h2>
   <p class="section-intro">Firebase's Spark (free) plan was not part of GDP Premium, but it lost Cloud Storage on February 3, 2026. If you're re-evaluating your stack, these BaaS alternatives offer competitive free tiers.</p>
@@ -23335,7 +23335,7 @@ ${globalNavCss()}
 </html>`;
 }
 
-const geminiRetirementText = "Google shut down Gemini 2.5 Pro and 2.5 Flash on the Gemini API on 2026-12-01; requests that name them are answered by 3.8 Flash and 3.5 Flash-Lite. Gemini 2.5 Flash-Lite, a separate model, still runs. New projects use 3.5 Flash-Lite or 3.8 Flash.";
+const geminiRetirementText = "Google shut down Gemini 2.5 Pro and 2.5 Flash on the Gemini API on 2026-12-01; requests that name them are answered by 3.8 Flash and 3.5 Flash-Lite. Gemini 2.5 Flash-Lite, a separate model, still runs. Google points new projects to Gemini 4 Hydrogen or 3.5 Flash-Lite.";
 
 function geminiRetired(): boolean {
   return utcToday() >= "2026-12-01";
@@ -23367,7 +23367,7 @@ function buildGeminiApiPricing2026Page(): string {
   const rateLimitChange = changesTheVendorMade(dealChanges).find(c => c.vendor === "Google Gemini" && c.change_type === "limits_reduced");
   const spendCapChange = changesTheVendorMade(dealChanges).find(c => c.vendor === "Google Gemini API" && c.change_type === "restriction");
   const flashRetirement = changesTheVendorMade(dealChanges).find(c => c.vendor === "Google Gemini API" && c.change_type === "product_deprecated" && c.what_ends === "gemini-3.6-flash on Gemini Enterprise Agent Platform (formerly Vertex AI)");
-  const flashRetirementSentence = flashRetirement ? `gemini-3.6-flash can be called on Agent Platform until ${new Date(`${flashRetirement.date}T00:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })}, when Google retires it there. ` : "";
+  const flashRetirementSentence = flashRetirement ? `Existing active projects can call gemini-3.6-flash on Agent Platform until ${new Date(`${flashRetirement.date}T00:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })}, when Google retires it there; new and inactive projects have been blocked since November 19, 2026. ` : "";
 
   const llmProviders = [
     { name: "Google Gemini API", slug: "google-gemini-api" },
@@ -23506,7 +23506,7 @@ ${globalNavCss()}
 
   <div class="executive-summary">
     <p>Google began enforcing monthly spend caps on the Gemini API on April 1, 2026 (Tier 1: $250, Tier 2: $2,000, Tier 3: $20,000 to $100,000+). When a billing account reaches its cap, requests pause until the next billing month. New users default to Prepay (minimum $5 or local equivalent), and existing Postpay accounts must switch to Prepay by the cutover date in their account notice, reported as October 12, 2026. Gemini 3.1 Pro Preview is paid only.</p>
-    <p>For developers who built on Gemini's generous early free tier, the API has fundamentally changed: <strong>On 2025-12-06 Google cut 2.5 Flash's free tier from 250 requests a day to about 20, and 2.5 Pro's to none.</strong> The free tier covers the Gemini 3.x Flash and Flash-Lite models. Google publishes no free-tier limits; AI Studio shows each project's. ${geminiRetired() ? geminiRetirementText : "Since 2026-09-18 Google serves the Gemini 2.5 models only to users who used them before. New projects use 3.5 Flash-Lite or 3.8 Flash."} Below we cover what changed, who's affected, and which alternatives offer better free access.</p>
+    <p>For developers who built on Gemini's generous early free tier, the API has fundamentally changed: <strong>On 2025-12-06 Google cut 2.5 Flash's free tier from 250 requests a day to about 20, and 2.5 Pro's to none.</strong> The free tier covers the Gemini 3.x Flash and Flash-Lite models. Google publishes no free-tier limits; AI Studio shows each project's. ${geminiRetired() ? geminiRetirementText : "Since 2026-09-18 Google serves the Gemini 2.5 models only to users who used them before. Google points new projects to Gemini 4 Hydrogen or 3.5 Flash-Lite."} Below we cover what changed, who's affected, and which alternatives offer better free access.</p>
     ${rateLimitChange ? `<p><strong>From our tracker:</strong> ${changeSummaryHtml(rateLimitChange, escHtmlServer)}</p>` : ""}
   </div>
 
@@ -23604,7 +23604,7 @@ ${globalNavCss()}
   </div>
 
   <div class="context-box">
-    <strong>Spend-based rate limit:</strong> paid tiers can also be limited to a maximum spend over any rolling 10 minutes: $10 on Tier 1, $50 on Tier 2 and $200 on Tier 3. Above it, the API returns a 429 RESOURCE_EXHAUSTED error. Google says whether this limit applies depends on the account's billing history. The Tier 2 and Tier 3 payment thresholds count all Google Cloud spending on the billing account, not only the Gemini API.
+    <strong>Spend-based rate limit:</strong> paid tiers can also be limited to a maximum spend over any rolling 10 minutes: $10 on Tier 1, $200 on Tier 2 and $200 on Tier 3. Above it, the API returns a 429 RESOURCE_EXHAUSTED error. Google says whether this limit applies depends on the account's billing history. The Tier 2 and Tier 3 payment thresholds count all Google Cloud spending on the billing account, not only the Gemini API.
   </div>
 
   <h2 id="prepaid">5. Prepaid Billing &amp; Paid-Only Models</h2>
@@ -23652,7 +23652,7 @@ ${globalNavCss()}
     <p class="impact-desc">
       <strong>1. Set project-level spend caps</strong> in AI Studio (available since March 12, 2026; Google marks them experimental). This prevents one project from consuming the entire billing account's spend cap.<br>
       <strong>2. Monitor usage</strong> via the Gemini API usage dashboard. Set billing alerts before you hit the spend cap.<br>
-      <strong>3. Move to the 3.x models</strong> — ${geminiRetired() ? "Gemini 2.0 Flash shut down on 2026-06-01 and Gemini 2.5 Pro and 2.5 Flash on 2026-12-01, and new projects cannot use 2.5 Flash-Lite. Gemini 2.5 Flash-Lite, a separate model, still runs." : "Gemini 2.0 Flash shut down on 2026-06-01, and new projects cannot use the 2.5 models."} Google points new projects to <code style="background:var(--bg-elevated);padding:.1rem .3rem;border-radius:4px;font-family:var(--mono);font-size:.8rem">gemini-3.5-flash-lite</code> or <code style="background:var(--bg-elevated);padding:.1rem .3rem;border-radius:4px;font-family:var(--mono);font-size:.8rem">gemini-3.8-flash</code>.<br>
+      <strong>3. Move to current models</strong> — ${geminiRetired() ? "Gemini 2.0 Flash shut down on 2026-06-01 and Gemini 2.5 Pro and 2.5 Flash on 2026-12-01, and new projects cannot use 2.5 Flash-Lite. Gemini 2.5 Flash-Lite, a separate model, still runs." : "Gemini 2.0 Flash shut down on 2026-06-01, and new projects cannot use the 2.5 models."} Google points new projects to Gemini 4 Hydrogen or 3.5 Flash-Lite.<br>
       <strong>4. Separate billing accounts</strong> if you run multiple projects — every project on a billing account shares its tier spend cap.
     </p>
   </div>
@@ -23674,7 +23674,7 @@ ${globalNavCss()}
     </div>
     <div class="verdict-item">
       <strong>If you need the 1M context window:</strong>
-      <p>Stay on Gemini Flash. Set budget alerts, and use 3.5 Flash-Lite or 3.8 Flash for new work.</p>
+      <p>Stay on Gemini Flash. Set budget alerts.</p>
     </div>
     <div class="verdict-item">
       <strong>If you're a paying Gemini customer:</strong>

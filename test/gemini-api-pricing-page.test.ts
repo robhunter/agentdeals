@@ -132,7 +132,7 @@ function keyConstraintByTier(html: string): Record<string, string> {
 }
 
 const SPEND_BASED_RATE_LIMIT =
-  "Spend-based rate limit: paid tiers can also be limited to a maximum spend over any rolling 10 minutes: $10 on Tier 1, $50 on Tier 2 and $200 on Tier 3. Above it, the API returns a 429 RESOURCE_EXHAUSTED error. Google says whether this limit applies depends on the account's billing history. The Tier 2 and Tier 3 payment thresholds count all Google Cloud spending on the billing account, not only the Gemini API.";
+  "Spend-based rate limit: paid tiers can also be limited to a maximum spend over any rolling 10 minutes: $10 on Tier 1, $200 on Tier 2 and $200 on Tier 3. Above it, the API returns a 429 RESOURCE_EXHAUSTED error. Google says whether this limit applies depends on the account's billing history. The Tier 2 and Tier 3 payment thresholds count all Google Cloud spending on the billing account, not only the Gemini API.";
 
 const PREPAY_HEADING = '<h3 style="color:#d29922">Prepaid billing for all paid accounts</h3>';
 
@@ -169,7 +169,7 @@ function retirementRecordDated(day: string) {
 function retirementsStated(html: string): { models: string[]; day: string }[] {
   const text = withoutTags(prepayParagraph(html));
   const retired = text.match(/Agent Platform retired ((?:gemini-[\d.]+-[a-z-]+(?:, | and )?)+) on ([A-Z][a-z]+ \d{1,2}, \d{4})\./);
-  const upcoming = text.match(/(gemini-[\d.]+-[a-z-]+) can be called on Agent Platform until ([A-Z][a-z]+ \d{1,2}, \d{4}), when Google retires it there\./);
+  const upcoming = text.match(/Existing active projects can call (gemini-[\d.]+-[a-z-]+) on Agent Platform until ([A-Z][a-z]+ \d{1,2}, \d{4}), when Google retires it there; new and inactive projects have been blocked since November 19, 2026\./);
   return [retired, upcoming].filter((match) => match !== null).map(([, models, day]) => ({
     models: modelsIn(models),
     day,
@@ -192,7 +192,7 @@ describe(`${PAGE} on paying after use once Prepay starts`, () => {
       "Calls to gemini-3.5-flash cost $1.50 input and $9.00 output per million tokens on Agent Platform, compared to $0.75 input and $3.75 output on the Gemini API, which routes to gemini-3.6-flash. " +
       "Change the model ID to gemini-3.8-flash before moving; it costs the same on both platforms. " +
       "Agent Platform retired gemini-2.5-pro, gemini-2.5-flash and gemini-2.5-flash-lite on October 20, 2026. " +
-      `gemini-3.6-flash can be called on Agent Platform until ${longDate(retirementRecordFor("gemini-3.6-flash").date)}, when Google retires it there. ` +
+      `Existing active projects can call gemini-3.6-flash on Agent Platform until ${longDate(retirementRecordFor("gemini-3.6-flash").date)}, when Google retires it there; new and inactive projects have been blocked since November 19, 2026. ` +
       "On the Gemini API, gemini-2.5-pro and gemini-2.5-flash have a shutdown date of 2026-12-01. They are usable until then, then route to gemini-3.8-flash and gemini-3.5-flash-lite, respectively. gemini-2.5-flash-lite and gemini-3.6-flash have no shutdown date. " +
       "Agent Platform charges $0.75 input and $3.75 output per million tokens for Gemini 3.8 Flash and 3.6 Flash on the global endpoint through 2026-12-31, then $1.50 input and $7.50 output. " +
       "Non-global endpoints cost 10% more. " +

@@ -212,10 +212,10 @@ async function crawl(routes: string[]): Promise<Crawl> {
 }
 
 const S1 = "The free tier covers the Gemini 3.x Flash and Flash-Lite models. Google publishes no free-tier limits; AI Studio shows each project's.";
-const S2 = "Since 2026-09-18 Google serves the Gemini 2.5 models only to users who used them before. New projects use 3.5 Flash-Lite or 3.8 Flash.";
+const S2 = "Since 2026-09-18 Google serves the Gemini 2.5 models only to users who used them before. Google points new projects to Gemini 4 Hydrogen or 3.5 Flash-Lite.";
 const S3 = "On 2025-12-06 Google cut 2.5 Flash's free tier from 250 requests a day to about 20, and 2.5 Pro's to none.";
 const retired = new Date().toISOString().slice(0, 10) >= "2026-12-01";
-const retirement = "Google shut down Gemini 2.5 Pro and 2.5 Flash on the Gemini API on 2026-12-01; requests that name them are answered by 3.8 Flash and 3.5 Flash-Lite. Gemini 2.5 Flash-Lite, a separate model, still runs. New projects use 3.5 Flash-Lite or 3.8 Flash.";
+const retirement = "Google shut down Gemini 2.5 Pro and 2.5 Flash on the Gemini API on 2026-12-01; requests that name them are answered by 3.8 Flash and 3.5 Flash-Lite. Gemini 2.5 Flash-Lite, a separate model, still runs. Google points new projects to Gemini 4 Hydrogen or 3.5 Flash-Lite.";
 
 const STATED: Record<string, string[]> = {
   "/gcp-free-tier-2026": [
@@ -264,8 +264,8 @@ const STATED: Record<string, string[]> = {
     "Not published; shown per project in AI Studio",
     "No free Pro model for new projects.",
     "Gemini 3.1 Pro Preview has no free tier. The free tier covers the 3.x Flash and Flash-Lite models, including 3.8 Flash.",
-    `3. Move to the 3.x models — ${retired ? "Gemini 2.0 Flash shut down on 2026-06-01 and Gemini 2.5 Pro and 2.5 Flash on 2026-12-01, and new projects cannot use 2.5 Flash-Lite. Gemini 2.5 Flash-Lite, a separate model, still runs." : "Gemini 2.0 Flash shut down on 2026-06-01, and new projects cannot use the 2.5 models."} Google points new projects to gemini-3.5-flash-lite or gemini-3.8-flash.`,
-    "Stay on Gemini Flash. Set budget alerts, and use 3.5 Flash-Lite or 3.8 Flash for new work.",
+    `3. Move to current models — ${retired ? "Gemini 2.0 Flash shut down on 2026-06-01 and Gemini 2.5 Pro and 2.5 Flash on 2026-12-01, and new projects cannot use 2.5 Flash-Lite. Gemini 2.5 Flash-Lite, a separate model, still runs." : "Gemini 2.0 Flash shut down on 2026-06-01, and new projects cannot use the 2.5 models."} Google points new projects to Gemini 4 Hydrogen or 3.5 Flash-Lite.`,
+    "Stay on Gemini Flash. Set budget alerts.",
     "Two additional changes that affect paid and high-usage developers.",
     "Prepaid billing for all paid accounts",
     "New users default to Prepay and buy at least $5 of credits (or the equivalent in their currency) to set up billing. Google's billing FAQ says the purchase page shows the minimum amount required for your region and tier.",
