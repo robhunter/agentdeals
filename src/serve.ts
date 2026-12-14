@@ -39529,7 +39529,7 @@ ${globalNavCss()}
         <td class="check">&#10003;</td>
         <td class="check">&#10003; Both</td>
         <td class="check">&#10003; SNS</td>
-        <td class="partial">Free (manual warm-up)</td>
+        <td class="cross">$24.95/mo per IP (managed: $15/mo + per-email fee)</td>
         <td><span style="color:#f85149">Volatile</span></td>
       </tr>${vendorPageConditionsRowHtml("amazon-ses", 10)}
       <tr>
@@ -39553,7 +39553,7 @@ ${globalNavCss()}
         <td class="check">&#10003;</td>
         <td class="check">&#10003; Both</td>
         <td class="check">&#10003;</td>
-        <td class="check">Included (all plans)</td>
+        <td class="cross">Pro plan ($72/mo) and up</td>
         <td><span style="color:#3fb950">Stable</span></td>
       </tr>${vendorPageConditionsRowHtml("maileroo", 10)}
       <tr>
@@ -39637,7 +39637,7 @@ ${globalNavCss()}
         <td class="check">&#10003;</td>
         <td class="check">&#10003; Both</td>
         <td class="check">&#10003;</td>
-        <td class="cross">$50/mo</td>
+        <td class="cross">$50/mo (300K+ emails/mo)</td>
         <td><span style="color:#3fb950">Stable</span></td>
       </tr>${vendorPageConditionsRowHtml("postmark", 10)}
       <tr>
@@ -39704,7 +39704,7 @@ ${globalNavCss()}
         <td class="provider-col">SMTP2GO</td>
         <td>Infrastructure</td>
         <td>1,000/mo</td>
-        <td>N/A</td>
+        <td>200/day</td>
         <td>Unlimited</td>
         <td class="check">&#10003;</td>
         <td class="check">&#10003; Both</td>
@@ -39731,7 +39731,7 @@ ${globalNavCss()}
         <td>N/A</td>
         <td>Unlimited</td>
         <td class="check">&#10003;</td>
-        <td class="check">&#10003; API</td>
+        <td class="check">&#10003; Both</td>
         <td class="check">&#10003;</td>
         <td class="cross">N/A</td>
         <td><span style="color:#3fb950">Stable</span></td>
@@ -39745,7 +39745,7 @@ ${globalNavCss()}
         <td class="check">&#10003;</td>
         <td class="check">&#10003; Both</td>
         <td class="check">&#10003;</td>
-        <td class="cross">&#10007;</td>
+        <td class="cross">Pro plan</td>
         <td><span style="color:#3fb950">Stable</span></td>
       </tr>${vendorPageConditionsRowHtml("ahasend", 10)}
       <tr>
@@ -39781,7 +39781,7 @@ ${globalNavCss()}
 
   <div class="diff-card">
     <h3>Amazon SES <span class="removed-badge">FREE REMOVED</span></h3>
-    <div class="diff-desc"><strong>Free tier:</strong> none. The 62,000 emails/month allowance for mail sent from EC2, Lambda or Elastic Beanstalk is gone for accounts opened since AWS restructured its Free Tier on July 16, 2025. New accounts get up to $200 in AWS Free Tier credits spendable across eligible services, and a free plan that runs 6 months from account creation. After that it is $0.10/1,000 emails from anywhere, plus EC2 compute and data transfer if you send from AWS. No monthly subscription, pure pay-per-use. Full SMTP and API support. Dedicated IPs are free but require manual warm-up. The catch: no built-in template editor, analytics dashboard, or suppression management &mdash; you build or integrate those yourself. Best for teams already on AWS who want the lowest per-email price and can budget for it from the first send.</div>
+    <div class="diff-desc"><strong>Free tier:</strong> none. The 62,000 emails/month allowance for mail sent from EC2, Lambda or Elastic Beanstalk is gone for accounts opened since AWS restructured its Free Tier on July 16, 2025. New accounts get up to $200 in AWS Free Tier credits spendable across eligible services, and a free plan that runs 6 months from account creation. After that it is $0.10/1,000 emails from anywhere, plus EC2 compute and data transfer if you send from AWS. No monthly subscription, pure pay-per-use. Full SMTP and API support. Standard SES dedicated IPs cost $24.95 per month per IP and require manual warm-up. Managed dedicated IPs cost $15 per month per account plus a per-email fee, and SES warms them up. The catch: no built-in template editor, analytics dashboard, or suppression management &mdash; you build or integrate those yourself. Best for teams already on AWS who want the lowest per-email price and can budget for it from the first send.</div>
   </div>
 
   <div class="diff-card">
@@ -39984,7 +39984,7 @@ ${globalNavCss()}
       </tr>${vendorPageConditionsRowHtml("verifalia", 5)}
       <tr>
         <td class="provider-col">Mailcheck.ai</td>
-        <td>300/mo</td>
+        <td>1,000/mo</td>
         <td class="cross">&#10007;</td>
         <td class="check">&#10003;</td>
         <td class="check">&#10003;</td>
@@ -40150,7 +40150,7 @@ ${globalNavCss()}
   </div>
 
   <div class="context-box">
-    <strong>The dedicated IP trap:</strong> Shared IP pools work fine for low-volume senders. But once you're sending 50K+ emails/month, you need a dedicated IP for deliverability control. <strong>Postmark charges $50/month</strong> per dedicated IP. <strong>SendGrid includes one dedicated IP on Pro (from $89.95/month) and Premier; additional IPs are available as an add-on.</strong> <strong>Resend offers dedicated IPs as a $30/month add-on on the Scale plan, for senders above 3,000 emails a day.</strong> SES dedicated IPs are free but require manual warm-up. This hidden cost doubles your bill on lower tiers.
+    <strong>The dedicated IP trap:</strong> Shared IP pools work fine for low-volume senders. But once you're sending 50K+ emails/month, you need a dedicated IP for deliverability control. <strong>Postmark charges $50 a month</strong> per dedicated IP, and only senders of at least 300,000 emails a month qualify. <strong>SendGrid includes one dedicated IP on Pro (from $89.95/month) and Premier; additional IPs are available as an add-on.</strong> <strong>Resend offers dedicated IPs as a $30/month add-on on the Scale plan, for senders above 3,000 emails a day.</strong> Standard SES dedicated IPs cost $24.95 per month per IP; managed ones cost $15 per month per account plus a per-email fee. This hidden cost doubles your bill on lower tiers.
   </div>
 
   <div class="context-box">

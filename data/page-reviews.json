@@ -4,7 +4,7 @@
     "A": 30,
     "B": 90
   },
-  "measured_on": "2026-12-13",
+  "measured_on": "2026-12-14",
   "pages": [
     {
       "path": "/agent-payments",
@@ -1228,12 +1228,12 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": true,
-      "table_figures": 56,
+      "table_figures": 59,
       "table_figures_from_records": 8,
       "tables": [
         {
           "label": "Main Comparison Table",
-          "figures": 6,
+          "figures": 9,
           "from_records": 0
         },
         {

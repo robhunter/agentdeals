@@ -246,6 +246,26 @@ describe("an email free tier typed into a page states what the vendor's own reco
     }
   });
 
+  it("states dedicated IP prices and eligibility in the comparison and explanations", () => {
+    const page = html[COMPARISON];
+    assert.strictEqual(rowCells(page, "Amazon SES")[8], "$24.95/mo per IP (managed: $15/mo + per-email fee)");
+    assert.strictEqual(rowCells(page, "Maileroo")[8], "Pro plan ($72/mo) and up");
+    assert.strictEqual(rowCells(page, "Postmark")[8], "$50/mo (300K+ emails/mo)");
+    const text = readableText(page);
+    assert.ok(text.includes("Standard SES dedicated IPs cost $24.95 per month per IP and require manual warm-up. Managed dedicated IPs cost $15 per month per account plus a per-email fee, and SES warms them up."));
+    assert.ok(text.includes("Standard SES dedicated IPs cost $24.95 per month per IP; managed ones cost $15 per month per account plus a per-email fee."));
+    assert.ok(text.includes("Postmark charges $50 a month per dedicated IP, and only senders of at least 300,000 emails a month qualify."));
+    assert.doesNotMatch(text, /dedicated IPs are free|Free \(manual warm-up\)|Included \(all plans\)/i);
+  });
+
+  it("places sending and verification limits in their respective columns", () => {
+    const page = html[COMPARISON];
+    assert.strictEqual(rowCells(page, "SMTP2GO")[3], "200/day");
+    assert.strictEqual(rowCells(page, "Plunk")[6], "Both");
+    assert.strictEqual(rowCells(page, "AhaSend")[8], "Pro plan");
+    assert.strictEqual(rowCells(page, "Mailcheck.ai")[1], "1,000/mo");
+  });
+
   it("labels Brevo's monthly Starter prices and bounds the daily free plan's monthly volume", () => {
     const growth = html[COMPARISON].match(/<h2 id="cost-trap">Growth Cost Trap<\/h2>([\s\S]*?)(?=<h2\b)/)?.[1] ?? "";
     assert.match(readableText(growth), /Brevo row: Starter, billed monthly/);
@@ -259,7 +279,7 @@ describe("an email free tier typed into a page states what the vendor's own reco
   it("prices dedicated IPs as Resend and Maileroo sell them, and keeps Resend's free volume and daily cap", () => {
     const resend = rowCells(html[COMPARISON], "Resend");
     assert.deepStrictEqual([resend[2], resend[3], resend[8]], ["3,000/mo", "100/day", "$30/mo add-on (Scale)"]);
-    assert.strictEqual(rowCells(html[COMPARISON], "Maileroo")[8], "Included (all plans)");
+    assert.strictEqual(rowCells(html[COMPARISON], "Maileroo")[8], "Pro plan ($72/mo) and up");
     const trap = readableText(html[COMPARISON]).match(/The dedicated IP trap: .*? This hidden cost/)?.[0] ?? "";
     assert.match(trap, /Resend offers dedicated IPs as a \$30\/month add-on on the Scale plan, for senders above 3,000 emails a day\./, `the dedicated IP paragraph reads: ${trap}`);
     assert.doesNotMatch(trap, /Pro \(\$80\/month\)/, `the dedicated IP paragraph reads: ${trap}`);
