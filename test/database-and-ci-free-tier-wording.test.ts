@@ -30,6 +30,7 @@ const WITHDRAWN: Record<string, Record<string, RegExp>> = {
     "Zilliz Cloud's free tier as about 5M vectors": /~5M/,
     "Turbopuffer with no minimum": /[Nn]o minimum commitment|S3-backed, pay-per-use, no minimum/,
     "Turbopuffer priced from $0.30 a month": /\$0\.30\/M vectors\/mo stored|\$0\.30–5|Turbopuffer's pay-per-use model/,
+    "Pinecone vector estimate and obsolete Chroma or Cohere terms": /~1M \(2 GB\)|2 GB \(~1M vectors\)|2 GB, ~1M vectors|embed-v3|Cloud Starter: \$0\/mo \+ usage|Cloud Team \$250\/mo|Chroma Cloud's Starter plan/,
     "Chroma Cloud's pricing as TBA or in early access": /pricing TBA|cloud TBA|Chroma Cloud in early access/,
     "Qdrant's free cluster with backups included": /backups included/,
     "Turbopuffer billed per million vectors stored or queried": /per million vectors (?:stored|queried)/,
@@ -58,12 +59,13 @@ const STATED: Record<string, string[]> = {
   "/vector-database-pricing": [
     "Free forever cluster: 0.5 vCPU, 1 GB RAM and 4 GB disk on AWS/GCP/Azure.",
     'Weaviate Cloud offers a "Free Forever" cluster with 100,000 objects, 1 GB memory, and 10 GB disk. Weaviate is also open source and free to self-host.',
-    "Pinecone offers 2 GB (~1M vectors) free and Zilliz Cloud (5 GB, about 1M 768-dimension vectors).",
-    "Pinecone (2 GB, ~1M vectors) or Zilliz Cloud (5 GB, about 1M 768-dimension vectors).",
+    "Pinecone offers 2 GB (about 650K 768-dimension vectors) free and Zilliz Cloud (5 GB, about 1M 768-dimension vectors).",
+    "Pinecone (2 GB, about 650K 768-dimension vectors) or Zilliz Cloud (5 GB, about 1M 768-dimension vectors).",
     "No free tier. S3-native architecture — vectors stored on S3 with warm cache layer. Every plan has a monthly minimum: $16 on Launch and $256 on Scale (turbopuffer.com/pricing, read 2026-10-07).",
     "Turbopuffer bills usage with a $16 monthly minimum on its Launch plan.",
+    "Cohere Embed 5 Fast: $0.08/M tokens; Embed 5 Pro: $0.12/M tokens.",
+    "OpenAI text-embedding-3-small: $0.02/M tokens",
     "(S3-backed, pay-per-use, $16 monthly minimum on Launch)",
-    "Chroma Cloud's Starter plan is $0 a month plus usage, with $5 in free credits; Team is $250 a month plus usage (trychroma.com/pricing, read 2026-10-07).",
   ],
   "/ci-cd-pricing": [
     "Semaphore Cloud gives every account a $15 credit each month, about 2,000 Ubuntu x64 2-vCPU minutes, and 20 concurrent jobs by default. Self-hosted Community Edition is free.",
@@ -82,11 +84,11 @@ const ROWS: Record<string, string[][]> = {
     ["PlanetScale", "$5", "$30+", "PlanetScale has no free plan. The cheapest plan is PlanetScale Postgres, single node, from $5 a month."],
   ],
   "/vector-database-pricing": [
-    ["Weaviate Cloud", "Managed (Multi-model)", "100,000 objects", "10 GB disk, 1 GB memory", "Unlimited", "$45/mo (Flex)"],
+    ["Weaviate Cloud", "Managed (Multi-model)", "100,000 objects", "10 GB disk, 1 GB memory", "Up to 65,535", "$45/mo (Flex)"],
     ["Weaviate Cloud", "$0 (Free Forever)", "$45+ (Flex)"],
     ["Zilliz Cloud", "Managed Milvus", "~1M at 768 dimensions (5 GB)", "5 GB"],
-    ["Chroma", "Embedded / Cloud", "Cloud Starter: $0/mo + usage, $5 free credits"],
-    ["Chroma", "$0 (self-hosted)", "$0 self-hosted; Cloud Team $250/mo + usage"],
+    ["Chroma", "Embedded / Cloud", "Cloud: read-only from Dec 7, 2026; closes Dec 22"],
+    ["Chroma", "$0 (self-hosted)", "$0 self-hosted; Cloud closes Dec 22, 2026"],
     ["Turbopuffer", "Serverless (S3-backed)", "$16/mo minimum (Launch)", "Usage-based, with a monthly minimum"],
     ["Turbopuffer", "$16 (Launch minimum)", "$16–50", "Usage-based, with a monthly minimum"],
   ],
@@ -212,6 +214,9 @@ describe("database, vector and CI/CD pricing pages state each vendor's plan as t
   it("puts vector resources and paid prices in their named columns", () => {
     const markup = html.get("/vector-database-pricing")!;
     const cases = [
+      ["pricing-table", "Pinecone", "Free Vectors", "~650K at 768 dimensions (2 GB)"],
+      ["pricing-table", "Weaviate Cloud", "Dimensions", "Up to 65,535"],
+      ["pricing-table", "Turbopuffer", "Dimensions", "Up to 10,752"],
       ["pricing-table", "Qdrant Cloud", "Free Vectors", "~1M at 768 dimensions"],
       ["pricing-table", "Qdrant Cloud", "Dimensions", "Up to 65,535"],
       ["pricing-table", "MongoDB Atlas Vector Search", "Dimensions", "Up to 8,192"],
@@ -245,7 +250,7 @@ describe("database, vector and CI/CD pricing pages state each vendor's plan as t
       ["Qdrant self-hosted", "$5–10/mo (VPS)", "$20–50/mo"],
       ["Pinecone (managed)", "$0 (free tier)", "$70–200/mo"],
       ["Qdrant Cloud (managed)", "$0 (free tier)", "$30–100/mo"],
-      ["Pinecone", "Managed (Serverless)", "~1M (2 GB)", "2 GB"],
+      ["Pinecone", "Managed (Serverless)", "~650K at 768 dimensions (2 GB)", "2 GB"],
       ["Weaviate Cloud", "Managed (Multi-model)", "100,000 objects", "10 GB disk, 1 GB memory"],
     ]) {
       assert.ok(rows.some((row) => expected.every((value, index) => row[index] === value)), expected.join(" | "));
