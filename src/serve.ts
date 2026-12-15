@@ -32391,7 +32391,7 @@ function buildLlmApiPricingPage(): string {
       name: "LLM7.io",
       slug: "llm7-io",
       category: "specialized",
-      freeTier: "100,000 tokens/24h with a free token",
+      freeTier: "3 turbo-tier models, limits unpublished",
       freeType: "generous",
     },
     {
