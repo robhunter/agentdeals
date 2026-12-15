@@ -640,6 +640,56 @@
           "refused": "reading_describes_the_page_not_the_terms"
         }
       ]
+    },
+    {
+      "proposal_id": "2026-12-15/strale/record_corrected",
+      "proposed_on": "2026-12-15",
+      "vendor": "Strale",
+      "change_type": "record_corrected",
+      "date": "2026-12-15",
+      "date_source": "discovered",
+      "summary": "Page now says 296 tools and 25 countries. The page also describes a free tier of 11 free tools with 300 calls/month per IP.",
+      "tier": "Pay-per-use",
+      "tier_direction": "unchanged",
+      "previous_state": "Business data APIs for AI agents: 298+ capabilities across 25 countries by Strale's count (read 2026-10-07), including IBAN validation, VAT lookup, sanctions screening and company data. Callable over MCP, A2A or REST with an API key, or per call over x402 in USDC on Base with no API key or signup.",
+      "current_state": "296 tools for AI agents, paid per call with no subscription or contract. Company-data tools cover 25 countries. 11 free tools listed: bitcoin-address-validate, dns-lookup, dogecoin-address-validate, email-validate, eth-address-validate, iban-validate, json-repair, solana-address-validate, tron-address-validate, url-to-markdown, xrp-address-validate. Free tools use POST /v1/do without an API key, with 300 calls per calendar month (UTC) per IP and an hourly anti-abuse guard.",
+      "impact": "low",
+      "source_url": "https://api.strale.io/llms.txt",
+      "category": "Dev Utilities",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-15",
+      "restatement": [
+        {
+          "url": "https://api.strale.io/llms.txt",
+          "refused": "tier_is_not_one_we_record_as_free"
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-15/railway/limits_increased",
+      "proposed_on": "2026-12-15",
+      "vendor": "Railway",
+      "change_type": "limits_increased",
+      "date": "2026-12-15",
+      "date_source": "discovered",
+      "summary": "The Free plan's monthly credit changed: previously a 30-day trial with $5 credits followed by $1 of free credit per month. The page now states the Free plan includes $5 of usage credits every month (no credit card required), with services sleeping when idle. The trial is now described as a separate 30-day one-time $5 credit grant.",
+      "tier": "Free",
+      "tier_direction": "widened",
+      "previous_state": "Free $0 per month. Start with a 30-day free trial with $5 credits, then $1 of free credit per month. Up to 1 vCPU / 0.5 GB RAM per service. 0.5 GB of volume storage. 2 replicas during the free trial, then 1. The Free plan allows one project with up to 3 services; the trial allows up to 5 services per project.",
+      "current_state": "Free costs $0 per month and includes $5 of usage credits every month with no credit card required; services sleep after a few minutes without outbound traffic and wake on request; 1 project with up to 3 services, up to 1 vCPU and 0.5 GB RAM per service, 0.5 GB volume storage, and one-click Postgres, Redis, MySQL and MongoDB; the Free plan does not expire. Every new account also starts with a 30-day trial including a one-time $5 credit grant.",
+      "impact": "medium",
+      "source_url": "https://railway.com/pricing",
+      "category": "Cloud Hosting",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-15",
+      "restatement": [
+        {
+          "url": "https://railway.com/pricing",
+          "description": "Free costs $0 per month and includes $5 of usage credits every month with no credit card required; services sleep after a few minutes without outbound traffic and wake on request; 1 project with up to 3 services, up to 1 vCPU and 0.5 GB RAM per service, 0.5 GB volume storage, and one-click Postgres, Redis, MySQL and MongoDB; the Free plan does not expire. Every new account also starts with a 30-day trial including a one-time $5 credit grant."
+        }
+      ]
     }
   ],
   "dropped": [

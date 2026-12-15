@@ -1,90 +1,51 @@
 {
-  "held": [],
-  "resolved": [
+  "held": [
     {
-      "vendor": "CatchJS.com",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The free tier now has limits: 1,000 logged errors per month, 1,000 log API calls per month, performance metrics for 100 URLs, time on page for 100 URLs, and pageviews for 10,000 URLs. It also only supports 1 domain.",
-      "previous_state": "JavaScript error tracking with screenshots and click trails. Free for open-source projects.",
-      "source_url": "https://catchjs.com/",
-      "first_read_date": "2026-09-14",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-15 read it as limits_reduced too",
-      "resolved_date": "2026-09-15"
+      "vendor": "bitnami.com",
+      "change_type": "free_tier_removed",
+      "impact": "high",
+      "summary": "The stored free tier described managing 1 AWS micro instance via Bitnami's prepared apps on IaaS. The current page no longer offers that free tier.",
+      "previous_state": "Deploy prepared apps on IaaS. Management of 1 AWS micro instance free",
+      "current_state": "Developers can access a portion of Bitnami Secure Images for non-production use cases; free images are only available in the latest tag. Full access to all images/applications requires purchasing Bitnami Secure Images. Bitnami Premium is a commercial upgrade providing enterprise support for 500+ packages with unlimited pulls.",
+      "source_url": "https://bitnami.com/",
+      "category": "Server Management",
+      "first_read_date": "2026-12-15"
     },
     {
-      "vendor": "CertKit",
+      "vendor": "GoFile.io",
       "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "The free tier is now called 'Homelab' and is for personal, non-commercial use.",
-      "previous_state": "Manage SSL Certificate issuance, renewal, and monitoring. Search the Certificate Transparency Logs. Free for 3 certificates and 1 user after the beta.",
-      "source_url": "https://www.certkit.io/certificate-management",
-      "first_read_date": "2026-09-14",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-15 read it as pricing_restructured too",
-      "resolved_date": "2026-09-15"
+      "impact": "medium",
+      "summary": "The pricing page no longer states the free tier's 10-day inactivity retention, 100 GB/30-day traffic allowance, or Premium-only API restrictions; it now describes the free tier only as temporary storage for quick shares, with permanent storage and global distribution moved to paid Storage ($3/TB/month) and Distribution ($2/TB traffic) offerings.",
+      "previous_state": "Free file sharing and storage by web UI or API, no account needed. Free files are kept for 10 days of inactivity and remain available as long as they keep being downloaded. After the storage period, content may move to cold storage and cannot be downloaded directly until imported back to an account space, which requires a Premium account. Free accounts get 100 GB of traffic per 30 days; past it, some downloads are restricted until usage falls back under the limit. Uploading and basic file management work on free accounts; most other API endpoints need Premium.",
+      "current_state": "Free is $0 with no account required; users can upload and share files instantly, and files are kept temporarily, described as perfect for quick shares. Permanent storage is offered via Storage at $3 per TB per month, and global distribution via Distribution at $2 per TB of traffic.",
+      "source_url": "https://gofile.io/",
+      "category": "Storage",
+      "first_read_date": "2026-12-15"
     },
     {
-      "vendor": "netdata.cloud",
-      "change_type": "limits_reduced",
+      "vendor": "Hasura",
+      "change_type": "free_tier_removed",
       "impact": "high",
-      "summary": "The page details multiple Netdata Cloud plans, including a free tier. The free tier has significant limitations. The page describes Netdata Cloud SaaS as having limited metrics & logs (5% CPU, 150MB RAM, 3GB disk, >1 year retention, 800+ integrations). There are also paid tiers (Netdata Cloud On-Premises) and options for self-hosting (Netdata Agents, Netdata Parents).",
-      "previous_state": "Netdata is an open-source tool to collect real-time metrics. It's a growing product and can also be found on GitHub!",
-      "source_url": "https://www.netdata.cloud/",
-      "first_read_date": "2026-09-14",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-09-15 read it as pricing_restructured",
-      "resolved_date": "2026-09-15"
+      "summary": "The stored 'Cloud Free' tier no longer exists. Hasura's pricing page now lists DDN Base (starting at $5/active model/month) and DDN Advanced (starting at $30/active model/month) as the entry plans, with no free tier offered. Previously's features (unlimited models, 1 supergraph developer, 15-minute observability retention) do not match any current plan. DDN Base offers unlimited supergraph developers and 30-day observability retention but is a paid plan.",
+      "previous_state": "Instant GraphQL API engine over any database — Includes: Unlimited models, at any scale 1 supergraph developer Observability: 15-minute retention API GraphQL API (filtering, pagination, sorting, aggregations) Relay API Nested filtering Nested aggregations Nested pagination Nested sorting API versioning Field & entity level authorization Infrastructure API requests/month - No limit Concurrent API users - No limit Autoscaling Zero cold-start Global Edge network Intelligent geo routing DDoS protection Connectors Database connectors Code connectors API connectors DIY: build & connect your own connector Optional hosting for third-party & code connectors - $0.075/vCPU-hour, $0.0075/GiB-hour Console Supergraph explorer & registry Query plan & trace viewer CI/CD Breaking change detection Immutable builds & build URLs Local development Self-hosting with v3 graphql-engine Collaboration Schema registry & changelog",
+      "current_state": "Hasura DDN pricing now consists of DDN Base (starting at $5/active model/month) and DDN Advanced (starting at $30/active model/month), plus Private DDN and Enterprise support options. No free tier is listed. DDN Base includes unlimited supergraph developers, 30-day observability retention, and model/field usage metrics.",
+      "source_url": "https://hasura.io/pricing",
+      "category": "Databases",
+      "first_read_date": "2026-12-15"
     },
     {
-      "vendor": "Othor AI",
-      "change_type": "limits_reduced",
-      "impact": "high",
-      "summary": "The free plan now includes 2 data sources and 20 requests/day, down from 5 data sources and unlimited analytics.",
-      "previous_state": "An AI-native fast, simple, and secure alternative to popular business intelligence solutions like Tableau, Power BI, and Looker. Othor utilizes large language models (LLMs) to deliver custom business intelligence solutions in minutes. The Free Forever plan provides one workspace with five datasource connections for one user, with no limits on analytics. [#opensource](https://github.com/othorai/othor.ai)",
-      "source_url": "https://othor.ai/pricing",
-      "first_read_date": "2026-09-14",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-15 read it as limits_reduced too",
-      "resolved_date": "2026-09-15"
-    },
-    {
-      "vendor": "Pagure.io",
-      "change_type": "product_deprecated",
-      "impact": "high",
-      "summary": "Pagure.io has been sunset and is now a read-only archive. It is no longer a functional service.",
-      "previous_state": "Pagure.io is a free and open source software code collaboration platform for FOSS-licensed projects, Git-based",
-      "source_url": "https://pagure.io",
-      "first_read_date": "2026-09-14",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-15 read it as product_deprecated too",
-      "resolved_date": "2026-09-15"
-    },
-    {
-      "vendor": "Conversion Tools",
-      "change_type": "limits_reduced",
-      "impact": "high",
-      "summary": "The free tier now offers 100 free API calls/month + 100 AI credits/month instead of 30 conversions/day or 300/month, and the file size limit is 10MB.",
-      "previous_state": "Online File Converter for documents, images, video, audio, and eBooks. REST API is available. Libraries for Node.js, PHP, Python. Support files up to 50 GB (for paid plans). The free tier is limited by file size (10MB) and number of conversions (30/Day, 300/Month).",
-      "source_url": "https://conversiontools.io/",
-      "first_read_date": "2026-09-14",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-09-16 read a change the gate refused as unquantified_limit",
-      "resolved_date": "2026-09-16"
-    },
-    {
-      "vendor": "JDoodle",
-      "change_type": "limits_reduced",
-      "impact": "high",
-      "summary": "The free tier now has a limit of 1,000 code executions per day. Previously 200 credits per day.",
-      "previous_state": "Online compiler and editor for more than 60 programming languages with a free plan for REST API code compiling up to 200 credits per day.",
-      "source_url": "https://www.jdoodle.com",
-      "first_read_date": "2026-09-15",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-16 read it as limits_reduced too",
-      "resolved_date": "2026-09-16"
-    },
+      "vendor": "Koyeb",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The pricing page now lists a 'Free 5h' Postgres instance at $0/hr and $0/mo. The paid Postgres tiers (Small and above) are billed separately and do not include the free instance. The page also no longer mentions the Legacy Free plan or the February 2026 change for new users.",
+      "previous_state": "Serverless platform for web services, workers and Postgres databases. No free plan for new users since February 2026: new organizations must subscribe to Pro ($29 a month plus compute, with $10 of compute included) or a higher plan. Every plan can run one small Postgres instance (0.25 vCPU, 1 GB RAM, 1 GB storage, 5 hours of compute a month) at no extra charge. Organizations already on the Starter plan keep it.",
+      "current_state": "Serverless Postgres is billed by the second with storage at $0.50/mo per GB. The 'Free 5h' instance is $0/hr and $0/mo with 0.25 vCPU, 1 GB RAM, and 1 GB storage. Paid tiers start at Small ($0.04/hr, $29.76/mo, 0.25 vCPU, 1 GB RAM, unlimited storage) and go up to 3XLarge ($1.28/hr, $952.32/mo, 8 vCPU, 32 GB RAM, unlimited storage).",
+      "source_url": "https://www.koyeb.com/pricing",
+      "category": "Cloud Hosting",
+      "first_read_date": "2026-12-15"
+    }
+  ],
+  "resolved": [
     {
       "vendor": "Oracle Cloud",
       "change_type": "pricing_restructured",

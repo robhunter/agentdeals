@@ -2484,6 +2484,18 @@
       "refused_date": "2026-09-01"
     },
     {
+      "vendor": "Cloudflare Workers",
+      "change_type": "pricing_restructured",
+      "reason": "states_no_terms",
+      "detail": "every clause of the summary states bookkeeping or narration rather than a term the page carries, so it reports the reading rather than a change",
+      "summary": "The stored deal info describes Workers Logs as having 0.5 GB/day ingestion and 7-day retention, but the current pricing page no longer states those Workers Logs free-tier limits; it now says Workers Logs follows Cloudflare Observability pricing with ingestion and storage allowances shared across included products at the account level, applying starting December 1, 2026.",
+      "previous_state": "Edge compute with 100K requests/day, 10ms CPU time per invocation. Static assets: free, unlimited requests. KV: 1 GB storage, 100K reads/day, 1K writes/day, 1K deletes/day, 1K list requests/day. Hyperdrive: 100K database queries/day. D1: 5 GB storage, 5M rows read/day, 100K rows written/day, 10 databases. R2 Standard storage: 10 GB-month/month, 1M Class A operations/month, 10M Class B operations/month, free egress. Durable Objects: SQLite backend only, 100K requests/day, 13K GB-s duration/day, 5 GB SQL storage. Queues: 10K operations/day, 24-hour message retention. Workflows: 3K steps/day, 1 GB-month storage, requests count against Workers limit. Workers Logs: 0.5 GB/day ingestion, 7-day retention, shared across account logs and traces. Daily limits reset at 00:00 UTC. Containers and Logpush are not on Free. Workers Paid: $5 minimum/month, includes 10M requests and 30M CPU milliseconds/month, $0.30 per additional million requests, $0.02 per additional million CPU milliseconds. Duration is not charged.",
+      "current_state": "Workers Logs follows Cloudflare Observability pricing. Ingestion and storage allowances are shared across included products at the account level. This pricing applies starting December 1, 2026. Existing Enterprise customers retain their contract terms until renewal.",
+      "source_url": "https://developers.cloudflare.com/workers/platform/pricing/",
+      "category": "Cloud Hosting",
+      "refused_date": "2026-12-15"
+    },
+    {
       "vendor": "Cloudflare",
       "change_type": "limits_increased",
       "reason": "same_transition_graded_differently",
@@ -3349,6 +3361,18 @@
       "source_url": "https://currencybeacon.com/",
       "category": "Dev Utilities",
       "refused_date": "2026-11-02"
+    },
+    {
+      "vendor": "CurrencyScoop",
+      "change_type": "rebranded",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-12-07 (repeats_a_refused_reading) claimed the same change, rebranded, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The page is now for CurrencyBeacon, not CurrencyScoop. The free tier still exists with 5,000 API requests/month, but the vendor/product name and branding have changed.",
+      "previous_state": "Realtime currency data API for fintech apps. The free plan includes 5,000 calls per month.",
+      "current_state": "The free plan is a developer sandbox with 5,000 API requests/month, hourly updates, REST and MCP calls sharing a quota, and community support.",
+      "source_url": "https://currencybeacon.com/",
+      "category": "Dev Utilities",
+      "refused_date": "2026-12-15"
     },
     {
       "vendor": "CurrencyScoop",
@@ -4557,13 +4581,13 @@
       "vendor": "Fizzy",
       "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-01 (repeats_a_refused_reading) stated the same figure, so the page showed these terms before the date this record gives",
-      "summary": "Stored deal info says the free tier is limited to 1000 items, but the current page says Fizzy is entirely free with a 1 GB file space limit and no mention of a 1000-item cap.",
+      "detail": "the reading of this page refused on 2026-11-03 (repeats_a_refused_reading) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "Stored deal info says the free tier is limited to 1000 items, but the current page says Fizzy is entirely free with a 1 GB file space limit and no item cap mentioned.",
       "previous_state": "Kanban-based platform for project management and issue tracking. Create public boards, set up webhooks, use card stamping, and track unlimited users — free for up to 1000 items.",
       "current_state": "Fizzy is entirely free, fully subsidized by Basecamp and HEY, with file space usage limited to 1 GB.",
       "source_url": "https://www.fizzy.do/",
       "category": "Project Management",
-      "refused_date": "2026-11-03"
+      "refused_date": "2026-12-15"
     },
     {
       "vendor": "Flagsmith",
@@ -4687,15 +4711,15 @@
     },
     {
       "vendor": "Fly.io",
-      "change_type": "free_tier_removed",
+      "change_type": "limits_reduced",
       "reason": "confirmed_unchanged",
-      "detail": "The stored description already stated the legacy free tier was being discontinued and snapshots would be charged after the initial 10GB. The report simply confirms this and adds a date for snapshot charges, which wasn't previously stated but doesn't alter the existing terms.",
-      "summary": "The Legacy Free tier is mentioned as 'Discontinued Plans' and the page details current pricing for resources like volumes and snapshots, indicating a shift to a pay-as-you-go model. The free tier for volume snapshots is now only for the first 10GB, and snapshots will be charged after January 1st, 2026.",
-      "previous_state": "Pay-as-you-go only — no free tier for new accounts (since Oct 2024). Legacy accounts (Hobby/Launch/Scale plans) retain: 3 shared-cpu-1x VMs (256 MB RAM), 3 GB volume storage, 100 GB transfer/month. Volume snapshots: first 10 GB free, then $0.08/GB/month.",
-      "current_state": "The page references 'Discontinued Plans' and details pricing for resources like volumes ($0.15/GB per month) and volume snapshots ($0.08/GB per month after the first 10GB free). Snapshot charges begin January 1st, 2026.",
+      "detail": "The report restates the stored terms; the $1 no-card credit and Developer-only Managed Postgres were already described, and 3 Sprites is added detail not contradicting the stored description.",
+      "summary": "The Free plan's included usage is now $5/month with a card. The no-card credit is $1 (not a one-time $1 credit for 7 days), and the Free plan limits now include 3 Sprites and restrict Managed Postgres to the Developer plan only.",
+      "previous_state": "$5 of usage every month with a card. A one-time $1 credit for 7 days without a card. Every new Fly.io account starts on the Free plan. Limits: 1 member, up to 3 Machines, volumes up to 5GB each, one Developer Managed Postgres cluster. Volume snapshots: first 10 GB free, then $0.08/GB/month.",
+      "current_state": "Free plan: $0 monthly fee, $5 of usage (with a card), personal org only, up to 3 Machines (no performance Machines), 3 Sprites, 5GB volumes, 1 member, Managed Postgres Developer plan only, Community support. New accounts get $1 of credit with no credit card.",
       "source_url": "https://fly.io/docs/about/pricing/",
       "category": "Cloud Hosting",
-      "refused_date": "2026-10-02"
+      "refused_date": "2026-12-15"
     },
     {
       "vendor": "Fly.io",
@@ -4846,13 +4870,13 @@
       "vendor": "formlets.com",
       "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this vendor refused on 2026-10-07 (same_transition_graded_differently) stated the same current state, word for word",
-      "summary": "The free tier now offers unlimited submissions, whereas the stored information states 100 submissions/month.",
+      "detail": "the reading of this vendor refused on 2026-11-22 (repeats_a_refused_claim) stated the same current state, word for word",
+      "summary": "The stored free tier described 'unlimited single page forms/month, 100 submissions/month, email notifications,' but the current page advertises 'Free Forever Unlimited submits & No signup/creditcard needed,' indicating the submission limit changed from 100/month to unlimited.",
       "previous_state": "Online forms, unlimited single page forms/month, 100 submissions/month, email notifications.",
-      "current_state": "Unlimited submits & No signup/creditcard needed",
+      "current_state": "Free Forever plan with unlimited submits and no signup/credit card needed.",
       "source_url": "https://formlets.com/",
       "category": "Forms",
-      "refused_date": "2026-11-01"
+      "refused_date": "2026-12-15"
     },
     {
       "vendor": "formlets.com",
@@ -5434,6 +5458,18 @@
       "source_url": "https://github.com/features/packages",
       "category": "Container Registry",
       "refused_date": "2026-10-09"
+    },
+    {
+      "vendor": "GitHub Copilot",
+      "change_type": "pricing_restructured",
+      "reason": "confirmed_unchanged",
+      "detail": "The report restates the stored free tier (2,000 completions and limited/entry-level model access); no substantive term differs.",
+      "summary": "Free tier still exists but is now limited to 2,000 completions and access to entry-level models.",
+      "previous_state": "AI coding assistant by GitHub. Copilot Free is $0 with no credit card: 2,000 code completions a month, a limited monthly allowance of GitHub AI Credits for chat and agent features, and models through auto model selection only. Copilot Student is free for verified students. Paid plans include a monthly allowance of AI credits: Pro $10 (1,500 credits), Pro+ $39 (7,000) and Max $100 (20,000); Business $19 (1,900) and Enterprise $39 (3,900) per seat. GitHub says each paid individual plan's monthly AI credits are base credits, which never change, plus a flex allotment, which can vary: Pro has 1,000 base and 500 flex, Pro+ 3,900 base and 3,100 flex, and Max 10,000 base and 10,000 flex. Code completions are unlimited on paid plans, and usage beyond an allowance costs $0.01 per AI credit.",
+      "current_state": "Free plan is $0 with 2,000 completions per month, access to Haiku 4.5, GPT-5 mini, and more, access to Copilot Fusion Standard, community support, and no credit card required. Verified students have access to the GitHub Copilot Student plan. Pro is $10/user/month with $15 monthly total credits; Pro+ is $39/user/month with $70 monthly total credits; Max is $100/user/month with $200 monthly total credits.",
+      "source_url": "https://github.com/features/copilot",
+      "category": "AI Coding",
+      "refused_date": "2026-12-15"
     },
     {
       "vendor": "GitHub Copilot",
@@ -9122,13 +9158,13 @@
       "vendor": "Mistral AI",
       "change_type": "pricing_restructured",
       "reason": "confirmed_unchanged",
-      "detail": "The report restates the stored description: Free plan has limited Vibe/Studio access and no longer states the $10/month API credit amount.",
-      "summary": "The current pricing page describes the Free plan as limited access to Vibe (chat, search, creation, coding) plus access to Mistral Studio, with limited messages, web searches, coding sessions, and basic image generation/editing. The page also no longer states the $10/month API credit figure.",
-      "previous_state": "Mistral's Free plan includes monthly usage shared across Studio, the API and Vibe Code. The pricing page no longer states the amount as of 2026-10-07; it previously listed $10 a month in API credits. When it is used up, usage can stop until the next month unless pay-as-you-go is turned on. Mistral Pro costs $14.99 a month and includes $25.50 a month in API credits, shared across the API, Studio and Vibe Code. It included $30 a month until 2026-10-07. Verified students who have not used Vibe or Le Chat before can take the Education plan for $5.99 a month, for up to 12 months, with $15 a month in API credits. API keys work with no credit card, within rate limits. The plan also has limited messages, web searches and coding sessions in Vibe. API prices: Ministral 3 (3B) $0.1/$0.1 (per 1M tokens); Mistral Small 4 $0.15/$0.6 (per 1M tokens); Mistral Large 3 $0.5/$1.5 (per 1M tokens); Mistral Large 4 (mistral-large-4; public preview since 2026-10-06, 1M-token context) $0.7/$2.1 (per 1M tokens); this price started on 2026-10-29; from 2026-10-20 until then, it was $1.36/$4.18; Mistral Medium 3.5 $1.5/$7.5 (per 1M tokens); Codestral $0.3/$0.9 (per 1M tokens). To call Mistral Large 4, use the model name mistral-large-4; mistral-large-latest still points to Mistral Large 3 (mistral-large-2512). Mistral Embed is $0.1 per 1M input tokens, and Codestral Embed is $0.15 per 1M input tokens. OCR 3 (mistral-ocr-2512) costs $2 per 1,000 pages and $3 per 1,000 annotated pages. OCR 4.1 (mistral-ocr-4-1) costs $4 per 1,000 pages and $5 per 1,000 annotated pages. OCR 3 remains available. Mistral Moderation 2 is free. Speech: Voxtral 3 models, released 2026-10-20: Voxtral Mini Transcribe 3 (batch) costs $0.0035 per minute of audio, Voxtral Small Transcribe 3 $0.004 per minute, Voxtral Mini Transcribe Realtime 3 $0.008 per minute, and Voxtral Speech 3 (text-to-speech) $13 per 1M characters. The earlier models are still offered: Voxtral Mini Transcribe 2 $0.003 per minute, Voxtral Mini Transcribe Realtime $0.006 per minute, and Voxtral TTS (text-to-speech) $16 per 1M characters. Mistral's voice agent API costs $0.04 per minute with Mistral Small 4 for reasoning, and $0.08 per minute with any other reasoning model. Mistral retired these models in 2026, and a request to a retired model fails with a 404 error: Mistral Large 2.1 (mistral-large-2411), Pixtral Large (pixtral-large-2411) and Devstral Medium 1.0 (devstral-medium-2507) on 2026-05-31, replaced by Mistral Medium 3.5; Devstral Small 1.1 (devstral-small-2507) on 2026-05-31, replaced by Mistral Small 4; Voxtral Mini and Voxtral Mini Transcribe (voxtral-mini-2507) on 2026-05-31, replaced by Voxtral Mini Transcribe 2; OCR 2 (mistral-ocr-2505) on 2026-05-31 and OCR 4.0 (mistral-ocr-4-0) on 2026-09-30, replaced by OCR 4.1; Mistral Moderation (mistral-moderation-2411) on 2026-06-30, replaced by Mistral Moderation 2; Mistral Small 3.2 (mistral-small-2506) and Magistral Small 1.2 (magistral-small-2509) on 2026-07-31, replaced by Mistral Small 4; Mistral Nemo 12B (open-mistral-nemo-2407) on 2026-07-31, replaced by Ministral 3 8B; Devstral 2 (devstral-2512) and Magistral Medium 1.2 (magistral-medium-2509) on 2026-07-31, and Mistral Medium 3 and 3.1 (mistral-medium-2505, mistral-medium-2508) on 2026-08-31, replaced by Mistral Medium 3.5. Mistral's table at docs.mistral.ai/models also lists the Labs models it retired. Z.ai GLM 5.2 (zai-glm-5-2) retired on 2026-10-31, replaced by GLM 5.3. Mistral deprecated Mistral Large 3 (mistral-large-2512), Mistral Medium 3.5 (mistral-medium-3-5) and Voxtral TTS (voxtral-mini-tts-2603) on 2026-10-31; all three retire on 2027-04-30, replaced by Mistral Large 4 for the two text models and Voxtral TTS 3 for Voxtral TTS. Batch processing is half price, and cached input tokens cost up to 90% less. Mistral publishes no rate-limit figures. Each organization's per-model limits (tokens per minute, requests per second) appear in Admin Panel > API > Limits. The tools of Mistral's MCP server are grouped by Studio capability: Skills, Workflows, Connectors, Observability, Evaluations, Organization and Apps.",
-      "current_state": "Free plan: personal AI agent for everyday tasks; test out Vibe's capabilities; access on web and mobile; limited messages and web searches; limited coding sessions; basic image generation and editing; 100+ connectors; access to Mistral Studio. No monthly API credit amount is stated.",
+      "detail": "The report restates the stored description: Free covers Vibe/Studio with limited messages, searches, and coding sessions; Pro is $14.99/mo; API is separate pay-as-you-go. The added image-generation and connector details were not claimed in the stored description.",
+      "summary": "The page now presents Free as Vibe/Studio access with limited messages, web searches, coding sessions, and image generation, and Pro at $14.99/mo with higher Vibe limits, with API pricing shown only as separate pay-as-you-go rates.",
+      "previous_state": "Since about 2026-11-05, Mistral's Free plan covers Vibe and Studio and does not include API access. In Free mode you can create API keys, but API requests made with them fail with HTTP status 402 until you enable pay-as-you-go with prepaid credits or move to Pro, Education or Team. Before 2026-11-05, Free mode included API usage with no credit card. The pricing page listed $10 a month of API credits on the Free plan until 2026-10-07. Mistral Pro costs $14.99 a month and includes two separate monthly allowances, one for Vibe and Studio and one for the API. Usage through third-party coding tools counts toward the API allowance. Mistral's pricing page has not stated the amount since November 20, 2026. Until then it listed $25.50 a month in API credits. It included $30 a month until 2026-10-07. Verified students who have not used Vibe or Le Chat before can take the Education plan for $5.99 a month, for up to 12 months. The pricing page listed $15 a month in API credits for it until November 20, 2026 and now states no amount. The Free plan has limited messages, web searches and coding sessions in Vibe. API prices: Ministral 3 (3B) $0.1/$0.1 (per 1M tokens); Mistral Small 4 $0.15/$0.6 (per 1M tokens); Mistral Large 3 $0.5/$1.5 (per 1M tokens); Mistral Large 4 (mistral-large-4; generally available since about 2026-11-05, 1M-token context) $0.7/$2.1 (per 1M tokens); this price started on 2026-10-29; from 2026-10-20 until then, it was $1.36/$4.18; Mistral Medium 3.5 $1.5/$7.5 (per 1M tokens); Codestral $0.3/$0.9 (per 1M tokens). Mistral retires Codestral (codestral-2508 and codestral-latest) on 2026-12-31 and names no replacement. To call Mistral Large 4, use the model name mistral-large-4. mistral-large-latest now calls Mistral Large 4, and Mistral Large 3 is called as mistral-large-2512 until it retires on 2027-04-30. Mistral Embed is $0.1 per 1M input tokens, and Codestral Embed is $0.15 per 1M input tokens. OCR 3 (mistral-ocr-2512) costs $2 per 1,000 pages and $3 per 1,000 annotated pages. OCR 4.1 (mistral-ocr-4-1) costs $4 per 1,000 pages and $5 per 1,000 annotated pages. OCR 3 remains available. Mistral Moderation 2 is free. Speech: Voxtral 3 models, released 2026-10-20: Voxtral Mini Transcribe 3 (batch) costs $0.0035 per minute of audio, Voxtral Small Transcribe 3 $0.004 per minute, Voxtral Mini Transcribe Realtime 3 $0.008 per minute, and Voxtral Speech 3 (text-to-speech) $13 per 1M characters. The earlier models are still offered: Voxtral Mini Transcribe 2 $0.003 per minute, Voxtral Mini Transcribe Realtime $0.006 per minute, and Voxtral TTS (text-to-speech) $16 per 1M characters. Mistral's voice agent API costs $0.04 per minute with Mistral Small 4 for reasoning, and $0.08 per minute with any other reasoning model. Mistral retired these models in 2026, and a request to a retired model fails with a 404 error: Mistral Large 2.1 (mistral-large-2411), Pixtral Large (pixtral-large-2411) and Devstral Medium 1.0 (devstral-medium-2507) on 2026-05-31, replaced by Mistral Medium 3.5; Devstral Small 1.1 (devstral-small-2507) on 2026-05-31, replaced by Mistral Small 4; Voxtral Mini and Voxtral Mini Transcribe (voxtral-mini-2507) on 2026-05-31, replaced by Voxtral Mini Transcribe 2; OCR 2 (mistral-ocr-2505) on 2026-05-31 and OCR 4.0 (mistral-ocr-4-0) on 2026-09-30, replaced by OCR 4.1; Mistral Moderation (mistral-moderation-2411) on 2026-06-30, replaced by Mistral Moderation 2; Mistral Small 3.2 (mistral-small-2506) and Magistral Small 1.2 (magistral-small-2509) on 2026-07-31, replaced by Mistral Small 4; Mistral Nemo 12B (open-mistral-nemo-2407) on 2026-07-31, replaced by Ministral 3 8B; Devstral 2 (devstral-2512) and Magistral Medium 1.2 (magistral-medium-2509) on 2026-07-31, and Mistral Medium 3 and 3.1 (mistral-medium-2505, mistral-medium-2508) on 2026-08-31, replaced by Mistral Medium 3.5. Mistral's table at docs.mistral.ai/models also lists the Labs models it retired. Z.ai GLM 5.2 (zai-glm-5-2) retired on 2026-10-31, replaced by GLM 5.3. Mistral deprecated Mistral Large 3 (mistral-large-2512), Mistral Medium 3.5 (mistral-medium-3-5), Voxtral TTS (voxtral-mini-tts-2603), Voxtral Mini Transcribe 2 (voxtral-mini-2602) and Voxtral Mini Transcribe Realtime (voxtral-mini-transcribe-realtime-2602) on 2026-10-31; all five retire on 2027-04-30, replaced by Mistral Large 4 for the two text models, Voxtral TTS 3 for Voxtral TTS, Voxtral Mini Transcribe 3 for Voxtral Mini Transcribe 2 and Voxtral Mini Transcribe Realtime 3 for Voxtral Mini Transcribe Realtime. Batch processing is half price, and cached input tokens cost up to 90% less. Mistral publishes no rate-limit figures. Each organization's per-model limits (tokens per minute, requests per second) appear in Admin Panel > API > Limits. The tools of Mistral's MCP server are grouped by Studio capability: Skills, Workflows, Connectors, Observability, Evaluations, Organization and Apps.",
+      "current_state": "Free is described as a personal AI agent for everyday tasks with access on web and mobile, limited messages and web searches, limited coding sessions, basic image generation and editing, and 100+ connectors; the page also says Free provides access to Mistral Studio. Pro is $14.99/mo with more access and usage, more messages and web searches, faster responses, all-day coding in the CLI, IDE, or on web, spreadsheet and slide generation, better image generation and editing, and chat and email support. API pricing is presented separately as pay-as-you-go across all Mistral models.",
       "source_url": "https://mistral.ai/pricing",
       "category": "AI / ML",
-      "refused_date": "2026-11-02"
+      "refused_date": "2026-12-15"
     },
     {
       "vendor": "Mistral AI",
@@ -9276,6 +9312,18 @@
       "source_url": "https://mouseflow.com/",
       "category": "Analytics",
       "refused_date": "2026-08-28"
+    },
+    {
+      "vendor": "Mux",
+      "change_type": "restriction",
+      "reason": "confirmed_unchanged",
+      "detail": "Stored description already listed live caption minutes separately from the Free plan's features; the page still offers the same 6k free monthly live caption minutes, so no term a developer relied on has changed.",
+      "summary": "The page now lists live captions as a paid feature (6k free minutes/month then $0.024) and the Free plan is described as on-demand videos only, so the live caption free tier is not part of the Free plan's stated features.",
+      "previous_state": "The Free plan offers 100K free monthly delivery minutes, up to 10 stored videos, on-demand video only, 100K free monthly Mux Robots units, and 6k free monthly live caption minutes. No credit card required.",
+      "current_state": "Free plan: no credit card required; 100K free monthly delivery minutes; 100K free monthly Mux Robots units; up to 10 videos stored; on-demand videos only. Live captions are listed separately at 6k free minutes/month then $0.024, and the live video feature is not included in the Free plan.",
+      "source_url": "https://www.mux.com/pricing",
+      "category": "Video",
+      "refused_date": "2026-12-15"
     },
     {
       "vendor": "Mux",
@@ -9492,6 +9540,18 @@
       "source_url": "https://www.userlike.com/en/blog/startup-deals",
       "category": "Logging",
       "refused_date": "2026-12-06"
+    },
+    {
+      "vendor": "Ninja Outreach",
+      "change_type": "rebranded",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-12-06 (page_does_not_name_vendor) claimed the same change, rebranded, against the same stored description",
+      "summary": "The cited source now redirects to Lime Technologies' blog, and the current page is Lime Connect's blog/pricing content with no mention of Ninja Outreach or its Blogger plan. The stored info already notes Ninja Outreach is retired and the domain is unreachable, but the page confirms the vendor has been rebranded/absorbed into Lime Connect (formerly Userlike), with no Ninja Outreach product or free tier present.",
+      "previous_state": "There is no free tier: ninjaoutreach.com no longer serves the product. Checked 2026-09-06, the domain resolves to Cloudflare and returned 522 on three consecutive requests, so the origin is unreachable; the Internet Archive's most recent capture of the site is 2025-09-10. The cited source, userlike.com/en/blog/startup-deals, now redirects to connect.lime-technologies.com/en/blog/ after Userlike's rebrand to Lime Technologies, and the destination does not name Ninja Outreach. The former offer was a 20% lifetime discount on the Blogger plan, which was a discount and not a free tier.",
+      "current_state": "The page is Lime Connect's blog and product marketing content (formerly Userlike), describing AI Agents, Message Center, Voice Agents, Workflows, and Live Chat & Messaging, with a Free Trial and Book a demo option. It does not mention Ninja Outreach or any Blogger plan.",
+      "source_url": "https://www.userlike.com/en/blog/startup-deals",
+      "category": "Logging",
+      "refused_date": "2026-12-15"
     },
     {
       "vendor": "nitropack.io",
@@ -11646,15 +11706,15 @@
     },
     {
       "vendor": "Resend",
-      "change_type": "pricing_restructured",
+      "change_type": "limits_reduced",
       "reason": "confirmed_unchanged",
-      "detail": "The daily limit was already 100 emails according to the stored description.",
-      "summary": "The free tier now has a daily limit of 100 emails. The free tier is still available.",
+      "detail": "The stored description never claimed 1K marketing contacts/month; the current page simply omits it, and the report only notes that omission rather than a changed term.",
+      "summary": "The Free plan no longer lists 1K marketing contacts/month.",
       "previous_state": "Developer-first email API — 3K emails/month free (100/day cap), 3 domains, 1K marketing contacts/month, 5 AI credits, 30-day data retention",
-      "current_state": "The Free plan includes 3,000 emails / mo (100 emails a day), 3 domains, ticket support, 10,000 automation runs, and 30-day data retention.",
+      "current_state": "Free: $0/mo, 3,000 emails/mo, 100 emails a day, 3 domains, 3 inboxes, ticket support, 10,000 automation runs, 30-day data retention, Single Sign-On.",
       "source_url": "https://resend.com/pricing",
       "category": "Email",
-      "refused_date": "2026-09-22"
+      "refused_date": "2026-12-15"
     },
     {
       "vendor": "Resend",
@@ -12337,6 +12397,18 @@
       "source_url": "https://sevalla.com/static-site-hosting/",
       "category": "Cloud Hosting",
       "refused_date": "2026-11-22"
+    },
+    {
+      "vendor": "Sevalla (formerly Kinsta)",
+      "change_type": "restriction",
+      "reason": "states_no_terms",
+      "detail": "every clause of the summary states absence or bookkeeping rather than a term the page carries, so it reports the reading rather than a change",
+      "summary": "The stored deal info says the free tier includes custom domains with SSL, but the current pricing page's static site hosting section does not mention custom domains or SSL at all. The page also adds limits not in the stored info (600 build minutes/month, 1GB build size, 1 concurrent build per site) and states that exceeding limits incurs charges ($0.05/GB bandwidth, $0.05/build minute).",
+      "previous_state": "Deploy up to 100 static sites for free, custom domains with SSL, 100 GB monthly bandwidth, 260+ Cloudflare CDN locations. Rebranded from Kinsta in February 2026.",
+      "current_state": "Static sites are $0 and include 260+ global edge locations, 100 sites, 600 free build minutes, 100GB bandwidth/month, and a 1GB size limit per site. Exceeding limits scales usage automatically and is billed at $0.05/GB bandwidth and $0.05/build minute. Custom domains and SSL are not mentioned.",
+      "source_url": "https://sevalla.com/static-site-hosting/",
+      "category": "Cloud Hosting",
+      "refused_date": "2026-12-15"
     },
     {
       "vendor": "Shadcn Studio",
@@ -15566,15 +15638,15 @@
     },
     {
       "vendor": "Zoho Bookings",
-      "change_type": "free_tier_removed",
+      "change_type": "limits_reduced",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-10-07 (repeats_a_refused_reading) stated the same figure, so the page showed these terms before the date this record gives",
-      "summary": "The free plan no longer offers the features described. While a free trial is available, the page details several paid plans with varying features and limits. The free plan is not explicitly described with the same limitations (1 staff member, 1 service type).",
+      "detail": "the reading of this page refused on 2026-11-22 (confirmed_unchanged) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "The Free plan now lists 'For one user' with unlimited appointments, one-on-one meeting, one-time booking URL, website integration, time slot sharing, browser extension, mobile app, and Zoho CRM integration. The stored description's '1 staff member, 1 service type, with calendar sync free' is not stated on the page; the page does not mention a 1 service type limit or calendar sync as a Free plan feature.",
       "previous_state": "Appointment scheduling for 1 staff member, 1 service type, with calendar sync free",
-      "current_state": "The page offers a 15-day free trial of a premium plan. After the trial, users must upgrade to a paid plan based on the number of staff members. The page details features like appointment limits, routing forms, CRM integrations, and WhatsApp integration, which are likely only available on paid plans.",
+      "current_state": "Free plan is for one user at ₹0 and includes unlimited appointments, one-on-one meeting, one-time booking URL, website integration, time slot sharing, browser extension, mobile app, and Zoho CRM integration.",
       "source_url": "https://zoho.com/bookings",
       "category": "Workflow Automation",
-      "refused_date": "2026-11-01"
+      "refused_date": "2026-12-15"
     },
     {
       "vendor": "Zoho Bookings",
