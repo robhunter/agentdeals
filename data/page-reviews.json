@@ -3498,12 +3498,12 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": false,
-      "table_figures": 76,
+      "table_figures": 73,
       "table_figures_from_records": 13,
       "tables": [
         {
           "label": "Free Tier Comparison Table",
-          "figures": 28,
+          "figures": 26,
           "from_records": 0
         },
         {
@@ -3513,7 +3513,7 @@
         },
         {
           "label": "Cost Comparison by Team Size",
-          "figures": 22,
+          "figures": 21,
           "from_records": 0
         },
         {
