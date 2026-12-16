@@ -84,6 +84,15 @@
       "consecutive_unreachable": 0
     },
     {
+      "url": "https://coolors.co/",
+      "checked": "2026-12-16",
+      "outcome": "unknown",
+      "detail": "GET 403",
+      "terminal": false,
+      "last_reachable": "2026-12-16",
+      "consecutive_unreachable": 0
+    },
+    {
       "url": "https://cstate.netlify.app",
       "checked": "2026-11-29",
       "outcome": "unreachable",
@@ -91,6 +100,15 @@
       "terminal": false,
       "last_reachable": "2026-05-02",
       "consecutive_unreachable": 96
+    },
+    {
+      "url": "https://developer.x.com/en/portal/products",
+      "checked": "2026-12-16",
+      "outcome": "unknown",
+      "detail": "GET 403",
+      "terminal": false,
+      "last_reachable": "2026-12-16",
+      "consecutive_unreachable": 0
     },
     {
       "url": "https://developers.cloudflare.com/workers/runtime-apis/dynamic-workers/",
@@ -120,15 +138,6 @@
       "consecutive_unreachable": 0
     },
     {
-      "url": "https://domcloud.co",
-      "checked": "2026-12-16",
-      "outcome": "unknown",
-      "detail": "GET 403",
-      "terminal": false,
-      "last_reachable": "2026-12-14",
-      "consecutive_unreachable": 0
-    },
-    {
       "url": "https://engage.so/",
       "checked": "2026-12-16",
       "outcome": "unknown",
@@ -144,7 +153,7 @@
       "detail": "GET 404",
       "terminal": false,
       "last_reachable": "2026-08-30",
-      "consecutive_unreachable": 106
+      "consecutive_unreachable": 107
     },
     {
       "url": "https://etlr.io",
@@ -153,7 +162,7 @@
       "detail": "GET ENOTFOUND",
       "terminal": false,
       "last_reachable": "2026-09-25",
-      "consecutive_unreachable": 39
+      "consecutive_unreachable": 40
     },
     {
       "url": "https://evernote.com/free",
@@ -225,7 +234,7 @@
       "detail": "GET ENOTFOUND",
       "terminal": false,
       "last_reachable": "2026-09-30",
-      "consecutive_unreachable": 33
+      "consecutive_unreachable": 34
     },
     {
       "url": "https://howuku.com",
@@ -261,7 +270,7 @@
       "detail": "GET ENOTFOUND",
       "terminal": false,
       "last_reachable": "2026-11-04",
-      "consecutive_unreachable": 40
+      "consecutive_unreachable": 41
     },
     {
       "url": "https://langtrace.ai",
@@ -271,6 +280,15 @@
       "terminal": false,
       "last_reachable": "2026-05-07",
       "consecutive_unreachable": 94
+    },
+    {
+      "url": "https://libraries.io/",
+      "checked": "2026-12-16",
+      "outcome": "unknown",
+      "detail": "GET 403",
+      "terminal": false,
+      "last_reachable": "2026-12-16",
+      "consecutive_unreachable": 0
     },
     {
       "url": "https://localit.io",
@@ -315,16 +333,7 @@
       "detail": "GET ENOTFOUND",
       "terminal": false,
       "last_reachable": "2026-04-13",
-      "consecutive_unreachable": 64
-    },
-    {
-      "url": "https://mybinder.org/",
-      "checked": "2026-12-16",
-      "outcome": "unknown",
-      "detail": "GET 403",
-      "terminal": false,
-      "last_reachable": "2026-12-14",
-      "consecutive_unreachable": 0
+      "consecutive_unreachable": 65
     },
     {
       "url": "https://namae.dev/",
@@ -333,6 +342,15 @@
       "detail": "GET 429",
       "terminal": false,
       "last_reachable": "2026-04-23",
+      "consecutive_unreachable": 0
+    },
+    {
+      "url": "https://nappy.co/",
+      "checked": "2026-12-16",
+      "outcome": "unknown",
+      "detail": "GET 403",
+      "terminal": false,
+      "last_reachable": "2026-12-16",
       "consecutive_unreachable": 0
     },
     {
@@ -365,8 +383,8 @@
     {
       "url": "https://nspolygon.com",
       "checked": "2026-12-16",
-      "outcome": "unreachable",
-      "detail": "GET ENOTFOUND",
+      "outcome": "unknown",
+      "detail": "GET EAI_AGAIN",
       "terminal": false,
       "last_reachable": "2026-05-31",
       "consecutive_unreachable": 6
@@ -424,7 +442,7 @@
       "detail": "GET 404",
       "terminal": false,
       "last_reachable": "2026-10-26",
-      "consecutive_unreachable": 49
+      "consecutive_unreachable": 50
     },
     {
       "url": "https://postmarkapp.com/partner-program",
@@ -433,7 +451,7 @@
       "detail": "GET 404",
       "terminal": false,
       "last_reachable": "2026-10-08",
-      "consecutive_unreachable": 67
+      "consecutive_unreachable": 68
     },
     {
       "url": "https://proxysentry.io/",
@@ -442,7 +460,7 @@
       "detail": "GET ENOTFOUND",
       "terminal": false,
       "last_reachable": "2026-09-15",
-      "consecutive_unreachable": 51
+      "consecutive_unreachable": 52
     },
     {
       "url": "https://requestbin.com",
@@ -469,7 +487,7 @@
       "detail": "GET ENOTFOUND",
       "terminal": false,
       "last_reachable": "2026-04-24",
-      "consecutive_unreachable": 111
+      "consecutive_unreachable": 112
     },
     {
       "url": "https://segment.com/docs/guides/usage-and-billing/discounts-for-startups-npos/",
@@ -515,7 +533,16 @@
       "detail": "GET 410",
       "terminal": true,
       "last_reachable": "2026-05-23",
-      "consecutive_unreachable": 111
+      "consecutive_unreachable": 112
+    },
+    {
+      "url": "https://stoplight.io/pricing",
+      "checked": "2026-12-16",
+      "outcome": "unknown",
+      "detail": "GET 403",
+      "terminal": false,
+      "last_reachable": "2026-12-16",
+      "consecutive_unreachable": 0
     },
     {
       "url": "https://strale.io",
@@ -525,6 +552,15 @@
       "terminal": false,
       "last_reachable": "2026-04-14",
       "consecutive_unreachable": 43
+    },
+    {
+      "url": "https://substack.com",
+      "checked": "2026-12-16",
+      "outcome": "unknown",
+      "detail": "GET 403",
+      "terminal": false,
+      "last_reachable": "2026-12-16",
+      "consecutive_unreachable": 0
     },
     {
       "url": "https://support.bolt.new/external-resources/referral-program",
@@ -570,7 +606,7 @@
       "detail": "GET ENOTFOUND",
       "terminal": false,
       "last_reachable": "2026-07-12",
-      "consecutive_unreachable": 111
+      "consecutive_unreachable": 112
     },
     {
       "url": "https://wdrfree.com/free-svg",
@@ -588,7 +624,7 @@
       "detail": "GET ENOTFOUND",
       "terminal": false,
       "last_reachable": "2026-09-28",
-      "consecutive_unreachable": 76
+      "consecutive_unreachable": 77
     },
     {
       "url": "https://wso2.com/asgardeo",
@@ -624,7 +660,7 @@
       "detail": "GET ENOTFOUND",
       "terminal": false,
       "last_reachable": "2026-07-08",
-      "consecutive_unreachable": 111
+      "consecutive_unreachable": 112
     },
     {
       "url": "https://www.blender.org",
@@ -768,7 +804,7 @@
       "detail": "GET 404",
       "terminal": false,
       "last_reachable": "2026-10-08",
-      "consecutive_unreachable": 67
+      "consecutive_unreachable": 68
     },
     {
       "url": "https://www.namecheap.com/affiliates/",
@@ -816,15 +852,6 @@
       "consecutive_unreachable": 0
     },
     {
-      "url": "https://www.scrumfast.com",
-      "checked": "2026-12-16",
-      "outcome": "unknown",
-      "detail": "GET UND_ERR_CONNECT_TIMEOUT",
-      "terminal": false,
-      "last_reachable": "2026-12-14",
-      "consecutive_unreachable": 0
-    },
-    {
       "url": "https://www.software.com/code-time",
       "checked": "2026-09-12",
       "outcome": "unreachable",
@@ -849,7 +876,7 @@
       "detail": "GET ENOTFOUND",
       "terminal": false,
       "last_reachable": "2026-10-28",
-      "consecutive_unreachable": 47
+      "consecutive_unreachable": 48
     },
     {
       "url": "https://www.toggled.dev/pricing",
@@ -858,7 +885,7 @@
       "detail": "GET ENOTFOUND",
       "terminal": false,
       "last_reachable": "2026-11-21",
-      "consecutive_unreachable": 23
+      "consecutive_unreachable": 24
     },
     {
       "url": "https://www.tryabby.com",
