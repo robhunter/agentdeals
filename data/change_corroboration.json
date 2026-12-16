@@ -1,36 +1,14 @@
 {
   "held": [
     {
-      "vendor": "Amazon CloudFront",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "The page now shows flat-rate plans with different allowances: Free plan is $0/month with 1M requests, 100GB data transfer, and 5GB S3 storage. Pro is $15/month with 10M requests, 50TB data transfer, and 50GB S3 storage.",
-      "previous_state": "1 TB of data transfer out to the internet per month, 10,000,000 HTTP or HTTPS Requests per month, 2,000,000 CloudFront Function invocations per month, 2,000,000 CloudFront KeyValueStore reads per month, and free SSL certificates, always free under pay-as-you-go pricing. The flat-rate Free plan is $0/month per distribution. It includes 1 million requests, 100 GB of data transfer, and 5 GB of S3 storage a month, with no overage charges. An AWS account can have up to 3 Free plans. Pay-as-you-go data transfer in the USA is $0.085 per GB after the first TB. The flat-rate Pro plan is $15/month.",
-      "current_state": "Flat-rate plans: Free $0/month per distribution with 1M requests, 100GB data transfer, 5GB S3 storage, no overage charges; Pro $15/month with 10M requests, 50TB data transfer, 50GB S3 storage; Business $200/month with 125M requests, 50TB data transfer, 1TB S3 storage; Premium $1,000/month with 500M requests (configurable up to 6B), 50TB data transfer (configurable up to 600TB), 5TB S3 storage.",
-      "source_url": "https://aws.amazon.com/cloudfront/pricing/",
-      "category": "CDN",
-      "first_read_date": "2026-12-16"
-    },
-    {
-      "vendor": "Cloudflare for Startups",
-      "change_type": "restriction",
-      "impact": "medium",
-      "summary": "The page says Workers AI is not covered by credits effective Dec 1 for all incoming startups. Existing startups retain coverage until Dec 1. The page also adds Planetscale caps ($2,500 Tier 3, $10,000 Tier 2, $50,000 Tier 1) and lists R2 cap as up to $10,000, and states Tier 3 has no minimum funding requirement.",
-      "previous_state": "Credits for one year or until used up, in three tiers: Tier 3 gives $10K to bootstrapped or self-funded startups with under $1M raised; Tier 2 ($100K) and Tier 1 ($350K) are for startups funded by an affiliated partner, Tier 1 with $5M+ raised. Credits cover usage-based services such as Workers and R2. R2 is capped at $2,500 for Tier 3, $5,000 for Tier 2 and $10,000 for Tier 1. Since December 1, 2026, Workers AI is not covered by credits for any startup. Previously, existing startups had coverage up to $2,500 for Tier 3, $10,000 for Tier 2, and $50,000 for Tier 1. AI Gateway and domain registration and renewal on Cloudflare Registrar are not covered by credits. Core security and networking features are free at every tier.",
-      "current_state": "Tier 3 gives $10k in credits with no minimum funding required for bootstrapped or self-funded startups under $1M raised. R2 is covered up to a $2,500 cap for Tier 3, $5,000 for Tier 2, and $10,000 for Tier 1. Planetscale is covered up to a $2,500 cap for Tier 3, $10,000 for Tier 2, and $50,000 for Tier 1. Workers AI is not covered by credits effective Dec 1 for all incoming startups; for existing startups until Dec 1, Workers AI is covered up to a $2,500 cap for Tier 3, $10,000 for Tier 2, and $50,000 for Tier 1. AI Gateway and Registrar domain registration and renewal are not covered by credits. Core security and networking features are included at no cost regardless of tier.",
-      "source_url": "https://www.cloudflare.com/startups/",
-      "category": "Startup Perks",
-      "first_read_date": "2026-12-16"
-    },
-    {
-      "vendor": "coderabbit.ai",
+      "vendor": "file.io",
       "change_type": "limits_reduced",
       "impact": "medium",
-      "summary": "The Free plan's review limits have changed: previously 3 code reviews per hour per developer via the VS Code extension and CLI. The current page shows Free now has 1 PR review per hour (summary only), 3 IDE reviews per hour, and 3 CLI reviews per hour, with a 150 files/review limit and no chat. The page also no longer lists the specific paid prices ($24/$30 Essentials, $48/$60 Team) from previously, instead describing usage-based pricing in Carrots.",
-      "previous_state": "AI code review for GitHub, GitLab, Azure DevOps and Bitbucket. The Free plan includes unlimited public and private repositories, PR summarization, and 3 code reviews per hour each per developer through the VS Code extension and the CLI. Public open-source repositories get free Team features. New organizations start with a 14-day Advanced trial. Organizations that do not subscribe revert to Free. Essentials is $24 billed annually or $30 monthly, with 5 PR reviews per developer per hour. Team is $48 or $60, with 8.",
-      "current_state": "Free includes unlimited public and private repositories, PR summaries, and reviews in the VS Code extension and CLI. Rate limits for Free are 1 PR review per developer per hour (summary only), 3 IDE reviews per hour, 3 CLI reviews per hour, 150 files per review, and N/A chat. Eligible new cloud organizations can try Advanced free for 14 days.",
-      "source_url": "https://docs.coderabbit.ai/management/plans",
-      "category": "Code Quality",
+      "summary": "Previously info says file.io's free tier allows up to 10 GB per transfer. The current page states the no-account free limit is 4 GB per transfer. The page also confirms the old file.io API was retired and points to the LimeWire MCP server, and describes a free LimeWire account with 20 GB per transfer, 7-day links, 40 GB storage, and 20 downloads per file per day.",
+      "previous_state": "file.io is free with no account: you can upload up to 20 files a day, up to 10 GB per transfer, and get a link to share. Files are deleted 3 days after upload, whether or not anyone downloaded them, and each file can be downloaded up to 10 times a day. A free LimeWire account keeps links for 7 days and gives up to 20 GB per transfer, 40 GB of storage and up to 20 downloads per file a day. file.io's own API has been retired; for uploads from an AI agent or an automation, file.io points to the LimeWire MCP server.",
+      "current_state": "Without an account, file.io allows uploads up to 20 files a day and up to 4 GB per transfer; links expire after 3 days and files are removed from storage within about a week; each file can be downloaded up to 10 times a day. A free LimeWire account raises this to 20 GB per transfer and 7-day links, with 40 GB of storage and up to 20 downloads per file a day. The old file.io API was retired in 2025; uploads from scripts or AI agents should use the LimeWire MCP server.",
+      "source_url": "https://www.file.io",
+      "category": "Storage",
       "first_read_date": "2026-12-16"
     },
     {
@@ -45,36 +23,25 @@
       "first_read_date": "2026-12-15"
     },
     {
-      "vendor": "Google Antigravity",
-      "change_type": "pricing_restructured",
+      "vendor": "Roboflow",
+      "change_type": "restriction",
       "impact": "medium",
-      "summary": "The current page still shows a $0/month Individual plan with Gemini 4 Hydrogen as its only model. The broader model lineup and paid tiers have been restructured: Google AI Pro now lists Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator, Claude Sonnet 5.5 (thinking), and Claude Opus 5.5 (thinking). Google AI Ultra lists Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator, Claude Sonnet 5.5 (thinking), and Claude Opus 5.5 (thinking). The page also introduces new Team Standard ($20/seat/mo annual, $25 monthly), Team Premium ($100/seat/mo annual, $125 monthly), Pay-as-you-go, and Gemini Enterprise ($30/seat/mo annual) plans, and a new 'Gemini 4 Neon and Orchestrator' announcement.",
-      "previous_state": "Agentic development platform by Google, generally available: a desktop app to manage multiple local agents in parallel, an agentic IDE, a CLI and an SDK, for macOS, Windows and Linux. Its agents can open and drive a local Chrome browser. The individual plan is $0/month. It includes a baseline agent quota refreshed weekly and unlimited Tab completions. The $0 plan includes Gemini 4 Hydrogen as its default model. On November 30, 2026, Google removed Gemini 3.8 Flash, Claude Sonnet 4.6, Claude Opus 4.6 and GPT-OSS-120b from the $0 plan. Gemini 4 Hydrogen is now its only model. Google AI Pro ($19.99/month) adds \"More rate limits\" and Google AI Ultra (from $99.99/month) \"Even more rate limits\", each with a \"Flexible AI credit pool\", and organizations can use it through Google Cloud. Announced November 2025.",
-      "current_state": "The Individual plan is still $0/month and includes access across the Antigravity app, CLI, IDE extensions, and Python SDK; parallel background agents, subagents, browser use, and scheduled tasks; a baseline agent quota refreshed weekly; and Gemini 4 Hydrogen as its only listed model.",
-      "source_url": "https://antigravity.google/pricing",
-      "category": "AI Coding",
+      "summary": "The current page confirms a Free Tier exists with 10 credits/month, unlimited admin seats, model weights download, and private projects. The page also notes the Free Tier replaced the Public plan and that new projects start public on Universe (must uncheck Published to keep private).",
+      "previous_state": "Computer vision platform for labeling, training and deploying models. On September 18, 2026 Roboflow announced a free tier for its Core plan: 10 credits that refresh every month, private projects and models, and model weight download. More credits can be bought. Credits pay for storage, labeling, training and cloud deployment; running models on your own hardware with Roboflow Inference uses none. Core's data licensing and model training setting is on by default, including for private projects; a workspace can turn it off. Public plan workspaces are moving to the Core free tier.",
+      "current_state": "The Free Tier replaced the Public plan, costs nothing, needs no credit card, includes 10 credits a month, unlimited admin seats, and model weights download. It can have private projects, but new projects start public on Universe, so uncheck \"Published\" when creating a project to keep it private. On the Free Tier and Core, Workspace admins can switch \"Data Licensing and Model Training\" on or off; the setting starts on for Workspaces created on or after December 11, 2026, and for older Workspaces it stays off until an admin turns it on.",
+      "source_url": "https://docs.roboflow.com/platform/billing-and-plans/plans",
+      "category": "AI / ML",
       "first_read_date": "2026-12-16"
     },
     {
-      "vendor": "JetBrains AI",
-      "change_type": "product_deprecated",
+      "vendor": "Screenshot Scout",
+      "change_type": "limits_reduced",
       "impact": "medium",
-      "summary": "The page confirms AI Free is free with 3 AI credits per 30 days.",
-      "previous_state": "AI Assistant and the Junie coding agent in JetBrains IDEs, from JetBrains. Junie Lite is free on every JetBrains account with no card, available in JetBrains Air and Junie CLI, not in AI Assistant. Junie Lite has no published quota, is virtually unlimited for normal use, and its requests stop at the model's capacity limit. AI Free is $0 with 3 AI credits per 30 days and cannot buy more. Each AI credit is $1. AI Pro is $10 with 10 AI credits per 30 days, AI Ultimate $30 with 35 for individuals; $20 with 20, $60 with 70 per user for organizations. Junie can use your own provider API key at the provider's rate.",
-      "current_state": "The page lists AI Free as a free license tier with 3 AI credits per 30-days, available in most JetBrains IDEs starting from version 2025.1, though not available in Android Studio, Community Editions of PyCharm and IntelliJ IDEA, or PyCharm Unified when used for free. AI Pro is $10 USD with 10 AI credits per 30-days for individuals and $20 USD with 20 AI credits per 30-days for organizations. AI Ultimate is $30 USD with 35 AI credits per 30-days for individuals and $60 USD with 70 AI credits per 30-days for organizations. AI Enterprise is $60 USD with a quota on par with AI Ultimate or higher. AI Trial is free with 10 AI credits per trial period for individuals and 20 for organizations. Each AI credit equals $1 USD. The page does not mention Junie or Junie Lite.",
-      "source_url": "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html",
-      "category": "AI Coding",
-      "first_read_date": "2026-12-16"
-    },
-    {
-      "vendor": "Storyblok",
-      "change_type": "pricing_restructured",
-      "impact": "low",
-      "summary": "Starter plan now lists 1 seat (up to 2) and 25k AI credits. The page also shows a new 45-day free trial of Growth Plus and restructured paid tiers (Growth, Growth Plus, Premium, Elite).",
-      "previous_state": "Headless CMS with visual editor for developers and marketers — Starter plan is free and includes 1 space, 1 user seat (with an additional seat available for $15/month), 100GB traffic/month, 100k API requests/month, 2 locales, 25k AI credits, 200 components, 20,000 stories, 2,000 assets, 1 day content versioning retention, 500MB max asset size, and 3 webhooks.",
-      "current_state": "Starter is Free (monthly and annually) and includes 1 space, 1 seat (up to 2), 100GB traffic, 100k API requests, 2 locales, 25k AI credits, 200 components, 20,000 stories, 2,000 assets, 1 day content versioning retention, 500MB max asset size, and 3 webhooks.",
-      "source_url": "https://www.storyblok.com/pricing",
-      "category": "Headless CMS",
+      "summary": "The free plan's monthly screenshot limit has been reduced from 200 to 100 screenshots per month.",
+      "previous_state": "Screenshot API for developers. Clean, production-ready screenshots from any URL in one request. Free plan includes 200 screenshots per month, forever.",
+      "current_state": "Free plan includes 100 screenshots per month, 20 requests per minute, and is described as free forever for testing and hobby use.",
+      "source_url": "https://screenshotscout.com/",
+      "category": "Web Scraping",
       "first_read_date": "2026-12-16"
     },
     {
@@ -4450,6 +4417,78 @@
       "first_read_date": "2026-12-15",
       "outcome": "contradicted",
       "detail": "a reading on 2026-12-16 read a change the gate refused as confirmed_unchanged",
+      "resolved_date": "2026-12-16"
+    },
+    {
+      "vendor": "Amazon CloudFront",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The page now shows flat-rate plans with different allowances: Free plan is $0/month with 1M requests, 100GB data transfer, and 5GB S3 storage. Pro is $15/month with 10M requests, 50TB data transfer, and 50GB S3 storage.",
+      "previous_state": "1 TB of data transfer out to the internet per month, 10,000,000 HTTP or HTTPS Requests per month, 2,000,000 CloudFront Function invocations per month, 2,000,000 CloudFront KeyValueStore reads per month, and free SSL certificates, always free under pay-as-you-go pricing. The flat-rate Free plan is $0/month per distribution. It includes 1 million requests, 100 GB of data transfer, and 5 GB of S3 storage a month, with no overage charges. An AWS account can have up to 3 Free plans. Pay-as-you-go data transfer in the USA is $0.085 per GB after the first TB. The flat-rate Pro plan is $15/month.",
+      "source_url": "https://aws.amazon.com/cloudfront/pricing/",
+      "first_read_date": "2026-12-16",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-16 read it as pricing_restructured too",
+      "resolved_date": "2026-12-16"
+    },
+    {
+      "vendor": "Cloudflare for Startups",
+      "change_type": "restriction",
+      "impact": "medium",
+      "summary": "The page says Workers AI is not covered by credits effective Dec 1 for all incoming startups. Existing startups retain coverage until Dec 1. The page also adds Planetscale caps ($2,500 Tier 3, $10,000 Tier 2, $50,000 Tier 1) and lists R2 cap as up to $10,000, and states Tier 3 has no minimum funding requirement.",
+      "previous_state": "Credits for one year or until used up, in three tiers: Tier 3 gives $10K to bootstrapped or self-funded startups with under $1M raised; Tier 2 ($100K) and Tier 1 ($350K) are for startups funded by an affiliated partner, Tier 1 with $5M+ raised. Credits cover usage-based services such as Workers and R2. R2 is capped at $2,500 for Tier 3, $5,000 for Tier 2 and $10,000 for Tier 1. Since December 1, 2026, Workers AI is not covered by credits for any startup. Previously, existing startups had coverage up to $2,500 for Tier 3, $10,000 for Tier 2, and $50,000 for Tier 1. AI Gateway and domain registration and renewal on Cloudflare Registrar are not covered by credits. Core security and networking features are free at every tier.",
+      "source_url": "https://www.cloudflare.com/startups/",
+      "first_read_date": "2026-12-16",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-16 read a change the gate refused as states_no_difference",
+      "resolved_date": "2026-12-16"
+    },
+    {
+      "vendor": "coderabbit.ai",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "The Free plan's review limits have changed: previously 3 code reviews per hour per developer via the VS Code extension and CLI. The current page shows Free now has 1 PR review per hour (summary only), 3 IDE reviews per hour, and 3 CLI reviews per hour, with a 150 files/review limit and no chat. The page also no longer lists the specific paid prices ($24/$30 Essentials, $48/$60 Team) from previously, instead describing usage-based pricing in Carrots.",
+      "previous_state": "AI code review for GitHub, GitLab, Azure DevOps and Bitbucket. The Free plan includes unlimited public and private repositories, PR summarization, and 3 code reviews per hour each per developer through the VS Code extension and the CLI. Public open-source repositories get free Team features. New organizations start with a 14-day Advanced trial. Organizations that do not subscribe revert to Free. Essentials is $24 billed annually or $30 monthly, with 5 PR reviews per developer per hour. Team is $48 or $60, with 8.",
+      "source_url": "https://docs.coderabbit.ai/management/plans",
+      "first_read_date": "2026-12-16",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-16 read it as pricing_restructured",
+      "resolved_date": "2026-12-16"
+    },
+    {
+      "vendor": "Google Antigravity",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The current page still shows a $0/month Individual plan with Gemini 4 Hydrogen as its only model. The broader model lineup and paid tiers have been restructured: Google AI Pro now lists Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator, Claude Sonnet 5.5 (thinking), and Claude Opus 5.5 (thinking). Google AI Ultra lists Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen, Orchestrator, Claude Sonnet 5.5 (thinking), and Claude Opus 5.5 (thinking). The page also introduces new Team Standard ($20/seat/mo annual, $25 monthly), Team Premium ($100/seat/mo annual, $125 monthly), Pay-as-you-go, and Gemini Enterprise ($30/seat/mo annual) plans, and a new 'Gemini 4 Neon and Orchestrator' announcement.",
+      "previous_state": "Agentic development platform by Google, generally available: a desktop app to manage multiple local agents in parallel, an agentic IDE, a CLI and an SDK, for macOS, Windows and Linux. Its agents can open and drive a local Chrome browser. The individual plan is $0/month. It includes a baseline agent quota refreshed weekly and unlimited Tab completions. The $0 plan includes Gemini 4 Hydrogen as its default model. On November 30, 2026, Google removed Gemini 3.8 Flash, Claude Sonnet 4.6, Claude Opus 4.6 and GPT-OSS-120b from the $0 plan. Gemini 4 Hydrogen is now its only model. Google AI Pro ($19.99/month) adds \"More rate limits\" and Google AI Ultra (from $99.99/month) \"Even more rate limits\", each with a \"Flexible AI credit pool\", and organizations can use it through Google Cloud. Announced November 2025.",
+      "source_url": "https://antigravity.google/pricing",
+      "first_read_date": "2026-12-16",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-16 read it as pricing_restructured too",
+      "resolved_date": "2026-12-16"
+    },
+    {
+      "vendor": "JetBrains AI",
+      "change_type": "product_deprecated",
+      "impact": "medium",
+      "summary": "The page confirms AI Free is free with 3 AI credits per 30 days.",
+      "previous_state": "AI Assistant and the Junie coding agent in JetBrains IDEs, from JetBrains. Junie Lite is free on every JetBrains account with no card, available in JetBrains Air and Junie CLI, not in AI Assistant. Junie Lite has no published quota, is virtually unlimited for normal use, and its requests stop at the model's capacity limit. AI Free is $0 with 3 AI credits per 30 days and cannot buy more. Each AI credit is $1. AI Pro is $10 with 10 AI credits per 30 days, AI Ultimate $30 with 35 for individuals; $20 with 20, $60 with 70 per user for organizations. Junie can use your own provider API key at the provider's rate.",
+      "source_url": "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html",
+      "first_read_date": "2026-12-16",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-16 read a change the gate refused as states_no_terms",
+      "resolved_date": "2026-12-16"
+    },
+    {
+      "vendor": "Storyblok",
+      "change_type": "pricing_restructured",
+      "impact": "low",
+      "summary": "Starter plan now lists 1 seat (up to 2) and 25k AI credits. The page also shows a new 45-day free trial of Growth Plus and restructured paid tiers (Growth, Growth Plus, Premium, Elite).",
+      "previous_state": "Headless CMS with visual editor for developers and marketers — Starter plan is free and includes 1 space, 1 user seat (with an additional seat available for $15/month), 100GB traffic/month, 100k API requests/month, 2 locales, 25k AI credits, 200 components, 20,000 stories, 2,000 assets, 1 day content versioning retention, 500MB max asset size, and 3 webhooks.",
+      "source_url": "https://www.storyblok.com/pricing",
+      "first_read_date": "2026-12-16",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-16 read the page as unchanged",
       "resolved_date": "2026-12-16"
     }
   ]

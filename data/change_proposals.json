@@ -797,6 +797,56 @@
           ]
         }
       ]
+    },
+    {
+      "proposal_id": "2026-12-16/amazon-cloudfront/pricing_restructured",
+      "proposed_on": "2026-12-16",
+      "vendor": "Amazon CloudFront",
+      "change_type": "pricing_restructured",
+      "date": "2026-12-16",
+      "date_source": "discovered",
+      "summary": "The page now presents flat-rate plans (Free $0/month, Pro $15/month, Business $200/month, Premium $1,000/month) with no overage charges, and the Free plan's included allowances differ from previously: the page lists 1M requests, 100GB data transfer, and 5GB S3 storage for the Free plan.",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "1 TB of data transfer out to the internet per month, 10,000,000 HTTP or HTTPS Requests per month, 2,000,000 CloudFront Function invocations per month, 2,000,000 CloudFront KeyValueStore reads per month, and free SSL certificates, always free under pay-as-you-go pricing. The flat-rate Free plan is $0/month per distribution. It includes 1 million requests, 100 GB of data transfer, and 5 GB of S3 storage a month, with no overage charges. An AWS account can have up to 3 Free plans. Pay-as-you-go data transfer in the USA is $0.085 per GB after the first TB. The flat-rate Pro plan is $15/month.",
+      "current_state": "The Free plan is $0/month per distribution with no overage charges and includes 1M requests, 100GB data transfer, and 5GB S3 storage per month. The Pro plan is $15/month, Business is $200/month, and Premium is $1,000/month, all with no overage charges.",
+      "impact": "medium",
+      "source_url": "https://aws.amazon.com/cloudfront/pricing/",
+      "category": "CDN",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-16",
+      "restatement": [
+        {
+          "url": "https://aws.amazon.com/cloudfront/pricing/",
+          "description": "The Free plan is $0/month per distribution with no overage charges and includes 1M requests, 100GB data transfer, and 5GB S3 storage per month. The Pro plan is $15/month, Business is $200/month, and Premium is $1,000/month, all with no overage charges."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-16/google-antigravity/pricing_restructured",
+      "proposed_on": "2026-12-16",
+      "vendor": "Google Antigravity",
+      "change_type": "pricing_restructured",
+      "date": "2026-12-16",
+      "date_source": "discovered",
+      "summary": "The current page still shows a $0/month Individual plan with baseline weekly agent quota and Gemini 4 Hydrogen as its only model.",
+      "tier": "Individual",
+      "tier_direction": "unchanged",
+      "previous_state": "Agentic development platform by Google, generally available: a desktop app to manage multiple local agents in parallel, an agentic IDE, a CLI and an SDK, for macOS, Windows and Linux. Its agents can open and drive a local Chrome browser. The individual plan is $0/month. It includes a baseline agent quota refreshed weekly and unlimited Tab completions. The $0 plan includes Gemini 4 Hydrogen as its default model. On November 30, 2026, Google removed Gemini 3.8 Flash, Claude Sonnet 4.6, Claude Opus 4.6 and GPT-OSS-120b from the $0 plan. Gemini 4 Hydrogen is now its only model. Google AI Pro ($19.99/month) adds \"More rate limits\" and Google AI Ultra (from $99.99/month) \"Even more rate limits\", each with a \"Flexible AI credit pool\", and organizations can use it through Google Cloud. Announced November 2025.",
+      "current_state": "The Individual plan is $0/month and includes access across the Antigravity app, CLI, IDE extensions, and Python SDK; parallel background agents, subagents, browser use, and scheduled tasks; baseline agent quota refreshed weekly; and Gemini 4 Hydrogen as its only model. Paid plans (Google AI Pro, Google AI Ultra, Team, Enterprise) now list Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen Orchestrator, Claude Sonnet 5.5 (thinking), and Claude Opus 5.5 (thinking).",
+      "impact": "medium",
+      "source_url": "https://antigravity.google/pricing",
+      "category": "AI Coding",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-16",
+      "restatement": [
+        {
+          "url": "https://antigravity.google/pricing",
+          "description": "Agentic development platform by Google, generally available — The Individual plan is $0/month and includes access across the Antigravity app, CLI, IDE extensions, and Python SDK; parallel background agents, subagents, browser use, and scheduled tasks; baseline agent quota refreshed weekly; and Gemini 4 Hydrogen as its only model. Paid plans (Google AI Pro, Google AI Ultra, Team, Enterprise) now list Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen Orchestrator, Claude Sonnet 5.5 (thinking), and Claude Opus 5.5 (thinking)."
+        }
+      ]
     }
   ],
   "dropped": [
