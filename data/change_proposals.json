@@ -690,6 +690,113 @@
           "description": "Free costs $0 per month and includes $5 of usage credits every month with no credit card required; services sleep after a few minutes without outbound traffic and wake on request; 1 project with up to 3 services, up to 1 vCPU and 0.5 GB RAM per service, 0.5 GB volume storage, and one-click Postgres, Redis, MySQL and MongoDB; the Free plan does not expire. Every new account also starts with a 30-day trial including a one-time $5 credit grant."
         }
       ]
+    },
+    {
+      "proposal_id": "2026-12-16/roboflow/record_corrected",
+      "proposed_on": "2026-12-16",
+      "vendor": "Roboflow",
+      "change_type": "record_corrected",
+      "date": "2026-12-11",
+      "date_source": "vendor_page",
+      "summary": "The current pricing page confirms a Free Tier with 10 credits a month, unlimited admin seats, model weights download, and private projects (new projects start public on Universe unless 'Published' is unchecked). The page states the Data Licensing and Model Training setting starts ON for Workspaces created on or after December 11, 2026, and for older Workspaces it stays OFF until an admin turns it on. The page also describes the Free Tier as replacing the Public plan, with Public/Research workspaces able to move to it, and notes the Free Tier does not include flex credits.",
+      "tier": "Free Tier",
+      "tier_direction": "unchanged",
+      "previous_state": "Computer vision platform for labeling, training and deploying models. On September 18, 2026 Roboflow announced a free tier for its Core plan: 10 credits that refresh every month, private projects and models, and model weight download. More credits can be bought. Credits pay for storage, labeling, training and cloud deployment; running models on your own hardware with Roboflow Inference uses none. Core's data licensing and model training setting is on by default, including for private projects; a workspace can turn it off. Public plan workspaces are moving to the Core free tier.",
+      "current_state": "The Free Tier replaced the Public plan. It costs nothing, needs no credit card, and includes 10 credits a month, unlimited admin seats, and model weights download. It can have private projects: new projects start public on Universe, so uncheck 'Published' when you create a project to keep it private. On the Free Tier and Core, Workspace admins can switch 'Data Licensing and Model Training' on or off; the setting starts on for Workspaces created on or after December 11, 2026, and for older Workspaces it stays off until an admin turns it on. The Free Tier doesn't include flex credits.",
+      "impact": "low",
+      "source_url": "https://docs.roboflow.com/platform/billing-and-plans/plans",
+      "category": "AI / ML",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-16",
+      "restatement": [
+        {
+          "url": "https://docs.roboflow.com/platform/billing-and-plans/plans",
+          "description": "Computer vision platform for labeling, training and deploying models — The Free Tier replaced the Public plan. It costs nothing, needs no credit card, and includes 10 credits a month, unlimited admin seats, and model weights download. It can have private projects: new projects start public on Universe, so uncheck 'Published' when you create a project to keep it private. On the Free Tier and Core, Workspace admins can switch 'Data Licensing and Model Training' on or off; the setting starts on for Workspaces created on or after December 11, 2026, and for older Workspaces it stays off until an admin turns it on. The Free Tier doesn't include flex credits."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-16/cronitor/rebranded",
+      "proposed_on": "2026-12-16",
+      "vendor": "Cronitor",
+      "change_type": "rebranded",
+      "date": "2026-12-16",
+      "date_source": "discovered",
+      "summary": "Cronitor's own page now redirects to monitor.io. The vendor has rebranded from Cronitor to Monitor.io, and the free tier's limits changed: the stored plan says 1 status page with 50 subscribers and 100,000 web analytics. The page now shows 1 status page with 50 subscribers but analytics events are free up to 100,000 and the Hacker plan's 1 user is still present. The free tier no longer includes analytics as a free feature (it's a paid add-on).",
+      "tier": "Hacker",
+      "tier_direction": "narrowed",
+      "previous_state": "Cron job and uptime monitoring — free Hacker plan: 5 monitors, 5-minute check frequency, email and chat alerts (Slack, Discord, Teams, webhooks), 1 status page with 50 subscribers, 1 user, 100,000 web analytics and error events. No SMS or on-call integrations. 12-month data retention is a Business feature.",
+      "current_state": "Hacker is $0 free forever with 5 monitors, 1 user, 5-minute check frequency, email and Slack alerts, and 1 basic status page with 50 subscribers. Analytics & error events are a paid add-on at $10/mo per 100,000 events. SMS and on-call alerts are not included.",
+      "impact": "medium",
+      "source_url": "https://cronitor.io/pricing",
+      "category": "Monitoring",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-16",
+      "restatement": [
+        {
+          "url": "https://cronitor.io/pricing",
+          "refused": "tier_is_not_one_we_record_as_free"
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-16/qase-io/limits_increased",
+      "proposed_on": "2026-12-16",
+      "vendor": "qase.io",
+      "change_type": "limits_increased",
+      "date": "2026-12-16",
+      "date_source": "discovered",
+      "summary": "Free plan storage changed from 500 MB to 512 MB. Free plan now includes MCP Server (listed as included) and Quality Supervisor (limited). Free plan no longer lists '4 full seats' explicitly but comparison table shows 'Up to 4' full seats. Free plan no longer lists '2 active test runs' as a limit but comparison table shows '2 active'. Teams pricing remains $35/user/month billed annually from 5 seats.",
+      "tier": "Free",
+      "tier_direction": "widened",
+      "previous_state": "Qase is a test management system for Dev and QA teams. The Free plan is $0 per user/month, free forever. It is for \"students, hobbyists, educators, and non-profits to learn the basics of a TMS.\" Free limits include up to 2 projects, 500 MB storage, 30-day test history, 5,000 API results a month, 4 full seats, 2 active test runs. Free does not include custom fields, test case review, integrations, webhooks, requirements traceability, dashboards, SSO or audit logs. Teams is $35 per user/month billed annually, from 5 seats.",
+      "current_state": "Free is $0/user/month, free forever, for students, hobbyists, educators, and non-profits. Includes up to 2 projects, 512 MB storage, 30-day test history, 5k/mo API results, MCP Server, up to 4 full seats, 2 active test runs, and Limited Quality Supervisor. Does not include custom fields, test case review, integrations, webhooks, requirements traceability, dashboards, SSO, or audit logs.",
+      "impact": "low",
+      "source_url": "https://qase.io/pricing",
+      "category": "Testing",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-16",
+      "restatement": [
+        {
+          "url": "https://qase.io/pricing",
+          "refused": "reading_drops_a_figure_our_source_check_found",
+          "figures": [
+            "$35"
+          ]
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-16/hasura/free_tier_removed",
+      "proposed_on": "2026-12-16",
+      "vendor": "Hasura",
+      "change_type": "free_tier_removed",
+      "date": "2026-12-16",
+      "date_source": "discovered",
+      "summary": "The stored 'Cloud Free' tier no longer exists. The pricing page now describes Hasura DDN with paid plans only: DDN Base starting at $5/active model/month and DDN Advanced starting at $30/active model/month. No free tier is listed.",
+      "tier": "Cloud Free",
+      "tier_direction": "narrowed",
+      "previous_state": "Instant GraphQL API engine over any database — Includes: Unlimited models, at any scale 1 supergraph developer Observability: 15-minute retention API GraphQL API (filtering, pagination, sorting, aggregations) Relay API Nested filtering Nested aggregations Nested pagination Nested sorting API versioning Field & entity level authorization Infrastructure API requests/month - No limit Concurrent API users - No limit Autoscaling Zero cold-start Global Edge network Intelligent geo routing DDoS protection Connectors Database connectors Code connectors API connectors DIY: build & connect your own connector Optional hosting for third-party & code connectors - $0.075/vCPU-hour, $0.0075/GiB-hour Console Supergraph explorer & registry Query plan & trace viewer CI/CD Breaking change detection Immutable builds & build URLs Local development Self-hosting with v3 graphql-engine Collaboration Schema registry & changelog",
+      "current_state": "Hasura DDN pricing lists DDN Base starting at $5/active model/month and DDN Advanced starting at $30/active model/month; no free tier is shown. DDN Base includes unlimited supergraph developers, 30-day observability retention, model and field usage metrics, schema registry and diff, and the listed API/infrastructure/connector/console/CI-CD/collaboration features. DDN Advanced adds federated collaboration, multi-team/multi-repo CI/CD, and team-based access controls.",
+      "impact": "high",
+      "source_url": "https://hasura.io/pricing",
+      "category": "Databases",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-16",
+      "restatement": [
+        {
+          "url": "https://hasura.io/pricing",
+          "refused": "reading_drops_a_figure_our_source_check_found",
+          "figures": [
+            "$0.075",
+            "$0.0075"
+          ]
+        }
+      ]
     }
   ],
   "dropped": [

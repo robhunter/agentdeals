@@ -401,6 +401,18 @@
     },
     {
       "vendor": "Amplitude",
+      "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-25 (confirmed_unchanged) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The Free plan's session replay retention is now 1 month (matching stored info), but the stored description says 'unlimited feature flags' and '1-year data access' — the page confirms unlimited feature flags and 1-year data access on Free. However, the stored description omits that Free now includes only 1 active experiment and 1 guide/survey, and Agent Analytics limits (5,000 monthly agent sessions, 14-day chat retention) are new. The key discrepancy: stored info says '10 saved charts' — page confirms 10 per org. Stored info says 'unlimited team members' — page confirms unlimited. The main change is that the Free plan now has explicit limits on experiments (1 active), guides & surveys (1), and Agent Analytics sessions (5,000/month, 14-day retention) that were not in the stored description, and the page shows Free includes AI Agents and MCP, Agent Analytics, and AI feedback records (2,000/month) which are new additions.",
+      "previous_state": "Product analytics — Free plan: 2M events a month, 10K session replays a month (1-month replay retention), unlimited feature flags, 1-year data access, 10 saved charts, unlimited team members. No credit card required.",
+      "current_state": "Free plan: 2M events/month forever, no credit card required. Includes AI Agents and MCP, Product Analytics, Agent Analytics (5,000 monthly agent sessions, 14-day chat retention), Cohort syncs (one time), 2,000 AI feedback records/month, 10K monthly session replays (1-month retention), 1 active experiment, 1 guide/survey, unlimited feature flags, 10 saved charts per org, 1 space, 1-year data access, unlimited team members.",
+      "source_url": "https://amplitude.com/pricing",
+      "category": "Analytics",
+      "refused_date": "2026-12-16"
+    },
+    {
+      "vendor": "Amplitude",
       "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
       "detail": "the reading of this page refused on 2026-09-18 (measures_the_opposite) stated the same figure, so the page showed these terms before the date this record gives",
@@ -1130,13 +1142,13 @@
       "vendor": "bitnami.com",
       "change_type": "pricing_restructured",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-09-18 (same_transition_graded_differently) claimed the same change, pricing_restructured, against the same stored description",
-      "summary": "The stored free tier described managing 1 AWS micro instance via prepared apps on IaaS; the current page describes a free development version of Bitnami Secure Images for non-production use only, with free images limited to the latest tag, and no mention of AWS micro instance management.",
+      "detail": "the reading of this vendor refused on 2026-11-22 (repeats_a_refused_claim) claimed the same change, pricing_restructured, against the same stored description",
+      "summary": "The stored free tier described managing 1 AWS micro instance via prepared IaaS apps. The current page no longer mentions any free IaaS/AWS micro instance management; instead it offers a free development version of Bitnami Secure Images (non-production use, latest tag only), and positions Bitnami Premium as a paid commercial upgrade.",
       "previous_state": "Deploy prepared apps on IaaS. Management of 1 AWS micro instance free",
-      "current_state": "Developers can access a portion of Bitnami Secure Images for non-production use cases; free images are only available in the latest tag, with a list on Dockerhub. Full catalog access requires purchasing Bitnami Secure Images.",
+      "current_state": "Developers can access a portion of Bitnami Secure Images for non-production use cases; free images are only available in the latest tag. Full catalog access requires purchasing Bitnami Secure Images, and Bitnami Premium is a commercial upgrade available via ArrowSphere Marketplace.",
       "source_url": "https://bitnami.com/",
       "category": "Server Management",
-      "refused_date": "2026-11-22"
+      "refused_date": "2026-12-16"
     },
     {
       "vendor": "bitnami.com",
@@ -2667,6 +2679,18 @@
     {
       "vendor": "CodeFactor",
       "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-25 (repeats_a_refused_claim) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "The free Community tier is now limited to 0 private repositories, whereas the stored description said 1 private repo was included.",
+      "previous_state": "Automated Code Review for Git. The free version includes unlimited users, public repositories, and one private repo.",
+      "current_state": "Community $0: 0 private repositories, Unlimited users, Unlimited public repos",
+      "source_url": "https://www.codefactor.io/pricing",
+      "category": "Code Quality",
+      "refused_date": "2026-12-16"
+    },
+    {
+      "vendor": "CodeFactor",
+      "change_type": "limits_reduced",
       "reason": "zero_allowance",
       "detail": "limits_reduced claimed on a state that grants zero of a resource — \"0 private repositories\". A vendor states a withdrawn allowance by dropping the row, not by publishing a zero, so a literal zero reads as a widget or plan configurator that had not populated when the page was fetched",
       "summary": "The free Community plan now lists 0 private repositories, whereas the stored deal info says the free version includes one private repo.",
@@ -2771,6 +2795,18 @@
       "source_url": "https://codspeed.io/pricing",
       "category": "Code Quality",
       "refused_date": "2026-11-25"
+    },
+    {
+      "vendor": "CodSpeed",
+      "change_type": "pricing_restructured",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-25 (dangling_reference) stated the same 4 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal info describes a 'Free forever for Open Source projects' tier, but the current pricing page no longer offers a free-forever open source tier. The free tier is now 'Hobby' at $0/month with $50 in free monthly credits, up to 5 active contributors, and only 3-month performance history. Open source projects now have a separate 'Open Source program' that provides free credits monthly with no contributor cap and unlimited history, but it requires applying and is limited to non-commercial projects under OSI-approved licenses.",
+      "previous_state": "Automate performance tracking in your CI pipelines. Catch performance regressions before deployment, thanks to precise and consistent metrics. Free forever for Open Source projects.",
+      "current_state": "Hobby is $0/month, free with no credit card required, for side projects and small teams, including $50 in free monthly credits (Macro Runner minutes and Performance Agent draw from credits; usage pauses when credits run out), up to 5 active contributors, 3-month performance history, performance checks on pull requests, CPU/walltime/memory instruments, agentic performance review, and proactive optimizations. A separate Open Source program offers free credits every month for non-commercial projects under OSI-approved licenses, with no contributor cap and unlimited history, requiring an application.",
+      "source_url": "https://codspeed.io/pricing",
+      "category": "Code Quality",
+      "refused_date": "2026-12-16"
     },
     {
       "vendor": "Cohere",
@@ -3288,6 +3324,18 @@
       "source_url": "https://cube.dev/pricing",
       "category": "Notebooks & Data Science",
       "refused_date": "2026-11-03"
+    },
+    {
+      "vendor": "Cube",
+      "change_type": "limits_reduced",
+      "reason": "unquantified_limit",
+      "detail": "limits_reduced claimed, but the current state names no quantity for anything the stored state measured (1,000 query)",
+      "summary": "The stored description says Cube Cloud's free tier is limited to 1,000 queries per day. The pricing page now shows a Free plan with a daily compute request limit of 1,000, but it also lists a separate 'Workbooks' limit of 'Up to 5' for Free, which the stored description did not mention.",
+      "previous_state": "Cube helps data engineers and application developers access data from modern data stores, organize it into consistent definitions, and deliver it to every application. The fastest way to use Cube is with Cube Cloud, which has a free tier limited to 1,000 queries per day.",
+      "current_state": "Free plan is free forever for hobbyists; features include connecting any data source, modeling in semantic layer IDE, exploring data in workbooks, publishing workbooks as dashboards, semantic model agent, workbooks and dashboards agent, analytics chat, and MCP server for AI agents. The comparison table lists Workbooks as 'Up to 5' and Compute Request limit daily as 1,000 for Free.",
+      "source_url": "https://cube.dev/pricing",
+      "category": "Notebooks & Data Science",
+      "refused_date": "2026-12-16"
     },
     {
       "vendor": "Currencyapi",
@@ -6358,6 +6406,18 @@
       "collided_with": "HeroUI|new_tier|2026-08-28|https://heroui.com/"
     },
     {
+      "vendor": "Hetzner Inference API",
+      "change_type": "pricing_model_change",
+      "reason": "dangling_reference",
+      "detail": "the summary now opens on a reference to a clause that was dropped, so the sentence that travels alone has no subject",
+      "summary": "The stored deal info describes the Inference API as free of charge while it is an experiment ending December 8, 2026, with per-key limits of 4M input tokens, 100k output tokens and 10 requests per minute. The current page no longer says the API is free or experimental, and instead describes token-based billing with separate input/output pricing, a cost calculator, and a billing model article. It also states different limits: up to 20 Inference Tokens per account and up to 100 requests per minute per model and Inference Token.",
+      "previous_state": "The Inference API provides access to open-weight models via an OpenAI-compatible REST API. It is free of charge while it is an experiment, and Hetzner says the experiment ends on December 8, 2026. The base URL is https://inference.hetzner.com/v1. Models listed on 2026-10-15, with the IDs Hetzner's docs give: Qwen/Qwen3.6-35B-A3B-FP8 and Qwen3.8-27B, each with a 262,144-token context and image input. Hetzner says the list will change while the API is experimental; GET /v1/models returns the current one. Limits per API key, per minute: 4M input tokens, 100k output tokens and 10 requests. Needs a Hetzner account; keys are created at experiments.hetzner.com. Hetzner says it does not store the content of requests or responses.",
+      "current_state": "The page describes the Hetzner Inference API as OpenAI & Anthropic-compatible and API-only, with prompt caching always active, Zero Data Retention, and token-based billing. It says billing varies by model, most models are charged based on tokens used, output and input are billed separately at different pricing, and pricing details are on hetzner.com/ai/inference-api. Limits are up to 20 Inference Tokens per account and up to 100 requests per minute per model and Inference Token.",
+      "source_url": "https://docs.hetzner.com/general/company-and-policy/experiments/inference/",
+      "category": "AI / ML",
+      "refused_date": "2026-12-16"
+    },
+    {
       "vendor": "Hetzner",
       "change_type": "pricing_restructured",
       "reason": "confirmed_unchanged",
@@ -6586,6 +6646,18 @@
       "source_url": "https://httpsms.com",
       "category": "Messaging",
       "refused_date": "2026-10-05"
+    },
+    {
+      "vendor": "HubSpot for Startups",
+      "change_type": "pricing_restructured",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-24 (states_no_terms) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "The page no longer states the two-band discount structure (90%/50%/25% for eligible startups, 30%/15% for others) or the eligibility criteria (4,000+ approved partners, Pitchbook/Crunchbase funding verification). It now only advertises '90% off Year 1' for Seed and Series A founders, with no mention of Year 2/Year 3 percentages or the 30%/15% band.",
+      "previous_state": "Two discount bands: startups meeting both conditions get 90% off in year one, then 50% off in year two and 25% off in year three. Startups meeting neither get 30% off in year one and 15% off in year two. Eligibility is checked against 4,000+ approved partners, or against funding verified through Pitchbook or Crunchbase.",
+      "current_state": "HubSpot for Startups gives Seed and Series A founders 90% off Year 1, discounts on AI credits as you grow, and agents priced on results, not seats.",
+      "source_url": "https://www.hubspot.com/startups",
+      "category": "Startup Perks",
+      "refused_date": "2026-12-16"
     },
     {
       "vendor": "HubSpot for Startups",
@@ -7496,15 +7568,15 @@
     },
     {
       "vendor": "Koyeb",
-      "change_type": "free_tier_removed",
+      "change_type": "pricing_restructured",
       "reason": "confirmed_unchanged",
-      "detail": "The stored description already stated no free plan for new users since Feb 2026, and the current page confirms a free tier *only* for Postgres, not the overall platform. The report's claim of a 'complete shift' is a restatement of the original information.",
-      "summary": "The Legacy Free tier is no longer available. The overall platform has moved to a paid model for new users. Previously no free plan for new users since February 2026. The current pricing page shows a complete shift away from a general free tier for the platform itself.",
+      "detail": "The report only restates the same terms in different words; the stored description already said the free Postgres instance is available at no extra charge, and the page still shows no free plan for new users.",
+      "summary": "The pricing page now lists a 'Free 5h' Postgres instance (0.25 vCPU, 1 GB RAM, 1GB storage, $0/hr, $0/mo) as a standalone instance type rather than a per-plan inclusion, and the page no longer states that every plan includes it. The page also no longer mentions the Legacy Free tier or the February 2026 change for new users.",
       "previous_state": "Serverless platform for web services, workers and Postgres databases. No free plan for new users since February 2026: new organizations must subscribe to Pro ($29 a month plus compute, with $10 of compute included) or a higher plan. Every plan can run one small Postgres instance (0.25 vCPU, 1 GB RAM, 1 GB storage, 5 hours of compute a month) at no extra charge. Organizations already on the Starter plan keep it.",
-      "current_state": "The Pro plan is $29/month + compute, including $10 of compute. Serverless Postgres has a free tier with 5 hours of compute, 0.25 vCPU, 1 GB RAM, and 1 GB storage.",
+      "current_state": "Serverless Postgres lists a 'Free 5h' instance type at $0/hr and $0/mo with 0.25 vCPU, 1 GB RAM, and 1GB storage; paid Postgres tiers (Small through 3XLarge) are billed per second with storage at $0.50/mo per GB. The plans section lists Pro at $29/mo +compute with $10 included compute, Scale at $299/mo +compute with $100 included compute, and Enterprise Custom +compute starting at $1000/mo. No free plan for new users is shown.",
       "source_url": "https://www.koyeb.com/pricing",
-      "category": "Databases",
-      "refused_date": "2026-10-25"
+      "category": "Cloud Hosting",
+      "refused_date": "2026-12-16"
     },
     {
       "vendor": "Koyeb",
@@ -15021,6 +15093,18 @@
     },
     {
       "vendor": "Weights & Biases",
+      "change_type": "pricing_restructured",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-25 (confirmed_unchanged) stated the same 7 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored plan says the Free tier is 5 GB/mo storage and 1 GB/mo Weave data ingestion, but the current page lists 5 GB/mo storage and 1 GB/mo Weave data ingestion for Free — however, the page now also shows Pro is limited to 10 model seats and 1.5 GB/mo Weave ingestion, and the Free tier is described as 5 model seats. The plan still exists, but the tier structure has been restructured and the product is now branded CoreWeave Forge.",
+      "previous_state": "ML experiment tracking, model registry, and LLM app tracing and evaluation (Weave). W&B's hosted service is now sold as CoreWeave Forge. Its Free plan is $0/mo and designed for personal development, with up to 5 model seats, 5 GB/mo of storage and 1 GB/mo of Weave data ingestion. Pro starts at $60/month with a 30-day free trial and is for teams with fewer than 50 employees. Self-managed W&B Server needs a license; W&B's docs offer a free trial license, and CoreWeave's pricing page lists no free self-hosted plan.",
+      "current_state": "Free is $0/mo for personal development, with up to 5 model seats, 5 GB/mo storage, and 1 GB/mo Weave data ingestion. Pro starts at $60/month with a 30-day free trial and is for teams with fewer than 50 employees.",
+      "source_url": "https://coreweave.com/forge-pricing",
+      "category": "AI / ML",
+      "refused_date": "2026-12-16"
+    },
+    {
+      "vendor": "Weights & Biases",
       "change_type": "restriction",
       "reason": "same_transition_graded_differently",
       "detail": "same vendor, source_url and previous_state as Weights & Biases|restriction|2026-09-03|https://wandb.ai/site/pricing/",
@@ -15133,13 +15217,13 @@
       "vendor": "wistia.com",
       "change_type": "pricing_restructured",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-03 (unquantified_limit) stated the same 4 figures, so the page showed these terms before the date this record gives",
-      "summary": "The Free plan's terms have changed: the stored description says 25 videos, but the current page lists 25 GB of storage, 1 user, 3,000+ lifetime credits, basic video analytics, and Wistia branding. The video-count limit is no longer stated; storage is now the limiting metric.",
+      "detail": "the reading of this page refused on 2026-11-25 (repeats_a_refused_reading) stated the same 4 figures, so the page showed these terms before the date this record gives",
+      "summary": "The Free plan no longer matches the stored description: it now offers 25 GB of storage, 1 user, 3,000+ lifetime credits, basic video analytics, and Wistia branding, rather than the stored '25 videos' limit.",
       "previous_state": "Video hosting with viewer analytics, HD video delivery, and marketing tools to help understand your visitors, 25 videos, and Wistia branded player",
-      "current_state": "Free $0/mo: 25 GB of storage, max 1 user, 3,000+ lifetime credits, basic video analytics, Wistia branding included, AI editing and motion graphics with Mochine.",
+      "current_state": "Free $0/mo: create, host, and share videos; 25 GB of storage max; 1 user only; 3,000+ lifetime credits; basic video analytics; Wistia branding included; AI editing and motion graphics with Mochine.",
       "source_url": "https://wistia.com/pricing",
       "category": "Video",
-      "refused_date": "2026-11-25"
+      "refused_date": "2026-12-16"
     },
     {
       "vendor": "wistia.com",
@@ -15176,6 +15260,18 @@
       "source_url": "https://workos.com/pricing",
       "category": "Auth",
       "refused_date": "2026-11-25"
+    },
+    {
+      "vendor": "WorkOS",
+      "change_type": "pricing_restructured",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-25 (repeats_a_refused_claim) stated the same 3 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored description says Audit Logs are free with paid options for log streaming and event retention, but the pricing page now lists Audit Logs with a $0/month base and explicitly prices Log streaming at $125/mo per SIEM connection and Event Retention at $99/mo per million events stored. The free tier for Audit Logs still exists, but the paid add-ons are now explicitly priced.",
+      "previous_state": "User Management is free for up to 1 million users. Single Sign-On starts at $125/connection. Directory Sync starts at $125/connection. Audit Logs are free with paid options for log streaming and event retention. Radar is free for the first 1,000 checks.",
+      "current_state": "Audit Logs: $0/month base; Log streaming $125/mo per SIEM connection; Event Retention $99/mo per million events stored.",
+      "source_url": "https://workos.com/pricing",
+      "category": "Auth",
+      "refused_date": "2026-12-16"
     },
     {
       "vendor": "Wraps",
