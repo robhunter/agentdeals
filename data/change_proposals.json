@@ -847,6 +847,89 @@
           "description": "Agentic development platform by Google, generally available — The Individual plan is $0/month and includes access across the Antigravity app, CLI, IDE extensions, and Python SDK; parallel background agents, subagents, browser use, and scheduled tasks; baseline agent quota refreshed weekly; and Gemini 4 Hydrogen as its only model. Paid plans (Google AI Pro, Google AI Ultra, Team, Enterprise) now list Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen Orchestrator, Claude Sonnet 5.5 (thinking), and Claude Opus 5.5 (thinking)."
         }
       ]
+    },
+    {
+      "proposal_id": "2026-12-17/zep/limits_increased",
+      "proposed_on": "2026-12-17",
+      "vendor": "Zep",
+      "change_type": "limits_increased",
+      "date": "2026-12-17",
+      "date_source": "discovered",
+      "summary": "The Free plan's limits have changed: the page now lists 5 projects and 5 Context MCP Server seats (previously 2 projects and 1 seat), and it no longer states the 5 requests/minute rate limit after credits run out. The page also no longer mentions the deprecated self-hosted Community Edition or Graphiti's Apache 2.0 license.",
+      "tier": "Free",
+      "tier_direction": "widened",
+      "previous_state": "Context and memory layer for AI agents: Zep gives an agent context from past conversations, user activity and changing preferences. The Free plan includes 10,000 credits a month, with no rollover or auto top-up. An Episode (a chat message, JSON payload or block of text) up to 350 bytes costs 1 credit; retrieval, storage and users cost none. Free allows 2 projects, 1 Memory MCP Server seat and 5 custom entity and edge types, with variable rate limits and lower-priority processing. When the credits run out, Episodes stop processing until the next billing cycle and the account's rate limit drops to 5 requests a minute. Flex, the first paid plan, is $125/month for 50,000 credits. The self-hosted Community Edition is deprecated; Graphiti, the framework under Zep, is open source (Apache 2.0).",
+      "current_state": "Free plan: 10,000 credits per month, no rollover or auto top-up; 5 projects, 5 Context MCP Server seats, 10 custom entity & edge types; variable rate limits depending on service-wide load; lower priority Episode processing; unlimited memories, retrieval & users; API logs (1 day); Agent Skills free until January 4, 2027.",
+      "impact": "medium",
+      "source_url": "https://www.getzep.com/pricing/",
+      "category": "AI / ML",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-17",
+      "restatement": [
+        {
+          "url": "https://www.getzep.com/pricing/",
+          "refused": "reading_drops_a_figure_our_source_check_found",
+          "figures": [
+            "$125",
+            "$ 125",
+            "50,000 credits per month"
+          ]
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-17/file-io/limits_reduced",
+      "proposed_on": "2026-12-17",
+      "vendor": "file.io",
+      "change_type": "limits_reduced",
+      "date": "2026-12-17",
+      "date_source": "discovered",
+      "summary": "Previously info says file.io's free tier allows up to 10 GB per transfer. The current page states the no-account free limit is 4 GB per transfer. The page also confirms the old API is retired and points to the LimeWire MCP server, and describes a free LimeWire account with 20 GB per transfer, 7-day links, 40 GB storage, and 20 downloads per file per day.",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "file.io is free with no account: you can upload up to 20 files a day, up to 10 GB per transfer, and get a link to share. Files are deleted 3 days after upload, whether or not anyone downloaded them, and each file can be downloaded up to 10 times a day. A free LimeWire account keeps links for 7 days and gives up to 20 GB per transfer, 40 GB of storage and up to 20 downloads per file a day. file.io's own API has been retired; for uploads from an AI agent or an automation, file.io points to the LimeWire MCP server.",
+      "current_state": "Without an account, a transfer can be up to 4 GB in total; the link works for 3 days and each file can be downloaded up to 10 times a day. A free LimeWire account raises that to 20 GB per transfer, 7-day links, 40 GB of storage, and up to 20 downloads per file a day. The old file.io API was retired in 2025; uploads from an AI agent or automation should use the LimeWire MCP server.",
+      "impact": "medium",
+      "source_url": "https://www.file.io",
+      "category": "Storage",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-17",
+      "restatement": [
+        {
+          "url": "https://www.file.io",
+          "refused": "reading_drops_a_figure_our_source_check_found",
+          "figures": [
+            "20 files a day"
+          ]
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-17/screenshot-scout/limits_reduced",
+      "proposed_on": "2026-12-17",
+      "vendor": "Screenshot Scout",
+      "change_type": "limits_reduced",
+      "date": "2026-12-17",
+      "date_source": "discovered",
+      "summary": "The free plan now includes 100 screenshots per month instead of 200, and the page states it is a 'free forever' plan with 100 screenshots every month.",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "Screenshot API for developers. Clean, production-ready screenshots from any URL in one request. Free plan includes 200 screenshots per month, forever.",
+      "current_state": "Free plan is $0/month for testing and hobby use, includes 100 screenshots per month, 20 requests per minute, PNG/JPEG/WebP/PDF and more, full page screenshots, blocking cookie banners/chat widgets/ads, caching, upload to S3-compatible storage, and choose IP location. The FAQ says it is a free forever pricing plan with 100 screenshots every month.",
+      "impact": "medium",
+      "source_url": "https://screenshotscout.com/",
+      "category": "Web Scraping",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-17",
+      "restatement": [
+        {
+          "url": "https://screenshotscout.com/",
+          "description": "Screenshot API for developers — Free plan is $0/month for testing and hobby use, includes 100 screenshots per month, 20 requests per minute, PNG/JPEG/WebP/PDF and more, full page screenshots, blocking cookie banners/chat widgets/ads, caching, upload to S3-compatible storage, and choose IP location. The FAQ says it is a free forever pricing plan with 100 screenshots every month."
+        }
+      ]
     }
   ],
   "dropped": [

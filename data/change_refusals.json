@@ -981,6 +981,18 @@
       "refused_date": "2026-11-27"
     },
     {
+      "vendor": "AWS",
+      "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-05 (confirmed_unchanged) stated the same 7 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored description says the always-free tier includes Lambda (1M invocations/mo), DynamoDB (25 GB), and CloudWatch, and that new accounts get $100 credit at sign-up plus up to $100 more via activities with a free plan for 6 months. The current page no longer lists Lambda or CloudWatch among the free offers and does not mention the 1M Lambda invocations or 25 GB DynamoDB allowances; it now describes up to $200 in credits ($100 immediately plus up to $100 more) over 6 months, with the account closing 6 months after opening or when credits run out, and lists DynamoDB among offers available on both plans without stating the 25 GB figure.",
+      "previous_state": "Always-free tier includes Lambda (1M invocations/mo), DynamoDB (25 GB), CloudWatch. New accounts get $100 credit at sign-up + up to $100 more via activities, free plan for 6 months",
+      "current_state": "New AWS Free Tier accounts get $100 in credits immediately and can earn up to $100 more, for up to $200 over 6 months on the Free plan; the account closes 6 months after opening or when credits run out, whichever comes first, and no charges are incurred unless converting to a Paid plan. The Free plan provides free usage of select services and access to over 90 services for up to 6 months, with 30+ AWS services always free within monthly usage limits on both Free and Paid plans. Featured offers available on both plans include Amazon EC2, Amazon S3, Amazon Aurora, Amazon RDS, Amazon DynamoDB, AWS Transform, Amazon Bedrock, and Amazon SageMaker AI; Amazon Bedrock AgentCore is Paid plan exclusive.",
+      "source_url": "https://aws.amazon.com/free/",
+      "category": "Cloud IaaS",
+      "refused_date": "2026-12-17"
+    },
+    {
       "vendor": "Axiom",
       "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
@@ -1137,6 +1149,18 @@
       "category": "Startup Perks",
       "refused_date": "2026-10-01",
       "collided_with": "Bench|limits_increased|2026-08-28|https://bench.co/integrations/stripe/"
+    },
+    {
+      "vendor": "Bitbucket Pipelines",
+      "change_type": "pricing_restructured",
+      "reason": "confirmed_unchanged",
+      "detail": "The stored description already stated 50 build minutes/month on the free tier; the report confirms this is unchanged and only adds extra plan details the stored description never claimed.",
+      "summary": "Bitbucket Pipelines's own page now redirects to atlassian.com. The free tier's included build minutes are still 50/month. The page also now lists Standard (2500 min) and Premium (3500 min) plans and additional minutes at $10/1000 min.",
+      "previous_state": "CI/CD built into Bitbucket — 50 build minutes/month, 1 GB Git LFS, 5 users on free plan",
+      "current_state": "Bitbucket Pipelines is included as part of your Bitbucket Cloud plan; Free includes 50 min/month, Standard includes 2500 min/month, Premium includes 3500 min/month, and additional minutes cost $10/month for 1000 min.",
+      "source_url": "https://bitbucket.org/product/features/pipelines",
+      "category": "CI/CD",
+      "refused_date": "2026-12-17"
     },
     {
       "vendor": "bitnami.com",
@@ -4783,6 +4807,18 @@
     },
     {
       "vendor": "Flutter Flow",
+      "change_type": "limits_reduced",
+      "reason": "confirmed_unchanged",
+      "detail": "The page still lists 2 projects, 1K+ templates, a visual builder, and no code/APK download on free; the AI allowance and integrations are restated or expanded, not a different term.",
+      "summary": "The free tier still exists but its stated limits differ: the page lists 2 projects and 1K+ templates, but no longer mentions the UI Builder with limited AI generation (5 lifetime requests) or the no code download/APK export restriction; instead it describes a 'free AI allowance' and the comparison table shows code download and APK download as 'Not included' on Free.",
+      "previous_state": "Build your Flutter App UI without writing a single line of code. Also has a Firebase integration. The free plan includes 2 projects, access to 1,000+ templates, and the UI Builder with limited AI generation (5 lifetime requests). No code download or APK export on free tier.",
+      "current_state": "Free plan is $0 a month and includes a free AI allowance, 2 projects, 1K+ prebuilt templates, the visual drag & drop builder, Firebase and Supabase integrations, up to 2 API endpoints, and web deployment with up to 2 free subdomains; code download and APK download are not included.",
+      "source_url": "https://flutterflow.io/pricing",
+      "category": "Cloud Hosting",
+      "refused_date": "2026-12-17"
+    },
+    {
+      "vendor": "Flutter Flow",
       "change_type": "pricing_restructured",
       "reason": "states_no_difference",
       "detail": "the summary states that the page agrees with what we hold, and names no figure the stored description did not already carry",
@@ -4792,6 +4828,18 @@
       "source_url": "https://flutterflow.io/pricing",
       "category": "Cloud Hosting",
       "refused_date": "2026-11-27"
+    },
+    {
+      "vendor": "Fly.io Sprites",
+      "change_type": "pricing_restructured",
+      "reason": "confirmed_unchanged",
+      "detail": "The page still describes the same $1 no-card 7-day credit and 3-Sprite Free plan; it simply omits the $30 card-required credit, which the stored description already framed as a separate optional path.",
+      "summary": "The current pricing page only mentions a $1 welcome credit for new Fly.io accounts (no card required, lasts 7 days). No $30 Sprites credit is mentioned anywhere on the page.",
+      "previous_state": "$30 Sprites credit for a new Fly.io Free plan organization once it adds a card, used before the Free plan's $5 of usage a month. Without a card, a new account gets a one-time $1 credit that lasts 7 days. The Free plan allows up to 3 Sprites. Sprites are persistent, hardware-isolated Linux VMs on Fly.io for AI agents, dev environments and untrusted code, with sign-in through a Fly.io account. Compute is billed only while a Sprite runs; it pauses after about 30 seconds idle, and a paused Sprite costs nothing beyond its storage. Rates are $0.0385 per CPU-hour, $0.021875 per GB-hour of memory, $0.000683 per GB-hour of hot storage while awake and $0.000027 per GB-hour of cold storage. There is no per-Sprite charge, and bandwidth is not metered. Each Sprite has up to 8 vCPUs and 100 GB of storage.",
+      "current_state": "Every new Fly.io account gets a $1 welcome credit, no credit card required. It works across Sprites, Machines and Managed Postgres, and lasts 7 days. Add a card whenever you're ready to keep going. The Free plan allows up to 3 Sprites.",
+      "source_url": "https://fly.io/sprites/",
+      "category": "Cloud Hosting",
+      "refused_date": "2026-12-17"
     },
     {
       "vendor": "Fly.io",
@@ -6987,6 +7035,18 @@
     {
       "vendor": "Ilograph",
       "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-27 (repeats_a_refused_claim) stated the same 3 figures, so the page showed these terms before the date this record gives",
+      "summary": "The free tier no longer includes private diagram viewers; private diagram viewers are now a Pro feature (20 viewers per diagram), and the free tier now specifies unlimited public diagrams, unlimited private diagrams, unlimited diagram size, built-in icons, and 14 days of diagram history.",
+      "previous_state": "interactive diagrams that allow users to see their infrastructure from multiple perspectives and levels of detail. Charts can be expressed in code. The free tier has unlimited private diagrams with up to 3 viewers.",
+      "current_state": "Ilograph Free is a cloud-based personal workspace with unlimited public diagrams, unlimited private diagrams, unlimited diagram size, built-in icons, and 14 days of diagram history for $0 per month. Private diagram viewers are listed under Ilograph Pro, which allows inviting others to view private diagrams with 20 viewers per diagram.",
+      "source_url": "https://www.ilograph.com/pricing.html",
+      "category": "Diagramming",
+      "refused_date": "2026-12-17"
+    },
+    {
+      "vendor": "Ilograph",
+      "change_type": "limits_reduced",
       "reason": "unquantified_limit",
       "detail": "limits_reduced claimed, but the current state names no quantity for anything the stored state measured (3 viewer)",
       "summary": "The free tier no longer includes private diagram viewers; private diagram viewers are now a Pro feature (20 viewers per diagram), while the free tier only offers unlimited private diagrams visible only to the user.",
@@ -8219,6 +8279,18 @@
       "source_url": "https://localxpose.io/pricing",
       "category": "Tunneling & Networking",
       "refused_date": "2026-11-04"
+    },
+    {
+      "vendor": "LocalXpose",
+      "change_type": "restriction",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-04 (measures_no_change) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "The Starter free plan no longer includes the interstitial warning page as a feature; the pricing page lists 'Interstitial warning page' as a limitation (prefixed with a minus sign) rather than a feature, and also lists 'Time limits' as a limitation. The stored description says the free plan has an interstitial warning page on public pageviews, which matches the limitation, but the stored description frames it as a feature. Additionally, the page does not mention 'No credit card required' for the free plan? Actually it does say 'No credit card required'. The key discrepancy: stored description says free plan includes 'interstitial warning page on public pageviews' as a feature, while page lists it as a limitation. Also page lists 'Time limits' as a limitation not mentioned in stored info.",
+      "previous_state": "Reverse proxy that exposes your localhost servers to the internet. Free Starter plan: 2 active HTTP/HTTPS tunnels, unique subdomains, SSL/TLS, interstitial warning page on public pageviews. No credit card required; TCP/TLS/UDP tunneling requires Pro.",
+      "current_state": "Starter is $0, no credit card required, includes 2 active HTTP/HTTPS tunnels, SSL/TLS encryption, unique subdomains, works on your machine; limitations include time limits and an interstitial warning page.",
+      "source_url": "https://localxpose.io/pricing",
+      "category": "Tunneling & Networking",
+      "refused_date": "2026-12-17"
     },
     {
       "vendor": "LocationIQ",
@@ -9696,6 +9768,18 @@
       "source_url": "https://www.userlike.com/en/blog/startup-deals",
       "category": "Logging",
       "refused_date": "2026-12-15"
+    },
+    {
+      "vendor": "nitropack.io",
+      "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-27 (repeats_a_refused_reading) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored deal describes a free tier with 5,000 pageviews/month, but the current pricing page shows the Free plan includes only 1,000/mo. pageviews and 1GB/mo. CDN bandwidth. The 5,000 pageviews/month figure now corresponds to the paid Starter plan ($8/mo. monthly, $7/mo. billed annually), not the free tier.",
+      "previous_state": "Accelerate your site's speed on autopilot with complete front-end optimization (caching, images and code optimization, CDN). Free for up to 5,000 pageviews/month",
+      "current_state": "Free plan is $0/mo. and includes 1 website, 1,000/mo. pageviews, 1GB/mo. CDN bandwidth, 1 team member, and no 24/7 live chat support. The Starter plan at $8.00/mo. (or $7.00/mo. billed annually) includes 8,000/mo. pageviews and 5GB/mo. CDN bandwidth.",
+      "source_url": "https://nitropack.io/pricing",
+      "category": "Storage",
+      "refused_date": "2026-12-17"
     },
     {
       "vendor": "nitropack.io",
@@ -11365,6 +11449,18 @@
       "source_url": "https://qrtracer.io/pricing",
       "category": "Storage",
       "refused_date": "2026-11-27"
+    },
+    {
+      "vendor": "QRtracer",
+      "change_type": "limits_increased",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-27 (repeats_a_refused_claim) stated the same 4 figures, so the page showed these terms before the date this record gives",
+      "summary": "The free tier now offers unlimited dynamic codes for a 30-day trial (previously described as up to 3 dynamic codes with 14 days of Analytics/QR Studio access).",
+      "previous_state": "New Free accounts can create up to 3 dynamic codes and get 14 days of Analytics and QR Studio access. After that, Pro is required to use those premium areas. Existing codes keep redirecting and scans continue to be recorded.",
+      "current_state": "Free €0: Unlimited dynamic codes for 30 days, edit existing destinations anytime, scan recording continues, Analytics + QR Studio for 30 days, upgrade after 30 days to create more.",
+      "source_url": "https://qrtracer.io/pricing",
+      "category": "Storage",
+      "refused_date": "2026-12-17"
     },
     {
       "vendor": "QRtracer",
@@ -13091,13 +13187,13 @@
       "vendor": "Squash Labs",
       "change_type": "product_deprecated",
       "reason": "no_price_signal",
-      "detail": "the page read carries no price signal — no amount, named tier or metered rate in 883 characters, so it states no terms to have changed",
-      "summary": "Squash is no longer operational and the service has been shut down.",
-      "previous_state": "Creates a VM for each branch and makes your app available from a unique URL. Free tier: 2 concurrent environments, 30 hours/month (15 hours at 2GB or 30 hours at 1GB VM), 1GB assets storage, 30GB cache.",
-      "current_state": "Squash is no longer operational.",
+      "detail": "the page read carries no price signal — no amount, named tier or metered rate in 11169 characters, so it states no terms to have changed",
+      "summary": "Squash.io was acquired by CodeWalkers and the Squash service is no longer operational; the domain now hosts CodeWalkers content, so the former free preview-environment offer with $40 credit no longer exists.",
+      "previous_state": "There is no free tier: squash.io no longer serves the product. Checked 2026-09-28, the page reads \"Squash is no longer operational\" and says Squash Labs has shut down the Squash service. The former offer was a preview environment for each branch, with a $40 free credit.",
+      "current_state": "CodeWalkers has acquired the Squash.io domain; the Squash service is no longer operational and the Squash application is not part of the acquisition. The page now serves CodeWalkers programming and AI coding tools content.",
       "source_url": "https://www.squash.io/",
       "category": "CI/CD",
-      "refused_date": "2026-09-28"
+      "refused_date": "2026-12-17"
     },
     {
       "vendor": "Squash Labs",
@@ -13396,13 +13492,13 @@
       "vendor": "StreamBackdrops",
       "change_type": "rebranded",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-11-26 (page_does_not_name_vendor) claimed the same change, rebranded, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The vendor appears to have rebranded from StreamBackdrops to MeetBackdrops, and the free sample offer is now framed as 'Free samples — no signup' with HD editions from $4.99, matching the stored description but under a new brand name.",
+      "detail": "the reading of this vendor refused on 2026-12-10 (repeats_a_refused_reading) claimed the same change, rebranded, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The vendor name on the page is MeetBackdrops, not StreamBackdrops, and the free sample offer is still present but the page now describes HD editions at 2912×1632 with downloads as 1456×816 PNG, while the stored info says HD editions are available from $4.99 and free samples require no signup.",
       "previous_state": "HD editions are available from $4.99. Free samples are available with no signup.",
-      "current_state": "Free samples are available with no signup; HD editions from $4.99.",
+      "current_state": "Free samples — no signup. HD editions from $4.99. HD Editions — 2912×1632, built for recordings, editing & wallpaper. Every background downloads as a 1456 × 816 PNG.",
       "source_url": "https://meetbackdrops.com/",
       "category": "Dev Utilities",
-      "refused_date": "2026-12-03"
+      "refused_date": "2026-12-17"
     },
     {
       "vendor": "StreamBackdrops",
@@ -13554,13 +13650,13 @@
       "vendor": "Supportivekoala",
       "change_type": "product_deprecated",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-26 (repeats_a_refused_claim) stated the same figure, so the page showed these terms before the date this record gives",
-      "summary": "The stored deal info says supportivekoala.com no longer serves the product and the domain redirects to an unrelated online gambling site. The current page is an Indonesian online gambling site (QQEMAS) selling access for Rp. 10.000, confirming the domain has been taken over by an unrelated party and no free tier or image autogeneration product exists.",
+      "detail": "the reading of this page refused on 2026-12-03 (repeats_a_refused_reading) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal info says the domain now redirects to an unrelated online gambling site, and the current page is indeed a gambling site (QQemas), confirming the product is gone.",
       "previous_state": "There is no free tier: supportivekoala.com no longer serves the product. Checked 2026-09-01, the domain redirects to buyingpropertysingapore.com, which serves an online gambling site, so the expired domain has been taken over by an unrelated party. The former offer was template-based image autogeneration with 50 images per month on the free plan.",
-      "current_state": "The page is an Indonesian online gambling site branded QQEMAS, offering QQ Online access priced at Rp. 10.000 with login/registration, promos, and no free tier or image autogeneration product mentioned.",
+      "current_state": "The page is a QQemas online gambling site selling a Rp. 10.000 product, with no mention of Supportivekoala or any image autogeneration service.",
       "source_url": "https://supportivekoala.com/",
       "category": "Dev Utilities",
-      "refused_date": "2026-12-03"
+      "refused_date": "2026-12-17"
     },
     {
       "vendor": "SuprSend",
@@ -14535,13 +14631,13 @@
       "vendor": "UI Bakery",
       "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-04 (unquantified_limit) stated the same figure, so the page showed these terms before the date this record gives",
-      "summary": "The stored deal says the Free tier is 'Free for up to 5 users,' but the current pricing page describes the Free plan as '$0 month per developer' with no 5-user cap; it lists unlimited apps, data sources, public app users, and community support, and does not mention a 5-user limit.",
+      "detail": "the reading of this page refused on 2026-11-27 (repeats_a_refused_reading) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal info says the Free tier is 'Free for up to 5 users,' but the current pricing page describes the Free plan as '$0 month per developer' with unlimited apps/data sources, unlimited public app users, and no stated 5-user cap; the page instead lists workspace viewer seat limits on paid plans (50 seats on Builder/Team).",
       "previous_state": "Low-code platform that enables faster building of custom web applications. Supports building UI using drag and drop with a high level of customization through JavaScript, Python, and SQL. Available as both cloud and self-hosted solutions. Free for up to 5 users.",
-      "current_state": "Free plan is $0 per month per developer and includes unlimited apps & data source connections, monthly AI trial credits, public and private apps, unlimited public app users, release history, hosted database, and community support.",
+      "current_state": "Free plan is $0 per developer per month and includes unlimited apps & data source connections, monthly AI trial credits, public and private apps, unlimited public app users, release history, hosted database, and community support.",
       "source_url": "https://uibakery.io/pricing",
       "category": "Low-Code Platforms",
-      "refused_date": "2026-11-27"
+      "refused_date": "2026-12-17"
     },
     {
       "vendor": "UI Bakery",
@@ -15687,13 +15783,13 @@
       "vendor": "zenhub.com",
       "change_type": "restriction",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-04 (no_terms_to_narrow) stated the same 6 figures, so the page showed these terms before the date this record gives",
-      "summary": "The stored description says Zenhub is free for public repos, OSS, and nonprofit organizations. The current pricing page no longer mentions free access for public repos, OSS, or nonprofits; instead it offers a general Free plan with hard limits (1 workspace, up to 50 users, 1 GitHub org, up to 2 connected repos, up to 250 issues).",
+      "detail": "the reading of this page refused on 2026-11-27 (repeats_a_refused_reading) stated the same 6 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored description says Zenhub is 'Free for public repos, OSS, and nonprofit organizations,' but the current pricing page describes the Free plan as 'Built for small teams, with essential features, and a single workspace' at $0 per user/mo, with limits like 1 team workspace, up to 50 users, 1 connected GitHub organization, up to 2 connected repositories, and up to 250 issues. The page no longer frames the free tier around public repos, OSS, or nonprofits.",
       "previous_state": "The only project management solution inside GitHub. Free for public repos, OSS, and nonprofit organizations",
-      "current_state": "Free plan is $0 per user/mo, built for small teams with essential features and a single workspace; includes 1 team workspace, up to 50 users, 1 connected GitHub organization, up to 2 connected repositories, and up to 250 issues.",
+      "current_state": "Free plan is $0 per user/mo, described as 'Built for small teams, with essential features, and a single workspace,' with 1 team workspace, up to 50 users, 1 connected GitHub organization, up to 2 connected repositories, and up to 250 issues.",
       "source_url": "https://www.zenhub.com/pricing",
       "category": "Project Management",
-      "refused_date": "2026-11-27"
+      "refused_date": "2026-12-17"
     },
     {
       "vendor": "Zenscrape",
