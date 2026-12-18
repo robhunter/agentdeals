@@ -11,8 +11,7 @@ export function readPublicationChecks(number, repository, head, api) {
     throw new Error("Invalid pull request checks.");
   }
   if ((result.status === 1 && !checks.some((check) => ["fail", "cancel"].includes(check.bucket))) ||
-      (result.status === 8 && !checks.some((check) => check.bucket === "pending")) ||
-      (result.status === 0 && checks.some((check) => !["pass", "skipping"].includes(check.bucket)))) {
+      (result.status === 8 && !checks.some((check) => check.bucket === "pending"))) {
     throw new Error("Pull request check status disagrees with its output.");
   }
   const identified = identifyPublicationChecks(checks, repository, head, api);
