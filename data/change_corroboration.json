@@ -1,6 +1,28 @@
 {
   "held": [
     {
+      "vendor": "Codemagic",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "The free individual plan now offers 250 free build minutes per month instead of 500, and the free minutes are specified for macOS M2 machines only.",
+      "previous_state": "Mobile CI/CD platform — Single-user plan with unlimited number of applications and 500 free build minutes a month on macOS M2 machines, for personal accounts only; Linux and Windows builds get no free minutes, and teams get none. 30 days build history & artifact storage, 3GB per build cache storage.",
+      "current_state": "For individuals: single-user plan with unlimited applications and 250 free build minutes refilled every month, max 1 parallel build, community support. The comparison table lists 250 minutes refilled monthly, then standard rates apply, with Mac mini M2 as the default build machine.",
+      "source_url": "https://codemagic.io/pricing/",
+      "category": "CI/CD",
+      "first_read_date": "2026-12-18"
+    },
+    {
+      "vendor": "Comet ML",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "The Opik Free Cloud plan now lists 'Up to 10 team members, 25k spans per month, 60-day data retention'. The page also shows the MLOps Free plan now has '1 platform user' with 'Generous free tier' and 'Generous storage limits'. Rather than the stored '100GB of data storage', and the MLOps Free data retention is now '90 days' with inactivity deletion. Is new.",
+      "previous_state": "Comet makes Opik, for LLM and agent observability and evaluation, and an MLOps platform for ML experiment tracking. Opik is open source and free to self-host. Opik Free Cloud allows up to 10 team members, 25k spans per month and 60-day data retention, with agent tracing and analysis, test suites and assertions, and Agent Playground. MLOps Free covers 1 platform user, with experiment tracking, dataset management and versioning, Model Registry and 100GB of data storage. Academics can apply for a free Pro plan.",
+      "current_state": "Opik Free Cloud: $0, up to 10 team members, 25k spans per month, 60-day data retention, includes agent tracing & analysis, test suites & assertions, agent playground, and Ollie coding harness trial. MLOps Free: $0, 1 platform user, generous free tier, includes track and compare ML training runs, dataset management and versioning, Model Registry, LLM evaluation for free; data usage listed as 'Generous storage limits' (100GB shown only in the comparison table), data retention 90 days with workspace deletion after 90 days of inactivity.",
+      "source_url": "https://www.comet.com/site/pricing/",
+      "category": "AI / ML",
+      "first_read_date": "2026-12-18"
+    },
+    {
       "vendor": "GoFile.io",
       "change_type": "pricing_restructured",
       "impact": "medium",
@@ -12,197 +34,51 @@
       "first_read_date": "2026-12-15"
     },
     {
-      "vendor": "Parallel",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "The current pricing page restructures this into three named plans: a 'Launch' free tier (free web search via Parallel MCP, no account needed, variable limits for personal use), a 'Build' pay-as-you-go plan ($5 free monthly with a card on file, plus up to $80 at signup, up to 5,000 free requests per month), and a 'Scale' credit plan ($1,000/mo or $10,000/yr for $12,000 in credits). The page now also lists additional APIs (Images, Task, Responses, Monitor, FindAll) and startup credits up to $250.",
-      "previous_state": "Web search and research APIs for AI agents. Organizations with a credit card on file get $5 of free credit each month, and unused credit expires at month end. $5 covers up to 1,000 requests a month in Search's Basic or Advanced mode (Advanced is the API default), or 5,000 in Turbo or Fast mode; usage beyond $5 is billed to the card at standard rates. The $5 monthly credit applies to all Parallel APIs at their standard rates. Extract costs $1 per 1,000 URLs, and the Decisions API costs $1 per 1,000 requests, up to 100 questions per request. One monthly credit per organization and per card; marketplace and postpaid organizations are not eligible. The pricing page also offers \"up to $80 at signup\" without stating its terms. A hosted Search MCP is free without an account or API key, at lower rate limits, for personal and hobby use. Then pay as you go: Search $1 per 1,000 requests (Turbo, Fast) or $5 (Basic, Advanced) with 10 results, at 600 requests a minute.",
-      "current_state": "Build is pay-as-you-go with $5 free monthly with a card on file, plus up to $80 at signup, up to 5,000 free requests per month, all APIs, 100+ integrations, Search and Extract at 600/min, auto-reload and spend limits, up to $250 in startup credits, SOC 2 Type II, and support via Docs/Discord. Once credits run out, you pay published API rates. A separate free 'Launch' plan offers free web search via Parallel MCP with no account needed and variable limits for personal use.",
-      "source_url": "https://parallel.ai/pricing",
-      "category": "AI / ML",
-      "first_read_date": "2026-12-17"
+      "vendor": "plot.ly",
+      "change_type": "limits_reduced",
+      "impact": "low",
+      "summary": "The Free plan's trial credit grant has been reduced from 10 Plotly credits to 7 Plotly credits.",
+      "previous_state": "Graph and share your data. Plotly's Free plan is $0 with no credit card required: a 10 Plotly credit trial (additional credits are $1 each), 1 Creator seat, 3 private viewers, 10 Dash or Plotly Studio apps and 1,000 Plotly charts.",
+      "current_state": "Free plan is $0 with no credit card required, includes a 7 Plotly credit trial (additional credits are $1 each, billed in arrears), 1 creator seat, 3 private viewers, and 10 Dash or Plotly Studio apps.",
+      "source_url": "https://plotly.com/pricing",
+      "category": "Storage",
+      "first_read_date": "2026-12-18"
     },
     {
-      "vendor": "You.com",
+      "vendor": "PostHog",
       "change_type": "limits_reduced",
+      "impact": "low",
+      "summary": "Replay Vision free allowance dropped from 2,500 credits (worth $25) to 1,000 credits (worth $10).",
+      "previous_state": "1M analytics events, 5K session recordings, 1M feature flag requests, experiments billed with feature flags, 100K error tracking exceptions, 1,500 survey responses, 10 GB of logs, 100K AI observability (LLM tracing) events shared with evaluations, 1M data warehouse source rows, 10K destination events and 1M rows, 10K workflow messages per channel, 500 PostHog AI credits worth $5, 2,500 Replay Vision credits worth $25, 2,000 PostHog Desktop (beta) credits worth $20. All allowances reset monthly. The same allowance applies with or without a card on file. No credit card is required.",
+      "current_state": "Replay Vision: 1,000 credits (worth $10) per month on the free tier.",
+      "source_url": "https://posthog.com/pricing",
+      "category": "Analytics",
+      "first_read_date": "2026-12-18"
+    },
+    {
+      "vendor": "ReadMe",
+      "change_type": "pricing_restructured",
       "impact": "medium",
-      "summary": "Previously info says new API accounts get a $100 sign-up credit with no credit card required and no stated expiry. The pricing page now says you get $10 in API credit on signup plus $90 more when you verify your account, and that free signup credits are valid for 60 days. The free MCP tier (100 queries/day, no API key) and the $5/1k Web Search API rate are still stated.",
-      "previous_state": "Web Search API for AI agents. 100 free queries a day with no API key or account through the keyless MCP profile (api.you.com/mcp?profile=free), limited to the you-search and you-discover tools. New API accounts also get a $100 sign-up credit with no credit card required; no page says it renews or expires. Then pay as you go with no minimums: Web Search API $5.00 per 1,000 calls with up to 100 results per call, live page extraction $1.00 per 1,000 pages, at 10 requests a second on self-serve accounts.",
-      "current_state": "Free tier: 100 Web Search API queries/day via MCP with no API key, no account, no credit card. Signup credits are $10 on signup plus $90 more when you verify your account, no credit card required, and free signup credits are valid for 60 days. Web Search API Standard is $5/1k calls.",
-      "source_url": "https://you.com/pricing",
-      "category": "AI / ML",
-      "first_read_date": "2026-12-17"
+      "summary": "Starter plan now lists a $0/month price and includes custom domain, bi-directional sync, usage analytics, MCP Server, Ask AI, AI Linter, AI Writer, Docs Audit, and AI Discoverability.",
+      "previous_state": "API documentation platform Starter plan — 1 project, 1 API reference, 1 published version, 1 admin seat, 24-hour request log retention, AI Dropdown / LLMs.txt / MCP Server included (Ask AI is a $150/mo add-on), ReadMe branding (cannot remove). Includes a custom domain; no custom CSS/HTML/JS",
+      "current_state": "Starter is $0/month and free for everyone, and includes custom domain, bi-directional sync, usage analytics, MCP Server, Ask AI, AI Linter, AI Writer, Docs Audit, and AI Discoverability. The page does not state the previously listed Starter limits such as 1 project, 1 API reference, 1 published version, 1 admin seat, 24-hour request log retention, AI Dropdown/LLMs.txt/MCP Server inclusion details, Ask AI add-on pricing, ReadMe branding removal restrictions, or custom CSS/HTML/JS availability.",
+      "source_url": "https://readme.com/pricing",
+      "category": "Documentation",
+      "first_read_date": "2026-12-18"
+    },
+    {
+      "vendor": "Val Town",
+      "change_type": "product_deprecated",
+      "impact": "high",
+      "summary": "Val Town is shutting down on January 10, 2027, and the free plan now shows 3 days log retention and 15 min cron intervals.",
+      "previous_state": "Serverless scripting platform, shutting down on January 10, 2027, with no new signups since November 10, 2026. Free plan for existing users: 100K runs/day, 1 minute wall clock per run, unlimited public vals, MCP integration",
+      "current_state": "Free plan: $0, MCP integration, no custom domains, 15 min cron intervals, 1 min wall clock time / run, unlimited public vals, 3 days log retention, 100,000 runs / day, email yourself. Val Town is shutting down on January 10, 2027.",
+      "source_url": "https://www.val.town/pricing",
+      "category": "Cloud Hosting",
+      "first_read_date": "2026-12-18"
     }
   ],
   "resolved": [
-    {
-      "vendor": "Artillery",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The free tier now includes 30 reports/month instead of 100.",
-      "previous_state": "Open source load testing CLI (MPL 2.0) with no limits. Artillery Cloud free tier includes 100 test report runs per month.",
-      "source_url": "https://www.artillery.io/pricing",
-      "first_read_date": "2026-09-18",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-19 read it as limits_reduced too",
-      "resolved_date": "2026-09-19"
-    },
-    {
-      "vendor": "Expensify",
-      "change_type": "pricing_model_change",
-      "impact": "high",
-      "summary": "Expensify remains free for individuals, the page indicates that for companies, plans start at $5 per member. Did not mention pricing for businesses.",
-      "previous_state": "Expense management — unlimited receipt scanning (SmartScan OCR), expense reports, next-day reimbursement, corporate card program. Free for individuals",
-      "source_url": "https://www.expensify.com/",
-      "first_read_date": "2026-09-18",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-09-19 read it as new_tier",
-      "resolved_date": "2026-09-19"
-    },
-    {
-      "vendor": "FeedBear",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "The Startup plan exists but is now $49/month billed monthly or $40/month billed annually.",
-      "previous_state": "There is no startup program and no free tier: feedbear.com/early-stage redirects to the pricing page, where Startup is the second of four paid plans at $49/month, described as being for early stage businesses that need more powerful community features. Checked 2026-09-02, entry is a 14-day trial. The former record read that price as a startup discount.",
-      "source_url": "https://www.feedbear.com/pricing",
-      "first_read_date": "2026-09-18",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-09-19 read a change the gate refused as confirmed_unchanged",
-      "resolved_date": "2026-09-19"
-    },
-    {
-      "vendor": "leiga.com",
-      "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "The page states \"Free forever. No credit card required.\".",
-      "previous_state": "Leiga is a SaaS product that uses AI to automatically manage your projects, helping your team stay focused and unleash immense potential, ensuring your projects progress as planned. Free for up to 10 users, 20 custom fields, 2GB of storage space, Video Recording with AI limited to 5 mins/video, Automation Runs at 20/user/month.",
-      "source_url": "https://www.leiga.com/",
-      "first_read_date": "2026-09-18",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-19 read it as pricing_restructured too",
-      "resolved_date": "2026-09-19"
-    },
-    {
-      "vendor": "Qonversion",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The free tier limit has been reduced from $10k to $7k monthly tracked revenue.",
-      "previous_state": "All-in-one cross-platform subscription management platform offering analytics, A/B testing, Apple Search Ads, remote configs, and growth tools for optimizing in-app purchases and monetization. Compatible with iOS, Android, React Native, Flutter, Unity, Cordova, Stripe, and web. Free up to $10k in monthly tracked revenue.",
-      "source_url": "http://qonversion.io/",
-      "first_read_date": "2026-09-18",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-19 read it as limits_reduced too",
-      "resolved_date": "2026-09-19"
-    },
-    {
-      "vendor": "QRtracer",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The free tier now includes a limit of 3 dynamic codes and 14 days of full Analytics & QR Studio access. After that, a Pro subscription is required to continue using those features.",
-      "previous_state": "Free QR code generator with built-in scan analytics, bulk generation & brand customisation, focused on reliability without any ads.",
-      "source_url": "https://qrtracer.io",
-      "first_read_date": "2026-09-18",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-19 read it as limits_reduced too",
-      "resolved_date": "2026-09-19"
-    },
-    {
-      "vendor": "ScaleGrid Startup Program",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The Startup Saver program now has eligibility criteria of less than $1.5M in revenue and less than $1.5M in funding. Small plan sizes receive 50% off BYOC and 25% off Dedicated Hosting plans for 3 months.",
-      "previous_state": "ScaleGrid's startup offer is now called Startup Saver: up to 50% off for 12 months on managed MySQL, PostgreSQL, Redis and MongoDB. Bring Your Own Cloud plans get 50% off at medium size or larger; Dedicated Hosting gets 25% off at medium or larger. Small plan sizes get 50% off BYOC and 25% off Dedicated Hosting for 3 months.",
-      "source_url": "https://scalegrid.io/pricing/offers/startup-saver/",
-      "first_read_date": "2026-09-18",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-19 read it as limits_reduced too",
-      "resolved_date": "2026-09-19"
-    },
-    {
-      "vendor": "serveo",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The free tier now limits users to 3 active tunnels and displays an interstitial warning.",
-      "previous_state": "Expose local servers to the internet. No installation, no signup. Free subdomain, no limits.",
-      "source_url": "https://serveo.net/",
-      "first_read_date": "2026-09-18",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-19 read it as limits_reduced too",
-      "resolved_date": "2026-09-19"
-    },
-    {
-      "vendor": "smartlook.com",
-      "change_type": "product_deprecated",
-      "impact": "high",
-      "summary": "Smartlook is being deprecated and will be fully decommissioned on September 30, 2027. While a free plan will be available until then, it will have limitations. New subscriptions are no longer being sold as of May 31, 2026, and renewals are ending August 31, 2026. The functionality is being transitioned to Splunk's Digital Experience Analytics suite.",
-      "previous_state": "Free plan: 3,000 sessions/month, three heatmaps, one funnel. Note: reaching End of Sale May 2026.",
-      "source_url": "https://www.smartlook.com/",
-      "first_read_date": "2026-09-18",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-19 read it as product_deprecated too",
-      "resolved_date": "2026-09-19"
-    },
-    {
-      "vendor": "Supabase",
-      "change_type": "restriction",
-      "impact": "medium",
-      "summary": "The free tier now has a 1 week inactivity pause.",
-      "previous_state": "Open source Firebase alternative — 500 MB Postgres database, 50K monthly active users, 1 GB file storage, 5 GB bandwidth (uncached egress across all services: Storage, Auth, Functions, Database, Realtime) + 5 GB CDN cached egress, 500K edge function invocations, 200 concurrent realtime connections, 2 free projects. Includes Auth, Storage, Realtime, and Edge Functions",
-      "source_url": "https://supabase.com/pricing",
-      "first_read_date": "2026-09-18",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-19 read it as restriction too",
-      "resolved_date": "2026-09-19"
-    },
-    {
-      "vendor": "The Intercom Early Stage Program",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The number of Fin outcomes and qualifications available in Years 2 and 3 have been reduced.",
-      "previous_state": "Intercom Early Stage pricing starts at $33/month, with 93% off in the first year, 50% off in the second and 25% off in the third. The first year includes 300 Fin outcomes and 15 Fin qualifications per month. The discount does not apply to additional outcomes or qualifications; phone, SMS and WhatsApp are charged at list price.",
-      "source_url": "https://www.intercom.com/early-stage",
-      "first_read_date": "2026-09-18",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-19 read it as limits_reduced too",
-      "resolved_date": "2026-09-19"
-    },
-    {
-      "vendor": "UXtweak.com",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The page indicates a free plan is available with no credit card required.",
-      "previous_state": "UX testing platform with free plan for limited UX testing tools. Session recordings require paid Business plan (EUR 125/mo).",
-      "source_url": "https://www.uxtweak.com/",
-      "first_read_date": "2026-09-18",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-09-19 read it as restriction",
-      "resolved_date": "2026-09-19"
-    },
-    {
-      "vendor": "Vast.ai",
-      "change_type": "pricing_model_change",
-      "impact": "high",
-      "summary": "The startup program now offers a credit *match* up to a set amount, rather than a flat $2,500 in free credits. The program matches your spend dollar-for-dollar, and credits are issued on verified compute spend.",
-      "previous_state": "GPU marketplace — startup program offers $2,500 in free GPU credits. Access to A100s, H200s, and consumer cards. Up to 81% savings vs. major cloud GPU providers. 24/7 priority support during credit period. No long-term contracts",
-      "source_url": "https://vast.ai/startup",
-      "first_read_date": "2026-09-18",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-19 read it as pricing_model_change too",
-      "resolved_date": "2026-09-19"
-    },
-    {
-      "vendor": "Wufoo",
-      "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "The free plan now allows up to 5 forms, not 100 submissions.",
-      "previous_state": "Quick forms to use on websites. The free plan has a limit of 100 submissions each month.",
-      "source_url": "https://www.wufoo.com/",
-      "first_read_date": "2026-09-18",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-19 read it as pricing_restructured too",
-      "resolved_date": "2026-09-19"
-    },
     {
       "vendor": "Checkly",
       "change_type": "pricing_restructured",
@@ -4288,6 +4164,30 @@
       "outcome": "contradicted",
       "detail": "a reading on 2026-12-17 read it as limits_increased",
       "resolved_date": "2026-12-17"
+    },
+    {
+      "vendor": "Parallel",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The current pricing page restructures this into three named plans: a 'Launch' free tier (free web search via Parallel MCP, no account needed, variable limits for personal use), a 'Build' pay-as-you-go plan ($5 free monthly with a card on file, plus up to $80 at signup, up to 5,000 free requests per month), and a 'Scale' credit plan ($1,000/mo or $10,000/yr for $12,000 in credits). The page now also lists additional APIs (Images, Task, Responses, Monitor, FindAll) and startup credits up to $250.",
+      "previous_state": "Web search and research APIs for AI agents. Organizations with a credit card on file get $5 of free credit each month, and unused credit expires at month end. $5 covers up to 1,000 requests a month in Search's Basic or Advanced mode (Advanced is the API default), or 5,000 in Turbo or Fast mode; usage beyond $5 is billed to the card at standard rates. The $5 monthly credit applies to all Parallel APIs at their standard rates. Extract costs $1 per 1,000 URLs, and the Decisions API costs $1 per 1,000 requests, up to 100 questions per request. One monthly credit per organization and per card; marketplace and postpaid organizations are not eligible. The pricing page also offers \"up to $80 at signup\" without stating its terms. A hosted Search MCP is free without an account or API key, at lower rate limits, for personal and hobby use. Then pay as you go: Search $1 per 1,000 requests (Turbo, Fast) or $5 (Basic, Advanced) with 10 results, at 600 requests a minute.",
+      "source_url": "https://parallel.ai/pricing",
+      "first_read_date": "2026-12-17",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-18 read it as pricing_restructured too",
+      "resolved_date": "2026-12-18"
+    },
+    {
+      "vendor": "You.com",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "Previously info says new API accounts get a $100 sign-up credit with no credit card required and no stated expiry. The pricing page now says you get $10 in API credit on signup plus $90 more when you verify your account, and that free signup credits are valid for 60 days. The free MCP tier (100 queries/day, no API key) and the $5/1k Web Search API rate are still stated.",
+      "previous_state": "Web Search API for AI agents. 100 free queries a day with no API key or account through the keyless MCP profile (api.you.com/mcp?profile=free), limited to the you-search and you-discover tools. New API accounts also get a $100 sign-up credit with no credit card required; no page says it renews or expires. Then pay as you go with no minimums: Web Search API $5.00 per 1,000 calls with up to 100 results per call, live page extraction $1.00 per 1,000 pages, at 10 requests a second on self-serve accounts.",
+      "source_url": "https://you.com/pricing",
+      "first_read_date": "2026-12-17",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-18 read a change the gate refused as repeats_a_refused_claim",
+      "resolved_date": "2026-12-18"
     }
   ]
 }

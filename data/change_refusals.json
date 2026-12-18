@@ -836,6 +836,18 @@
       "refused_date": "2026-09-12"
     },
     {
+      "vendor": "Atlassian for Startups",
+      "change_type": "pricing_restructured",
+      "reason": "states_no_terms",
+      "detail": "every clause of the summary states bookkeeping or hedge or narration rather than a term the page carries, so it reports the reading rather than a change",
+      "summary": "The stored deal info lists 'Compass' as an included product, but the current page's FAQ product list does not include Compass; it instead lists Service Collection and Product Collection, and the page also states the product list may be modified over time.",
+      "previous_state": "50 seats free for 12 months — Jira Premium, Confluence Premium, Loom Business + AI, Jira Product Discovery, Compass, Bitbucket Premium. Dedicated CSM and onboarding",
+      "current_state": "Eligible startups get the Premium edition of Atlassian products for $0 for 12 months for up to 50 users, with conditions. Included products per the FAQ: Jira Premium (up to 50 seats), Confluence Premium (up to 50 seats), Loom Business + AI (up to 50 seats), Service Collection (up to 10 seats), Product Collection (up to 10 creator seats and unlimited contributor seats), and Bitbucket Premium (up to 50 seats). Atlassian Marketplace apps are not included, and the product list may be modified over time.",
+      "source_url": "https://www.atlassian.com/software/startups",
+      "category": "Startup Perks",
+      "refused_date": "2026-12-18"
+    },
+    {
       "vendor": "Augment Code",
       "change_type": "record_corrected",
       "reason": "states_no_difference",
@@ -1345,6 +1357,18 @@
       "refused_date": "2026-11-01"
     },
     {
+      "vendor": "Blynk",
+      "change_type": "limits_reduced",
+      "reason": "confirmed_unchanged",
+      "detail": "Stored description only said free cloud & data storage without specifying retention or message limits; new details don't contradict it.",
+      "summary": "The Free plan still exists at $0. The pricing page now specifies 1 week data retention and 100,000 messages, and lists 1 user. The core free-tier terms (5 devices) are unchanged. The data storage is now explicitly limited to 1 week.",
+      "previous_state": "A SaaS with API to control, build & evaluate IoT devices. Free Developer Plan with 5 devices, Free Cloud & data storage. Mobile Apps are also available.",
+      "current_state": "Free $0 plan includes 5 devices, 1 user, 1 week data retention, 100,000 messages, Premium UI widgets, and Data converters.",
+      "source_url": "https://blynk.io/pricing",
+      "category": "Dev Utilities",
+      "refused_date": "2026-12-18"
+    },
+    {
       "vendor": "Bolt.new",
       "change_type": "limits_reduced",
       "reason": "restates_stored_quantities",
@@ -1408,13 +1432,13 @@
       "vendor": "Brackets",
       "change_type": "rebranded",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-11-05 (repeats_a_refused_claim) claimed the same change, rebranded, against the same stored description",
-      "summary": "Brackets has been rebranded as Phoenix Code, the next generation of Brackets, and the page now recommends users upgrade to Phoenix Code rather than continuing with Brackets.",
+      "detail": "the reading of this vendor refused on 2026-11-28 (repeats_a_refused_claim) claimed the same change, rebranded, against the same stored description",
+      "summary": "Brackets is now positioned as superseded by Phoenix Code, the next-generation open source code editor; the page recommends users upgrade to Phoenix Code and provides migration guidance.",
       "previous_state": "Brackets is an open-source text editor specifically designed for web development. It is lightweight, easy to use, and highly customizable.",
-      "current_state": "Phoenix Code is the next generation of Brackets that runs everywhere - Windows, macOS, Linux and Web Browsers; Brackets recommends users upgrade to Phoenix Code, and the project continues as Phoenix Code, the next-generation open source code editor with live preview.",
+      "current_state": "Brackets is a lightweight, powerful, modern open-source text editor with inline editors, live preview, and preprocessor support; the page states Phoenix Code is the next generation of Brackets and recommends users upgrade to Phoenix Code, with downloads available from phcode.dev.",
       "source_url": "http://brackets.io/",
       "category": "IDE & Code Editors",
-      "refused_date": "2026-11-28"
+      "refused_date": "2026-12-18"
     },
     {
       "vendor": "Braid",
@@ -2348,6 +2372,18 @@
       "source_url": "https://github.com/Jeffrin-dev/CloudDev",
       "category": "Cloud IaaS",
       "refused_date": "2026-11-17"
+    },
+    {
+      "vendor": "Cloudflare AI Search",
+      "change_type": "pricing_restructured",
+      "reason": "states_no_difference",
+      "detail": "the summary states that the page agrees with what we hold, and names no figure the stored description did not already carry",
+      "summary": "The stored description says billing begins December 1, 2026, but the page now states AI Search billing begins on December 1, 2026 — matching the stored date. However, the page adds new pricing details not in the stored info: image processing is billed at an additional $0.50 per million tokens, and AI Search instances above the default limit of 5,000 cost $0.10 per month each. The stored description also omits that Workers Paid has unlimited instances (default 5,000) and that files per instance is 1M (or 500K for hybrid search) on Paid. The stored free-tier limits (100 instances, 100,000 files, 500 pages/day, 5M ingestion tokens, 10 GB-month storage, 1,000 semantic queries, 1,000 full-text queries) remain accurate.",
+      "previous_state": "Cloudflare AI Search is a managed search service for indexing content and querying it with natural language from a Workers binding, REST API or MCP server. Every account receives 5 million ingestion tokens, 10 GB-month of storage, 1,000 semantic queries, and 1,000 full-text queries each month. The Workers Free plan includes 100 AI Search instances per account, 100,000 files per instance, and 500 pages crawled per day. Billing begins December 1, 2026, and usage before that date is not charged. Beyond the included usage, base ingestion costs $0.75 per million tokens; storage is $2.00 per GB-month; semantic, vector and hybrid queries are $0.75 per 1,000 queries; full-text queries are $0.10 per 1,000 queries. Embedding and reranking usage is included in AI Search usage, while generation and query rewriting are billed separately through Workers AI or the external model provider that runs them.",
+      "current_state": "AI Search billing begins December 1, 2026. Every account receives 5 million ingestion tokens, 10 GB-month of storage, 1,000 semantic queries, and 1,000 full-text queries each month. Workers Free includes 100 AI Search instances per account, 100,000 files per instance, and 500 pages crawled per day. Beyond included usage: base ingestion $0.75 per million tokens; image processing an additional $0.50 per million tokens; storage $2.00 per GB-month; semantic, vector, and hybrid queries $0.75 per 1,000 queries; full-text queries $0.10 per 1,000 queries. Workers Paid has unlimited instances with a default limit of 5,000, and each instance above 5,000 costs $0.10 per month.",
+      "source_url": "https://developers.cloudflare.com/ai-search/platform/limits-pricing/",
+      "category": "AI / ML",
+      "refused_date": "2026-12-18"
     },
     {
       "vendor": "Cloudflare DNS",
@@ -3505,6 +3541,18 @@
       "source_url": "https://www.cursor.com/pricing",
       "category": "AI Coding",
       "refused_date": "2026-11-06"
+    },
+    {
+      "vendor": "Cursor",
+      "change_type": "rebranded",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-10-15 (confirmed_unchanged) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal info describes Cursor's Free tier as $0 with limited Agent and Chat usage, but the current page shows the product has been rebranded to Grok Build and the Free plan now includes limited AI usage, limited Chat requests, and limited Grok Build agent requests. The page also shows a restructured plan lineup (Free, Plus $8, Premium $30, Super $100, Ultra $200) with third-party models billed separately on Premium and above, and no mention of the legacy Cursor plans or OpenAI model access described in the stored info.",
+      "previous_state": "AI code editor built on VS Code. Cursor was renamed Grok Build on November 30, 2026, and its plans and prices did not change. Grok Build's pricing docs (docs.grok.com/build/agents-window/models-and-pricing) say: \"Grok Build is sold as part of The X Subscription, one subscription for Grok, Grok Build, and X.\" Free is $0, with limited Agent and Chat usage. Paid plans are Plus $8/month, Premium $30/month (4x Plus's usage), Super $100/month (15x) and Ultra $200/month (50x), or $80, $300, $1,000 and $2,000 a year. Each paid plan's usage is one weekly pool shared with Grok, covering Grok 4.7, Grok 4.6, Grok 4.5 and Cursor's Composer 2.5. Claude, Gemini and other third-party models are outside every plan's pool: on Premium and above they cost the model's API list price, paid from prepaid credit, and Free and Plus cannot use them or your own API keys. OpenAI is ending Cursor's access to its models and extended it through November 25, 2026. On December 1, 2026, Grok Build's models page listed no OpenAI model, where on November 30 it listed GPT-5.6 Sol, GPT-5.6 Terra and GPT-5.6 Luna. OpenAI says its models can be used in Cursor's local Chat and Agent with your own OpenAI API key, billed by OpenAI, but not in Tab or Cloud Agents. Teams seats are $30, $100 or $200 per user a month, and on Teams and Enterprise third-party models cost API list price plus the Grok Build Token Rate. Existing Hobby, Pro ($20), Pro+ ($60), Ultra and Teams Standard and Premium subscribers keep their plans, with monthly usage pools and included third-party usage, until they choose to switch. Cursor announced the change on its forum on 2026-10-12 (forum.cursor.com/t/introducing-the-x-subscription/174450).",
+      "current_state": "Free is $0/month and includes limited AI usage, limited Chat requests, limited Grok Build agent requests, and X features (post, reply, and follow).",
+      "source_url": "https://www.cursor.com/pricing",
+      "category": "AI Coding",
+      "refused_date": "2026-12-18"
     },
     {
       "vendor": "Cursor",
@@ -5027,13 +5075,13 @@
       "vendor": "formspark.io",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-05 (states_no_terms) stated the same 4 figures, so the page showed these terms before the date this record gives",
-      "summary": "Free plan now lists 10 forms (stored info says unlimited forms); submissions remain 250/month and support is Community rather than Customer assistance team.",
+      "detail": "the reading of this page refused on 2026-11-28 (repeats_a_refused_reading) stated the same 4 figures, so the page showed these terms before the date this record gives",
+      "summary": "The free plan now lists 10 forms instead of unlimited forms, and support is Community rather than the Customer assistance team.",
       "previous_state": "Form to Email service, free plan allows unlimited forms, 250 submissions per month, support by Customer assistance team.",
       "current_state": "Free plan: $0, 250 submissions, 10 forms, 5 team members, Community support.",
       "source_url": "https://formspark.io/pricing",
       "category": "Forms",
-      "refused_date": "2026-11-28"
+      "refused_date": "2026-12-18"
     },
     {
       "vendor": "formspark.io",
@@ -9301,6 +9349,18 @@
     {
       "vendor": "MiniMax",
       "change_type": "pricing_restructured",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-28 (confirmed_unchanged) claimed the same change, pricing_restructured, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored deal info is outdated: the pricing page now lists MiniMax-M4, MiniMax-M4-Highspeed, and US-hosted M4 variants as the official LLM models, with MiniMax-M3.1-Flash still present at $0.15/$0.60 and $0.015 cached input. MiniMax-M3 is now under Legacy Models with a permanent 50% discount, and the page no longer shows the M2.5/M2.7 retirement note or the M Plan/Token Plan subscription details from the stored description.",
+      "previous_state": "MiniMax sells API access pay-as-you-go on platform.minimax.io. Its pricing pages list no free API allowance; one docs page mentions a free quota for new pay-as-you-go users but gives no amount. Text: MiniMax-M3.1-Flash $0.15/$0.60 (per 1M tokens; cached input $0.015), on pay-as-you-go since its release on 2026-10-19 and the cheapest text model there; MiniMax-M3 $0.30/$1.20 (per 1M tokens, inputs up to 512k, after a permanent 50% discount). MiniMax retired the M2.5 and M2.7 models on 2026-11-18. Pay-as-you-go API requests to them no longer work. On M Plan and Token Plan, requests that name these models go to M3.1 Flash and the old model names still work. Speech: speech-2.8-turbo $60 and speech-2.8-hd $100 per 1M characters. Video: MiniMax-H3 $0.08 per second at 768P. Image: image-01 $0.0035 per image. Music and lyrics APIs closed to new users on 2026-08-20. Subscriptions: M Plan Go $22, Explore $55 and Build $132 a month, with the first month half price on monthly billing during the M Plan launch; annual billing charges 10 months for 12. The Token Plan no longer takes new purchases.",
+      "current_state": "The page lists pay-as-you-go pricing for official LLMs including MiniMax-M4 ($0.80/$3.10, cached $0.05), MiniMax-M4-Highspeed ($1.60/$6.20, cached $0.10), MiniMax-M4 US Hosting ($1.20/$4.65, cached $0.075), MiniMax-M4-Highspeed US Hosting ($2.40/$9.30, cached $0.15), and MiniMax-M3.1-Flash ($0.15/$0.60, cached $0.015). MiniMax-M3 appears under Legacy Models with permanent 50% off: ≤512k input tokens $0.30/$1.20 (cached $0.06) standard and $0.45/$1.80 (cached $0.09) priority; >512k input tokens $0.60/$2.40 (cached $0.12) standard and $0.90/$3.60 (cached $0.18) priority. Video, image, audio, MCP, server tools, and Audio Package pricing are also listed.",
+      "source_url": "https://platform.minimax.io/docs/guides/pricing-paygo",
+      "category": "AI / ML",
+      "refused_date": "2026-12-18"
+    },
+    {
+      "vendor": "MiniMax",
+      "change_type": "pricing_restructured",
       "reason": "states_no_terms",
       "detail": "every clause of the summary states bookkeeping or narration rather than a term the page carries, so it reports the reading rather than a change",
       "summary": "The stored deal info describes MiniMax-M3 as the pay-as-you-go option and lists M2.7/M2.5 models with retirement dates, but the current pricing page now shows MiniMax-M3.1-Flash as the standard LLM (with M3 as a separate standard/priority tier), and the M2.7/M2.5 models are no longer listed at all. The page also shows new H3 video model pricing tiers (H3-Highspeed, H3-Lite, H3-Max, H3-Regeneration) and a Context-IR model not in the stored info.",
@@ -10724,6 +10784,18 @@
       "refused_date": "2026-08-29"
     },
     {
+      "vendor": "PHPSandbox",
+      "change_type": "rebranded",
+      "reason": "page_does_not_name_vendor",
+      "detail": "the page read never names PHPSandbox and is not served from its domain, so any terms on it belong to somebody else",
+      "summary": "The stored vendor 'PHPSandbox' does not appear on the pricing page; the page is for 'Helfer' and lists Free, Personal, and Team plans.",
+      "previous_state": "Online development environment for PHP",
+      "current_state": "Helfer offers a Free $0/month plan with 2 projects, live preview, GitHub Sync, and community support.",
+      "source_url": "https://phpsandbox.io/pricing",
+      "category": "IDE & Code Editors",
+      "refused_date": "2026-12-18"
+    },
+    {
       "vendor": "Pinggy",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_reading",
@@ -10855,6 +10927,18 @@
       "source_url": "https://plane.so/",
       "category": "Project Management",
       "refused_date": "2026-10-08"
+    },
+    {
+      "vendor": "PlanetScale",
+      "change_type": "pricing_restructured",
+      "reason": "confirmed_unchanged",
+      "detail": "The stored description already says there is no free tier and lists the same paid starting prices; the current page restates those same terms, with only added detail about a self-serve Base plan.",
+      "summary": "The current pricing page shows an active Base plan with paid tiers starting at $5/month for Postgres, $15/month for High Availability, $39/month for Vitess, and $50/month for Metal. The free Hobby plan is still gone. The product is not retired and now has a self-serve Base plan.",
+      "previous_state": "Managed MySQL, Postgres and Vitess, formerly a serverless MySQL with a free Hobby plan. No free tier. planetscale.com/pricing, read 2026-09-19, prices every plan: Postgres EBS non-HA PS-5 from $5/month, Neki PS-10 arm64 $30/month, Vitess PS-10 $39/month, Metal from $50/month.",
+      "current_state": "The Base plan is what you get when you sign up at PlanetScale, with no contract or sales interaction required. Pricing is resource-based. PlanetScale Postgres starts at $5/month for single node, $15/month for High Availability, and $50/month for Metal. Vitess starts at $39/month. Neki Postgres pricing is based on shard size and count, router configuration, replicas, storage, backup storage, and network usage.",
+      "source_url": "https://planetscale.com/pricing",
+      "category": "Databases",
+      "refused_date": "2026-12-18"
     },
     {
       "vendor": "PlanetScale",
@@ -14461,6 +14545,18 @@
     {
       "vendor": "transloadit.com",
       "change_type": "pricing_restructured",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-28 (states_no_terms) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal info describes a free tier for open source, charities, and students via the GitHub Student Developer Pack, plus 2 GB free for commercial test driving. The current pricing page instead describes a 'Community' plan that includes 5 GB a month and stays free, with no mention of the GitHub Student Developer Pack, charity, or student eligibility, and no mention of a 2 GB commercial test-drive allowance.",
+      "previous_state": "Handles file uploads and encoding of video, audio, images, documents. Free for Open source, charities, and students via the GitHub Student Developer Pack. Commercial applications get 2 GB free for test driving",
+      "current_state": "The Community plan includes 5 GB a month and stays free; no credit card is needed. Connecting your own storage requires a paid plan. Transloadit Storage is available on Community (beta; ask about availability).",
+      "source_url": "https://transloadit.com/",
+      "category": "Storage",
+      "refused_date": "2026-12-18"
+    },
+    {
+      "vendor": "transloadit.com",
+      "change_type": "pricing_restructured",
       "reason": "states_no_terms",
       "detail": "every clause of the summary states absence or bookkeeping rather than a term the page carries, so it reports the reading rather than a change",
       "summary": "The stored deal info describes a free tier for open source, charities, and students via the GitHub Student Developer Pack, plus 2 GB free for commercial test driving. The current pricing page describes a 'Community' plan that includes 5 GB a month and stays free, with no mention of the GitHub Student Developer Pack, charity/student eligibility, or a 2 GB commercial test-drive limit.",
@@ -15663,13 +15759,13 @@
       "vendor": "You.com",
       "change_type": "pricing_restructured",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-21 (confirmed_unchanged) claimed the same change, pricing_restructured, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The free tier's keyless MCP access is still described as 100 queries/day with no API key or account, but the page no longer mentions the $100 sign-up credit for new API accounts; instead it advertises a $10 free credit (2,000 searches) on the Web Search API. The stored description's $100 credit and the 'no page says it renews or expires' detail are not supported by the current page.",
+      "detail": "the reading of this vendor refused on 2026-11-26 (repeats_a_refused_claim) claimed the same change, pricing_restructured, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The free MCP tier still exists (100 queries/day, no API key), but the sign-up credit terms differ: the stored info says new API accounts get a $100 sign-up credit with no credit card required and no stated renewal/expiry, while the page now says $10 in API credit on signup plus $90 more upon account verification, and that free signup credits are valid for 60 days.",
       "previous_state": "Web Search API for AI agents. 100 free queries a day with no API key or account through the keyless MCP profile (api.you.com/mcp?profile=free), limited to the you-search and you-discover tools. New API accounts also get a $100 sign-up credit with no credit card required; no page says it renews or expires. Then pay as you go with no minimums: Web Search API $5.00 per 1,000 calls with up to 100 results per call, live page extraction $1.00 per 1,000 pages, at 10 requests a second on self-serve accounts.",
-      "current_state": "Free tier: no API key, no account, no credit card, 100 Web Search API queries/day via MCP. Pay-as-you-go Web Search API is $5/1k calls with no minimums; the page advertises a $10 free credit = 2,000 searches. Extract API is $0.90/1k URLs (Lite) plus $0.50/1k PDF pages for Standard.",
+      "current_state": "Free tier: 100 Web Search API queries/day via MCP with no API key, no account, no credit card. New signups get $10 in API credit, plus $90 more when the account is verified, no credit card required. Free signup credits are valid for 60 days; purchased credits on a paid plan do not expire while the account is active. Paid Web Search API is $5/1k calls.",
       "source_url": "https://you.com/pricing",
       "category": "AI / ML",
-      "refused_date": "2026-11-26"
+      "refused_date": "2026-12-18"
     },
     {
       "vendor": "Zapier",

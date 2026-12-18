@@ -4,7 +4,7 @@
     "A": 30,
     "B": 90
   },
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-18",
   "pages": [
     {
       "path": "/agent-payments",
@@ -1981,13 +1981,13 @@
         },
         {
           "label": "Recent GCP & Google Changes",
-          "figures": 22,
-          "from_records": 22
+          "figures": 26,
+          "from_records": 26
         },
         {
           "label": "Upcoming Changes",
-          "figures": 30,
-          "from_records": 30
+          "figures": 26,
+          "from_records": 26
         }
       ],
       "reads_changes": true,
@@ -2362,13 +2362,13 @@
         },
         {
           "label": "Upcoming Changes",
-          "figures": 25,
-          "from_records": 25
+          "figures": 21,
+          "from_records": 21
         },
         {
           "label": "Recent Pricing Changes",
-          "figures": 40,
-          "from_records": 40
+          "figures": 44,
+          "from_records": 44
         }
       ],
       "reads_changes": true,
@@ -2976,18 +2976,18 @@
       "partial_recheck": null,
       "reads_index": true,
       "tables_read_index": false,
-      "table_figures": 65,
-      "table_figures_from_records": 65,
+      "table_figures": 64,
+      "table_figures_from_records": 64,
       "tables": [
         {
           "label": "Related Pricing Changes",
-          "figures": 24,
-          "from_records": 24
+          "figures": 27,
+          "from_records": 27
         },
         {
           "label": "Upcoming Changes",
-          "figures": 41,
-          "from_records": 41
+          "figures": 37,
+          "from_records": 37
         }
       ],
       "reads_changes": true,

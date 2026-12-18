@@ -930,6 +930,60 @@
           "description": "Screenshot API for developers — Free plan is $0/month for testing and hobby use, includes 100 screenshots per month, 20 requests per minute, PNG/JPEG/WebP/PDF and more, full page screenshots, blocking cookie banners/chat widgets/ads, caching, upload to S3-compatible storage, and choose IP location. The FAQ says it is a free forever pricing plan with 100 screenshots every month."
         }
       ]
+    },
+    {
+      "proposal_id": "2026-12-18/urlscan-io/limits_increased",
+      "proposed_on": "2026-12-18",
+      "vendor": "URLscan.io",
+      "change_type": "limits_increased",
+      "date": "2026-12-18",
+      "date_source": "discovered",
+      "summary": "The free tier's daily quotas have increased substantially: private scans are now 2,500/day (was 50), unlisted scans 5,000/day (was 1,000), public scans 10,000/day (was 5,000), search requests 12,500/day (was 1,000), and result requests 25,000/day (was 10,000).",
+      "tier": "Free",
+      "tier_direction": "widened",
+      "previous_state": "URL and website security scanner API — free tier: 50 private scans/day, 1,000 unlisted scans/day, 5,000 public scans/day, 1,000 search requests/day, 10,000 result requests/day",
+      "current_state": "Free plan daily quotas: 2,500 private scans, 5,000 unlisted scans, 10,000 public scans, 12,500 search requests, 25,000 result requests. Commercial use is limited; sharing urlscan data with third parties in bulk or using it for automated alerting of third parties is not permitted.",
+      "impact": "medium",
+      "source_url": "https://urlscan.io/pricing",
+      "category": "Security",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-18",
+      "restatement": [
+        {
+          "url": "https://urlscan.io/pricing",
+          "description": "URL and website security scanner API — Free plan daily quotas: 2,500 private scans, 5,000 unlisted scans, 10,000 public scans, 12,500 search requests, 25,000 result requests. Commercial use is limited; sharing urlscan data with third parties in bulk or using it for automated alerting of third parties is not permitted."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-18/parallel/pricing_restructured",
+      "proposed_on": "2026-12-18",
+      "vendor": "Parallel",
+      "change_type": "pricing_restructured",
+      "date": "2026-12-18",
+      "date_source": "discovered",
+      "summary": "The current pricing page now presents this as part of the 'Build' pay-as-you-go plan and adds 'up to $80 at signup' plus 'up to $250 in startup credits.' The page also no longer states the specific request-count equivalencies (1,000 Basic/Advanced or 5,000 Turbo/Fast) or the Extract/Decisions cost details in the same way, and it introduces a new 'Launch' free tier via MCP with no account needed.",
+      "tier": "Build",
+      "tier_direction": "unchanged",
+      "previous_state": "Web search and research APIs for AI agents. Organizations with a credit card on file get $5 of free credit each month, and unused credit expires at month end. $5 covers up to 1,000 requests a month in Search's Basic or Advanced mode (Advanced is the API default), or 5,000 in Turbo or Fast mode; usage beyond $5 is billed to the card at standard rates. The $5 monthly credit applies to all Parallel APIs at their standard rates. Extract costs $1 per 1,000 URLs, and the Decisions API costs $1 per 1,000 requests, up to 100 questions per request. One monthly credit per organization and per card; marketplace and postpaid organizations are not eligible. The pricing page also offers \"up to $80 at signup\" without stating its terms. A hosted Search MCP is free without an account or API key, at lower rate limits, for personal and hobby use. Then pay as you go: Search $1 per 1,000 requests (Turbo, Fast) or $5 (Basic, Advanced) with 10 results, at 600 requests a minute.",
+      "current_state": "Build is pay-as-you-go with $5 free monthly with a card on file, plus up to $80 at signup; includes up to 5,000 free requests per month, all APIs, 100+ integrations, Search and Extract at 600/min, auto-reload and spend limits, up to $250 in startup credits, SOC 2 Type II, and support via Docs/Discord. Once credits run out, you pay published API rates. A separate Launch tier offers free web search via Parallel MCP with no account needed and variable limits for personal use.",
+      "impact": "medium",
+      "source_url": "https://parallel.ai/pricing",
+      "category": "AI / ML",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-18",
+      "restatement": [
+        {
+          "url": "https://parallel.ai/pricing",
+          "refused": "reading_drops_a_figure_our_source_check_found",
+          "figures": [
+            "$1",
+            "100 questions per request"
+          ]
+        }
+      ]
     }
   ],
   "dropped": [
