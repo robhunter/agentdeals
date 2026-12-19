@@ -984,6 +984,131 @@
           ]
         }
       ]
+    },
+    {
+      "proposal_id": "2026-12-19/readme/limits_increased",
+      "proposed_on": "2026-12-19",
+      "vendor": "ReadMe",
+      "change_type": "limits_increased",
+      "date": "2026-12-19",
+      "date_source": "discovered",
+      "summary": "Starter plan now lists Ask AI as a Starter feature (previously a $150/mo add-on), and the page no longer states the 1 API reference / 1 admin seat / 24-hour request log retention details as before; Starter now shows 1 project, 1 published version, 1 admin, 7-day documentation metrics, and 24-hour request history.",
+      "tier": "Starter",
+      "tier_direction": "widened",
+      "previous_state": "API documentation platform Starter plan — 1 project, 1 API reference, 1 published version, 1 admin seat, 24-hour request log retention, AI Dropdown / LLMs.txt / MCP Server included (Ask AI is a $150/mo add-on), ReadMe branding (cannot remove). Includes a custom domain; no custom CSS/HTML/JS",
+      "current_state": "Starter is $0/month and includes custom domain, bi-directional sync, usage analytics, MCP Server, Ask AI, AI Linter, AI Writer, Docs Audit, and AI Discoverability; 1 project, 1 published version, 1 admin, 7 days documentation metrics, 24 hours request history, 24 hours detailed logs, and extended history & logs at $100/month.",
+      "impact": "medium",
+      "source_url": "https://readme.com/pricing",
+      "category": "Documentation",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-19",
+      "restatement": [
+        {
+          "url": "https://readme.com/pricing",
+          "refused": "reading_drops_the_cap_on_who_may_use_it"
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-19/codemagic/limits_reduced",
+      "proposed_on": "2026-12-19",
+      "vendor": "Codemagic",
+      "change_type": "limits_reduced",
+      "date": "2026-12-19",
+      "date_source": "discovered",
+      "summary": "The free individual plan now offers 250 free build minutes per month instead of the stored 500 free build minutes per month.",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "Mobile CI/CD platform — Single-user plan with unlimited number of applications and 500 free build minutes a month on macOS M2 machines, for personal accounts only; Linux and Windows builds get no free minutes, and teams get none. 30 days build history & artifact storage, 3GB per build cache storage.",
+      "current_state": "For individuals: Single-user plan with unlimited number of applications and 250 free build minutes refilled every month; max 1 parallel build; community support. The comparison table lists Free plan included build minutes as 250 minutes refilled monthly, then standard rates apply, with 30 days build history & artifact storage and 3GB per build cache storage.",
+      "impact": "medium",
+      "source_url": "https://codemagic.io/pricing/",
+      "category": "CI/CD",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-19",
+      "restatement": [
+        {
+          "url": "https://codemagic.io/pricing/",
+          "description": "Mobile CI/CD platform — For individuals: Single-user plan with unlimited number of applications and 250 free build minutes refilled every month; max 1 parallel build; community support. The comparison table lists Free plan included build minutes as 250 minutes refilled monthly, then standard rates apply, with 30 days build history & artifact storage and 3GB per build cache storage."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-19/plot-ly/limits_reduced",
+      "proposed_on": "2026-12-19",
+      "vendor": "plot.ly",
+      "change_type": "limits_reduced",
+      "date": "2026-12-19",
+      "date_source": "discovered",
+      "summary": "The Free plan's trial credit grant has been reduced from 10 Plotly credits to 7 Plotly credits.",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "Graph and share your data. Plotly's Free plan is $0 with no credit card required: a 10 Plotly credit trial (additional credits are $1 each), 1 Creator seat, 3 private viewers, 10 Dash or Plotly Studio apps and 1,000 Plotly charts.",
+      "current_state": "Free plan is $0 with no credit card required, includes a 7 Plotly credit trial (additional credits are $1 each, billed in arrears), 1 creator seat, 3 private viewers, and 10 Dash or Plotly Studio apps.",
+      "impact": "low",
+      "source_url": "https://plotly.com/pricing",
+      "category": "Storage",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-19",
+      "restatement": [
+        {
+          "url": "https://plotly.com/pricing",
+          "description": "Graph and share your data — Free plan is $0 with no credit card required, includes a 7 Plotly credit trial (additional credits are $1 each, billed in arrears), 1 creator seat, 3 private viewers, and 10 Dash or Plotly Studio apps."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-19/posthog/limits_reduced",
+      "proposed_on": "2026-12-19",
+      "vendor": "PostHog",
+      "change_type": "limits_reduced",
+      "date": "2026-12-19",
+      "date_source": "discovered",
+      "summary": "Replay Vision free allowance reduced from 2,500 credits (worth $25) to 1,000 credits (worth $10).",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "1M analytics events, 5K session recordings, 1M feature flag requests, experiments billed with feature flags, 100K error tracking exceptions, 1,500 survey responses, 10 GB of logs, 100K AI observability (LLM tracing) events shared with evaluations, 1M data warehouse source rows, 10K destination events and 1M rows, 10K workflow messages per channel, 500 PostHog AI credits worth $5, 2,500 Replay Vision credits worth $25, 2,000 PostHog Desktop (beta) credits worth $20. All allowances reset monthly. The same allowance applies with or without a card on file. No credit card is required.",
+      "current_state": "Free tier resets monthly with same allowance whether or not a card is on file: Analytics 1M events, Session replay 5K recordings, Feature flags 1M requests, Experiments billed with feature flags, Error tracking 100K exceptions, Surveys 1500 responses, Sources 1M rows + FREE historical, Marketing analytics Beta billed with sources, Data modeling billed with data warehouse (free for now), Endpoints billed with data warehouse (free for now), Destinations 10K events + 1M rows, AI Observability 100K events/month shared with evaluations, Evaluations billed with AI observability, PostHog AI 500 credits (worth $5), Inbox 1,000 credits (first month only), Support unlimited tickets and seats, Workflows 10K messages per channel, Logs 10 GB ingested, Replay Vision 1,000 credits (worth $10), PostHog Desktop Beta 2000 credits (worth $20).",
+      "impact": "low",
+      "source_url": "https://posthog.com/pricing",
+      "category": "Analytics",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-19",
+      "restatement": [
+        {
+          "url": "https://posthog.com/pricing",
+          "description": "Free tier resets monthly with same allowance whether or not a card is on file: Analytics 1M events, Session replay 5K recordings, Feature flags 1M requests, Experiments billed with feature flags, Error tracking 100K exceptions, Surveys 1500 responses, Sources 1M rows + FREE historical, Marketing analytics Beta billed with sources, Data modeling billed with data warehouse (free for now), Endpoints billed with data warehouse (free for now), Destinations 10K events + 1M rows, AI Observability 100K events/month shared with evaluations, Evaluations billed with AI observability, PostHog AI 500 credits (worth $5), Inbox 1,000 credits (first month only), Support unlimited tickets and seats, Workflows 10K messages per channel, Logs 10 GB ingested, Replay Vision 1,000 credits (worth $10), PostHog Desktop Beta 2000 credits (worth $20)."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-19/val-town/product_deprecated",
+      "proposed_on": "2026-12-19",
+      "vendor": "Val Town",
+      "change_type": "product_deprecated",
+      "date": "2027-01-10",
+      "date_source": "vendor_page",
+      "summary": "Val Town is shutting down on January 10, 2027, with no new signups since November 10, 2026, so the free tier is no longer available to new users.",
+      "tier": "Free",
+      "tier_direction": "unchanged",
+      "previous_state": "Serverless scripting platform, shutting down on January 10, 2027, with no new signups since November 10, 2026. Free plan for existing users: 100K runs/day, 1 minute wall clock per run, unlimited public vals, MCP integration",
+      "current_state": "Val Town is shutting down on January 10, 2027. The Free plan is $0 and includes MCP integration, no custom domains, 15 min cron intervals, 1 min wall clock time / run, unlimited public vals, 3 days log retention, and 100,000 runs / day.",
+      "impact": "high",
+      "source_url": "https://www.val.town/pricing",
+      "category": "Cloud Hosting",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-19",
+      "restatement": [
+        {
+          "url": "https://www.val.town/pricing",
+          "description": "Val Town is shutting down on January 10, 2027. The Free plan is $0 and includes MCP integration, no custom domains, 15 min cron intervals, 1 min wall clock time / run, unlimited public vals, 3 days log retention, and 100,000 runs / day."
+        }
+      ]
     }
   ],
   "dropped": [

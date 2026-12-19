@@ -776,6 +776,18 @@
       "refused_date": "2026-09-02"
     },
     {
+      "vendor": "asana.com",
+      "change_type": "limits_reduced",
+      "reason": "unquantified_limit",
+      "detail": "limits_reduced claimed, but the current state names no quantity for anything the stored state measured (10 user, 100 integration)",
+      "summary": "The stored free tier description says the free plan supports up to 10 users, but the current pricing page FAQ states the free plan (Personal) is free for up to two users.",
+      "previous_state": "Project management — up to 10 users, unlimited tasks, unlimited projects, list/board/calendar views, 100+ integrations, assignees, due dates, comments, mobile apps",
+      "current_state": "The page states there is a free plan: Personal is free for up to two users. Paid plans are Starter, Advanced, Enterprise, and Enterprise+.",
+      "source_url": "https://asana.com/",
+      "category": "Project Management",
+      "refused_date": "2026-12-19"
+    },
+    {
       "vendor": "asgardeo.io",
       "change_type": "pricing_restructured",
       "reason": "dangling_reference",
@@ -1396,13 +1408,13 @@
       "vendor": "bonsai.io",
       "change_type": "free_tier_removed",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-11-06 (repeats_a_refused_claim) claimed the same change, free_tier_removed, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The Free Sandbox plan (125 MB memory, 125 MB storage, 35K documents) is no longer listed. The page now shows paid plans only, with the cheapest being a Staging plan at $15/mo (1 GB storage, 256 MB memory, 100k documents), and Standard plans starting at $25/mo.",
+      "detail": "the reading of this vendor refused on 2026-11-29 (repeats_a_refused_claim) claimed the same change, free_tier_removed, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The free Sandbox plan (125 MB memory, 125 MB storage, 35K documents, free forever) is no longer listed. The pricing page now shows only paid plans: Staging at $15/mo (1 GB storage, 256 MB memory, 100k documents) and Standard plans starting at $20/mo, with no free tier mentioned.",
       "previous_state": "Free Sandbox plan: 125 MB memory, 125 MB storage, 35K documents. Free forever. Managed Elasticsearch.",
-      "current_state": "The pricing page lists no free plan. The lowest-priced option is a Staging plan at $15/mo with 1 GB storage, 256 MB memory, and 100k documents, followed by Standard plans starting at $25/mo.",
+      "current_state": "The page lists no free plan. The lowest-priced plan is Staging at $15/mo with 1 GB storage, 256 MB memory, 100k documents, and 1x/1x read/write concurrency. Standard plans start at $20/mo.",
       "source_url": "https://bonsai.io/pricing",
       "category": "Search",
-      "refused_date": "2026-11-29"
+      "refused_date": "2026-12-19"
     },
     {
       "vendor": "bonsai.io",
@@ -2644,13 +2656,13 @@
       "vendor": "CMYK Pantone",
       "change_type": "rebranded",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-26 (repeats_a_refused_reading) stated the same figure, so the page showed these terms before the date this record gives",
-      "summary": "The stored deal describes a free CMYK-to-Pantone converter from 'CMYK Pantone'. The current page is for 'Color Mapper', a free browser-based color toolkit with 18 format converters, palette/contrast/gamut tools, and a 'Spot color matcher' that finds closest colors in its own spot-color reference set. The vendor name and product identity differ, and the page does not mention Pantone or a dedicated CMYK-to-Pantone conversion tool.",
+      "detail": "the reading of this page refused on 2026-12-11 (repeats_a_refused_claim) stated the same 3 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal is for 'CMYK Pantone' but the pricing page is for a different product, 'Color Mapper' by Yuurrific, which offers a free browser-based color toolkit with no signup. The specific CMYK-to-Pantone conversion tool described in the stored deal is not present; the page instead offers an 'RGB to Spot Color Converter' that finds closest colors in its own spot-color reference set.",
       "previous_state": "Easily convert CMYK values to the closest Pantone colors and other color models in seconds for free.",
-      "current_state": "Color Mapper is a free color toolkit with no signup; all tools run in the browser, including 18 converters between RGB, CMYK, HEX, HSL, and HSV, plus a spot color matcher that finds closest colors in its own spot-color reference set.",
+      "current_state": "Color Mapper is a free color toolkit with 10 color tools, 18 format converters, and 5 color model guides. All tools run in the browser with no signup, no account wall, and images never upload to a server. Tools include palette generator, color wheel, gradient generator, contrast checker, print gamut checker, compare colors, tint & shade scale, palette from image, random color generator, color blindness sim, and spot color matcher.",
       "source_url": "https://www.cmyktopantone.com/",
       "category": "Design",
-      "refused_date": "2026-12-03"
+      "refused_date": "2026-12-19"
     },
     {
       "vendor": "cocalc.com",
@@ -2704,13 +2716,13 @@
       "vendor": "Coda",
       "change_type": "rebranded",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-22 (page_does_not_name_vendor) claimed the same change, rebranded, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The Free plan still exists at $0, but the stored description is outdated: the product is now branded Superhuman Docs, and the Free plan's included features differ. The page lists Free as including collaborative docs, Go (trial), MCP, connected tables/views/forms, formulas and automations, and Grammarly (trial), with limits such as 1Gb attachments per doc, 7-day version history, low automations quota, and limited cross-doc tables. The stored description's claim that 'Docs AI' is included on Free is not supported; AI features are trials on Free and unlimited on paid plans.",
+      "detail": "the reading of this vendor refused on 2026-12-03 (repeats_a_refused_claim) claimed the same change, rebranded, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The Free plan no longer includes Docs AI (now Go) as a full feature; it is now a limited trial, and MCP is also limited trial on Free. Version history on Free is now 7 days (stored info said 30-day version history was Pro, implying Free had less, but the page now explicitly states 7 days). The product has also been rebranded to Superhuman Docs.",
       "previous_state": "Now sold as Superhuman Docs: coda.io/pricing redirects to superhuman.com/plans/docs. Read 2026-09-13, the Free plan is $0 and includes collaborative docs, Docs AI, connected tables, views and forms, and formulas and automations. Unlimited doc size, AI writing and editing, and 30-day version history are Pro at $12/month per Doc Maker billed annually.",
-      "current_state": "Free is $0 USD and includes collaborative docs, Go (trial), MCP, connected tables, views, and forms, formulas and automations, and Grammarly (trial). The feature table shows Free with limited pages/objects for shared docs, limited Go AI assistant trial, low automations quota, 1Gb attachments per doc, manual refresh connectors, unlimited forms, limited cross-doc tables, 7-day version history, and limited MCP trial.",
+      "current_state": "Free is $0 and includes collaborative docs, Go (trial), MCP (limited trial), connected tables, views, and forms, formulas and automations, Grammarly (trial), and 7-day version history. Pro is $12/month per Doc Maker billed annually ($15 monthly) and includes unlimited doc size, AI writing/editing, AI trackers/pages/views (Beta), Claude via MCP, 30-day version history, hidden pages, custom branding, and Grammarly.",
       "source_url": "https://superhuman.com/plans/docs",
       "category": "Productivity & Notes",
-      "refused_date": "2026-12-03"
+      "refused_date": "2026-12-19"
     },
     {
       "vendor": "codacy.com",
@@ -2930,15 +2942,15 @@
     },
     {
       "vendor": "Comet ML",
-      "change_type": "pricing_restructured",
+      "change_type": "record_corrected",
       "reason": "confirmed_unchanged",
-      "detail": "The report confirms the 'Free Cloud' plan exists as previously described and clarifies existing information (Open Source is downloadable). The introduction of 'Opik' and 'Ollie' are *new* offerings, not changes to the existing 'Free Cloud' plan.",
-      "summary": "The 'Free Cloud' plan still exists. The page also introduces 'Opik' and 'Ollie' with associated trials and paid plans. The 'Open Source' option is now explicitly named as a downloadable option.",
-      "previous_state": "ML experiment tracking and LLM evaluation — There are multiple free options: 'Free' (Open Source GitHub), 'Free Cloud' (up to 10 team members, 25k spans per month, 60-day data retention), and a 'Free' plan for academics. The 'Free Cloud' plan includes Agent tracing & analysis, Test Suites & assertions, and Agent Playground.",
-      "current_state": "Up to 10 team members, 25k spans per month, 60-day data retention. Includes: Agent tracing & analysis, Test Suites & assertions, Agent Playground",
+      "detail": "The report restates the stored description; the page still lists 10 team members, 25k spans, 60-day retention, 1 platform user, and 100GB storage, and the stored description never claimed the academic Pro application was still offered.",
+      "summary": "The Opik Free Cloud plan now lists 'Up to 10 team members, 25k spans per month, 60-day data retention'. The page no longer mentions the MLOps Free plan's '100GB of data storage' or the academic free Pro plan application. The MLOps Free tier is now described as '1 platform user' with 'Generous free tier' and 'Generous storage limits' rather than the specific 100GB figure, and the academic Pro application is absent.",
+      "previous_state": "Comet makes Opik, for LLM and agent observability and evaluation, and an MLOps platform for ML experiment tracking. Opik is open source and free to self-host. Opik Free Cloud allows up to 10 team members, 25k spans per month and 60-day data retention, with agent tracing and analysis, test suites and assertions, and Agent Playground. MLOps Free covers 1 platform user, with experiment tracking, dataset management and versioning, Model Registry and 100GB of data storage. Academics can apply for a free Pro plan.",
+      "current_state": "MLOps Free is $0, 1 platform user, 'Generous free tier' with track and compare machine learning training runs, dataset management and versioning, Model Registry, and LLM evaluation included for free; data usage is listed as 100GB in the MLOps comparison table, data retention is 90 days with inactivity deletion, and team members is 1. No academic free Pro plan application is mentioned.",
       "source_url": "https://www.comet.com/site/pricing/",
       "category": "AI / ML",
-      "refused_date": "2026-09-21"
+      "refused_date": "2026-12-19"
     },
     {
       "vendor": "Comet ML",
@@ -3907,15 +3919,15 @@
     },
     {
       "vendor": "DhiWise",
-      "change_type": "free_tier_removed",
+      "change_type": "rebranded",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-09-17 (page_does_not_name_vendor) claimed the same change, free_tier_removed, against the same stored description",
-      "summary": "The pricing page does not mention a free tier. It focuses on a paid service that converts prompts into full-stack applications with backend and integrations. The page highlights features like code generation, database setup, and deployment.",
+      "detail": "the reading of this vendor refused on 2026-12-11 (page_does_not_name_vendor) claimed the same change, rebranded, against the same stored description",
+      "summary": "The pricing page is now for Rocket.new, a plain-text-to-app builder, and contains no mention of DhiWise or its Figma-to-Flutter/React conversion product. The stored vendor/product appears to have been rebranded or replaced.",
       "previous_state": "Converts Figma designs into dynamic Flutter and React applications. Its code generation technology is designed to optimize workflows for building production-ready mobile and web experiences.",
-      "current_state": "The page does not mention a free tier. It describes a service that generates full applications from prompts, offering features like backend setup, database schemas, and deployment.",
+      "current_state": "The page describes Rocket.new, which builds production-ready apps and websites from plain text prompts, with no coding required. It mentions templates, backend setup, deployment, and an FAQ that asks 'Do you offer free plans?' but does not state any free tier terms or limits.",
       "source_url": "https://www.dhiwise.com/",
       "category": "IDE & Code Editors",
-      "refused_date": "2026-10-30"
+      "refused_date": "2026-12-19"
     },
     {
       "vendor": "Diawi",
@@ -5145,6 +5157,18 @@
       "collided_with": "forwardemail.net|limits_reduced|2026-08-28|https://forwardemail.net"
     },
     {
+      "vendor": "framer.com",
+      "change_type": "limits_reduced",
+      "reason": "confirmed_unchanged",
+      "detail": "The current page still states the same Free plan terms (10 CMS collections, 1,000 pages, 5 MB uploads, up to three editors); the report misreads FAQ details as removed.",
+      "summary": "The Free plan now lists 500 AI credits/month, a free Framer domain, 5 GB bandwidth, and 1 automation. The page no longer states the previously 10 CMS collections, 1,000 pages, 5 MB file uploads, or up to three editors collaborating on the Free plan.",
+      "previous_state": "Website builder with a visual editor, CMS and hosting. The Free plan is $0 and publishes on a free Framer domain with 5 GB of monthly bandwidth. It gives 500 AI credits a month for workspaces with no paid subscription. Projects on the Free plan get 10 CMS collections, 1,000 pages and 5 MB file uploads, and up to three editors can collaborate. Framer says the Free plan is ideal for non-commercial use. A custom domain needs a paid plan. Basic is $10 a month billed yearly or $15 billed monthly. Pro is $30 a month billed yearly or $45 billed monthly.",
+      "current_state": "Free is $0 and includes 500 AI credits/month, a free Framer domain, design pages, MCP server, 5 GB bandwidth, and 1 automation. The FAQ says projects on the Free plan include 10 CMS collections, 1,000 pages, 5 MB file uploads, and one free locale, and workspaces without a subscription support collaboration with up to three editors.",
+      "source_url": "https://www.framer.com/pricing",
+      "category": "Design",
+      "refused_date": "2026-12-19"
+    },
+    {
       "vendor": "FreeIPAPI",
       "change_type": "limits_reduced",
       "reason": "measures_no_change",
@@ -5556,15 +5580,15 @@
     },
     {
       "vendor": "GitGuardian",
-      "change_type": "pricing_restructured",
+      "change_type": "limits_reduced",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-07 (confirmed_unchanged) stated the same 4 figures, so the page showed these terms before the date this record gives",
-      "summary": "The free tier is now named 'Starter' and its historical scan detection limit is stated as 'Up to 500 historical scan detection' (matching the stored 500), but the stored description's other specifics (550+ secret types, VSCode extension, ggshield CLI for pre-commit hooks) are not confirmed on the page; the page lists ggshield CLI + pre-commit hooks as 'Limited' on Starter and does not mention 550+ secret types or a VSCode extension.",
+      "detail": "the reading of this page refused on 2026-11-29 (repeats_a_refused_reading) stated the same 4 figures, so the page showed these terms before the date this record gives",
+      "summary": "The free Starter plan no longer lists 550+ secret types, the VSCode extension, or unlimited real-time scanning as described; the page now shows Starter with up to 25 devs, unlimited real-time scanning, up to 500 historical scan detections, and 10K API calls/month, and moves ggshield CLI/pre-commit hooks and AI IDE hooks to 'Limited' on Starter.",
       "previous_state": "Secrets detection for up to 25 developers — 550+ secret types, unlimited real-time scanning, 500 historical scan detections, CLI (ggshield) for pre-commit hooks, VSCode extension, 10K API calls/month",
-      "current_state": "Starter is $0, always free, no credit card required. It includes Internal Secrets Monitoring, up to 25 devs, unlimited real-time scanning, up to 500 historical scan detection, and 10K API calls/month. ggshield CLI + pre-commit hooks and AI IDE hooks are listed as 'Limited' on Starter.",
+      "current_state": "Starter is $0, no credit card required, and includes Internal Secrets Monitoring, up to 25 devs, unlimited real-time scanning, up to 500 historical scan detections, and 10K API calls/month. ggshield CLI + pre-commit hooks and AI IDE hooks are listed as 'Limited' on Starter.",
       "source_url": "https://www.gitguardian.com/pricing",
       "category": "Security",
-      "refused_date": "2026-11-29"
+      "refused_date": "2026-12-19"
     },
     {
       "vendor": "GitHub Actions",
@@ -6462,6 +6486,18 @@
       "source_url": "https://heap.io",
       "category": "Analytics",
       "refused_date": "2026-09-30"
+    },
+    {
+      "vendor": "Helploom",
+      "change_type": "limits_increased",
+      "reason": "no_baseline",
+      "detail": "limits_increased claimed, and the clause that named the terms the change was measured on was dropped — what is left states no earlier figure and nothing the stored description measured",
+      "summary": "Free plan limits increased: stored info says 30 threads/month, page says 50 active threads per month; page also adds 50 AI messages/month and NPS Surveys to Free.",
+      "previous_state": "Customer support software with live chat widget, simple copy-paste setup, and Slack integration. Free plan: 30 threads/month, 3 users, live chat widget, limited Help Center. Built by a developer.",
+      "current_state": "Free is $0/month and includes live chat widget (customizable), 50 active threads per month, 50 AI messages per month, AI agent answers from your help docs, NPS Surveys, 3 team seats, core help docs, and Helploom branding.",
+      "source_url": "https://helploom.com/pricing",
+      "category": "Communication",
+      "refused_date": "2026-12-19"
     },
     {
       "vendor": "Heroku for Startups Program",
@@ -7424,13 +7460,13 @@
       "vendor": "ipinfo.io",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-07 (repeats_a_refused_reading) stated the same 2 figures, so the page showed these terms before the date this record gives",
-      "summary": "IPinfo Lite free plan now lists 'Web lookups 50 API req / mo' and 'Unlimited Country-level only', whereas the stored info says the free plan has unlimited requests. The free plan still exists at $0/mo with country/continent-level geolocation and ASN name/domain only, but the API request allowance appears reduced to 50/month for web lookups.",
+      "detail": "the reading of this page refused on 2026-11-29 (repeats_a_refused_reading) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "The IPinfo Lite free plan now lists a 50 API requests/month limit for web lookups, while the stored description says unlimited requests.",
       "previous_state": "IP geolocation and data API. IPinfo Lite (free plan): unlimited requests, country and continent-level geolocation only (no city/region/postal code), ASN name and domain. Does NOT include company, carrier, or privacy/anonymity detection (paid plans only). Community support.",
-      "current_state": "IPinfo Lite is $0/mo, free forever, no credit card. It includes Country level geolocation, ASN Name and domain only, Web lookups 50 API req / mo, and Unlimited Country-level only.",
+      "current_state": "IPinfo Lite is $0/mo, free forever, no credit card. It includes country-level geolocation, ASN name and domain only, web lookups, 50 API req/mo, and unlimited country-level only.",
       "source_url": "https://ipinfo.io/pricing",
       "category": "Maps/Geolocation",
-      "refused_date": "2026-11-29"
+      "refused_date": "2026-12-19"
     },
     {
       "vendor": "ipinfo.io",
@@ -9143,13 +9179,13 @@
       "vendor": "Mendix",
       "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-06 (no_baseline) stated the same 2 figures, so the page showed these terms before the date this record gives",
-      "summary": "The Free plan's environment limit differs: the stored info says 1 sandbox environment per app, while the pricing page lists 'Up to 3' environments per app for Free. The page also does not mention the 0.5 GB storage / 1 GB RAM per app or shared database tenancy details.",
+      "detail": "the reading of this page refused on 2026-11-29 (repeats_a_refused_reading) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored free-tier description says the Free plan includes 1 sandbox environment per app, 0.5 GB storage, 1 GB RAM, shared database tenancy, and unlimited local development. The current pricing page no longer states those resource limits; it now says the Free plan includes a deployment environment for each application with unlimited users, and lists Free as having 'Up to 3' environments per app, with no SLA or uptime guarantee.",
       "previous_state": "Low-code development platform — Free plan: 1 sandbox environment per app on Mendix Cloud, 0.5 GB storage and 1 GB RAM per app, shared database tenancy, unlimited local development. Studio and Studio Pro IDEs included. Community support (no SLA or uptime guarantee). Suited for demos, prototypes, and small apps.",
-      "current_state": "Free plan starts at $0/month; includes Agile Project Management, Collaborative Development, and Mendix Cloud deployment (additional cost noted for Standard/Premium); 'Up to 3' environments per app; Online Academy available; no Support Plan, Uptime Guarantee, Ops Dashboard, IDP Integration, Vertical/Horizontal Scalability, HA/Fallback, Multi-region failover, Private Marketplace, or Project Dashboard. FAQ states the free edition includes a deployment environment for each application with unlimited users, no hidden fees, no credit card required.",
+      "current_state": "Free plan starts at $0/month. It includes a deployment environment for each application with unlimited users, and 'Up to 3' environments per app. It does not include Project Dashboard, Private Marketplace, Mendix Cloud Dedicated, Mendix on Azure, Mendix on Kubernetes, Mendix on SAP BTP, Mendix on StackIT, Mendix on Server, Ops Dashboard, IDP Integration, Vertical Scalability, Horizontal Scalability, HA / Fallback, Multi-region failover, Support Plan, or Uptime Guarantee. It includes Free Online Academy, Agile Project Management, Collaborative Development, and Mendix Cloud.",
       "source_url": "https://www.mendix.com/pricing/",
       "category": "Low-Code Platforms",
-      "refused_date": "2026-11-29"
+      "refused_date": "2026-12-19"
     },
     {
       "vendor": "Mendix",
@@ -14181,13 +14217,13 @@
       "vendor": "The Intercom Early Stage Program",
       "change_type": "pricing_restructured",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-11-06 (same_transition_graded_differently) claimed the same change, pricing_restructured, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The stored deal info says Early Stage pricing starts at $33/month, but the current page says the Intercom helpdesk starts from $65/month. The page also now lists 150 Fin outcomes in Year 2 and 75 in Year 3, whereas the stored info only mentioned 300 Fin outcomes and 15 Fin qualifications per month for the first year.",
+      "detail": "the reading of this vendor refused on 2026-11-29 (repeats_a_refused_claim) claimed the same change, pricing_restructured, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored deal info says Early Stage pricing starts at $33/month with 300 Fin outcomes and 15 Fin qualifications per month in year 1. The current page says Early Stage pricing starts from $65/month, includes 400 free Fin outcomes per month, and year 1 includes 300 Fin AI Agent outcomes plus 100 Fin Voice outcomes per month (with 150/50 in year 2 and 75/25 in year 3). The '15 Fin qualifications per month' term is no longer mentioned.",
       "previous_state": "Intercom Early Stage pricing starts at $33/month, with 93% off in the first year, 50% off in the second and 25% off in the third. The first year includes 300 Fin outcomes and 15 Fin qualifications per month. The discount does not apply to additional outcomes or qualifications; phone, SMS and WhatsApp are charged at list price.",
-      "current_state": "Intercom Early Stage pricing includes 300 free Fin outcomes per month and the Intercom helpdesk from $65 per month. Year 1 is 93% off and includes 300 Fin outcomes; Year 2 is 50% off and includes 150 Fin outcomes; Year 3 is 25% off and includes 75 Fin outcomes. Phone, SMS, and WhatsApp are charged at list price.",
+      "current_state": "Early Stage Startup Pricing offers 93% off Intercom plus 1 year of Fin free, with the Intercom Helpdesk from $65/month. The Early Stage Program includes 400 free Fin outcomes per month. Year 1: 93% off, including 300 Fin AI Agent outcomes and 100 Fin Voice outcomes per month. Year 2: 50% off, including 150 Fin AI Agent outcomes and 50 Fin Voice outcomes per month. Year 3: 25% off, including 75 Fin AI Agent outcomes and 25 Fin Voice outcomes per month. Phone, SMS, and WhatsApp are charged at list price. The discount does not apply to additional Fin AI Agent or Fin Voice outcomes, phone, SMS & WhatsApp, which are charged at list price.",
       "source_url": "https://www.intercom.com/early-stage",
       "category": "Startup Perks",
-      "refused_date": "2026-11-29"
+      "refused_date": "2026-12-19"
     },
     {
       "vendor": "The Intercom Early Stage Program",
@@ -15439,6 +15475,18 @@
       "source_url": "https://whimsical.com/pricing",
       "category": "Design",
       "refused_date": "2026-11-29"
+    },
+    {
+      "vendor": "whimsical.com",
+      "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-29 (repeats_a_refused_claim) stated the same 4 figures, so the page showed these terms before the date this record gives",
+      "summary": "The Free plan no longer offers 3 team boards or 100 AI actions per editor; it now limits users to 50 board objects per month and 50 doc blocks per month, with a watermark on exports and 7-day version history.",
+      "previous_state": "Collaborative flowcharts, wireframes, sticky notes and mind maps. Free plan: 3 team boards, 100 AI actions per editor.",
+      "current_state": "Free is $0/Month/Editor and includes: Create up to 50 board objects per month, Create up to 50 doc blocks per month, Watermark on exports, 7-day version history.",
+      "source_url": "https://whimsical.com/pricing",
+      "category": "Design",
+      "refused_date": "2026-12-19"
     },
     {
       "vendor": "Whitespace",

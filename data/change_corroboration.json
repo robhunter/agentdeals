@@ -1,28 +1,6 @@
 {
   "held": [
     {
-      "vendor": "Codemagic",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The free individual plan now offers 250 free build minutes per month instead of 500, and the free minutes are specified for macOS M2 machines only.",
-      "previous_state": "Mobile CI/CD platform — Single-user plan with unlimited number of applications and 500 free build minutes a month on macOS M2 machines, for personal accounts only; Linux and Windows builds get no free minutes, and teams get none. 30 days build history & artifact storage, 3GB per build cache storage.",
-      "current_state": "For individuals: single-user plan with unlimited applications and 250 free build minutes refilled every month, max 1 parallel build, community support. The comparison table lists 250 minutes refilled monthly, then standard rates apply, with Mac mini M2 as the default build machine.",
-      "source_url": "https://codemagic.io/pricing/",
-      "category": "CI/CD",
-      "first_read_date": "2026-12-18"
-    },
-    {
-      "vendor": "Comet ML",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The Opik Free Cloud plan now lists 'Up to 10 team members, 25k spans per month, 60-day data retention'. The page also shows the MLOps Free plan now has '1 platform user' with 'Generous free tier' and 'Generous storage limits'. Rather than the stored '100GB of data storage', and the MLOps Free data retention is now '90 days' with inactivity deletion. Is new.",
-      "previous_state": "Comet makes Opik, for LLM and agent observability and evaluation, and an MLOps platform for ML experiment tracking. Opik is open source and free to self-host. Opik Free Cloud allows up to 10 team members, 25k spans per month and 60-day data retention, with agent tracing and analysis, test suites and assertions, and Agent Playground. MLOps Free covers 1 platform user, with experiment tracking, dataset management and versioning, Model Registry and 100GB of data storage. Academics can apply for a free Pro plan.",
-      "current_state": "Opik Free Cloud: $0, up to 10 team members, 25k spans per month, 60-day data retention, includes agent tracing & analysis, test suites & assertions, agent playground, and Ollie coding harness trial. MLOps Free: $0, 1 platform user, generous free tier, includes track and compare ML training runs, dataset management and versioning, Model Registry, LLM evaluation for free; data usage listed as 'Generous storage limits' (100GB shown only in the comparison table), data retention 90 days with workspace deletion after 90 days of inactivity.",
-      "source_url": "https://www.comet.com/site/pricing/",
-      "category": "AI / ML",
-      "first_read_date": "2026-12-18"
-    },
-    {
       "vendor": "GoFile.io",
       "change_type": "pricing_restructured",
       "impact": "medium",
@@ -34,171 +12,40 @@
       "first_read_date": "2026-12-15"
     },
     {
-      "vendor": "plot.ly",
-      "change_type": "limits_reduced",
-      "impact": "low",
-      "summary": "The Free plan's trial credit grant has been reduced from 10 Plotly credits to 7 Plotly credits.",
-      "previous_state": "Graph and share your data. Plotly's Free plan is $0 with no credit card required: a 10 Plotly credit trial (additional credits are $1 each), 1 Creator seat, 3 private viewers, 10 Dash or Plotly Studio apps and 1,000 Plotly charts.",
-      "current_state": "Free plan is $0 with no credit card required, includes a 7 Plotly credit trial (additional credits are $1 each, billed in arrears), 1 creator seat, 3 private viewers, and 10 Dash or Plotly Studio apps.",
-      "source_url": "https://plotly.com/pricing",
-      "category": "Storage",
-      "first_read_date": "2026-12-18"
-    },
-    {
-      "vendor": "PostHog",
-      "change_type": "limits_reduced",
-      "impact": "low",
-      "summary": "Replay Vision free allowance dropped from 2,500 credits (worth $25) to 1,000 credits (worth $10).",
-      "previous_state": "1M analytics events, 5K session recordings, 1M feature flag requests, experiments billed with feature flags, 100K error tracking exceptions, 1,500 survey responses, 10 GB of logs, 100K AI observability (LLM tracing) events shared with evaluations, 1M data warehouse source rows, 10K destination events and 1M rows, 10K workflow messages per channel, 500 PostHog AI credits worth $5, 2,500 Replay Vision credits worth $25, 2,000 PostHog Desktop (beta) credits worth $20. All allowances reset monthly. The same allowance applies with or without a card on file. No credit card is required.",
-      "current_state": "Replay Vision: 1,000 credits (worth $10) per month on the free tier.",
-      "source_url": "https://posthog.com/pricing",
-      "category": "Analytics",
-      "first_read_date": "2026-12-18"
-    },
-    {
-      "vendor": "ReadMe",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "Starter plan now lists a $0/month price and includes custom domain, bi-directional sync, usage analytics, MCP Server, Ask AI, AI Linter, AI Writer, Docs Audit, and AI Discoverability.",
-      "previous_state": "API documentation platform Starter plan — 1 project, 1 API reference, 1 published version, 1 admin seat, 24-hour request log retention, AI Dropdown / LLMs.txt / MCP Server included (Ask AI is a $150/mo add-on), ReadMe branding (cannot remove). Includes a custom domain; no custom CSS/HTML/JS",
-      "current_state": "Starter is $0/month and free for everyone, and includes custom domain, bi-directional sync, usage analytics, MCP Server, Ask AI, AI Linter, AI Writer, Docs Audit, and AI Discoverability. The page does not state the previously listed Starter limits such as 1 project, 1 API reference, 1 published version, 1 admin seat, 24-hour request log retention, AI Dropdown/LLMs.txt/MCP Server inclusion details, Ask AI add-on pricing, ReadMe branding removal restrictions, or custom CSS/HTML/JS availability.",
-      "source_url": "https://readme.com/pricing",
-      "category": "Documentation",
-      "first_read_date": "2026-12-18"
-    },
-    {
-      "vendor": "Val Town",
+      "vendor": "Prisma Accelerate",
       "change_type": "product_deprecated",
-      "impact": "high",
-      "summary": "Val Town is shutting down on January 10, 2027, and the free plan now shows 3 days log retention and 15 min cron intervals.",
-      "previous_state": "Serverless scripting platform, shutting down on January 10, 2027, with no new signups since November 10, 2026. Free plan for existing users: 100K runs/day, 1 minute wall clock per run, unlimited public vals, MCP integration",
-      "current_state": "Free plan: $0, MCP integration, no custom domains, 15 min cron intervals, 1 min wall clock time / run, unlimited public vals, 3 days log retention, 100,000 runs / day, email yourself. Val Town is shutting down on January 10, 2027.",
-      "source_url": "https://www.val.town/pricing",
-      "category": "Cloud Hosting",
-      "first_read_date": "2026-12-18"
+      "impact": "medium",
+      "summary": "The current pricing page no longer presents Accelerate as a separate product/tier. It now appears only as an 'Accelerate cache (Prisma Postgres only)' feature bundled into Prisma Postgres plans, with 60,000 operations included on all plans.",
+      "previous_state": "Global query cache and connection pool for Prisma ORM, retired on December 1, 2026 for databases outside Prisma Postgres, while hosted connections for Prisma Postgres keep working after that date. Every plan includes 60,000 cache operations a month, with no overage rate on Free. Also available: Prisma Postgres, which continues after that date, has a Free plan with 200,000 operations a month, 2 GB of storage, 50 databases and 10 pooled connections, with no credit card required.",
+      "current_state": "The pricing page lists 'Accelerate cache (Prisma Postgres only)' as a feature across the Free, Starter, Pro and Business plans, with 60,000 operations included on every plan, no usage billing on Free, and overage rates of $0.018 per 1,000 (Starter), $0.008 per 1,000 (Pro) and $0.006 per 1,000 (Business). It is described as available only for Prisma Postgres, and no standalone Accelerate tier or retirement date is mentioned.",
+      "source_url": "https://www.prisma.io/pricing",
+      "category": "Databases",
+      "first_read_date": "2026-12-19"
+    },
+    {
+      "vendor": "Roboflow",
+      "change_type": "restriction",
+      "impact": "medium",
+      "summary": "The data licensing and model training setting now starts on only for Workspaces created on or after December 11, 2026. For older Workspaces it stays off until an admin turns it on. No longer matches for older workspaces.",
+      "previous_state": "Computer vision platform for labeling, training and deploying models. On September 18, 2026 Roboflow announced a free tier for its Core plan: 10 credits that refresh every month, private projects and models, and model weight download. More credits can be bought. Credits pay for storage, labeling, training and cloud deployment; running models on your own hardware with Roboflow Inference uses none. Core's data licensing and model training setting is on by default, including for private projects; a workspace can turn it off. Public plan workspaces are moving to the Core free tier.",
+      "current_state": "The Free Tier replaced the Public plan, costs nothing, needs no credit card, and includes 10 credits a month, unlimited admin seats, and model weights download. It can have private projects; new projects start public on Universe unless 'Published' is unchecked. On the Free Tier and Core, Workspace admins can switch 'Data Licensing and Model Training' on or off. The setting starts on for Workspaces created on or after December 11, 2026; for older Workspaces it stays off until an admin turns it on.",
+      "source_url": "https://docs.roboflow.com/platform/billing-and-plans/plans",
+      "category": "AI / ML",
+      "first_read_date": "2026-12-19"
+    },
+    {
+      "vendor": "Stability AI",
+      "change_type": "product_deprecated",
+      "impact": "medium",
+      "summary": "Stability AI's own page now redirects to docs.stability.ai. The current pricing page only documents Audio models (Stable Audio 3.0, Stable Audio 2.5) and Signature Models Beta. The image model pricing is no longer present on the page.",
+      "previous_state": "Developer Platform API is credit-priced at 1 credit = $0.01, with 25 free credits to start — a one-time $0.25 grant, not a monthly allowance. Per-image costs: SDXL 1.0 from 0.9 credits, Stable Diffusion 3.5 Flash 2.5, Stable Image Core 3, Stable Diffusion 3.5 Medium 3.5, Large 6.5, Stable Image Ultra 8. Stable Audio 2.5 and 3.0 are 8 credits each. docs.stability.ai/pricing, read 2026-11-06.",
+      "current_state": "The pricing page states: 1 credit = $0.01; get started with 25 free credits; Stable Audio 3.0 costs 8 credits plus 2 for each Signature Model; Stable Audio 2.5 costs 8 credits; Signature Models Beta training costs 300/400/600 credits for up to 50/100/250 tracks; generation with Stable Audio 3.0 costs 8 credits plus 2 per Signature Model (8/10/12/14 for 0/1/2/3 models). No image-generation model pricing is listed.",
+      "source_url": "https://platform.stability.ai/pricing",
+      "category": "AI / ML",
+      "first_read_date": "2026-12-19"
     }
   ],
   "resolved": [
-    {
-      "vendor": "Checkly",
-      "change_type": "pricing_restructured",
-      "impact": "low",
-      "summary": "The Hobby tier now costs $0 per month, billed annually, and includes 10 Uptime Monitors, 1,000 Browser/Playwright Checks, and 10,000 API Checks.",
-      "previous_state": "Synthetic monitoring — 10 uptime monitors, 1K browser check runs, 10K API check runs/month, 6 locations",
-      "source_url": "https://www.checklyhq.com/pricing/",
-      "first_read_date": "2026-09-19",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-09-20 read the page as unchanged",
-      "resolved_date": "2026-09-20"
-    },
-    {
-      "vendor": "Cosmic",
-      "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "The free tier still exists. The limits have changed.",
-      "previous_state": "Headless CMS — 1 project, 2 users, 1,000 objects, 10K API requests/month (100K cached), 1 GB storage, 1 GB API bandwidth, 3 AI agents, 300K AI tokens/month",
-      "source_url": "https://www.cosmicjs.com/",
-      "first_read_date": "2026-09-19",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-09-20 read a change the gate refused as dangling_reference",
-      "resolved_date": "2026-09-20"
-    },
-    {
-      "vendor": "deployhq.com",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "Start free with 3 projects and unlimited deployments.'. Also states 'Unlimited deployments from $9/month'. It appears the free tier is still available.",
-      "previous_state": "Automated deployment platform — free plan: 3 projects with unlimited deployments. Git-based workflow with support for FTP/SFTP/SSH deployment targets",
-      "source_url": "https://www.deployhq.com/",
-      "first_read_date": "2026-09-19",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-09-20 read it as free_tier_removed",
-      "resolved_date": "2026-09-20"
-    },
-    {
-      "vendor": "pagecrawl.io",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The free tier now has limits of 6 pages, up to 220 checks, and a check frequency of up to 60 minutes. Previously up to 6 monitors with 60-minute interval checks.",
-      "previous_state": "Monitor website changes, free for up to 6 monitors with 60-minute interval checks.",
-      "source_url": "https://pagecrawl.io/",
-      "first_read_date": "2026-09-19",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-20 read it as limits_reduced too",
-      "resolved_date": "2026-09-20"
-    },
-    {
-      "vendor": "Sematext",
-      "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "The free tier for Logs now has a 500 MB/day limit and 7-day retention. Also charges $0.1/GB for data received and $0.15/GB for data stored.",
-      "previous_state": "Observability platform — Logs: 500 MB/day ingestion, 7-day retention. Monitoring: 3 hosts, 3 containers/host, 30-min data retention, 1 alert rule. Volume-based pricing, no per-host charges on paid plans",
-      "source_url": "https://sematext.com/pricing",
-      "first_read_date": "2026-09-19",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-09-20 read a change the gate refused as confirmed_unchanged",
-      "resolved_date": "2026-09-20"
-    },
-    {
-      "vendor": "Teamcamp",
-      "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "The free tier now requires a credit card and is priced at $0 per user/month billed annually, or $8/month billed monthly.",
-      "previous_state": "All-in-one project management — free for up to 10 users, unlimited projects, 250 tasks, 1 GB storage, time tracking, docs, invoicing.",
-      "source_url": "https://www.teamcamp.app/pricing",
-      "first_read_date": "2026-09-19",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-09-20 read it as pricing_model_change",
-      "resolved_date": "2026-09-20"
-    },
-    {
-      "vendor": "Uploadcare",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The free tier now has a limit of 1,000 operations and 500 MB max file size, instead of 100 MB.",
-      "previous_state": "File uploading API and image CDN — free tier for small-scale projects with file upload widget, image transformations, adaptive delivery. 100 MB file size limit. Usage resets monthly",
-      "source_url": "https://uploadcare.com/pricing/",
-      "first_read_date": "2026-09-19",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-09-20 read it as limits_increased",
-      "resolved_date": "2026-09-20"
-    },
-    {
-      "vendor": "Weights & Biases",
-      "change_type": "restriction",
-      "impact": "medium",
-      "summary": "The free tier now explicitly states it is for personal development and corporate use is not allowed. The storage limit has been increased to 200GB for academic research. The free tier now includes AI application evaluations, tracing, and scorers.",
-      "previous_state": "ML experiment tracking and model registry — free tier: experiment tracking, unlimited projects, 5 GB cloud storage, up to 5 Model seats. Community support. Model registry and dataset versioning included. Non-commercial use only",
-      "source_url": "https://wandb.ai/site/pricing/",
-      "first_read_date": "2026-09-19",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-20 read it as restriction too",
-      "resolved_date": "2026-09-20"
-    },
-    {
-      "vendor": "Internxt",
-      "change_type": "limits_reduced",
-      "impact": "high",
-      "summary": "The free tier now offers 1GB of storage instead of 10GB.",
-      "previous_state": "10 GB storage. End-to-end encrypted with zero-knowledge architecture. File sharing. Cross-platform apps. Open-source. No file size limits within storage quota.",
-      "source_url": "https://internxt.com/pricing",
-      "first_read_date": "2026-09-20",
-      "outcome": "baseline_moved",
-      "detail": "the terms it was read against are no longer the terms we publish",
-      "resolved_date": "2026-09-20"
-    },
-    {
-      "vendor": "WaiverStevie.com",
-      "change_type": "pricing_model_change",
-      "impact": "high",
-      "summary": "The free plan now includes a watermark on all PDFs and is framed as a testing environment. The current pricing page states a per-signature cost of $0.06 for all users, with paid tiers offering signature bundles.",
-      "previous_state": "Now WaiverCat — waiverstevie.com redirects to waivercat.com, which still lists info@waiverstevie.com as its contact address. Electronic signature platform with a REST API and webhooks. The free plan includes API access, custom fields, chained signatures, mobile signature and text/email notifications; all PDFs are watermarked and the page frames it as an account to set up your environment and run tests. It states no signature allowance, where Basic at $15/mo includes 250 signatures and Premium at $25/mo includes 500. Checked 2026-09-02.",
-      "source_url": "https://waivercat.com/pricing/",
-      "first_read_date": "2026-09-20",
-      "outcome": "baseline_moved",
-      "detail": "the terms it was read against are no longer the terms we publish",
-      "resolved_date": "2026-09-20"
-    },
     {
       "vendor": "Applitools Eyes",
       "change_type": "free_tier_removed",
@@ -4188,6 +4035,78 @@
       "outcome": "contradicted",
       "detail": "a reading on 2026-12-18 read a change the gate refused as repeats_a_refused_claim",
       "resolved_date": "2026-12-18"
+    },
+    {
+      "vendor": "Codemagic",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "The free individual plan now offers 250 free build minutes per month instead of 500, and the free minutes are specified for macOS M2 machines only.",
+      "previous_state": "Mobile CI/CD platform — Single-user plan with unlimited number of applications and 500 free build minutes a month on macOS M2 machines, for personal accounts only; Linux and Windows builds get no free minutes, and teams get none. 30 days build history & artifact storage, 3GB per build cache storage.",
+      "source_url": "https://codemagic.io/pricing/",
+      "first_read_date": "2026-12-18",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-19 read it as limits_reduced too",
+      "resolved_date": "2026-12-19"
+    },
+    {
+      "vendor": "Comet ML",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "The Opik Free Cloud plan now lists 'Up to 10 team members, 25k spans per month, 60-day data retention'. The page also shows the MLOps Free plan now has '1 platform user' with 'Generous free tier' and 'Generous storage limits'. Rather than the stored '100GB of data storage', and the MLOps Free data retention is now '90 days' with inactivity deletion. Is new.",
+      "previous_state": "Comet makes Opik, for LLM and agent observability and evaluation, and an MLOps platform for ML experiment tracking. Opik is open source and free to self-host. Opik Free Cloud allows up to 10 team members, 25k spans per month and 60-day data retention, with agent tracing and analysis, test suites and assertions, and Agent Playground. MLOps Free covers 1 platform user, with experiment tracking, dataset management and versioning, Model Registry and 100GB of data storage. Academics can apply for a free Pro plan.",
+      "source_url": "https://www.comet.com/site/pricing/",
+      "first_read_date": "2026-12-18",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-19 read a change the gate refused as confirmed_unchanged",
+      "resolved_date": "2026-12-19"
+    },
+    {
+      "vendor": "plot.ly",
+      "change_type": "limits_reduced",
+      "impact": "low",
+      "summary": "The Free plan's trial credit grant has been reduced from 10 Plotly credits to 7 Plotly credits.",
+      "previous_state": "Graph and share your data. Plotly's Free plan is $0 with no credit card required: a 10 Plotly credit trial (additional credits are $1 each), 1 Creator seat, 3 private viewers, 10 Dash or Plotly Studio apps and 1,000 Plotly charts.",
+      "source_url": "https://plotly.com/pricing",
+      "first_read_date": "2026-12-18",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-19 read it as limits_reduced too",
+      "resolved_date": "2026-12-19"
+    },
+    {
+      "vendor": "PostHog",
+      "change_type": "limits_reduced",
+      "impact": "low",
+      "summary": "Replay Vision free allowance dropped from 2,500 credits (worth $25) to 1,000 credits (worth $10).",
+      "previous_state": "1M analytics events, 5K session recordings, 1M feature flag requests, experiments billed with feature flags, 100K error tracking exceptions, 1,500 survey responses, 10 GB of logs, 100K AI observability (LLM tracing) events shared with evaluations, 1M data warehouse source rows, 10K destination events and 1M rows, 10K workflow messages per channel, 500 PostHog AI credits worth $5, 2,500 Replay Vision credits worth $25, 2,000 PostHog Desktop (beta) credits worth $20. All allowances reset monthly. The same allowance applies with or without a card on file. No credit card is required.",
+      "source_url": "https://posthog.com/pricing",
+      "first_read_date": "2026-12-18",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-19 read it as limits_reduced too",
+      "resolved_date": "2026-12-19"
+    },
+    {
+      "vendor": "ReadMe",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "Starter plan now lists a $0/month price and includes custom domain, bi-directional sync, usage analytics, MCP Server, Ask AI, AI Linter, AI Writer, Docs Audit, and AI Discoverability.",
+      "previous_state": "API documentation platform Starter plan — 1 project, 1 API reference, 1 published version, 1 admin seat, 24-hour request log retention, AI Dropdown / LLMs.txt / MCP Server included (Ask AI is a $150/mo add-on), ReadMe branding (cannot remove). Includes a custom domain; no custom CSS/HTML/JS",
+      "source_url": "https://readme.com/pricing",
+      "first_read_date": "2026-12-18",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-19 read it as limits_increased",
+      "resolved_date": "2026-12-19"
+    },
+    {
+      "vendor": "Val Town",
+      "change_type": "product_deprecated",
+      "impact": "high",
+      "summary": "Val Town is shutting down on January 10, 2027, and the free plan now shows 3 days log retention and 15 min cron intervals.",
+      "previous_state": "Serverless scripting platform, shutting down on January 10, 2027, with no new signups since November 10, 2026. Free plan for existing users: 100K runs/day, 1 minute wall clock per run, unlimited public vals, MCP integration",
+      "source_url": "https://www.val.town/pricing",
+      "first_read_date": "2026-12-18",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-19 read it as product_deprecated too",
+      "resolved_date": "2026-12-19"
     }
   ]
 }
