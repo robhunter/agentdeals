@@ -30928,7 +30928,7 @@ function buildVectorDatabasePricingPage(): string {
       slug: "pinecone",
       category: "dedicated-cloud",
       vectorType: "Managed (Serverless)",
-      freeVectors: "~1M (2 GB)",
+      freeVectors: "~650K at 768 dimensions (2 GB)",
       freeStorage: "2 GB",
       freeDimensions: "Up to 20,000",
       freeQueries: "1M read units/mo",
@@ -30966,7 +30966,7 @@ function buildVectorDatabasePricingPage(): string {
       vectorType: "Managed (Multi-model)",
       freeVectors: "100,000 objects",
       freeStorage: "10 GB disk, 1 GB memory",
-      freeDimensions: "Unlimited",
+      freeDimensions: "Up to 65,535",
       freeQueries: "Unlimited (during trial)",
       paidFrom: "$45/mo (Flex)",
       pricingModel: "Per-cluster",
@@ -31004,12 +31004,12 @@ function buildVectorDatabasePricingPage(): string {
       freeStorage: "Unlimited (self-hosted)",
       freeDimensions: "Unlimited",
       freeQueries: "Unlimited (self-hosted)",
-      paidFrom: "Cloud Starter: $0/mo + usage, $5 free credits",
+      paidFrom: "Cloud: read-only from Dec 7, 2026; closes Dec 22",
       pricingModel: "Self-hosted: free; Cloud: usage-based",
-      freeDetails: "Open-source AI-native embedding database. Self-hosted: fully free with no limits — runs in-process with Python or JavaScript, or as a standalone server. Chroma Cloud's Starter plan is $0 a month plus usage, with $5 in free credits; Team is $250 a month plus usage (trychroma.com/pricing, read 2026-10-07). Simple API: add, query, filter. Automatic embedding generation with pluggable models.",
+      freeDetails: "Open-source AI-native embedding database. Self-hosted: fully free with no limits — runs in-process with Python or JavaScript, or as a standalone server. Simple API: add, query, filter. Automatic embedding generation with pluggable models.",
       freeType: "oss-only",
       monthlyCostSmall: "$0 (self-hosted)",
-      monthlyCostTeam: "$0 self-hosted; Cloud Team $250/mo + usage",
+      monthlyCostTeam: "$0 self-hosted; Cloud closes Dec 22, 2026",
       hiddenCosts: "Self-hosted means you manage infrastructure, backups, and scaling. In-process mode stores data on local disk — not distributed. No built-in replication or HA. Performance degrades past ~10M vectors without tuning.",
       selfHosted: true,
     },
@@ -31056,7 +31056,7 @@ function buildVectorDatabasePricingPage(): string {
       vectorType: "Serverless (S3-backed)",
       freeVectors: "None (pay-per-use)",
       freeStorage: "None",
-      freeDimensions: "Unlimited",
+      freeDimensions: "Up to 10,752",
       freeQueries: "None",
       paidFrom: "$16/mo minimum (Launch)",
       pricingModel: "Usage-based, with a monthly minimum",
@@ -31208,7 +31208,7 @@ function buildVectorDatabasePricingPage(): string {
   const faqEntries = [
     { q: "What is a vector database and why do I need one?", a: "A vector database stores high-dimensional numerical representations (embeddings) of data like text, images, or audio, and enables fast similarity search. You need one if you're building RAG (Retrieval-Augmented Generation) pipelines, semantic search, recommendation systems, or any AI application that needs to find similar items. Traditional databases can't efficiently search across hundreds of dimensions." },
     { q: "Should I use a dedicated vector database or pgvector?", a: "For prototypes and small-to-medium workloads (under 1M vectors), pgvector in Supabase or Neon is the simplest choice — no extra infrastructure, SQL queries, and your vectors live alongside your relational data. For production RAG at scale (1M+ vectors), dedicated solutions like Pinecone, Qdrant, or Weaviate offer better query performance, more indexing options, and purpose-built features like hybrid search and reranking." },
-    { q: "Which vector database has the best free tier?", a: "For managed cloud: Pinecone offers 2 GB (~1M vectors) free and Zilliz Cloud (5 GB, about 1M 768-dimension vectors). For self-hosted: Qdrant, Chroma, Milvus, and LanceDB are all fully open-source with no limits. For the simplest setup: Supabase pgvector (500 MB, included with Postgres) or Neon pgvector (1 GB per project) require zero extra infrastructure." },
+    { q: "Which vector database has the best free tier?", a: "For managed cloud: Pinecone offers 2 GB (about 650K 768-dimension vectors) free and Zilliz Cloud (5 GB, about 1M 768-dimension vectors). For self-hosted: Qdrant, Chroma, Milvus, and LanceDB are all fully open-source with no limits. For the simplest setup: Supabase pgvector (500 MB, included with Postgres) or Neon pgvector (1 GB per project) require zero extra infrastructure." },
     { q: "What is the cheapest vector database for production RAG?", a: "Self-hosted Qdrant on a $5-10/month VPS is the cheapest for small-to-medium scale; self-hosted Milvus costs about $15-30 a month because it also runs etcd, MinIO and Pulsar. Turbopuffer bills usage with a $16 monthly minimum on its Launch plan. Upstash Vector (10K queries/day free) is also cost-effective. Supabase pgvector is free if your total database is under 500 MB." },
     { q: "How many vectors can I store in 1 GB?", a: "It depends on dimensions. With 1,536 dimensions (OpenAI text-embedding-3-small): ~170K vectors per GB raw, but with indexing overhead expect ~100K-150K. With 768 dimensions (many open-source models): ~340K vectors per GB raw, ~200K-250K with indexes. With 3,072 dimensions (OpenAI text-embedding-3-large): ~85K vectors per GB. Lower-dimension models are more cost-effective for storage." },
   ];
@@ -31440,7 +31440,7 @@ function buildVectorDatabasePricingPage(): string {
     '\n' +
     '  <div class="hidden-cost-card">\n' +
     '    <h4>Embedding API Costs</h4>\n' +
-    '    <p>The vector database is only half the cost. You also pay to generate embeddings. OpenAI text-embedding-3-small: $0.02/M tokens (~$0.01 per 10K documents). Cohere embed-v3: $0.10/M tokens. For 1M documents, embedding costs can exceed vector storage costs. Consider open-source embedding models (Sentence Transformers, Nomic) to eliminate this recurring cost.</p>\n' +
+    '    <p>The vector database is only half the cost. You also pay to generate embeddings. OpenAI text-embedding-3-small: $0.02/M tokens (~$0.01 per 10K documents). Cohere Embed 5 Fast: $0.08/M tokens; Embed 5 Pro: $0.12/M tokens. For 1M documents, embedding costs can exceed vector storage costs. Consider open-source embedding models (Sentence Transformers, Nomic) to eliminate this recurring cost.</p>\n' +
     '  </div>\n' +
     '  <div class="hidden-cost-card">\n' +
     '    <h4>Dimension vs Cost Trade-off</h4>\n' +
@@ -31477,7 +31477,7 @@ function buildVectorDatabasePricingPage(): string {
     '\n' +
     '    <div class="verdict-item">\n' +
     '      <strong>Best managed free tier</strong>\n' +
-    '      <p><a href="/vendor/pinecone">Pinecone</a> (2 GB, ~1M vectors) or <a href="/vendor/zilliz-cloud">Zilliz Cloud</a> (5 GB, about 1M 768-dimension vectors). Both offer generous free tiers with zero ops. Zilliz has more free storage; Pinecone has a larger ecosystem and simpler API.</p>\n' +
+    '      <p><a href="/vendor/pinecone">Pinecone</a> (2 GB, about 650K 768-dimension vectors) or <a href="/vendor/zilliz-cloud">Zilliz Cloud</a> (5 GB, about 1M 768-dimension vectors). Both offer generous free tiers with zero ops. Zilliz has more free storage; Pinecone has a larger ecosystem and simpler API.</p>\n' +
     '    </div>\n' +
     '\n' +
     '    <div class="verdict-item">\n' +
