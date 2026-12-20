@@ -1109,6 +1109,81 @@
           "description": "Val Town is shutting down on January 10, 2027. The Free plan is $0 and includes MCP integration, no custom domains, 15 min cron intervals, 1 min wall clock time / run, unlimited public vals, 3 days log retention, and 100,000 runs / day."
         }
       ]
+    },
+    {
+      "proposal_id": "2026-12-20/sanity/limits_increased",
+      "proposed_on": "2026-12-20",
+      "vendor": "Sanity",
+      "change_type": "limits_increased",
+      "date": "2026-12-20",
+      "date_source": "discovered",
+      "summary": "The Growth plan's included documents changed to 25k and the Free plan now includes additional features like Content Agent, Sanity Context, and AI credits not mentioned in previously. Previously usage above quotas requires the Growth plan at $15/seat/month. Is still accurate.",
+      "tier": "Free",
+      "tier_direction": "widened",
+      "previous_state": "Sanity is a structured content platform. The Free plan offers 20 user seats and 2 public datasets. It includes 10,000 documents, 1M API CDN requests a month, 250,000 API requests a month, 100 GB assets, and 100 GB bandwidth a month. Usage above these quotas requires the Growth plan at $15 per seat a month.",
+      "current_state": "Free plan: $0 forever, up to 20 user seats, 2 permission roles, 2 datasets (public only), 10k documents, 1M API CDN requests/month, 250k API requests/month, 100GB assets, 100GB bandwidth/month, plus Content Agent, Sanity Context, Knowledge Base, AI credits, and other features. Growth plan: $15 per seat/month, up to 50 user seats, 5 permission roles, 2 datasets (private or public), 25k documents, pay-as-you-go for higher usage.",
+      "impact": "low",
+      "source_url": "https://www.sanity.io/pricing",
+      "category": "Headless CMS",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-20",
+      "restatement": [
+        {
+          "url": "https://www.sanity.io/pricing",
+          "description": "Sanity is a structured content platform — Free plan: $0 forever, up to 20 user seats, 2 permission roles, 2 datasets (public only), 10k documents, 1M API CDN requests/month, 250k API requests/month, 100GB assets, 100GB bandwidth/month, plus Content Agent, Sanity Context, Knowledge Base, AI credits, and other features. Growth plan: $15 per seat/month, up to 50 user seats, 5 permission roles, 2 datasets (private or public), 25k documents, pay-as-you-go for higher usage."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-20/evernote/limits_increased",
+      "proposed_on": "2026-12-20",
+      "vendor": "Evernote",
+      "change_type": "limits_increased",
+      "date": "2026-12-20",
+      "date_source": "discovered",
+      "summary": "Evernote's Free plan now lists 1000 attachments (up from 200) and 10 spaces (up from 5). The Starter plan now lists 1000 attachments (up from the stored 200 for Free. Starter's attachment limit was not previously) and 100 tags (up from the stored 20 for Free.",
+      "tier": "Free",
+      "tier_direction": "widened",
+      "previous_state": "Evernote's Free plan includes 50 notes, 1 notebook, 5 spaces, 20 tags, 200 attachments, sync across 1 device, 1GB of storage and 1 external calendar. The Starter plan allows 1000 notes, 20 notebooks, 3 devices and 5GB.",
+      "current_state": "Free plan: 50 notes, 1 notebook, 5 spaces, 20 tags, 200 attachments, sync across 1 device, 1GB storage, 1 external calendar. Starter plan: 1000 notes, 20 notebooks, 10 spaces, 100 tags, 1000 attachments, sync across 3 devices, 5GB storage, 5 external calendars.",
+      "impact": "low",
+      "source_url": "https://evernote.com/compare-plans",
+      "category": "Productivity & Notes",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-20",
+      "restatement": [
+        {
+          "url": "https://evernote.com/compare-plans",
+          "description": "Free plan: 50 notes, 1 notebook, 5 spaces, 20 tags, 200 attachments, sync across 1 device, 1GB storage, 1 external calendar. Starter plan: 1000 notes, 20 notebooks, 10 spaces, 100 tags, 1000 attachments, sync across 3 devices, 5GB storage, 5 external calendars."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-20/prisma-accelerate/product_deprecated",
+      "proposed_on": "2026-12-20",
+      "vendor": "Prisma Accelerate",
+      "change_type": "product_deprecated",
+      "date": "2026-12-20",
+      "date_source": "discovered",
+      "summary": "The current pricing page no longer presents Accelerate as a standalone product/tier. It now appears only as an 'Accelerate cache (Prisma Postgres only)' feature bundled into Prisma Postgres plans, with 60,000 operations included on all plans and no usage billing on Free.",
+      "tier": "Prisma Accelerate",
+      "tier_direction": "narrowed",
+      "previous_state": "Global query cache and connection pool for Prisma ORM, retired on December 1, 2026 for databases outside Prisma Postgres, while hosted connections for Prisma Postgres keep working after that date. Every plan includes 60,000 cache operations a month, with no overage rate on Free. Also available: Prisma Postgres, which continues after that date, has a Free plan with 200,000 operations a month, 2 GB of storage, 50 databases and 10 pooled connections, with no credit card required.",
+      "current_state": "The page lists 'Accelerate cache (Prisma Postgres only)' as a feature across plans, with Operations included of 60,000 on Free, Starter, Pro and Business; operation overage is 'No usage billing' on Free and $0.018/$0.008/$0.006 per 1,000 on Starter/Pro/Business. No standalone Prisma Accelerate plan, retirement date, or non-Prisma Postgres availability is described.",
+      "impact": "medium",
+      "source_url": "https://www.prisma.io/pricing",
+      "category": "Databases",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-20",
+      "restatement": [
+        {
+          "url": "https://www.prisma.io/pricing",
+          "refused": "reading_describes_the_page_not_the_terms"
+        }
+      ]
     }
   ],
   "dropped": [

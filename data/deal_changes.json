@@ -7750,6 +7750,68 @@
       }
     },
     {
+      "vendor": "Amplitude",
+      "change_type": "pricing_restructured",
+      "date": "2026-09-09",
+      "date_source": "discovered",
+      "summary": "Amplitude renamed its Startup Scholarship \"Early Stage Startup Pricing\". The first year is still the full Growth plan free for startups with under 20 employees and under $10M raised; year 2 is now 40% off the annual Plus plan, or the free plan.",
+      "previous_state": "1 year free Growth plan — 200K MTUs or 100M events/month. All Growth features including Behavioral Cohorts, Pathfinder, experimentation, and predictive audiences. 96%+ approval rate",
+      "current_state": "Early Stage Startup Pricing offers the full Growth plan free for the first year, up to 100M events a month. Year two is 40% off the annual Plus plan, or the option to drop to a free 2M-events/month plan.",
+      "impact": "medium",
+      "source_url": "https://amplitude.com/startups",
+      "category": "Startup Perks",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-09-09",
+      "tier": "Startup Scholarship",
+      "archive_check": {
+        "checked": "2026-10-02",
+        "outcome": "no_usable_capture"
+      }
+    },
+    {
+      "vendor": "Amplitude",
+      "change_type": "limits_reduced",
+      "date": "2026-02-14",
+      "date_source": "hand_written",
+      "summary": "Amplitude cut its free Starter plan from 50K to 10K monthly tracked users (MTUs) between the Internet Archive's copies of its pricing page from 2026-01-24 and 2026-02-14. The plan still allowed up to 10M events a month.",
+      "previous_state": "Starter, Free: \"50K MTUs, up to 10M events\" (amplitude.com/pricing, Internet Archive copy of 2026-01-24)",
+      "current_state": "Starter, Free: \"10K MTUs, up to 10M events\" (amplitude.com/pricing, Internet Archive copy of 2026-02-14)",
+      "impact": "high",
+      "source_url": "https://web.archive.org/web/20260214215435/https://amplitude.com/pricing",
+      "category": "Analytics",
+      "alternatives": [],
+      "recorded_date": "2026-10-07"
+    },
+    {
+      "vendor": "Amplitude",
+      "change_type": "limits_reduced",
+      "date": "2026-04-27",
+      "date_source": "hand_written",
+      "summary": "Amplitude cut its free Starter plan from up to 10M to up to 2M events a month between the Internet Archive's copies of its pricing page from 2026-04-12 and 2026-04-27. The 10K MTU limit stayed.",
+      "previous_state": "Starter, Free: \"10K MTUs, up to 10M events\" (amplitude.com/pricing, Internet Archive copy of 2026-04-12)",
+      "current_state": "Starter, Free: \"10K MTUs, up to 2M events\" (amplitude.com/pricing, Internet Archive copy of 2026-04-27)",
+      "impact": "high",
+      "source_url": "https://web.archive.org/web/20260427000722/https://amplitude.com/pricing",
+      "category": "Analytics",
+      "alternatives": [],
+      "recorded_date": "2026-10-07"
+    },
+    {
+      "vendor": "Amplitude",
+      "change_type": "limits_increased",
+      "date": "2026-08-04",
+      "date_source": "hand_written",
+      "summary": "Amplitude dropped the 10K MTU limit from its free plan between the Internet Archive's copies of its pricing page from 2026-06-08 and 2026-08-04: the Starter plan (10K MTUs, up to 2M events) became a Free plan of 2M events a month.",
+      "previous_state": "Starter, Free: \"10K MTUs, up to 2M events\" (amplitude.com/pricing, Internet Archive copy of 2026-06-08)",
+      "current_state": "Free: \"2M Events/month forever\" (amplitude.com/pricing, Internet Archive copy of 2026-08-04)",
+      "impact": "medium",
+      "source_url": "https://web.archive.org/web/20260804172056/https://amplitude.com/pricing",
+      "category": "Analytics",
+      "alternatives": [],
+      "recorded_date": "2026-10-07"
+    },
+    {
       "vendor": "Mercury Perks",
       "change_type": "limits_reduced",
       "date": "2026-08-28",
@@ -12488,26 +12550,6 @@
       }
     },
     {
-      "vendor": "Amplitude",
-      "change_type": "pricing_restructured",
-      "date": "2026-09-09",
-      "date_source": "discovered",
-      "summary": "Amplitude renamed its Startup Scholarship \"Early Stage Startup Pricing\". The first year is still the full Growth plan free for startups with under 20 employees and under $10M raised; year 2 is now 40% off the annual Plus plan, or the free plan.",
-      "previous_state": "1 year free Growth plan — 200K MTUs or 100M events/month. All Growth features including Behavioral Cohorts, Pathfinder, experimentation, and predictive audiences. 96%+ approval rate",
-      "current_state": "Early Stage Startup Pricing offers the full Growth plan free for the first year, up to 100M events a month. Year two is 40% off the annual Plus plan, or the option to drop to a free 2M-events/month plan.",
-      "impact": "medium",
-      "source_url": "https://amplitude.com/startups",
-      "category": "Startup Perks",
-      "alternatives": [],
-      "detected_by": "reverify-ai",
-      "recorded_date": "2026-09-09",
-      "tier": "Startup Scholarship",
-      "archive_check": {
-        "checked": "2026-10-02",
-        "outcome": "no_usable_capture"
-      }
-    },
-    {
       "vendor": "GitHub",
       "change_type": "limits_reduced",
       "date": "2026-06-24",
@@ -17003,48 +17045,6 @@
       "alternatives": [],
       "recorded_date": "2026-10-07",
       "date_source": "hand_written"
-    },
-    {
-      "vendor": "Amplitude",
-      "change_type": "limits_reduced",
-      "date": "2026-02-14",
-      "date_source": "hand_written",
-      "summary": "Amplitude cut its free Starter plan from 50K to 10K monthly tracked users (MTUs) between the Internet Archive's copies of its pricing page from 2026-01-24 and 2026-02-14. The plan still allowed up to 10M events a month.",
-      "previous_state": "Starter, Free: \"50K MTUs, up to 10M events\" (amplitude.com/pricing, Internet Archive copy of 2026-01-24)",
-      "current_state": "Starter, Free: \"10K MTUs, up to 10M events\" (amplitude.com/pricing, Internet Archive copy of 2026-02-14)",
-      "impact": "high",
-      "source_url": "https://web.archive.org/web/20260214215435/https://amplitude.com/pricing",
-      "category": "Analytics",
-      "alternatives": [],
-      "recorded_date": "2026-10-07"
-    },
-    {
-      "vendor": "Amplitude",
-      "change_type": "limits_reduced",
-      "date": "2026-04-27",
-      "date_source": "hand_written",
-      "summary": "Amplitude cut its free Starter plan from up to 10M to up to 2M events a month between the Internet Archive's copies of its pricing page from 2026-04-12 and 2026-04-27. The 10K MTU limit stayed.",
-      "previous_state": "Starter, Free: \"10K MTUs, up to 10M events\" (amplitude.com/pricing, Internet Archive copy of 2026-04-12)",
-      "current_state": "Starter, Free: \"10K MTUs, up to 2M events\" (amplitude.com/pricing, Internet Archive copy of 2026-04-27)",
-      "impact": "high",
-      "source_url": "https://web.archive.org/web/20260427000722/https://amplitude.com/pricing",
-      "category": "Analytics",
-      "alternatives": [],
-      "recorded_date": "2026-10-07"
-    },
-    {
-      "vendor": "Amplitude",
-      "change_type": "limits_increased",
-      "date": "2026-08-04",
-      "date_source": "hand_written",
-      "summary": "Amplitude dropped the 10K MTU limit from its free plan between the Internet Archive's copies of its pricing page from 2026-06-08 and 2026-08-04: the Starter plan (10K MTUs, up to 2M events) became a Free plan of 2M events a month.",
-      "previous_state": "Starter, Free: \"10K MTUs, up to 2M events\" (amplitude.com/pricing, Internet Archive copy of 2026-06-08)",
-      "current_state": "Free: \"2M Events/month forever\" (amplitude.com/pricing, Internet Archive copy of 2026-08-04)",
-      "impact": "medium",
-      "source_url": "https://web.archive.org/web/20260804172056/https://amplitude.com/pricing",
-      "category": "Analytics",
-      "alternatives": [],
-      "recorded_date": "2026-10-07"
     },
     {
       "vendor": "Clever Bootstrap Program",

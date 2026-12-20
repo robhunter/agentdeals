@@ -10,126 +10,9 @@
       "source_url": "https://gofile.io/",
       "category": "Storage",
       "first_read_date": "2026-12-15"
-    },
-    {
-      "vendor": "Prisma Accelerate",
-      "change_type": "product_deprecated",
-      "impact": "medium",
-      "summary": "The current pricing page no longer presents Accelerate as a separate product/tier. It now appears only as an 'Accelerate cache (Prisma Postgres only)' feature bundled into Prisma Postgres plans, with 60,000 operations included on all plans.",
-      "previous_state": "Global query cache and connection pool for Prisma ORM, retired on December 1, 2026 for databases outside Prisma Postgres, while hosted connections for Prisma Postgres keep working after that date. Every plan includes 60,000 cache operations a month, with no overage rate on Free. Also available: Prisma Postgres, which continues after that date, has a Free plan with 200,000 operations a month, 2 GB of storage, 50 databases and 10 pooled connections, with no credit card required.",
-      "current_state": "The pricing page lists 'Accelerate cache (Prisma Postgres only)' as a feature across the Free, Starter, Pro and Business plans, with 60,000 operations included on every plan, no usage billing on Free, and overage rates of $0.018 per 1,000 (Starter), $0.008 per 1,000 (Pro) and $0.006 per 1,000 (Business). It is described as available only for Prisma Postgres, and no standalone Accelerate tier or retirement date is mentioned.",
-      "source_url": "https://www.prisma.io/pricing",
-      "category": "Databases",
-      "first_read_date": "2026-12-19"
-    },
-    {
-      "vendor": "Roboflow",
-      "change_type": "restriction",
-      "impact": "medium",
-      "summary": "The data licensing and model training setting now starts on only for Workspaces created on or after December 11, 2026. For older Workspaces it stays off until an admin turns it on. No longer matches for older workspaces.",
-      "previous_state": "Computer vision platform for labeling, training and deploying models. On September 18, 2026 Roboflow announced a free tier for its Core plan: 10 credits that refresh every month, private projects and models, and model weight download. More credits can be bought. Credits pay for storage, labeling, training and cloud deployment; running models on your own hardware with Roboflow Inference uses none. Core's data licensing and model training setting is on by default, including for private projects; a workspace can turn it off. Public plan workspaces are moving to the Core free tier.",
-      "current_state": "The Free Tier replaced the Public plan, costs nothing, needs no credit card, and includes 10 credits a month, unlimited admin seats, and model weights download. It can have private projects; new projects start public on Universe unless 'Published' is unchecked. On the Free Tier and Core, Workspace admins can switch 'Data Licensing and Model Training' on or off. The setting starts on for Workspaces created on or after December 11, 2026; for older Workspaces it stays off until an admin turns it on.",
-      "source_url": "https://docs.roboflow.com/platform/billing-and-plans/plans",
-      "category": "AI / ML",
-      "first_read_date": "2026-12-19"
-    },
-    {
-      "vendor": "Stability AI",
-      "change_type": "product_deprecated",
-      "impact": "medium",
-      "summary": "Stability AI's own page now redirects to docs.stability.ai. The current pricing page only documents Audio models (Stable Audio 3.0, Stable Audio 2.5) and Signature Models Beta. The image model pricing is no longer present on the page.",
-      "previous_state": "Developer Platform API is credit-priced at 1 credit = $0.01, with 25 free credits to start — a one-time $0.25 grant, not a monthly allowance. Per-image costs: SDXL 1.0 from 0.9 credits, Stable Diffusion 3.5 Flash 2.5, Stable Image Core 3, Stable Diffusion 3.5 Medium 3.5, Large 6.5, Stable Image Ultra 8. Stable Audio 2.5 and 3.0 are 8 credits each. docs.stability.ai/pricing, read 2026-11-06.",
-      "current_state": "The pricing page states: 1 credit = $0.01; get started with 25 free credits; Stable Audio 3.0 costs 8 credits plus 2 for each Signature Model; Stable Audio 2.5 costs 8 credits; Signature Models Beta training costs 300/400/600 credits for up to 50/100/250 tracks; generation with Stable Audio 3.0 costs 8 credits plus 2 per Signature Model (8/10/12/14 for 0/1/2/3 models). No image-generation model pricing is listed.",
-      "source_url": "https://platform.stability.ai/pricing",
-      "category": "AI / ML",
-      "first_read_date": "2026-12-19"
     }
   ],
   "resolved": [
-    {
-      "vendor": "Applitools Eyes",
-      "change_type": "free_tier_removed",
-      "impact": "high",
-      "summary": "The free tier no longer exists. The lowest tier is 'Starter' at $667/month, paid annually.",
-      "previous_state": "Free tier: 50 Test Units per month, unlimited users. AI-powered Visual AI testing to detect meaningful visual differences while ignoring acceptable rendering variations. Supports Playwright, Cypress, Selenium, Storybook. No credit card required.",
-      "source_url": "https://applitools.com/platform-pricing/",
-      "first_read_date": "2026-09-20",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-09-21 read a change the gate refused as no_removal_evidence",
-      "resolved_date": "2026-09-21"
-    },
-    {
-      "vendor": "Braintrust",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "The Starter plan now includes $10 in credits and token rates, with 1 GB processed data at $4/GB overage, and 10k scores at $2.50/1k overage. Data retention is 14 days. The free tier is still available, but the details are more complex with the addition of credits and token rates.",
-      "previous_state": "Evals, prompt playground, and data management for Gen AI. Starter plan (free): 1 GB processed data/month, 10k scores/month, 14 days data retention. Unlimited users, projects, datasets, playgrounds, and experiments. Overage: $4/GB data, $2.50 per 1k scores.",
-      "source_url": "https://www.braintrust.dev/pricing",
-      "first_read_date": "2026-09-20",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-21 read it as pricing_restructured too",
-      "resolved_date": "2026-09-21"
-    },
-    {
-      "vendor": "DeepSeek API",
-      "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "Pricing has significantly changed. The current pricing page details DeepSeek-V4-Pro and DeepSeek-Flash models with different pricing tiers (peak/off-peak) and significantly lower prices for cache hits ($0.003 - $0.3/M).",
-      "previous_state": "Among the cheapest LLM APIs available. DeepSeek V3.2 (deepseek-chat): $0.28/M input, $0.42/M output (1M context). DeepSeek V3.2 Thinking (deepseek-reasoner): $0.28/M input, $0.42/M output. Cache hits 90% cheaper. Off-peak discounts available. China-based.",
-      "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
-      "first_read_date": "2026-09-20",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-21 read it as pricing_restructured too",
-      "resolved_date": "2026-09-21"
-    },
-    {
-      "vendor": "Gatling",
-      "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "The Community Edition is still available for download. The Community Edition is now positioned as being for small-scale testing. The paid tiers offer more advanced features and scalability.",
-      "previous_state": "Community Edition: open source load testing tool (Apache 2.0). Self-hosted local execution with multi-language SDKs (Java, Scala, Kotlin, JS, TS). No usage limits.",
-      "source_url": "https://gatling.io/pricing",
-      "first_read_date": "2026-09-20",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-21 read it as pricing_restructured too",
-      "resolved_date": "2026-09-21"
-    },
-    {
-      "vendor": "Mendix",
-      "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "The Free tier still exists. Specifically, project dashboards, private marketplaces, Mendix Cloud Dedicated, Mendix on Azure, Mendix on Kubernetes, Mendix on SAP BTP, Mendix on StackIT, Mendix on Server, Ops Dashboard, IDP Integration, Vertical Scalability, Horizontal Scalability, HA/Fallback, Multi-region failover, and Support Plan are no longer available in the Free tier. The Free tier now includes 'Online Academy' support.",
-      "previous_state": "Low-code development platform — Free plan: 1 sandbox environment per app on Mendix Cloud, 0.5 GB storage and 1 GB RAM per app, shared database tenancy, unlimited local development. Studio and Studio Pro IDEs included. Community support (no SLA or uptime guarantee). Suited for demos, prototypes, and small apps.",
-      "source_url": "https://www.mendix.com/pricing/",
-      "first_read_date": "2026-09-20",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-21 read it as pricing_restructured too",
-      "resolved_date": "2026-09-21"
-    },
-    {
-      "vendor": "Qoddi",
-      "change_type": "restriction",
-      "impact": "medium",
-      "summary": "Requires account verification with a credit or debit card. The pricing page also lists paid App Hosting starting at $6/month.",
-      "previous_state": "PaaS service similar to Heroku with a developer-centric approach. Free tier: 3 static sites (512 MB RAM, shared CPU, Git deployment, unlimited bandwidth). Preview environments auto-deleted after 48 hours.",
-      "source_url": "https://qoddi.com",
-      "first_read_date": "2026-09-20",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-09-21 read a change the gate refused as unquantified_limit",
-      "resolved_date": "2026-09-21"
-    },
-    {
-      "vendor": "taskade.com",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "The free plan now has limited AI credits (50,000/month) and basic views, while previously it had 1GB file storage, 1-week project history, and five attendees per video meeting. The page focuses on AI app building and offers various paid plans alongside the free tier.",
-      "previous_state": "Real-time collaborative task lists and team outlines. The free plan has one workspace with unlimited tasks and projects; 1GB file storage; 1-week project history; and five attendees per video meeting.",
-      "source_url": "https://www.taskade.com/",
-      "first_read_date": "2026-09-20",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-21 read it as pricing_restructured too",
-      "resolved_date": "2026-09-21"
-    },
     {
       "vendor": "Anthropic API",
       "change_type": "pricing_restructured",
@@ -4107,6 +3990,42 @@
       "outcome": "corroborated",
       "detail": "a reading on 2026-12-19 read it as product_deprecated too",
       "resolved_date": "2026-12-19"
+    },
+    {
+      "vendor": "Prisma Accelerate",
+      "change_type": "product_deprecated",
+      "impact": "medium",
+      "summary": "The current pricing page no longer presents Accelerate as a separate product/tier. It now appears only as an 'Accelerate cache (Prisma Postgres only)' feature bundled into Prisma Postgres plans, with 60,000 operations included on all plans.",
+      "previous_state": "Global query cache and connection pool for Prisma ORM, retired on December 1, 2026 for databases outside Prisma Postgres, while hosted connections for Prisma Postgres keep working after that date. Every plan includes 60,000 cache operations a month, with no overage rate on Free. Also available: Prisma Postgres, which continues after that date, has a Free plan with 200,000 operations a month, 2 GB of storage, 50 databases and 10 pooled connections, with no credit card required.",
+      "source_url": "https://www.prisma.io/pricing",
+      "first_read_date": "2026-12-19",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-20 read it as product_deprecated too",
+      "resolved_date": "2026-12-20"
+    },
+    {
+      "vendor": "Roboflow",
+      "change_type": "restriction",
+      "impact": "medium",
+      "summary": "The data licensing and model training setting now starts on only for Workspaces created on or after December 11, 2026. For older Workspaces it stays off until an admin turns it on. No longer matches for older workspaces.",
+      "previous_state": "Computer vision platform for labeling, training and deploying models. On September 18, 2026 Roboflow announced a free tier for its Core plan: 10 credits that refresh every month, private projects and models, and model weight download. More credits can be bought. Credits pay for storage, labeling, training and cloud deployment; running models on your own hardware with Roboflow Inference uses none. Core's data licensing and model training setting is on by default, including for private projects; a workspace can turn it off. Public plan workspaces are moving to the Core free tier.",
+      "source_url": "https://docs.roboflow.com/platform/billing-and-plans/plans",
+      "first_read_date": "2026-12-19",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-20 read it as pricing_restructured",
+      "resolved_date": "2026-12-20"
+    },
+    {
+      "vendor": "Stability AI",
+      "change_type": "product_deprecated",
+      "impact": "medium",
+      "summary": "Stability AI's own page now redirects to docs.stability.ai. The current pricing page only documents Audio models (Stable Audio 3.0, Stable Audio 2.5) and Signature Models Beta. The image model pricing is no longer present on the page.",
+      "previous_state": "Developer Platform API is credit-priced at 1 credit = $0.01, with 25 free credits to start — a one-time $0.25 grant, not a monthly allowance. Per-image costs: SDXL 1.0 from 0.9 credits, Stable Diffusion 3.5 Flash 2.5, Stable Image Core 3, Stable Diffusion 3.5 Medium 3.5, Large 6.5, Stable Image Ultra 8. Stable Audio 2.5 and 3.0 are 8 credits each. docs.stability.ai/pricing, read 2026-11-06.",
+      "source_url": "https://platform.stability.ai/pricing",
+      "first_read_date": "2026-12-19",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-20 read it as pricing_restructured",
+      "resolved_date": "2026-12-20"
     }
   ]
 }
