@@ -752,15 +752,15 @@
     },
     {
       "vendor": "Arize AX",
-      "change_type": "limits_increased",
+      "change_type": "limits_reduced",
       "reason": "states_no_difference",
       "detail": "the summary states that the page agrees with what we hold, and names no figure the stored description did not already carry",
-      "summary": "AX Free tier still exists at $0 with no credit card required, but the stored description omits the Signal limit change: the page now lists AX Free Signal as 10 issues per month (matching stored info) while AX Pro Signal is 25 issues per month (stored info said Pro had 50k spans and 10 GB ingestion but did not mention Pro Signal). More notably, the stored description says AX Pro is $50/month with 50k spans and 10 GB ingestion and 30 days retention, which matches the page. However, the stored description's Phoenix claim (ELv2 licensed, self-hosted, 2 Phoenix Cloud instances free) is not verifiable from this page text. The page also shows AX Free has 1 Space and 1 org, 2 spaces for Pro, which the stored description did not mention.",
+      "summary": "AX Free tier still exists with the same core limits (25k spans/month, 1 GB ingestion/month, 15 days retention, unlimited users and evals, 10 Signal issues/month, no credit card required). However, the stored description says AX Pro is $50/month with 50k spans and 10 GB ingestion per month and 30 days retention, but the page now shows AX Pro at $50/month with 25 Signal issues per month (stored description did not mention Pro Signal limits) — the Pro tier terms differ. Additionally, the stored description mentions Phoenix Cloud offering 2 free instances, but the current page only describes Phoenix as open-source/local-first with no mention of 2 free Phoenix Cloud instances.",
       "previous_state": "Platform for agent observability, evaluation and improvement. AX Free costs $0 with no credit card required: 25k trace spans per month, 1 GB ingestion per month, 15 days of retention, unlimited users and evals, 10 Signal issues per month, the Alyx agent and community support. AX Pro is $50 per month with 50k spans and 10 GB of ingestion per month and 30 days of retention. Arize also offers Phoenix, which is ELv2 licensed and can be self-hosted, and 2 Phoenix Cloud instances for free.",
-      "current_state": "AX Free is $0, no credit card required, with 10 Signal issues per month, 25k trace spans per month, 1 GB ingestion per month, 15 days retention, SaaS deployment, unlimited users, unlimited evals, 1 Space, and community support.",
+      "current_state": "AX Free: $0, no credit card required, 10 Signal issues/month, 25k trace spans/month, 1 GB ingestion/month, 15 days retention, SaaS, unlimited users, unlimited evals. AX Pro: $50/month, 25 Signal issues/month, 50k spans/month, 10 GB ingestion/month, 30 days retention, SaaS, unlimited users, unlimited evals. AX Enterprise: custom. Phoenix is described as open-source, local-first platform; no mention of free Phoenix Cloud instances.",
       "source_url": "https://arize.com/pricing",
       "category": "AI / ML",
-      "refused_date": "2026-11-08"
+      "refused_date": "2026-12-21"
     },
     {
       "vendor": "Artillery",
@@ -5640,15 +5640,15 @@
     },
     {
       "vendor": "GitHub Actions",
-      "change_type": "pricing_restructured",
+      "change_type": "record_corrected",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-02 (repeats_a_refused_reading) stated the same 3 figures, so the page showed these terms before the date this record gives",
-      "summary": "The stored description says GitHub Free private repos get 2,000 minutes of included compute, but the current page expresses the allowance as a monetary amount ($12 USD) rather than a fixed number of minutes, and it also documents a shared artifact/Packages storage allowance of 500 MB for GitHub Free. The page does not mention the postponed self-hosted runner charge or the 39% hosted runner price reduction.",
+      "detail": "the reading of this page refused on 2026-11-08 (repeats_a_refused_reading) stated the same 3 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored description says GitHub Free private repos get $12 USD of included compute, described as 2,000 minutes on a standard Linux runner, and that GitHub's billing docs gave the allowance as 2,000 minutes before a revision published on October 28, 2026. The current page states the included compute usage is expressed as a monetary amount, not a fixed number of minutes, and lists GitHub Free as $12 USD included compute usage per month. It also lists the Linux 2-core rate as $0.006 USD per minute, which implies 2,000 minutes, but the page no longer frames the allowance as 2,000 minutes. The page also states self-hosted runners remain free, standard GitHub-hosted runners in public repositories remain free, artifact storage is 500 MB, and cache storage is 10 GB per repository, matching the stored description.",
       "previous_state": "Free CI/CD for public repos (standard runners, unlimited minutes). Private repos on GitHub Free: $12 USD of included compute a month, which is 2,000 minutes on a standard Linux runner ($0.006/min), 1,200 on Windows ($0.010/min) or about 193 on macOS ($0.062/min). GitHub's billing docs gave the allowance as 2,000 minutes before a revision published on October 28, 2026. 500 MB artifact storage, 10 GB cache per repo. Self-hosted runners remain free — planned $0.002/min charge was postponed indefinitely after community backlash (March 2026). Hosted runner prices reduced 39% (Jan 2026)",
-      "current_state": "GitHub Free includes 500 MB artifact storage (shared with GitHub Packages), $12 USD of included compute usage per month, and 10 GB cache storage per repository; custom image storage is not applicable. The included compute usage is expressed as a monetary amount, not a fixed number of minutes, and standard GitHub-hosted runners in public repositories and self-hosted runners remain free.",
+      "current_state": "GitHub Free includes $12 USD of included compute usage per month, 500 MB of artifact storage, and 10 GB of cache storage per repository. The included compute usage is expressed as a monetary amount, not a fixed number of minutes. Standard GitHub-hosted runners in public repositories and self-hosted runners remain free.",
       "source_url": "https://docs.github.com/en/billing/managing-billing-for-github-actions/about-billing-for-github-actions",
       "category": "CI/CD",
-      "refused_date": "2026-11-08"
+      "refused_date": "2026-12-21"
     },
     {
       "vendor": "GitHub Actions",
@@ -6430,13 +6430,13 @@
       "vendor": "Harness Feature Flags",
       "change_type": "pricing_restructured",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-19 (same_transition_graded_differently) claimed the same change, pricing_restructured, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The stored deal describes Harness Feature Flags as a free tier with 2 developers, 25K client MAU, unlimited flags/environments, and CI/CD pipelines. The current pricing page no longer describes Feature Flags that way: the Free plan is now a unit-based plan ($0/month, up to 25 users, 1,000 fungible units/month, community support), and Feature Flags is metered by Flag Requests (from 1 unit per 1,000 Flag Requests) and Tracked Events (from 1 unit per 5,000 Tracked Events). The old developer/MAU/unlimited-flags framing is gone.",
+      "detail": "the reading of this vendor refused on 2026-12-02 (repeats_a_refused_claim) claimed the same change, pricing_restructured, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored free-tier description for Harness Feature Flags (formerly Split.io) no longer matches the pricing page. The page no longer describes a Feature Flags free tier with 2 developers, 25K client MAU, unlimited flags/environments, or CI/CD pipelines for rollout. Instead, the Free plan is a general Harness platform plan: $0/month, up to 25 users, 1,000 fungible Harness Subscription Units per month, community support. Feature Flags usage is now metered in units (1 unit per 1,000 Flag Requests, 1 unit per 5,000 Tracked Events, 250 units per Warehouse Native Experiment), with no mention of developer count, client MAU, unlimited flags/environments, or CI/CD rollout pipelines.",
       "previous_state": "Feature flags (formerly Split.io) — 2 developers, 25K client MAU, unlimited flags and environments, CI/CD pipelines for rollout",
-      "current_state": "Free plan is $0/month, no credit card needed, up to 25 users, includes 1,000 units/month, community support. Units are fungible across capabilities. Feature Flags consumption is metered: Flag Requests from 1 unit per 1,000 Flag Requests, and Tracked Events from 1 unit per 5,000 Tracked Events.",
+      "current_state": "Free plan is $0/month, no credit card needed, up to 25 users, includes 1,000 units/month, community support. Feature Flags on the Free plan are metered via Harness Subscription Units: 1 unit per 1,000 Flag Requests, 1 unit per 5,000 Tracked Events, and 250 units per Warehouse Native Experiment.",
       "source_url": "https://www.harness.io/pricing",
       "category": "Feature Flags",
-      "refused_date": "2026-12-02"
+      "refused_date": "2026-12-21"
     },
     {
       "vendor": "Harness Feature Flags",
@@ -9385,6 +9385,18 @@
     {
       "vendor": "Microsoft for Startups",
       "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-12-02 (repeats_a_refused_claim) stated the same 6 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal info describes a two-tier credit structure ($150K standard, up to $200K for Investor Network-backed startups) plus a bundle of Investor Network perks (GitHub Enterprise, Microsoft 365 Business Premium, Dynamics 365, Power Platform, LinkedIn Premium, Azure Standard Support). The current page only advertises up to $150K USD in Startup credits and describes a single unified program with no mention of the $200K Investor Network tier or the associated perks.",
+      "previous_state": "Azure credits for software startups, up to $150,000, are unlocked over time as a startup verifies its progress and uses more Azure. Startups backed by a partner in Microsoft's Investor Network (a VC, accelerator, incubator or university) may unlock up to $200,000, and sooner. No investor is needed to join. Investor Network-backed startups may also get GitHub Enterprise (up to 20 users), Microsoft 365 Business Premium (up to 50 seats), Dynamics 365, Power Platform and LinkedIn Premium, and Azure Standard Support.",
+      "current_state": "The page advertises access to up to $150K USD in Startup credits to build, test, and scale on Azure, with more credits unlocked as the startup grows on Azure. It states startups can unlock up to $5,000 in Startup credits through business verification, and up to $150,000 in Startup credits over time as they build and scale on Azure, all within one unified program. No $200,000 tier, Investor Network requirement, or bundled perks (GitHub Enterprise, Microsoft 365 Business Premium, Dynamics 365, Power Platform, LinkedIn Premium, Azure Standard Support) are mentioned.",
+      "source_url": "https://www.microsoft.com/en-us/startups",
+      "category": "Startup Perks",
+      "refused_date": "2026-12-21"
+    },
+    {
+      "vendor": "Microsoft for Startups",
+      "change_type": "limits_reduced",
       "reason": "restates_stored_quantities",
       "detail": "narrowing claimed, and every quantity the current state names is one the stored description already held at the same value (150,000 currency), and drops 5 the stored description carried",
       "summary": "The page states access to up to $150,000 in credits, but does not mention the $5,000 basic path or the included M365, GitHub, Visual Studio, and Power Apps benefits.",
@@ -9513,6 +9525,18 @@
       "source_url": "https://miro.com/pricing",
       "category": "Diagramming",
       "refused_date": "2026-10-16"
+    },
+    {
+      "vendor": "Miro",
+      "change_type": "limits_reduced",
+      "reason": "states_no_difference",
+      "detail": "limits_reduced claimed, summary asserts the page matches what we stored, and the two states carry the same quantities",
+      "summary": "The Free plan's AI credits are now described as a 'Limited trial' in the comparison table and '10 credits per month' in the FAQ, rather than the stored '10 AI credits/month'; the MCP limit is stated as 100 MCP calls/day, matching the stored info, but the AI credit framing has shifted to a limited trial.",
+      "previous_state": "Collaborative whiteboard — 3 editable boards, unlimited team members, 10 AI credits/month, 100 MCP calls/day, 5 Talktracks, 250+ app integrations including Microsoft, Slack, Google, and Adobe",
+      "current_state": "Free plan: 3 editable boards, unlimited team members, 250+ integrations, 5 Talktracks, 100 MCP calls/day, and AI credits described as 'Limited trial' in the comparison table and '10 credits per month' in the FAQ.",
+      "source_url": "https://miro.com/pricing",
+      "category": "Diagramming",
+      "refused_date": "2026-12-21"
     },
     {
       "vendor": "Mistral AI",
@@ -12212,13 +12236,13 @@
       "vendor": "Retool",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-11-08 (repeats_a_refused_claim) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The Free tier no longer includes unlimited web & mobile apps, 500 workflow runs/month, 5GB database capacity, or 5GB file storage as described. The page now shows Free includes up to 5 users, 250 pooled AI credits/month, Retool Cloud (production only), and lists web apps as Unlimited, mobile apps as Unlimited, workflows runs as 500/month, database rows/tables as up to 5GB, and Agents free hours as up to 20/month. File storage is not mentioned.",
+      "detail": "the reading of this vendor refused on 2026-12-02 (repeats_a_refused_claim) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The Free tier no longer includes unlimited web & mobile apps, 500 workflow runs/month, 5GB of database capacity, 5GB of file storage, or 20 hours/month of Agents as described. The page now shows Free includes up to 5 users, 250 pooled AI credits/month, Retool Cloud (production only), unlimited web apps, unlimited mobile apps, 500 workflow runs/month, up to 5GB of stored data, and up to 20 agent hours/month, but does not mention 5GB of file storage.",
       "previous_state": "Internal tools builder — The Free tier costs $0/mo and includes unlimited web & mobile apps, 500 workflow runs/month, 5GB of database capacity, 5GB of file storage, up to 5 users, up to 20 hours/month of Agents, and 250 AI credits/month.",
-      "current_state": "Free is $0/mo per builder and $0/mo per internal user, includes up to 5 users, 250 pooled AI credits per month, Retool Cloud production only, unlimited web apps, unlimited mobile apps, 500 workflow runs/month, up to 5GB of stored database data, and up to 20 agent free hours/month. External users, embedded apps, audit logs, rich permissions, bring your own AI provider key, granular roles, Git source control, and SSO/SCIM/2FA are not included.",
+      "current_state": "Free is $0/mo per builder and $0/mo per internal user, includes up to 5 users, 250 pooled AI credits per month, Retool Cloud production only, unlimited web apps, unlimited mobile apps, 500 workflow runs/month, up to 5GB of stored data, and up to 20 agent hours/month. It does not include external users + embedded apps, audit logs, rich permissions, bring your own AI provider key, granular roles, Git source control, or SSO, SCIM, 2FA.",
       "source_url": "https://retool.com/pricing",
       "category": "Low-Code Platforms",
-      "refused_date": "2026-12-02"
+      "refused_date": "2026-12-21"
     },
     {
       "vendor": "reviewable.io",
@@ -14721,6 +14745,18 @@
       "source_url": "https://github.com/trufflesecurity/trufflehog",
       "category": "Security",
       "refused_date": "2026-10-14"
+    },
+    {
+      "vendor": "Tugboat",
+      "change_type": "pricing_restructured",
+      "reason": "states_no_difference",
+      "detail": "the summary states that the page agrees with what we hold, and names no figure the stored description did not already carry",
+      "summary": "Stored info says Tugboat is retired with no free tier, but the current pricing page shows active paid plans (Intro $39/month, Plus $119/month, Premium $599+/month) and a 'Try it FREE' call to action. The stored description's plan details match the page, but the 'Retired'/'No free tier' characterization is contradicted by the live pricing page.",
+      "previous_state": "Pull request preview environments, formerly with a free plan. No free tier. tugboatqa.com/pricing, read 2026-10-18, prices every plan: Intro $39/month (15GB storage, 1GB RAM, 1 CPU), Plus $119/month, Premium from $599/month. All plans include unlimited users and unlimited previews.",
+      "current_state": "Tugboat offers Intro at $39/month (15GB preview storage, 1GB RAM, 1 CPU), Plus at $119/month (60GB storage, 2GB RAM, 2 CPUs), and Premium at $599+/month (300GB-7TB storage, 16GB-512GB RAM, 6-64 CPUs). All plans include unlimited users and unlimited previews. The page includes 'Try it FREE' calls to action.",
+      "source_url": "https://www.tugboatqa.com/pricing",
+      "category": "CI/CD",
+      "refused_date": "2026-12-21"
     },
     {
       "vendor": "Turbopuffer",

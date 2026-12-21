@@ -1184,6 +1184,51 @@
           "refused": "reading_describes_the_page_not_the_terms"
         }
       ]
+    },
+    {
+      "proposal_id": "2026-12-21/zuplo/new_free_tier",
+      "proposed_on": "2026-12-21",
+      "vendor": "Zuplo",
+      "change_type": "new_free_tier",
+      "date": "2026-12-21",
+      "date_source": "discovered",
+      "summary": "The pricing page now shows a self-serve Free plan (Starter, recommended) at $0/mo with 100K requests/month, 2 developer seats, and no credit card required, plus a paid Builder plan at $25/mo.",
+      "tier": "Free",
+      "tier_direction": "widened",
+      "previous_state": "Zuplo is an API gateway that also offers an MCP gateway, an AI gateway and a developer portal. Self-serve Free sign-ups are paused, and new users can email support@zuplo.com for a free account. Until the pause, the Free plan included 100K requests a month. A pay-as-you-go plan with a free tier is coming.",
+      "current_state": "Free plan is $0/mo, free forever for ≤100K req/mo, no credit card required, includes 100K requests/month, 1 day of analytics/live logs/traces, up to 2 developer seats, and GitOps with GitHub. A paid Builder plan at $25/mo is also offered.",
+      "impact": "medium",
+      "source_url": "https://zuplo.com/pricing",
+      "category": "API Gateway",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-21",
+      "restatement": [
+        {
+          "url": "https://zuplo.com/pricing",
+          "description": "Zuplo is an API gateway that also offers an MCP gateway, an AI gateway and a developer portal — Free plan is $0/mo, free forever for ≤100K req/mo, no credit card required, includes 100K requests/month, 1 day of analytics/live logs/traces, up to 2 developer seats, and GitOps with GitHub. A paid Builder plan at $25/mo is also offered."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-21/jotform/limits_increased",
+      "proposed_on": "2026-12-21",
+      "vendor": "JotForm",
+      "change_type": "limits_increased",
+      "date": "2026-12-21",
+      "date_source": "discovered",
+      "summary": "Other Starter limits (5 forms, 100 monthly submissions, 100 MB space) match.",
+      "tier": "Starter",
+      "tier_direction": "widened",
+      "previous_state": "Online form builder. Free plan: 5 forms, 100 monthly submissions, 100 MB upload space, 1,000 form views/month. Drag-and-drop builder with 10,000+ templates",
+      "current_state": "Starter is FREE and includes 5 Forms, 100 Monthly Submissions, 1 User, 100 MB Available Space, 10,000 Monthly Form Views, 500 Total Submission Storage, 100 Fields per form, 10 Monthly Payment Submissions, 10 Monthly Signed Documents, Remove Jotform Branding, HIPAA Compliance Features Unavailable, AI Agent Limits.",
+      "impact": "low",
+      "source_url": "https://www.jotform.com/pricing/",
+      "category": "Forms",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-21",
+      "restatement": []
     }
   ],
   "dropped": [
