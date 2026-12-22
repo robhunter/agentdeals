@@ -3546,13 +3546,13 @@
       "vendor": "CurrencyScoop",
       "change_type": "rebranded",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-30 (repeats_a_refused_reading) stated the same 2 figures, so the page showed these terms before the date this record gives",
-      "summary": "The stored deal info names the vendor CurrencyScoop, but the pricing page is for CurrencyBeacon (HATCHSQUARE Technologies LLC). The free tier itself still exists with 5,000 requests/month, but the vendor identity has changed.",
+      "detail": "the reading of this page refused on 2026-12-07 (repeats_a_refused_reading) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal info names the vendor 'CurrencyScoop', but the pricing page is for 'CurrencyBeacon'. The free tier still exists with 5,000 requests/month, but the vendor name differs.",
       "previous_state": "Realtime currency data API for fintech apps. The free plan includes 5,000 calls per month.",
-      "current_state": "Free plan at $0/month with 5,000 API requests per month, hourly updates, REST and MCP calls sharing the quota, latest/historical/conversion rates, and community support.",
+      "current_state": "The page describes a 'Developer sandbox Free' plan at $0/month with 5,000 API requests per month, hourly updates, and REST and MCP calls sharing this quota.",
       "source_url": "https://currencybeacon.com/",
       "category": "Dev Utilities",
-      "refused_date": "2026-12-07"
+      "refused_date": "2026-12-22"
     },
     {
       "vendor": "Cursor",
@@ -3897,13 +3897,13 @@
       "vendor": "deployment.io",
       "change_type": "free_tier_removed",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-07 (repeats_a_refused_claim) claimed the same change, free_tier_removed, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The pricing page no longer describes a self-serve free tier with unlimited static sites, web services, environments, and 10 free job executions per month. It now presents Deployment.io as an outcome-based managed delivery service with senior engineers and AI agents, priced per engagement, and no free plan is mentioned.",
+      "detail": "the reading of this vendor refused on 2026-11-15 (repeats_a_refused_claim) claimed the same change, free_tier_removed, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The pricing page no longer describes a self-serve free tier with unlimited static sites, web services, environments, or 10 free job executions per month. It now presents Deployment.io as an outcome-based managed delivery service with senior engineers and AI agents, requiring you to discuss a project and approve production deployments.",
       "previous_state": "Deployment.io helps developers automate deployments on AWS. On our free tier, a developer (single user) can deploy unlimited static sites, web services, and environments. We provide 10 job executions free per month with previews and auto-deploys included in the free tier.",
-      "current_state": "The page describes outcome-based pricing for managed delivery engagements, with no free tier, no self-serve plan, and no mention of unlimited static sites, web services, environments, or 10 free job executions per month.",
+      "current_state": "The page describes an outcome-based engagement where senior engineers and AI agents build, verify, and deploy software in your cloud, with production deployment requiring your approval. It offers a 'Discuss your project' contact path rather than a self-serve free tier, and no free-tier limits or free monthly job executions are stated.",
       "source_url": "https://deployment.io",
       "category": "Infrastructure",
-      "refused_date": "2026-11-15"
+      "refused_date": "2026-12-22"
     },
     {
       "vendor": "deSEC",
@@ -4151,15 +4151,15 @@
     },
     {
       "vendor": "Drift for Early Stage Startups",
-      "change_type": "rebranded",
+      "change_type": "product_deprecated",
       "reason": "page_does_not_name_vendor",
       "detail": "the page read never names Drift for Early Stage Startups and is not served from its domain, so any terms on it belong to somebody else",
-      "summary": "Drift is now 1mind and integrates with Salesloft. There is no mention of a startup program or any specific pricing for early-stage startups. The page focuses on Salesloft's AI chat agents and how they integrate with the Salesloft platform.",
+      "summary": "The Drift startup program is still gone; the page now describes Drift as transitioned to 1mind, with no startup offer or Essential Plan discount mentioned.",
       "previous_state": "There is no startup program: drift.com/startups/ answers 200 with a meta-refresh to salesloft.com/platform/drift, where Drift is sold as a Salesloft product with no startup offer. Checked 2026-09-02. The former offer was 93% off the Essential Plan for one year.",
-      "current_state": "Drift has transitioned to 1mind, which feeds buyer signals into Salesloft's Predictive Revenue System.",
+      "current_state": "The page states 'We've transitioned from Drift to 1mind' and describes AI chat agents (1mind) feeding buyer signals into Salesloft's Predictive Revenue System; no startup program, Essential Plan, or discount is mentioned.",
       "source_url": "https://www.salesloft.com/platform/drift",
       "category": "Communication",
-      "refused_date": "2026-09-15"
+      "refused_date": "2026-12-22"
     },
     {
       "vendor": "Drift for Early Stage Startups",
@@ -4804,6 +4804,18 @@
       "source_url": "https://www.flagsmith.com/pricing",
       "category": "Feature Flags",
       "refused_date": "2026-11-08"
+    },
+    {
+      "vendor": "Flagsmith",
+      "change_type": "restriction",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-09-24 (confirmed_unchanged) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "Free plan now lists 1 Team Member and up to 100,000 Users in Experiments, but the stored description's 'A/B testing' is not included in the Free plan; A/B and MVT Testing appears only in paid plans (Start-Up and above).",
+      "previous_state": "Feature flags and remote config — 50K API requests/month, unlimited flags/environments/identities, A/B testing, 1 user",
+      "current_state": "Free plan includes up to 50,000 Requests Per Month, 1 Team Member, Unlimited Feature Flags, Unlimited Environments, Unlimited Identities and Segments, and API Access; A/B and MVT Testing is listed under paid plans, not Free.",
+      "source_url": "https://www.flagsmith.com/pricing",
+      "category": "Feature Flags",
+      "refused_date": "2026-12-22"
     },
     {
       "vendor": "Flickr",
@@ -7798,13 +7810,13 @@
       "vendor": "Knock",
       "change_type": "rebranded",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-09 (confirmed_unchanged) stated the same 5 figures, so the page showed these terms before the date this record gives",
-      "summary": "The stored deal info describes a 'Developer' tier with 10,000 notifications/month, 500 guide active users, and unlimited workflows/broadcasts/channels/team members. The current pricing page no longer has a 'Developer' tier; the free plan is now called 'Free' and includes up to 10,000 messages sent, up to 500 guide recipients, up to 500 agent credits, and unlimited workflows, broadcasts, in-app guides, delivery channels, and team members. The tier name changed and agent credits were added as a new limited resource.",
+      "detail": "the reading of this page refused on 2026-12-03 (repeats_a_refused_reading) stated the same 5 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal info describes a 'Developer' tier with 10,000 notifications/month, 500 guide active users, and unlimited workflows/broadcasts/channels/team members. The current pricing page no longer has a 'Developer' tier; the free plan is now called 'Free' and includes up to 10,000 messages sent, up to 500 Guide recipients, and up to 500 Agent credits, with unlimited stored profiles, workflows, broadcasts, in-app guides, delivery channels, and team members. The tier name changed from 'Developer' to 'Free', and the description now also includes Agent credits (up to 500) which was not in the stored info.",
       "previous_state": "Notification infrastructure — 10,000 notifications/month, 500 guide active users, unlimited workflows/broadcasts/channels/team members. All delivery channels included",
-      "current_state": "Free plan at $0/month includes up to 10,000 messages sent, up to 500 guide recipients, up to 500 agent credits (additional credits $0.01 each), unlimited stored profiles, unlimited workflows, unlimited broadcasts, unlimited in-app guides, unlimited delivery channels, unlimited team members, and built-in multi-tenancy.",
+      "current_state": "Free plan at $0/month includes up to 10,000 messages sent, up to 500 Guide recipients, up to 500 Agent credits (additional $0.01 each), unlimited stored profiles, unlimited workflows, unlimited broadcasts, unlimited in-app guides, unlimited delivery channels, unlimited team members, and built-in multi-tenancy.",
       "source_url": "https://knock.app/pricing",
       "category": "Messaging",
-      "refused_date": "2026-12-03"
+      "refused_date": "2026-12-22"
     },
     {
       "vendor": "Koyeb",
@@ -8569,6 +8581,18 @@
       "source_url": "https://logspot.io",
       "category": "Analytics",
       "refused_date": "2026-11-14"
+    },
+    {
+      "vendor": "LogSpot",
+      "change_type": "rebranded",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-14 (page_does_not_name_vendor) claimed the same change, rebranded, against the same stored description",
+      "summary": "The stored deal info is for a vendor named LogSpot, but the pricing page is for Leapio, a different product. The page describes an AI-native go-to-market analytics platform with a free-to-start plan, but it does not mention LogSpot, embeddable analytics widgets, automated robots (Slack, Telegram, webhooks), or a 10,000 events/month free limit.",
+      "previous_state": "Full unified web and product analytics platform, including embeddable analytics widgets and automated robots (slack, telegram, and webhooks). Free plan includes 10,000 events per month.",
+      "current_state": "The page is for Leapio, which offers a free-to-start plan with no credit card required, assistant access included on every plan including Free, and no stated event limit.",
+      "source_url": "https://logspot.io",
+      "category": "Analytics",
+      "refused_date": "2026-12-22"
     },
     {
       "vendor": "Logto",
@@ -9792,6 +9816,18 @@
       "source_url": "https://www.namecheap.com/supersonic-cdn/#free-plan",
       "category": "CDN",
       "refused_date": "2026-10-05"
+    },
+    {
+      "vendor": "Nango",
+      "change_type": "limits_increased",
+      "reason": "confirmed_unchanged",
+      "detail": "The stored description's 10 compute hours and 10GB transfer are still present; the page only adds detail and new limits, not a removal or change to the stored terms.",
+      "summary": "The Free plan no longer includes 10GB/mo data transfer as a standalone limit. It now lists 10 compute hours & 10 GB transferred under Syncs, and adds new free-tier limits (10k tool calls, 20k webhooks, 20k proxy requests). Previously's '10 hours / mo compute time' and '10GB / mo data transfer' are still present.",
+      "previous_state": "The Free plan is $0 /mo and includes 10 connections, 10 hours / mo compute time, and 10GB / mo data transfer.",
+      "current_state": "Free plan is $0/mo, free forever, with monthly hard caps: Auth: 10 connections; Tools: 10k tool calls; Triggers: 20k webhooks; Proxy: 20k proxy requests; Syncs: 10 compute hours & 10 GB transferred.",
+      "source_url": "https://nango.dev/pricing",
+      "category": "API Development",
+      "refused_date": "2026-12-22"
     },
     {
       "vendor": "Neo4j AuraDB",
@@ -12663,13 +12699,13 @@
       "vendor": "Semaphore CI",
       "change_type": "pricing_restructured",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-10 (repeats_a_refused_claim) stated the same 22 figures, so the page showed these terms before the date this record gives",
-      "summary": "The free tier's credit value and concurrency terms are restated, but the page now shows a restructured compute pricing model with per-minute rates by machine type, and the stored description's '$15 credits/month (~2,000 Ubuntu build minutes)' is now specified as '≈ 2,000 Ubuntu x64 2-vCPU minutes' with credits usable across services. The page also adds new paid add-ons (support, success, engineering access, dedicated cache server, private Docker registry) and artifact/cache limits not in the stored description.",
+      "detail": "the reading of this page refused on 2026-09-10 (same_transition_graded_differently) stated the same 17 figures, so the page showed these terms before the date this record gives",
+      "summary": "The free tier's credit value and build-minute estimate are unchanged, but the page now presents a restructured compute pricing model with per-minute rates by machine type (Ubuntu ARM, Ubuntu x64, macOS, Self-Hosted) and separates compute pricing from support/success services. The stored description's cloud starting rate of $0.0075/min for Ubuntu is still present, but the page now lists Ubuntu ARM at $0.003/min and Self-Hosted at $0.0025/min, and adds paid support/success add-ons.",
       "previous_state": "CI/CD platform — free cloud plan: $15 credits/month (~2,000 Ubuntu build minutes), 20 concurrent jobs, YAML pipelines, secrets management. Self-hosted available at $0.0025/min. Cloud starts at $0.0075/min for Ubuntu",
-      "current_state": "Get $15 free credits per month (≈ 2,000 Ubuntu x64 2-vCPU minutes). Credits can be used across available services. Includes 20 concurrent jobs by default; higher limits available on request. Artifacts free up to 20 GB/month egress and 100 GB/month storage; additional usage $0.35/GB egress and $0.07/GB storage. Each project includes 9.6 GB cache storage. Compute pricing: Ubuntu ARM $0.003/min 2vCPU, $0.006/min 4vCPU, $0.012/min 8vCPU; Ubuntu x64 $0.0075/min 2vCPU, $0.015/min 4vCPU; MacOS $0.09/min 4vCPU; Self-Hosted $0.0025/min any machine.",
+      "current_state": "Get $15 free credits per month (≈ 2,000 Ubuntu x64 2-vCPU minutes). Credits can be used across available services. Includes 20 concurrent jobs by default. Compute pricing: Ubuntu ARM $0.003/min 2vCPU, $0.006/min 4vCPU, $0.012/min 8vCPU; Ubuntu x64 $0.0075/min 2vCPU, $0.015/min 4vCPU; MacOS $0.09/min 4vCPU; Self-Hosted $0.0025/min any machine. Support and success services are modular paid add-ons.",
       "source_url": "https://semaphore.io/pricing",
       "category": "CI/CD",
-      "refused_date": "2026-12-03"
+      "refused_date": "2026-12-22"
     },
     {
       "vendor": "Semaphore CI",
@@ -13338,6 +13374,18 @@
       "source_url": "https://soloist.ai",
       "category": "Headless CMS",
       "refused_date": "2026-11-15"
+    },
+    {
+      "vendor": "Solo",
+      "change_type": "product_deprecated",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-15 (no_price_signal) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "Solo has shut down; all websites, accounts, and data were deleted on November 30, 2026, so the free tier no longer exists.",
+      "previous_state": "Free AI website creator from Mozilla, shut down: Solo deleted all websites and data on November 30, 2026.",
+      "current_state": "Solo shut down on November 30, 2026. All Solo websites, accounts and data have been deleted and cannot be recovered. Active Solo Pro and Grow subscriptions were canceled with prorated refunds as of October 1, 2026.",
+      "source_url": "https://soloist.ai",
+      "category": "Headless CMS",
+      "refused_date": "2026-12-22"
     },
     {
       "vendor": "SonarQube Cloud",
@@ -14187,6 +14235,18 @@
       "source_url": "https://teleporthq.io/pricing",
       "category": "Design",
       "refused_date": "2026-12-02"
+    },
+    {
+      "vendor": "TeleportHQ",
+      "change_type": "free_tier_removed",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-12-02 (repeats_a_refused_claim) stated the same 7 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored free tier described 'Three free projects, unlimited collaborators, and free code export.' The current pricing page no longer offers a permanent free plan with those terms: the entry option is a 7-day free trial (1 project, 200 pages, code preview only with no export, TeleportHQ branding, password-protected published site), and code export is not available on the trial.",
+      "previous_state": "Low-code Front-end Design & Development Platform. TeleportHQ is the collaborative front-end platform to instantly create and publish headless static websites. Three free projects, unlimited collaborators, and free code export.",
+      "current_state": "The page shows a 7 Day trial at $0 for testing the platform with no credit card needed: 1 project, up to 200 pages, 30,000 AI tokens, code preview only with no export, TeleportHQ branding on the site, and the published site is password-protected. Paid plans are Pro at $14/month and Premium at $28/month.",
+      "source_url": "https://teleporthq.io/pricing",
+      "category": "Design",
+      "refused_date": "2026-12-22"
     },
     {
       "vendor": "temp-mail.io",
@@ -15571,6 +15631,18 @@
       "source_url": "https://whereby.com/information/embedded/pricing",
       "category": "Video",
       "refused_date": "2026-12-03"
+    },
+    {
+      "vendor": "Whereby",
+      "change_type": "restriction",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-12-03 (repeats_a_refused_claim) stated the same 5 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored description says the Free Explore plan includes 'up to 200 participants per room, 24 active video feeds' with no mention of a meeting time limit. The current pricing page still lists Explore as free with 2,000 participant minutes/mo, 200 participants, and 24 active videos, but now explicitly states a '30 minute time limit per meeting' for the Explore plan.",
+      "previous_state": "Embeddable video conferencing API. Free Explore plan: 2,000 participant-minutes/month, up to 200 participants per room, 24 active video feeds",
+      "current_state": "Explore is $0 and includes up to 2,000 participant minutes/mo, a 30 minute time limit per meeting, no additional participant minutes, no support SLA, limited white labelling, 200 video call participants, and 24 active videos.",
+      "source_url": "https://whereby.com/information/embedded/pricing",
+      "category": "Video",
+      "refused_date": "2026-12-22"
     },
     {
       "vendor": "Whereby",

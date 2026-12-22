@@ -1,26 +1,15 @@
 {
   "held": [
     {
-      "vendor": "Browser Use",
-      "change_type": "pricing_restructured",
-      "impact": "low",
-      "summary": "The signup credit is now $1 and includes Apple sign-ups.",
-      "previous_state": "Cloud browsers and an agent API for browser automation. Eligible new accounts that sign up with Google, GitHub or Microsoft (not email and password) get a one-time $1 credit, once per person and with no card, and Browser Use says it does not renew. Browser Use cut the credit from $15 to $1 by 2026-10-04. Until a first top-up, free accounts can use only the cheaper models. Browsers cost $0.06 per browser hour, billed by the minute. Projects created before November 13, 2026, or owned by an account created before then, keep $0.02 per hour for US browsers. The residential proxy is on by default at $5 per GB ($0.20 per GB direct; custom proxies are enterprise only), so 0.2 GB of proxied traffic uses the whole credit. There are no subscriptions; top-ups start at $5.",
-      "current_state": "$1 free with a Google, GitHub, Microsoft or Apple sign-up; email and password sign-ups start at $0. One per person. Top-ups never expire; the $1 signup credit is one-time. Browsers are $0.06 per hour, billed by the minute with a 1-minute minimum. Home-IP proxy is $5/GB; proxy off is $0.20/GB; custom proxies are enterprise. No subscription; top up from $5.",
-      "source_url": "https://browser-use.com/pricing",
-      "category": "Browser Automation",
-      "first_read_date": "2026-12-21"
-    },
-    {
-      "vendor": "cacoo.com",
-      "change_type": "limits_reduced",
-      "impact": "high",
-      "summary": "The Free plan's sheet limit is now 1 sheet (the comparison table says '1' for Free), not 6 sheets as stored; the page also lists Free plan features including unlimited users, templates & shapes, PNG exports, real-time editing, in-app video chat, comment & chat, follow mode, code-to-graph, kanban tool, and media library, with activity entries up to 50 and in-app video up to 3 users.",
-      "previous_state": "Online real-time diagrams (flowchart, UML, network). Free plan: unlimited users, 6 sheets max, real-time editing, PNG export, templates & shapes, comment & chat, code-to-graph, kanban tool, media library. In-app video chat limited to 3 users; 50 activity entries per diagram; no revision history or premium templates.",
-      "current_state": "Free plan: Always free, $0, unlimited users, 1 sheet, templates & shapes, PNG exports, real-time editing, in-app video chat, comment & chat, follow mode, code-to-graph, kanban tool, media library, Cacoo Academy; activity entries per diagram up to 50; in-app video up to 3 users.",
-      "source_url": "https://nulab.com/pricing/cacoo/",
-      "category": "Diagramming",
-      "first_read_date": "2026-12-21"
+      "vendor": "Amazon Kiro",
+      "change_type": "restriction",
+      "impact": "medium",
+      "summary": "The current page says the Free tier includes 50 credits with access to Claude Sonnet 4.5, Claude Haiku 4.5, and open-weight models only. The page also states the free tier is not available in Kiro Enterprise or AWS GovCloud (US) Regions.",
+      "previous_state": "AI coding tool by AWS, with an IDE, a CLI and a web interface. Prompts run by default on Auto, \"an agent that uses a mix of different frontier models\", and users can pick Claude, GPT or open-weight models. KIRO FREE $0 per month 50 credits. KIRO PRO $20 per user / month 1,000 credits. KIRO PRO+ $40 per user / month 2,000 credits. KIRO PRO MAX $100 per user / month 5,000 credits. KIRO POWER $200 per user / month 10,000 credits. Add-on credits are $0.04/credit. Credit pooling is for teams of 2 or more. Each seat costs $20 per month and adds 500 credits a month to the shared pool. Admins can buy add-on credits for the pool at $0.04 per credit. The first upgrade to Pro includes the rest of that month free and 500 trial credits. Trial credits are used after plan credits and expire after 12 months. On the free tier, unused trial credits carry over but can only be spent on free-tier models. Plan fees and credits are prorated.",
+      "current_state": "KIRO FREE is $0 per month with 50 credits and includes Claude Sonnet 4.5 and Claude Haiku 4.5, plus open-weight models. The free tier is not available in Kiro Enterprise or AWS GovCloud (US) Regions.",
+      "source_url": "https://kiro.dev/pricing",
+      "category": "AI Coding",
+      "first_read_date": "2026-12-22"
     },
     {
       "vendor": "GoFile.io",
@@ -34,59 +23,59 @@
       "first_read_date": "2026-12-15"
     },
     {
-      "vendor": "PagerDuty",
-      "change_type": "free_tier_removed",
-      "impact": "high",
-      "summary": "The stored free tier for PagerDuty Incident Management no longer appears on the pricing page. The page now shows only a paid Professional plan at $21/user/month (5 users, 1 on-call schedule, 1 escalation policy, limited email/push/SMS/phone notifications) and the new PD Reliability Platform tiers (Starter $2,800/year, Essential $12,000/year, Plus $48,000/year, Ultimate custom). No free plan is listed.",
-      "previous_state": "Incident management — 5 users, 1 on-call schedule, 1 escalation policy, 100 intl phone/SMS notifications/month, 750+ integrations, API access",
-      "current_state": "The pricing page lists no free tier. Incident Management now offers only the Professional plan at $21 per user per month (or annual with 16% off), which includes 5 users, 1 on-call schedule, 1 escalation policy, limited email/push/SMS/phone notifications, enhanced chat experience, and post-incident reviews. The PD Reliability Platform is offered in Starter ($2,800/year), Essential ($12,000/year), Plus ($48,000/year), and Ultimate (custom pricing) tiers.",
-      "source_url": "https://www.pagerduty.com/pricing/",
-      "category": "Monitoring",
-      "first_read_date": "2026-12-21"
-    },
-    {
-      "vendor": "Pinata IPFS",
+      "vendor": "Grafana k6 Cloud",
       "change_type": "limits_reduced",
       "impact": "medium",
-      "summary": "The Free plan no longer lists 500 files or 10,000 requests per month; the page now shows only 1GB storage, 10GB bandwidth, and 1 gateway for the Free plan.",
-      "previous_state": "IPFS pinning and file storage with an API. The Free plan is $0 a month with 1 GB of storage and 500 files in total, 10 GB of bandwidth and 10,000 requests a month, and 1 gateway. The next plan, Picnic, is $20 a month with 1 TB of storage and 500 GB of bandwidth.",
-      "current_state": "Free is $0/month with 1GB storage, 10GB bandwidth, and 1 gateway. The comparison table lists 1GB storage, 500 files, 10GB bandwidth, and 10K requests for the Free plan.",
-      "source_url": "https://pinata.cloud/pricing",
-      "category": "Storage",
-      "first_read_date": "2026-12-21"
+      "summary": "The Pro plan now lists 30 days retention for k6 performance tests. The free tier still exists with 500 virtual user hours per month.",
+      "previous_state": "Grafana Cloud k6 load testing. Always free: 500 virtual user hours (VUh) per month, 14-day retention for k6 performance tests, community support, no credit card required. Minimum 1 VUh per test.",
+      "current_state": "Free plan: Always free, $0, no credit card required, includes all Grafana Cloud services with usage limits, Adaptive Telemetry, AI Assistant, community support, and 14 days retention for metrics, logs, traces, profiles, & k6 performance tests. Performance Testing (k6) free tier is limited to 500 virtual user hours per month. Pro plan includes 30 days retention for k6 performance tests.",
+      "source_url": "https://grafana.com/pricing/",
+      "category": "Testing",
+      "first_read_date": "2026-12-22"
     },
     {
-      "vendor": "Roboflow",
+      "vendor": "ipapi",
+      "change_type": "limits_reduced",
+      "impact": "high",
+      "summary": "The free tier's daily lookup limit has been reduced from 1000 lookups/day (~30K/month) to up to 100 lookups/day (~3000/month), and the free plan is now described as a limited-time trial rather than an ongoing free tier.",
+      "previous_state": "IP address geolocation API — The free tier offers up to 1000 lookups/day (approximately 30K/month) for testing and development. Paid plans start at $15/month for 60,000 lookups and go up to $399/month for 15,000,000 lookups. Annual billing options are also available.",
+      "current_state": "The free trial offers up-to 100 IP lookups in a day (approximately 3000/month) for a limited time, suitable for testing & development, not for production. Paid plans start at $15/month for 60,000 lookups and go up to $399/month for 15,000,000 lookups, with annual billing options available.",
+      "source_url": "https://ipapi.co/#pricing",
+      "category": "Dev Utilities",
+      "first_read_date": "2026-12-22"
+    },
+    {
+      "vendor": "localazy.com",
       "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "Core is now a paid plan that adds a monthly credit pack to the Free Tier, and the page states the Data Licensing and Model Training setting starts on for Workspaces created on or after December 11, 2026 (not September 18, 2026 as stored).",
-      "previous_state": "Computer vision platform for labeling, training and deploying models. On September 18, 2026 Roboflow announced a free tier for its Core plan: 10 credits that refresh every month, private projects and models, and model weight download. More credits can be bought. Credits pay for storage, labeling, training and cloud deployment; running models on your own hardware with Roboflow Inference uses none. Core's data licensing and model training setting is on by default, including for private projects; a workspace can turn it off. Public plan workspaces are moving to the Core free tier.",
-      "current_state": "The Free Tier replaced the Public plan; it costs nothing, needs no credit card, and includes 10 credits a month, unlimited admin seats, and model weights download, and can have private projects. Core adds a monthly credit pack to the Free Tier, whose credit total already includes the 10 free credits. On the Free Tier and Core, Workspace admins can switch Data Licensing and Model Training on or off; the setting starts on for Workspaces created on or after December 11, 2026, and for older Workspaces it stays off until an admin turns it on.",
-      "source_url": "https://docs.roboflow.com/platform/billing-and-plans/plans",
-      "category": "AI / ML",
-      "first_read_date": "2026-12-21"
+      "impact": "low",
+      "summary": "The page also now shows additional paid tiers (Autopilot $78/mo, Business $175/mo) and describes the free plan as up to 200 source keys with unlimited seats, projects, words and languages.",
+      "previous_state": "Localization platform for apps, websites and content. The free plan covers small projects: up to 200 source keys, all essential localization features, unlimited seats and languages, no credit card required. Professional costs $41 a month billed monthly, or $408 a year ($34 a month) billed annually, for 1,000 source keys. Every new account starts with a 14-day trial of the Business plan. Localazy also runs Startup, Nonprofit and Ambassador programs.",
+      "current_state": "Professional is listed at $34/mo, $408 billed annually, with 1,000 source keys and 12,000 words translated with Localazy AI. The free plan is described as up to 200 source keys with all essential localization features, unlimited seats & languages, and no credit card required. A 14-day trial of the Business plan is offered.",
+      "source_url": "https://localazy.com/pricing",
+      "category": "Localization",
+      "first_read_date": "2026-12-22"
     },
     {
-      "vendor": "TeleportHQ",
+      "vendor": "Novu",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "Free tier workflow limit reduced from 20 to 5 workflows",
+      "previous_state": "Notification infrastructure — 10K workflow runs/month, 20 workflows, 2 environments, 3 team members. All channels: email, in-app, SMS, chat, push",
+      "current_state": "Free plan: $0/month, 10K workflow runs/mo, every channel, unlimited subscribers, 5 workflows, 2 environments, 3 team members, 24-hour activity feed",
+      "source_url": "https://novu.co/pricing",
+      "category": "Messaging",
+      "first_read_date": "2026-12-22"
+    },
+    {
+      "vendor": "Sendbird",
       "change_type": "limits_reduced",
       "impact": "high",
-      "summary": "The stored free tier description no longer matches the pricing page. The page now shows a 7-day free trial (no credit card) with 1 project, 200 pages, 30,000 AI tokens, and code preview only (no export), rather than a permanent free plan with three free projects, unlimited collaborators, and free code export.",
-      "previous_state": "Low-code Front-end Design & Development Platform. TeleportHQ is the collaborative front-end platform to instantly create and publish headless static websites. Three free projects, unlimited collaborators, and free code export.",
-      "current_state": "The page lists a 7 Day trial at $0 for testing the platform, no credit card needed. It includes 1 project, up to 200 pages, 30,000 AI tokens once, code preview only with no export, published site password-protected, and TeleportHQ branding on the site. Editor seats are unlimited on the trial, but code export is not available.",
-      "source_url": "https://teleporthq.io/pricing",
-      "category": "Design",
-      "first_read_date": "2026-12-21"
-    },
-    {
-      "vendor": "Zapier",
-      "change_type": "restriction",
-      "impact": "medium",
-      "summary": "The Free plan's task allowance is still 100 tasks/month and Tables records are still 2,500, but the page now states Next Gen Zaps on Free are limited to 1 action per Zap (vs. the stored '2-step only' description) and confirms MCP tool calls are free only through noon ET Jan. 5, 2027, after which they use 1 task per successful call.",
-      "previous_state": "Workflow automation — 100 tasks/month, unlimited Zaps but limited to 2-step only (one trigger + one action), 2,500 table records. Starting December 1, 2026, Next Gen Zaps and the Zapier SDK use tasks from the plan's monthly allowance: 1 task per app action, external call, and inbox-lease trigger. Zapier MCP tool calls use no tasks until January 5, 2027, at 12 pm ET, then 1 task per successful call.",
-      "current_state": "Free is $0/month with 100 tasks, includes Next Gen Zaps Beta, Zapier MCP, Zapier SDK Beta, and Two-step Zaps; Next Gen Zaps on Free allow 1 action per Zap; Tables on Free allow 2,500 records; MCP tool calls are free through noon Eastern time on Jan. 5, 2027, after which a successful tool call uses 1 task.",
-      "source_url": "https://zapier.com/pricing",
-      "category": "Workflow Automation",
-      "first_read_date": "2026-12-21"
+      "summary": "The stored Developer plan terms no longer match the page: the page's Developer Plan is now listed with free usage limits of 100 monthly active users and 10 peak concurrent connections, not 1,000 MAU and 20 peak concurrent connections.",
+      "previous_state": "Chat SDK — Developer plan: 1,000 MAU, 20 peak concurrent connections, unlimited messages/month, unlimited storage (6-month retention). All Pro features included (typing indicators, read receipts, push notifications)",
+      "current_state": "Developer Plan free usage limits: 100 monthly active users, 10 peak concurrent connections. Chat pauses until the next calendar month if you exceed a limit. Sign in yearly to keep the plan active.",
+      "source_url": "https://sendbird.com/pricing/chat",
+      "category": "Communication",
+      "first_read_date": "2026-12-22"
     }
   ],
   "resolved": [
@@ -3947,6 +3936,90 @@
       "outcome": "contradicted",
       "detail": "a reading on 2026-12-20 read it as pricing_restructured",
       "resolved_date": "2026-12-20"
+    },
+    {
+      "vendor": "Browser Use",
+      "change_type": "pricing_restructured",
+      "impact": "low",
+      "summary": "The signup credit is now $1 and includes Apple sign-ups.",
+      "previous_state": "Cloud browsers and an agent API for browser automation. Eligible new accounts that sign up with Google, GitHub or Microsoft (not email and password) get a one-time $1 credit, once per person and with no card, and Browser Use says it does not renew. Browser Use cut the credit from $15 to $1 by 2026-10-04. Until a first top-up, free accounts can use only the cheaper models. Browsers cost $0.06 per browser hour, billed by the minute. Projects created before November 13, 2026, or owned by an account created before then, keep $0.02 per hour for US browsers. The residential proxy is on by default at $5 per GB ($0.20 per GB direct; custom proxies are enterprise only), so 0.2 GB of proxied traffic uses the whole credit. There are no subscriptions; top-ups start at $5.",
+      "source_url": "https://browser-use.com/pricing",
+      "first_read_date": "2026-12-21",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-22 read it as limits_increased",
+      "resolved_date": "2026-12-22"
+    },
+    {
+      "vendor": "cacoo.com",
+      "change_type": "limits_reduced",
+      "impact": "high",
+      "summary": "The Free plan's sheet limit is now 1 sheet (the comparison table says '1' for Free), not 6 sheets as stored; the page also lists Free plan features including unlimited users, templates & shapes, PNG exports, real-time editing, in-app video chat, comment & chat, follow mode, code-to-graph, kanban tool, and media library, with activity entries up to 50 and in-app video up to 3 users.",
+      "previous_state": "Online real-time diagrams (flowchart, UML, network). Free plan: unlimited users, 6 sheets max, real-time editing, PNG export, templates & shapes, comment & chat, code-to-graph, kanban tool, media library. In-app video chat limited to 3 users; 50 activity entries per diagram; no revision history or premium templates.",
+      "source_url": "https://nulab.com/pricing/cacoo/",
+      "first_read_date": "2026-12-21",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-22 read it as limits_reduced too",
+      "resolved_date": "2026-12-22"
+    },
+    {
+      "vendor": "PagerDuty",
+      "change_type": "free_tier_removed",
+      "impact": "high",
+      "summary": "The stored free tier for PagerDuty Incident Management no longer appears on the pricing page. The page now shows only a paid Professional plan at $21/user/month (5 users, 1 on-call schedule, 1 escalation policy, limited email/push/SMS/phone notifications) and the new PD Reliability Platform tiers (Starter $2,800/year, Essential $12,000/year, Plus $48,000/year, Ultimate custom). No free plan is listed.",
+      "previous_state": "Incident management — 5 users, 1 on-call schedule, 1 escalation policy, 100 intl phone/SMS notifications/month, 750+ integrations, API access",
+      "source_url": "https://www.pagerduty.com/pricing/",
+      "first_read_date": "2026-12-21",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-22 read it as free_tier_removed too",
+      "resolved_date": "2026-12-22"
+    },
+    {
+      "vendor": "Pinata IPFS",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "The Free plan no longer lists 500 files or 10,000 requests per month; the page now shows only 1GB storage, 10GB bandwidth, and 1 gateway for the Free plan.",
+      "previous_state": "IPFS pinning and file storage with an API. The Free plan is $0 a month with 1 GB of storage and 500 files in total, 10 GB of bandwidth and 10,000 requests a month, and 1 gateway. The next plan, Picnic, is $20 a month with 1 TB of storage and 500 GB of bandwidth.",
+      "source_url": "https://pinata.cloud/pricing",
+      "first_read_date": "2026-12-21",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-22 read the page as unchanged",
+      "resolved_date": "2026-12-22"
+    },
+    {
+      "vendor": "Roboflow",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "Core is now a paid plan that adds a monthly credit pack to the Free Tier, and the page states the Data Licensing and Model Training setting starts on for Workspaces created on or after December 11, 2026 (not September 18, 2026 as stored).",
+      "previous_state": "Computer vision platform for labeling, training and deploying models. On September 18, 2026 Roboflow announced a free tier for its Core plan: 10 credits that refresh every month, private projects and models, and model weight download. More credits can be bought. Credits pay for storage, labeling, training and cloud deployment; running models on your own hardware with Roboflow Inference uses none. Core's data licensing and model training setting is on by default, including for private projects; a workspace can turn it off. Public plan workspaces are moving to the Core free tier.",
+      "source_url": "https://docs.roboflow.com/platform/billing-and-plans/plans",
+      "first_read_date": "2026-12-21",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-22 read it as record_corrected",
+      "resolved_date": "2026-12-22"
+    },
+    {
+      "vendor": "TeleportHQ",
+      "change_type": "limits_reduced",
+      "impact": "high",
+      "summary": "The stored free tier description no longer matches the pricing page. The page now shows a 7-day free trial (no credit card) with 1 project, 200 pages, 30,000 AI tokens, and code preview only (no export), rather than a permanent free plan with three free projects, unlimited collaborators, and free code export.",
+      "previous_state": "Low-code Front-end Design & Development Platform. TeleportHQ is the collaborative front-end platform to instantly create and publish headless static websites. Three free projects, unlimited collaborators, and free code export.",
+      "source_url": "https://teleporthq.io/pricing",
+      "first_read_date": "2026-12-21",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-22 read a change the gate refused as repeats_a_refused_reading",
+      "resolved_date": "2026-12-22"
+    },
+    {
+      "vendor": "Zapier",
+      "change_type": "restriction",
+      "impact": "medium",
+      "summary": "The Free plan's task allowance is still 100 tasks/month and Tables records are still 2,500, but the page now states Next Gen Zaps on Free are limited to 1 action per Zap (vs. the stored '2-step only' description) and confirms MCP tool calls are free only through noon ET Jan. 5, 2027, after which they use 1 task per successful call.",
+      "previous_state": "Workflow automation — 100 tasks/month, unlimited Zaps but limited to 2-step only (one trigger + one action), 2,500 table records. Starting December 1, 2026, Next Gen Zaps and the Zapier SDK use tasks from the plan's monthly allowance: 1 task per app action, external call, and inbox-lease trigger. Zapier MCP tool calls use no tasks until January 5, 2027, at 12 pm ET, then 1 task per successful call.",
+      "source_url": "https://zapier.com/pricing",
+      "first_read_date": "2026-12-21",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-22 read the page as unchanged",
+      "resolved_date": "2026-12-22"
     }
   ]
 }
