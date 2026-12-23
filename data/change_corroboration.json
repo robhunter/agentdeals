@@ -1,15 +1,15 @@
 {
   "held": [
     {
-      "vendor": "Amazon Kiro",
-      "change_type": "restriction",
-      "impact": "medium",
-      "summary": "The current page says the Free tier includes 50 credits with access to Claude Sonnet 4.5, Claude Haiku 4.5, and open-weight models only. The page also states the free tier is not available in Kiro Enterprise or AWS GovCloud (US) Regions.",
-      "previous_state": "AI coding tool by AWS, with an IDE, a CLI and a web interface. Prompts run by default on Auto, \"an agent that uses a mix of different frontier models\", and users can pick Claude, GPT or open-weight models. KIRO FREE $0 per month 50 credits. KIRO PRO $20 per user / month 1,000 credits. KIRO PRO+ $40 per user / month 2,000 credits. KIRO PRO MAX $100 per user / month 5,000 credits. KIRO POWER $200 per user / month 10,000 credits. Add-on credits are $0.04/credit. Credit pooling is for teams of 2 or more. Each seat costs $20 per month and adds 500 credits a month to the shared pool. Admins can buy add-on credits for the pool at $0.04 per credit. The first upgrade to Pro includes the rest of that month free and 500 trial credits. Trial credits are used after plan credits and expire after 12 months. On the free tier, unused trial credits carry over but can only be spent on free-tier models. Plan fees and credits are prorated.",
-      "current_state": "KIRO FREE is $0 per month with 50 credits and includes Claude Sonnet 4.5 and Claude Haiku 4.5, plus open-weight models. The free tier is not available in Kiro Enterprise or AWS GovCloud (US) Regions.",
-      "source_url": "https://kiro.dev/pricing",
-      "category": "AI Coding",
-      "first_read_date": "2026-12-22"
+      "vendor": "Directus",
+      "change_type": "pricing_model_change",
+      "impact": "high",
+      "summary": "Directus's own page now redirects to directus.com. Core self-hosted plan pricing changed: the page now shows Core at $89/mo billed yearly (or $99 monthly) rather than $0, and Team is now $588/mo billed yearly (or $698 monthly) rather than $499/mo billed annually. The Open Innovation Grant terms remain free for qualifying organizations.",
+      "previous_state": "Self-hostable headless CMS. Core is $0 a month with 3 user seats, 25 collections and 5 flows. The Open Innovation Grant gives organizations under $5M in annual revenue and fewer than 50 employees a fully permissive license at no cost. Directus Cloud hosting is a $99 a month add-on; Team is $499 a month billed annually.",
+      "current_state": "Core is $89/mo billed yearly, or $99 monthly, with 3 user seats, 25 Collections, and 5 Flows. Team is $588/mo billed yearly, or $698 monthly, with 10 SSO seats, 50 Collections, and 20 Flows. The Open Innovation Grant gives qualifying teams full access at no cost, free to self-host, with cloud hosting at $99/mo.",
+      "source_url": "https://directus.io/pricing",
+      "category": "Headless CMS",
+      "first_read_date": "2026-12-23"
     },
     {
       "vendor": "GoFile.io",
@@ -23,134 +23,18 @@
       "first_read_date": "2026-12-15"
     },
     {
-      "vendor": "Grafana k6 Cloud",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The Pro plan now lists 30 days retention for k6 performance tests. The free tier still exists with 500 virtual user hours per month.",
-      "previous_state": "Grafana Cloud k6 load testing. Always free: 500 virtual user hours (VUh) per month, 14-day retention for k6 performance tests, community support, no credit card required. Minimum 1 VUh per test.",
-      "current_state": "Free plan: Always free, $0, no credit card required, includes all Grafana Cloud services with usage limits, Adaptive Telemetry, AI Assistant, community support, and 14 days retention for metrics, logs, traces, profiles, & k6 performance tests. Performance Testing (k6) free tier is limited to 500 virtual user hours per month. Pro plan includes 30 days retention for k6 performance tests.",
-      "source_url": "https://grafana.com/pricing/",
-      "category": "Testing",
-      "first_read_date": "2026-12-22"
-    },
-    {
-      "vendor": "ipapi",
-      "change_type": "limits_reduced",
-      "impact": "high",
-      "summary": "The free tier's daily lookup limit has been reduced from 1000 lookups/day (~30K/month) to up to 100 lookups/day (~3000/month), and the free plan is now described as a limited-time trial rather than an ongoing free tier.",
-      "previous_state": "IP address geolocation API — The free tier offers up to 1000 lookups/day (approximately 30K/month) for testing and development. Paid plans start at $15/month for 60,000 lookups and go up to $399/month for 15,000,000 lookups. Annual billing options are also available.",
-      "current_state": "The free trial offers up-to 100 IP lookups in a day (approximately 3000/month) for a limited time, suitable for testing & development, not for production. Paid plans start at $15/month for 60,000 lookups and go up to $399/month for 15,000,000 lookups, with annual billing options available.",
-      "source_url": "https://ipapi.co/#pricing",
-      "category": "Dev Utilities",
-      "first_read_date": "2026-12-22"
-    },
-    {
-      "vendor": "localazy.com",
+      "vendor": "Modal",
       "change_type": "pricing_restructured",
-      "impact": "low",
-      "summary": "The page also now shows additional paid tiers (Autopilot $78/mo, Business $175/mo) and describes the free plan as up to 200 source keys with unlimited seats, projects, words and languages.",
-      "previous_state": "Localization platform for apps, websites and content. The free plan covers small projects: up to 200 source keys, all essential localization features, unlimited seats and languages, no credit card required. Professional costs $41 a month billed monthly, or $408 a year ($34 a month) billed annually, for 1,000 source keys. Every new account starts with a 14-day trial of the Business plan. Localazy also runs Startup, Nonprofit and Ambassador programs.",
-      "current_state": "Professional is listed at $34/mo, $408 billed annually, with 1,000 source keys and 12,000 words translated with Localazy AI. The free plan is described as up to 200 source keys with all essential localization features, unlimited seats & languages, and no credit card required. A 14-day trial of the Business plan is offered.",
-      "source_url": "https://localazy.com/pricing",
-      "category": "Localization",
-      "first_read_date": "2026-12-22"
-    },
-    {
-      "vendor": "Novu",
-      "change_type": "limits_reduced",
       "impact": "medium",
-      "summary": "Free tier workflow limit reduced from 20 to 5 workflows",
-      "previous_state": "Notification infrastructure — 10K workflow runs/month, 20 workflows, 2 environments, 3 team members. All channels: email, in-app, SMS, chat, push",
-      "current_state": "Free plan: $0/month, 10K workflow runs/mo, every channel, unlimited subscribers, 5 workflows, 2 environments, 3 team members, 24-hour activity feed",
-      "source_url": "https://novu.co/pricing",
-      "category": "Messaging",
-      "first_read_date": "2026-12-22"
-    },
-    {
-      "vendor": "Sendbird",
-      "change_type": "limits_reduced",
-      "impact": "high",
-      "summary": "The stored Developer plan terms no longer match the page: the page's Developer Plan is now listed with free usage limits of 100 monthly active users and 10 peak concurrent connections, not 1,000 MAU and 20 peak concurrent connections.",
-      "previous_state": "Chat SDK — Developer plan: 1,000 MAU, 20 peak concurrent connections, unlimited messages/month, unlimited storage (6-month retention). All Pro features included (typing indicators, read receipts, push notifications)",
-      "current_state": "Developer Plan free usage limits: 100 monthly active users, 10 peak concurrent connections. Chat pauses until the next calendar month if you exceed a limit. Sign in yearly to keep the plan active.",
-      "source_url": "https://sendbird.com/pricing/chat",
-      "category": "Communication",
-      "first_read_date": "2026-12-22"
+      "summary": "Starter plan still exists with $30/month compute credits, 3 seats, 250 containers, and 10 GPU concurrency, but GPU per-second rates have changed (e.g., T4 now $0.000150/sec vs stored $0.000164/sec; H100 SXM5 now $0.001192/sec vs stored $0.001097/sec), and the page now states Model APIs token usage is always billed from the first request and is not covered by included compute.",
+      "previous_state": "Serverless platform for running CPU and GPU workloads. The Starter plan has no monthly fee and includes $30 of compute per month (GPU, CPU and memory), 3 workspace seats, 250 containers and 10 GPU concurrency. Usage beyond the $30 is billed per second: T4 $0.000164 per second; H100 $0.001097 per second. Since 2026-09-01, Shared Endpoints are billed per token from the first request and are not covered by the $30. Since 2026-10-01, network egress beyond 1 TiB a month is billed at $0.04 per GiB. Team is $250 per month with $100 of compute included.",
+      "current_state": "Starter is $0 + $30/m compute credits, up to 3 seats, 250 containers, 10 GPU concurrency, 1 TiB/month included network egress. GPU rates listed include Nvidia T4 at $0.000150/sec and Nvidia H100 SXM5 at $0.001192/sec. Included usage applies to compute (Functions and Sandboxes) and Volumes up to 1 TiB free; it does not apply to Model APIs, which are billed per token starting from the first request.",
+      "source_url": "https://modal.com/pricing",
+      "category": "AI / ML",
+      "first_read_date": "2026-12-23"
     }
   ],
   "resolved": [
-    {
-      "vendor": "E2B",
-      "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "The free tier now provides $100 of usage credits and includes sessions up to 1 hour, 20 concurrent sandboxes, and default CPU/RAM, rather than 100 sandbox hours per month.",
-      "previous_state": "Cloud sandboxes for AI agents. Secure code execution environments with filesystem, process management, and network access. Free tier: 100 sandbox hours/month",
-      "source_url": "https://e2b.dev/pricing",
-      "first_read_date": "2026-09-22",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-24 read it as pricing_restructured too",
-      "resolved_date": "2026-09-24"
-    },
-    {
-      "vendor": "LocalStack",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "Pricing for the Base plan has increased. The Hobby plan remains free. The Base plan is now $39/month billed annually or $45/month, whereas previously it was $29/month (billed annually) or $35/month.",
-      "previous_state": "AWS cloud emulator for local development — Hobby plan is free and includes 30+ emulated services, 1 personal sandbox, and CI testing. Base plan is $29/month (billed annually) or $35/month. Ultimate is $89/month. LocalStack for Snowflake also has tiers and pricing.",
-      "source_url": "https://www.localstack.cloud/pricing",
-      "first_read_date": "2026-09-22",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-24 read it as pricing_restructured too",
-      "resolved_date": "2026-09-24"
-    },
-    {
-      "vendor": "MEGA",
-      "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "The free tier now offers !{freePlanStorage} storage and limited transfer, whereas previously it offered 20 GB permanent storage and 1 GB transfer quota.",
-      "previous_state": "20 GB permanent storage. End-to-end encrypted. MEGA Chat. File sharing with encryption. Desktop and mobile sync. 1 GB transfer quota that replenishes. Up to 5 GB additional via achievements (temporary).",
-      "source_url": "https://mega.io/pricing",
-      "first_read_date": "2026-09-22",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-09-24 read a change the gate refused as states_no_terms",
-      "resolved_date": "2026-09-24"
-    },
-    {
-      "vendor": "Nhost",
-      "change_type": "restriction",
-      "impact": "medium",
-      "summary": "The free tier (Starter) now pauses projects after 1 week of inactivity.",
-      "previous_state": "Open-source Firebase alternative with Postgres + Hasura GraphQL — 1 GB database, 1 GB storage, 5 GB bandwidth free",
-      "source_url": "https://nhost.io/pricing",
-      "first_read_date": "2026-09-22",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-24 read it as restriction too",
-      "resolved_date": "2026-09-24"
-    },
-    {
-      "vendor": "Qoddi",
-      "change_type": "restriction",
-      "impact": "medium",
-      "summary": "Requires account verification with a credit or debit card. The pricing page also lists paid App Hosting starting at $6/month, and separate pricing for AI & Custom Models.",
-      "previous_state": "PaaS service similar to Heroku with a developer-centric approach. Free tier: 3 static sites (512 MB RAM, shared CPU, Git deployment, unlimited bandwidth). Preview environments auto-deleted after 48 hours.",
-      "source_url": "https://qoddi.com",
-      "first_read_date": "2026-09-22",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-24 read it as restriction too",
-      "resolved_date": "2026-09-24"
-    },
-    {
-      "vendor": "Buildkite",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The free plan now offers 2,000 Linux vCPU minutes/month and 250k test executions, up from 500 minutes and 50k executions. The free plan also has a 30-day build retention instead of 90 days.",
-      "previous_state": "500 hosted agent minutes/month, 3 concurrent jobs, 90-day build retention, 50K test executions. Free for open-source projects",
-      "source_url": "https://buildkite.com/pricing/",
-      "first_read_date": "2026-09-24",
-      "outcome": "baseline_moved",
-      "detail": "the terms it was read against are no longer the terms we publish",
-      "resolved_date": "2026-09-24"
-    },
     {
       "vendor": "CloudAMQP",
       "change_type": "limits_reduced",
@@ -4020,6 +3904,78 @@
       "outcome": "contradicted",
       "detail": "a reading on 2026-12-22 read the page as unchanged",
       "resolved_date": "2026-12-22"
+    },
+    {
+      "vendor": "Amazon Kiro",
+      "change_type": "restriction",
+      "impact": "medium",
+      "summary": "The current page says the Free tier includes 50 credits with access to Claude Sonnet 4.5, Claude Haiku 4.5, and open-weight models only. The page also states the free tier is not available in Kiro Enterprise or AWS GovCloud (US) Regions.",
+      "previous_state": "AI coding tool by AWS, with an IDE, a CLI and a web interface. Prompts run by default on Auto, \"an agent that uses a mix of different frontier models\", and users can pick Claude, GPT or open-weight models. KIRO FREE $0 per month 50 credits. KIRO PRO $20 per user / month 1,000 credits. KIRO PRO+ $40 per user / month 2,000 credits. KIRO PRO MAX $100 per user / month 5,000 credits. KIRO POWER $200 per user / month 10,000 credits. Add-on credits are $0.04/credit. Credit pooling is for teams of 2 or more. Each seat costs $20 per month and adds 500 credits a month to the shared pool. Admins can buy add-on credits for the pool at $0.04 per credit. The first upgrade to Pro includes the rest of that month free and 500 trial credits. Trial credits are used after plan credits and expire after 12 months. On the free tier, unused trial credits carry over but can only be spent on free-tier models. Plan fees and credits are prorated.",
+      "source_url": "https://kiro.dev/pricing",
+      "first_read_date": "2026-12-22",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-23 read it as restriction too",
+      "resolved_date": "2026-12-23"
+    },
+    {
+      "vendor": "Grafana k6 Cloud",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "The Pro plan now lists 30 days retention for k6 performance tests. The free tier still exists with 500 virtual user hours per month.",
+      "previous_state": "Grafana Cloud k6 load testing. Always free: 500 virtual user hours (VUh) per month, 14-day retention for k6 performance tests, community support, no credit card required. Minimum 1 VUh per test.",
+      "source_url": "https://grafana.com/pricing/",
+      "first_read_date": "2026-12-22",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-23 read the page as unchanged",
+      "resolved_date": "2026-12-23"
+    },
+    {
+      "vendor": "ipapi",
+      "change_type": "limits_reduced",
+      "impact": "high",
+      "summary": "The free tier's daily lookup limit has been reduced from 1000 lookups/day (~30K/month) to up to 100 lookups/day (~3000/month), and the free plan is now described as a limited-time trial rather than an ongoing free tier.",
+      "previous_state": "IP address geolocation API — The free tier offers up to 1000 lookups/day (approximately 30K/month) for testing and development. Paid plans start at $15/month for 60,000 lookups and go up to $399/month for 15,000,000 lookups. Annual billing options are also available.",
+      "source_url": "https://ipapi.co/#pricing",
+      "first_read_date": "2026-12-22",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-23 read it as limits_reduced too",
+      "resolved_date": "2026-12-23"
+    },
+    {
+      "vendor": "localazy.com",
+      "change_type": "pricing_restructured",
+      "impact": "low",
+      "summary": "The page also now shows additional paid tiers (Autopilot $78/mo, Business $175/mo) and describes the free plan as up to 200 source keys with unlimited seats, projects, words and languages.",
+      "previous_state": "Localization platform for apps, websites and content. The free plan covers small projects: up to 200 source keys, all essential localization features, unlimited seats and languages, no credit card required. Professional costs $41 a month billed monthly, or $408 a year ($34 a month) billed annually, for 1,000 source keys. Every new account starts with a 14-day trial of the Business plan. Localazy also runs Startup, Nonprofit and Ambassador programs.",
+      "source_url": "https://localazy.com/pricing",
+      "first_read_date": "2026-12-22",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-23 read it as pricing_restructured too",
+      "resolved_date": "2026-12-23"
+    },
+    {
+      "vendor": "Novu",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "Free tier workflow limit reduced from 20 to 5 workflows",
+      "previous_state": "Notification infrastructure — 10K workflow runs/month, 20 workflows, 2 environments, 3 team members. All channels: email, in-app, SMS, chat, push",
+      "source_url": "https://novu.co/pricing",
+      "first_read_date": "2026-12-22",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-23 read it as limits_reduced too",
+      "resolved_date": "2026-12-23"
+    },
+    {
+      "vendor": "Sendbird",
+      "change_type": "limits_reduced",
+      "impact": "high",
+      "summary": "The stored Developer plan terms no longer match the page: the page's Developer Plan is now listed with free usage limits of 100 monthly active users and 10 peak concurrent connections, not 1,000 MAU and 20 peak concurrent connections.",
+      "previous_state": "Chat SDK — Developer plan: 1,000 MAU, 20 peak concurrent connections, unlimited messages/month, unlimited storage (6-month retention). All Pro features included (typing indicators, read receipts, push notifications)",
+      "source_url": "https://sendbird.com/pricing/chat",
+      "first_read_date": "2026-12-22",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-23 read it as limits_reduced too",
+      "resolved_date": "2026-12-23"
     }
   ]
 }
