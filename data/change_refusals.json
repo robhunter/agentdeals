@@ -1647,6 +1647,18 @@
       "refused_date": "2026-12-05"
     },
     {
+      "vendor": "Buddy",
+      "change_type": "free_tier_removed",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-12-05 (no_baseline) claimed the same change, free_tier_removed, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored free plan no longer exists as described: the page now shows a 14-day free trial with $5 usage credit and 10 GB pipeline cache, not a permanent free plan with 1 seat, 2 concurrent runs, $1 monthly usage credit, and 1 GB pipeline cache.",
+      "previous_state": "CI/CD pipeline automation — free plan: 1 seat, 2 concurrent pipeline runs, a $1 monthly usage credit for compute and storage, 1 GB pipeline cache.",
+      "current_state": "Trial: €0, credit card required, 1 seat (extra seats free), 2 concurrents (no extra concurrents), $5 usage credit (compute & storage), 10 GB of pipeline cache, all Team features including SSO & advanced permissions. The trial is 14 days long and ends when the credit is used up or the trial period expires, whichever comes first. Paid plans are Pro at €99/month and Team at €299/month.",
+      "source_url": "https://buddy.works/pricing",
+      "category": "CI/CD",
+      "refused_date": "2026-12-24"
+    },
+    {
       "vendor": "BuddyNS",
       "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
@@ -2408,6 +2420,18 @@
       "source_url": "https://github.com/Jeffrin-dev/CloudDev",
       "category": "Cloud IaaS",
       "refused_date": "2026-11-17"
+    },
+    {
+      "vendor": "CloudDev",
+      "change_type": "limits_increased",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-17 (no_price_signal) claimed the same change, limits_increased, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "Stored info says CloudDev is 'very early stage (launched March 2026, 8 GitHub stars)' with support for S3, DynamoDB, Lambda, SQS, and API Gateway. The current page shows the project has grown substantially: 35 stars, 3 forks, 284 commits, and now emulates 43 AWS services (up from 5), with a full roadmap through v0.7.0. The core description (open-source LocalStack alternative, single Go binary, no Docker required) remains accurate, but the maturity/stage and feature scope have expanded significantly.",
+      "previous_state": "Open-source LocalStack alternative for running AWS services locally. Supports S3, DynamoDB, Lambda, SQS, and API Gateway in one command. Written in Go. Very early stage (launched March 2026, 8 GitHub stars). Single binary, no Docker required",
+      "current_state": "Free, open-source local AWS emulator (self-hosted alternative to LocalStack) that runs 43 AWS services locally as a single Go binary with zero runtime dependencies. Repository shows 35 stars, 3 forks, 284 commits, with a roadmap through v0.7.0 covering services including S3, DynamoDB, Lambda, SQS, API Gateway, and 38 more.",
+      "source_url": "https://github.com/Jeffrin-dev/CloudDev",
+      "category": "Cloud IaaS",
+      "refused_date": "2026-12-24"
     },
     {
       "vendor": "Cloudflare AI Search",
@@ -4341,6 +4365,18 @@
       "category": "Dev Utilities",
       "refused_date": "2026-09-28",
       "collided_with": "DynamicDocs|free_tier_removed|2026-08-28|https://advicement.io"
+    },
+    {
+      "vendor": "DynamoDB Local",
+      "change_type": "rebranded",
+      "reason": "no_price_signal",
+      "detail": "the page read carries no price signal — no amount, named tier or metered rate in 2119 characters, so it states no terms to have changed",
+      "summary": "The page now recommends ExtendDB for new local development and testing, describing it as an open-source adapter compatible with the DynamoDB API, released by AWS under Apache License 2.0, running as a single container with no Java runtime and SigV4 verification. DynamoDB local itself is still available as a download (requires JRE), Maven dependency, or Docker image.",
+      "previous_state": "Official AWS DynamoDB emulator for local development and testing. Full DynamoDB API compatibility. Runs as downloadable JAR or Docker container. No AWS account needed, no network latency, no usage charges. Supports streams, transactions, TTL, and all query patterns",
+      "current_state": "For new local development and testing, AWS recommends ExtendDB, an open-source adapter compatible with the Amazon DynamoDB API, released by AWS under the Apache License 2.0, running as a single container, needing no Java runtime, and verifying every request with AWS Signature Version 4 (SigV4). The downloadable version of Amazon DynamoDB is still available as a download (requires JRE), as an Apache Maven dependency, or as a Docker image, and lets you develop and test applications without accessing the DynamoDB web service, saving on throughput, data storage, and data transfer fees, with no internet connection needed during development.",
+      "source_url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.html",
+      "category": "Databases",
+      "refused_date": "2026-12-24"
     },
     {
       "vendor": "E2B",
@@ -12442,13 +12478,13 @@
       "vendor": "RunMyJob",
       "change_type": "rebranded",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-12-09 (repeats_a_refused_reading) stated the same 9 figures, so the page showed these terms before the date this record gives",
-      "summary": "The vendor has rebranded from RunMyJob to RunJob (runmyjob.io now redirects to runjob.eu), and the free plan's included usage is now priced per-second over the included amounts (€0.00002 per vCPU-second and €0.000001 per GB-second), whereas the stored info only said 'usage-priced above that' without rates. The free tier still exists with the same core limits: 1 integration, 10 concurrent jobs, 12 vCPU and 32 GB memory per job, 400 vCPU-minutes and 800 GB-minutes included monthly.",
+      "detail": "the reading of this page refused on 2026-12-16 (repeats_a_refused_reading) stated the same 9 figures, so the page showed these terms before the date this record gives",
+      "summary": "The vendor has rebranded from RunMyJob to RunJob (runjob.eu), and the Free plan now lists a per-usage price for resources with overage rates (€0.00002 per vCPU-second over included, €0.000001 per GB-second over included) that the stored description did not state. The stored description's core Free plan terms (1 integration, 10 concurrent jobs, 12 vCPU / 32 GB per job, 400 vCPU-minutes and 800 GB-minutes included monthly) remain present and unchanged.",
       "previous_state": "Now RunJob — runmyjob.io redirects to runjob.eu, which serves the same product. Cloud runners for GitHub Actions and GitLab CI. Free plan is EUR 0/month: 1 integration with a GitLab or GitHub organisation, 10 concurrent jobs, 12 vCPU and 32 GB of memory per job, 400 vCPU-minutes and 800 GB-minutes included monthly, usage-priced above that. GitHub runners work with organisation accounts only.",
-      "current_state": "Free €0/m: 1 integration with your GitLab or GitHub organization, 10 concurrent jobs, 12 vCPU and 32 GB of Memory per Job, per usage price for resources, 400 vCPU-minutes included monthly (€0.00002 per vCPU-second over included), 800 GB-minutes included monthly (€0.000001 per GB-second over included). GitHub runners work with organisation accounts only.",
+      "current_state": "Free €0/m: 1 integration with your GitLab or GitHub organization; 10 concurrent jobs; 12 vCPU and 32 GB of Memory per Job; per usage price for resources; 400 vCPU-minutes included monthly with €0.00002 per vCPU-second over included; 800 GB-minutes included monthly with €0.000001 per GB-second over included. GitHub runners work with organisation accounts only.",
       "source_url": "https://runjob.eu/",
       "category": "CI/CD",
-      "refused_date": "2026-12-16"
+      "refused_date": "2026-12-24"
     },
     {
       "vendor": "ruttl.com",
@@ -13064,13 +13100,13 @@
       "vendor": "SimpleLocalize",
       "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-10-19 (repeats_a_refused_reading) stated the same 4 figures, so the page showed these terms before the date this record gives",
-      "summary": "The Community plan's translation key limit is now 500, not the 250 stated in the stored deal info.",
+      "detail": "the reading of this page refused on 2026-11-10 (repeats_a_refused_reading) stated the same 4 figures, so the page showed these terms before the date this record gives",
+      "summary": "The free Community plan now lists 500 translation keys instead of the 250 keys in the stored deal info.",
       "previous_state": "Free Community plan — 250 translation keys, unlimited strings, 10 languages, 10 projects, 1 team member. Discount plans available for educational institutions, indie developers, and open-source projects (contact sales)",
-      "current_state": "Community plan includes 500 translation keys, unlimited strings, 10 projects, 10 languages, and 1 team member.",
+      "current_state": "Community plan: 500 translation keys, Unlimited strings, 10 projects, 10 languages, 1 team member.",
       "source_url": "https://simplelocalize.io/pricing",
       "category": "Localization",
-      "refused_date": "2026-11-10"
+      "refused_date": "2026-12-24"
     },
     {
       "vendor": "SimpleLocalize",
@@ -15354,15 +15390,15 @@
     },
     {
       "vendor": "Vera AWS",
-      "change_type": "record_corrected",
+      "change_type": "pricing_restructured",
       "reason": "no_price_signal",
-      "detail": "the page read carries no price signal — no amount, named tier or metered rate in 8195 characters, so it states no terms to have changed",
-      "summary": "The stored description says Vera AWS is an open-source local AWS emulator that requires no Docker, but the current page describes a Docker-based setup (docker compose up -d) and a local setup using install.sh/uv, and it now presents Vera as a multi-cloud emulator (AWS + GCP) rather than AWS-only. The page also states Vera AWS passes 80% of 260 real AWS CLI commands vs 47% for LocalStack, and lists 89 EC2 resource types, matching the stored count, but the 'no Docker required' claim is contradicted by the documented Docker quick start.",
+      "detail": "the page read carries no price signal — no amount, named tier or metered rate in 8213 characters, so it states no terms to have changed",
+      "summary": "Stored info describes Vera AWS as an open-source local AWS emulator with no Docker required, but the current page presents Vera as a multi-cloud emulator (AWS + GCP) whose Quick Start requires Docker (docker compose up -d) and describes a local setup via install.sh; the page also adds GCP Compute support (91 resources) and a gcpcli wrapper, and reports Vera AWS passing 80% of 260 real AWS CLI commands vs 47% for LocalStack.",
       "previous_state": "Open-source local AWS emulator. v0.1 supports 89 resource types including VPCs, EC2 instances, security groups, and EBS volumes — EC2 emulation is unique among LocalStack alternatives. Includes awscli drop-in wrapper and terlocal terraform wrapper. No AWS account or Docker required. Runs entirely on your machine",
-      "current_state": "Vera is a high-fidelity, multi-cloud emulator running on your laptop with no cloud accounts, no billing, and no risk. It emulates Amazon EC2 (89 resources) and GCP Compute (91 resources). Quick Start uses Docker (docker compose up -d) or a local setup via install.sh and uv run. Drop-in wrappers for AWS CLI (awscli) and Terraform (terlocal) are included. In head-to-head testing against 260 real AWS CLI commands, Vera AWS passes 80% compared to 47% for LocalStack.",
+      "current_state": "Vera is a high-fidelity, multi-cloud emulator running entirely on the laptop with no cloud accounts, no billing, and no risk. Vera-AWS emulates the Amazon EC2 API with support for 89 resource types and includes drop-in wrappers for the AWS CLI (awscli) and Terraform (terlocal). Quick Start uses Docker (docker compose up -d, or docker compose up -d vera-aws for AWS only); a local setup path exists via emulators/aws-ec2/install.sh and uv run main.py. In head-to-head testing against 260 real AWS CLI commands, Vera AWS passes 80% compared to 47% for LocalStack.",
       "source_url": "https://github.com/project-vera/vera-aws",
       "category": "Cloud IaaS",
-      "refused_date": "2026-11-17"
+      "refused_date": "2026-12-24"
     },
     {
       "vendor": "Vercel",
@@ -16432,13 +16468,13 @@
       "vendor": "Zoho Showtime",
       "change_type": "product_deprecated",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-10 (no_price_signal) claimed the same change, product_deprecated, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "Zoho ShowTime has reached end of life and will shut down; the page now directs users to migrate to TrainerCentral, and no free tier for ShowTime is described.",
+      "detail": "the reading of this vendor refused on 2026-11-17 (repeats_a_refused_claim) claimed the same change, product_deprecated, against the same stored description",
+      "summary": "Zoho ShowTime has reached end of life and will shut down on May 30, 2026; users are directed to migrate to TrainerCentral.",
       "previous_state": "Yet another Meeting software for training for a remote session of up to 5 attendees.",
-      "current_state": "Zoho ShowTime reached end of life on December 31, 2025, and will shut down on May 30, 2026; users are directed to migrate to TrainerCentral, with a free trial available for existing Zoho ShowTime users.",
+      "current_state": "Zoho ShowTime reached end of life on December 31, 2025, and will shut down on May 30, 2026. Users are asked to migrate to TrainerCentral, and existing ShowTime users can start a free trial of TrainerCentral.",
       "source_url": "https://zoho.com/showtime",
       "category": "Video",
-      "refused_date": "2026-11-17"
+      "refused_date": "2026-12-24"
     },
     {
       "vendor": "Zoho Sign",
@@ -16499,6 +16535,18 @@
       "source_url": "https://zoho.com/wiki",
       "category": "Documentation",
       "refused_date": "2026-11-17"
+    },
+    {
+      "vendor": "Zoho Wiki",
+      "change_type": "product_deprecated",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-17 (no_price_signal) claimed the same change, product_deprecated, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "Zoho Wiki is now Zoho Learn; the page no longer describes the free three-user/50 MB plan and instead promotes Zoho Learn.",
+      "previous_state": "Free for three users with 50 MB storage, unlimited pages, zip backups, RSS & Atom feed, access controls & customizable CSS.",
+      "current_state": "The page states Zoho Wiki is now Zoho Learn and directs users to visit Zoho Learn or access Zoho wiki; it describes features like workspaces, pages, user assignment, portal customization, knowledge base, brand control, secure content, and an editor, but does not state the free three-user/50 MB terms.",
+      "source_url": "https://zoho.com/wiki",
+      "category": "Documentation",
+      "refused_date": "2026-12-24"
     },
     {
       "vendor": "Zoho",

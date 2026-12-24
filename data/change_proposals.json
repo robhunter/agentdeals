@@ -1384,6 +1384,46 @@
           "description": "Chat SDK — Developer Plan: Free usage limits 100 monthly active users, 10 peak concurrent connections. Chat pauses until the next calendar month if you exceed a limit. Sign in yearly to keep the plan active."
         }
       ]
+    },
+    {
+      "proposal_id": "2026-12-24/pinecone/limits_increased",
+      "proposed_on": "2026-12-24",
+      "vendor": "Pinecone",
+      "change_type": "limits_increased",
+      "date": "2026-12-24",
+      "date_source": "discovered",
+      "summary": "Starter plan limits have changed: storage is still 2 GB. Write units are now 2M/mo (same), read units 1M/mo (same), egress 1 GB/mo (same), indexes up to 5 (same), projects 1 (same), users up to 2 (same), AWS us-east-1 only (same). The page now shows Starter includes Integrated Embedding models with 5M tokens/mo each (promo doubled to 10M through Dec 31, 2026), and Integrated Reranking bge-reranker-v2-m3 at 500 requests/mo (same). Assistant limits are now 1 GB storage, 500k input tokens, 300k output tokens, 500k context processed tokens, and 1,000 ingestion units/mo included. Builder is still $20/month flat.",
+      "tier": "Starter",
+      "tier_direction": "widened",
+      "previous_state": "Vector database. The Starter plan is free: up to 2 GB storage, 2M write units and 1M read units a month, 1 GB of egress a month (reads that return data stop at the cap until the next billing period), 5 indexes, 1 project and 2 users, on AWS us-east-1 only. Assistant includes 1 GB storage and 500k input, 300k output and 500k context tokens a month. Three embedding models include 5M tokens a month each; bge-reranker-v2-m3 includes 500 requests a month. Builder is $20/month flat.",
+      "current_state": "Starter is free and includes up to 2 GB storage, 2M write units/mo, 1M read units/mo, 1 GB egress/mo, up to 5 indexes, 1 project, up to 2 users, AWS us-east-1 only. Integrated Embedding models include 5M tokens/mo each, with a promo doubling to 10M through Dec 31, 2026. Integrated Reranking bge-reranker-v2-m3 includes 500 requests/mo. Assistant includes 1 GB storage, 500k input tokens/mo, 300k output tokens/mo, 500k context processed tokens/mo, and 1,000 ingestion units/mo.",
+      "impact": "low",
+      "source_url": "https://pinecone.io/pricing",
+      "category": "AI / ML",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-24",
+      "restatement": []
+    },
+    {
+      "proposal_id": "2026-12-24/modal/pricing_restructured",
+      "proposed_on": "2026-12-24",
+      "vendor": "Modal",
+      "change_type": "pricing_restructured",
+      "date": "2026-12-24",
+      "date_source": "discovered",
+      "summary": "Starter plan still exists with $30/month compute credits, 3 seats, 250 containers, and 10 GPU concurrency, but GPU per-second rates have changed: T4 is now $0.000150/sec (was $0.000164) and H100 SXM5 is now $0.001192/sec (was $0.001097). The page also confirms Model APIs are billed per token from the first request and not covered by included compute, and egress is $0.04/GiB with 1 TiB/month included on Starter.",
+      "tier": "Starter",
+      "tier_direction": "unchanged",
+      "previous_state": "Serverless platform for running CPU and GPU workloads. The Starter plan has no monthly fee and includes $30 of compute per month (GPU, CPU and memory), 3 workspace seats, 250 containers and 10 GPU concurrency. Usage beyond the $30 is billed per second: T4 $0.000164 per second; H100 $0.001097 per second. Since 2026-09-01, Shared Endpoints are billed per token from the first request and are not covered by the $30. Since 2026-10-01, network egress beyond 1 TiB a month is billed at $0.04 per GiB. Team is $250 per month with $100 of compute included.",
+      "current_state": "Starter is $0 + $30/month compute credits, up to 3 seats, 250 containers, 10 GPU concurrency, 1 TiB/month included network egress, 200 deployed apps, 1 day log retention. GPU rates include Nvidia T4 at $0.000150/sec and Nvidia H100 SXM5 at $0.001192/sec. Included usage applies to compute (Functions and Sandboxes) but not Model APIs, which are billed per token starting from the first request. Egress is $0.04/GiB.",
+      "impact": "low",
+      "source_url": "https://modal.com/pricing",
+      "category": "AI / ML",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-24",
+      "restatement": []
     }
   ],
   "dropped": [

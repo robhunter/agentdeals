@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-24",
   "records": [
     {
       "vendor": "10minutemail",
@@ -100,14 +100,14 @@
     {
       "vendor": "Abby",
       "url": "https://www.tryabby.com",
-      "last_attempt_at": "2026-12-05",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "fetch_failed",
       "last_error": "timeout",
       "failure_category": "timeout",
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "last_success": null,
       "last_read_at": "2026-10-21",
-      "quarantined_since": null
+      "quarantined_since": "2026-12-24"
     },
     {
       "vendor": "Ably",
@@ -160,13 +160,13 @@
     {
       "vendor": "Adapty.io",
       "url": "https://adapty.io/pricing/",
-      "last_attempt_at": "2026-12-04",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-12-04",
-      "last_read_at": "2026-12-04",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -364,13 +364,13 @@
     {
       "vendor": "Amazon Cognito",
       "url": "https://aws.amazon.com/cognito/pricing/",
-      "last_attempt_at": "2026-12-04",
-      "last_outcome": "changed",
+      "last_attempt_at": "2026-12-24",
+      "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-11-10",
-      "last_read_at": "2026-12-04",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -448,14 +448,14 @@
     {
       "vendor": "Amazon SP-API",
       "url": "https://developer.amazonservices.com/",
-      "last_attempt_at": "2026-11-17",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "source_unusable",
       "last_error": "the page never names Amazon SP-API and is not served from its domain",
       "failure_category": "source_unusable",
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "last_success": null,
       "last_read_at": null,
-      "quarantined_since": null
+      "quarantined_since": "2026-12-24"
     },
     {
       "vendor": "Amplitude",
@@ -556,13 +556,13 @@
     {
       "vendor": "Antideo",
       "url": "https://www.antideo.com",
-      "last_attempt_at": "2026-12-04",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-12-04",
-      "last_read_at": "2026-12-04",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -1156,13 +1156,13 @@
     {
       "vendor": "AWS SAM CLI",
       "url": "https://github.com/aws/aws-sam-cli",
-      "last_attempt_at": "2026-11-17",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "states_no_price",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": null,
-      "last_read_at": "2026-11-17",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -1492,26 +1492,26 @@
     {
       "vendor": "Bitrise",
       "url": "https://bitrise.io/pricing",
-      "last_attempt_at": "2026-12-05",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-12-05",
-      "last_read_at": "2026-12-05",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
       "vendor": "bitrix24.com",
       "url": "https://www.bitrix24.com/",
-      "last_attempt_at": "2026-12-05",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "unclear",
-      "last_error": "The pricing page text does not mention the free plan's 5GB storage limit or unlimited users, so the stored free-tier details cannot be verified against it.",
+      "last_error": "The pricing page text does not state the free plan's storage limit (5GB) or explicitly confirm unlimited users on the free tier, so the stored deal info cannot be verified against it.",
       "failure_category": "ai_undecided",
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "last_success": "2026-09-28",
       "last_read_at": "2026-10-22",
-      "quarantined_since": null
+      "quarantined_since": "2026-12-24"
     },
     {
       "vendor": "Bitwarden",
@@ -1900,13 +1900,13 @@
     {
       "vendor": "Buddy",
       "url": "https://buddy.works/pricing",
-      "last_attempt_at": "2026-12-05",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "changed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": "2026-11-11",
-      "last_read_at": "2026-12-05",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -2032,23 +2032,23 @@
     {
       "vendor": "Buttondown",
       "url": "https://buttondown.com/pricing",
-      "last_attempt_at": "2026-12-04",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-12-04",
-      "last_read_at": "2026-12-04",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
       "vendor": "bytebase.com",
       "url": "https://www.bytebase.com/",
-      "last_attempt_at": "2026-12-16",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "unclear",
-      "last_error": "The pricing page text does not mention any free tier, user limits, or database instance limits, so the stored free-tier (20 users, 10 database instances) cannot be verified against the current page.",
+      "last_error": "The pricing page text does not mention any free tier, user limits, or database instance limits, so the stored deal info cannot be verified against it.",
       "failure_category": "ai_undecided",
-      "consecutive_failures": 9,
+      "consecutive_failures": 10,
       "last_success": null,
       "last_read_at": null,
       "quarantined_since": "2026-11-01"
@@ -2428,11 +2428,11 @@
     {
       "vendor": "cirrus-ci.org",
       "url": "https://cirrus-ci.org",
-      "last_attempt_at": "2026-12-16",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "fetch_failed",
       "last_error": "fetch failed",
       "failure_category": "network_error",
-      "consecutive_failures": 18,
+      "consecutive_failures": 19,
       "last_success": null,
       "last_read_at": null,
       "quarantined_since": "2026-08-28"
@@ -2692,13 +2692,13 @@
     {
       "vendor": "CloudDev",
       "url": "https://github.com/Jeffrin-dev/CloudDev",
-      "last_attempt_at": "2026-11-17",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "changed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": null,
-      "last_read_at": "2026-11-17",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -3016,13 +3016,13 @@
     {
       "vendor": "Code Time",
       "url": "https://marketplace.visualstudio.com/items?itemName=softwaredotcom.swdc-vscode",
-      "last_attempt_at": "2026-12-04",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-12-04",
-      "last_read_at": "2026-12-04",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -3088,13 +3088,13 @@
     {
       "vendor": "CodedThemes",
       "url": "https://codedthemes.com/",
-      "last_attempt_at": "2026-12-04",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-12-04",
-      "last_read_at": "2026-12-04",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -3364,13 +3364,13 @@
     {
       "vendor": "ConfigCat",
       "url": "https://configcat.com",
-      "last_attempt_at": "2026-12-04",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-12-04",
-      "last_read_at": "2026-12-04",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -4048,11 +4048,11 @@
     {
       "vendor": "Datree",
       "url": "https://www.datree.io/",
-      "last_attempt_at": "2026-12-16",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "fetch_failed",
       "last_error": "fetch failed",
       "failure_category": "network_error",
-      "consecutive_failures": 18,
+      "consecutive_failures": 19,
       "last_success": null,
       "last_read_at": null,
       "quarantined_since": "2026-08-28"
@@ -4420,25 +4420,25 @@
     {
       "vendor": "DigitalPlat",
       "url": "https://domain.digitalplat.org",
-      "last_attempt_at": "2026-12-23",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "states_no_price",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": null,
-      "last_read_at": "2026-12-23",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
       "vendor": "Directus",
       "url": "https://directus.io/pricing",
-      "last_attempt_at": "2026-12-23",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "changed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": "2026-10-19",
-      "last_read_at": "2026-12-23",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -4672,13 +4672,13 @@
     {
       "vendor": "Drone CI",
       "url": "https://www.drone.io/",
-      "last_attempt_at": "2026-11-17",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "states_no_price",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": null,
-      "last_read_at": "2026-11-17",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -4792,13 +4792,13 @@
     {
       "vendor": "DynamoDB Local",
       "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DynamoDBLocal.html",
-      "last_attempt_at": "2026-11-17",
-      "last_outcome": "states_no_price",
+      "last_attempt_at": "2026-12-24",
+      "last_outcome": "changed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": null,
-      "last_read_at": "2026-11-17",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -4816,13 +4816,13 @@
     {
       "vendor": "E2B",
       "url": "https://e2b.dev/pricing",
-      "last_attempt_at": "2026-12-04",
-      "last_outcome": "changed",
+      "last_attempt_at": "2026-12-24",
+      "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-11-09",
-      "last_read_at": "2026-12-04",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -4852,11 +4852,11 @@
     {
       "vendor": "economize.cloud",
       "url": "https://economize.cloud",
-      "last_attempt_at": "2026-12-16",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "unclear",
-      "last_error": "The pricing page text does not mention any free tier, plan limits, or the $100,000/month cloud spend threshold, so the stored deal info cannot be verified against it.",
+      "last_error": "The pricing page text does not mention any free tier, plan tiers, or the $100,000/month cloud spend limit described in the stored deal info, so the free tier terms cannot be verified from this page.",
       "failure_category": "ai_undecided",
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "last_success": "2026-09-19",
       "last_read_at": "2026-10-08",
       "quarantined_since": "2026-12-16"
@@ -5476,13 +5476,13 @@
     {
       "vendor": "Fivetran Activations",
       "url": "https://www.fivetran.com/pricing",
-      "last_attempt_at": "2026-12-04",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-12-04",
-      "last_read_at": "2026-12-04",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -6004,13 +6004,13 @@
     {
       "vendor": "Gcore DNS",
       "url": "https://gcore.com/pricing/edge-network",
-      "last_attempt_at": "2026-12-04",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "changed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": null,
-      "last_read_at": "2026-12-04",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -6484,11 +6484,11 @@
     {
       "vendor": "GoFile.io",
       "url": "https://gofile.io/",
-      "last_attempt_at": "2026-12-17",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "unclear",
-      "last_error": "The pricing page describes a free tier with no account required and paid Storage/Distribution pricing, but it does not mention the stored deal's key limits: 10-day inactivity retention, cold storage behavior, 100 GB per 30 days free traffic, or API restrictions for free accounts. There is not enough detail to confirm or refute the stored terms.",
+      "last_error": "The pricing page describes a Free tier with no account required and temporary file storage, plus paid Storage and Distribution plans, but it does not state the specific free-tier limits from the stored info (10-day inactivity retention, 100 GB/30-day traffic cap, cold storage behavior, or API restrictions), so those terms cannot be verified against the page.",
       "failure_category": "ai_undecided",
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "last_success": null,
       "last_read_at": "2026-12-15",
       "quarantined_since": "2026-12-17"
@@ -7036,13 +7036,13 @@
     {
       "vendor": "Hamachi",
       "url": "https://www.vpn.net/",
-      "last_attempt_at": "2026-12-04",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-12-04",
-      "last_read_at": "2026-12-04",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -7192,14 +7192,14 @@
     {
       "vendor": "heptapod.net",
       "url": "https://foss.heptapod.net/",
-      "last_attempt_at": "2026-11-17",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "source_unusable",
       "last_error": "the page never names heptapod.net, on a domain that carries its name",
       "failure_category": "source_unusable",
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "last_success": null,
       "last_read_at": null,
-      "quarantined_since": null
+      "quarantined_since": "2026-12-24"
     },
     {
       "vendor": "Heroku for Startups Program",
@@ -7828,13 +7828,13 @@
     {
       "vendor": "incident.io",
       "url": "https://incident.io/pricing",
-      "last_attempt_at": "2026-12-05",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-12-05",
-      "last_read_at": "2026-12-05",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -8200,13 +8200,13 @@
     {
       "vendor": "Jaeger",
       "url": "https://www.jaegertracing.io/",
-      "last_attempt_at": "2026-11-17",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "states_no_price",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": null,
-      "last_read_at": "2026-11-17",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -8668,11 +8668,11 @@
     {
       "vendor": "Kreya",
       "url": "https://kreya.app",
-      "last_attempt_at": "2026-12-04",
-      "last_outcome": "confirmed",
-      "last_error": null,
-      "failure_category": null,
-      "consecutive_failures": 0,
+      "last_attempt_at": "2026-12-24",
+      "last_outcome": "unclear",
+      "last_error": "The pricing page text does not contain any pricing tiers, plan names, or free-tier details; it only has a 'Download for Free' button and 'View Pricing' link, so the stored Free tier description cannot be verified against the page content.",
+      "failure_category": "ai_undecided",
+      "consecutive_failures": 1,
       "last_success": "2026-12-04",
       "last_read_at": "2026-12-04",
       "quarantined_since": null
@@ -8884,13 +8884,13 @@
     {
       "vendor": "letsencrypt.org",
       "url": "https://letsencrypt.org/",
-      "last_attempt_at": "2026-12-04",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-12-04",
-      "last_read_at": "2026-12-04",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -9052,11 +9052,11 @@
     {
       "vendor": "loadmill.com",
       "url": "https://www.loadmill.com/",
-      "last_attempt_at": "2026-12-16",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "unclear",
-      "last_error": "The pricing page text contains no information about a free tier, concurrent user limits, or load testing limits, so the stored deal info cannot be verified.",
+      "last_error": "The pricing page text contains no information about a Free tier, concurrent user limits, or load testing limits; it describes a vision-based verification layer for AI-built software and does not mention the stored deal terms.",
       "failure_category": "ai_undecided",
-      "consecutive_failures": 9,
+      "consecutive_failures": 10,
       "last_success": null,
       "last_read_at": null,
       "quarantined_since": "2026-11-01"
@@ -10216,13 +10216,13 @@
     {
       "vendor": "Mockerito",
       "url": "https://mockerito.com/free-apis",
-      "last_attempt_at": "2026-12-04",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-12-04",
-      "last_read_at": "2026-12-04",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -10300,13 +10300,13 @@
     {
       "vendor": "Modal",
       "url": "https://modal.com/pricing",
-      "last_attempt_at": "2026-12-23",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "changed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": "2026-09-22",
-      "last_read_at": "2026-12-23",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -10372,23 +10372,23 @@
     {
       "vendor": "MonitorMonk",
       "url": "https://monitormonk.com",
-      "last_attempt_at": "2026-12-04",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-12-04",
-      "last_read_at": "2026-12-04",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
       "vendor": "moss.sh",
       "url": "https://moss.sh",
-      "last_attempt_at": "2026-12-16",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "fetch_failed",
       "last_error": "fetch failed",
       "failure_category": "network_error",
-      "consecutive_failures": 17,
+      "consecutive_failures": 18,
       "last_success": null,
       "last_read_at": null,
       "quarantined_since": "2026-08-28"
@@ -10408,13 +10408,13 @@
     {
       "vendor": "Moto",
       "url": "https://github.com/getmoto/moto",
-      "last_attempt_at": "2026-11-17",
-      "last_outcome": "ai_error",
-      "last_error": "deepseek/deepseek-v4.1-flash returned no message content",
-      "failure_category": "ai_extraction",
-      "consecutive_failures": 1,
+      "last_attempt_at": "2026-12-24",
+      "last_outcome": "states_no_price",
+      "last_error": null,
+      "failure_category": null,
+      "consecutive_failures": 0,
       "last_success": null,
-      "last_read_at": "2026-10-10",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -10492,11 +10492,11 @@
     {
       "vendor": "Namae",
       "url": "https://namae.dev/",
-      "last_attempt_at": "2026-12-16",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "fetch_failed",
       "last_error": "HTTP 429",
       "failure_category": "bot_block",
-      "consecutive_failures": 18,
+      "consecutive_failures": 19,
       "last_success": null,
       "last_read_at": null,
       "quarantined_since": "2026-08-28"
@@ -10564,13 +10564,13 @@
     {
       "vendor": "Neocities",
       "url": "https://neocities.org/supporter",
-      "last_attempt_at": "2026-12-23",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-12-23",
-      "last_read_at": "2026-12-23",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -10804,14 +10804,14 @@
     {
       "vendor": "Novita Sandbox",
       "url": "https://docs.novita.ai/guides/sandbox-pricing",
-      "last_attempt_at": "2026-12-05",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "unclear",
-      "last_error": "The pricing page documents per-second CPU/RAM rates and storage pricing but does not mention the $100 promotional credits for new users, the account setup survey, credit expiration, or the free tier limits (5 concurrent sandboxes, 2 vCPUs, 4 GB RAM, 1-hour max runtime). The stored deal's free-credit offer and free-tier limits cannot be verified from this page.",
+      "last_error": "The pricing page text covers per-second CPU/RAM rates, storage pricing, billing rules, and overdue rules, but it does not mention the $100 promotional credits for new users who complete an account setup survey, nor the free tier limits of 5 concurrent sandboxes of up to 2 vCPUs and 4 GB RAM each running at most 1 hour. The page lacks enough information to confirm or refute the stored free-credit deal terms.",
       "failure_category": "ai_undecided",
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "last_success": null,
       "last_read_at": "2026-10-21",
-      "quarantined_since": null
+      "quarantined_since": "2026-12-24"
     },
     {
       "vendor": "Novu",
@@ -10900,13 +10900,13 @@
     {
       "vendor": "numlookupapi.com",
       "url": "https://numlookupapi.com",
-      "last_attempt_at": "2026-12-04",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-12-04",
-      "last_read_at": "2026-12-04",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -11164,13 +11164,13 @@
     {
       "vendor": "OpenAI",
       "url": "https://developers.openai.com/api/docs/pricing",
-      "last_attempt_at": "2026-12-05",
-      "last_outcome": "unclear",
-      "last_error": "Could not parse AI response",
-      "failure_category": "ai_undecided",
-      "consecutive_failures": 1,
+      "last_attempt_at": "2026-12-24",
+      "last_outcome": "changed",
+      "last_error": null,
+      "failure_category": null,
+      "consecutive_failures": 0,
       "last_success": null,
-      "last_read_at": "2026-11-11",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -11260,13 +11260,13 @@
     {
       "vendor": "OpenWeatherMap",
       "url": "https://openweathermap.org/price",
-      "last_attempt_at": "2026-11-17",
-      "last_outcome": "source_unusable",
-      "last_error": "the page never names OpenWeatherMap, on a domain that carries its name",
-      "failure_category": "source_unusable",
-      "consecutive_failures": 2,
-      "last_success": null,
-      "last_read_at": null,
+      "last_attempt_at": "2026-12-24",
+      "last_outcome": "confirmed",
+      "last_error": null,
+      "failure_category": null,
+      "consecutive_failures": 0,
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -11596,25 +11596,25 @@
     {
       "vendor": "Parseur",
       "url": "https://parseur.com",
-      "last_attempt_at": "2026-12-04",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-12-04",
-      "last_read_at": "2026-12-04",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
       "vendor": "Payload CMS",
       "url": "https://payloadcms.com/",
-      "last_attempt_at": "2026-11-17",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "states_no_price",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": null,
-      "last_read_at": "2026-11-17",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -11824,13 +11824,13 @@
     {
       "vendor": "Pinecone",
       "url": "https://pinecone.io/pricing",
-      "last_attempt_at": "2026-12-05",
-      "last_outcome": "unclear",
-      "last_error": "Could not parse AI response",
-      "failure_category": "ai_undecided",
-      "consecutive_failures": 1,
+      "last_attempt_at": "2026-12-24",
+      "last_outcome": "changed",
+      "last_error": null,
+      "failure_category": null,
+      "consecutive_failures": 0,
       "last_success": "2026-11-11",
-      "last_read_at": "2026-11-11",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -12088,13 +12088,13 @@
     {
       "vendor": "podio.com",
       "url": "https://www.progress.com/podio/pricing",
-      "last_attempt_at": "2026-12-04",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-12-04",
-      "last_read_at": "2026-12-04",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -12328,13 +12328,13 @@
     {
       "vendor": "Prometheus",
       "url": "https://prometheus.io/",
-      "last_attempt_at": "2026-11-17",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "states_no_price",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": null,
-      "last_read_at": "2026-11-17",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -12448,11 +12448,11 @@
     {
       "vendor": "pubnub.com",
       "url": "https://www.pubnub.com/",
-      "last_attempt_at": "2026-12-16",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "unclear",
-      "last_error": "The pricing page text does not include any free-tier details, transaction limits, or plan pricing; it only says pricing is based on monthly active users and directs to a pricing page, so the stored free-tier description cannot be verified.",
+      "last_error": "The pricing page text does not mention any free tier, transaction limits, or the specific 1 million transactions/month offer described in the stored deal info. It only states that pricing is based on monthly active users (MAUs) and directs users to a separate pricing page for details.",
       "failure_category": "ai_undecided",
-      "consecutive_failures": 8,
+      "consecutive_failures": 9,
       "last_success": null,
       "last_read_at": null,
       "quarantined_since": "2026-11-09"
@@ -12496,13 +12496,13 @@
     {
       "vendor": "Pulumi",
       "url": "https://www.pulumi.com/pricing/",
-      "last_attempt_at": "2026-12-05",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "changed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": "2026-09-09",
-      "last_read_at": "2026-12-05",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -13216,11 +13216,11 @@
     {
       "vendor": "Roboflow",
       "url": "https://docs.roboflow.com/platform/billing-and-plans/plans",
-      "last_attempt_at": "2026-12-23",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "unclear",
       "last_error": "Could not parse AI response",
       "failure_category": "ai_undecided",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_success": "2026-11-24",
       "last_read_at": "2026-12-22",
       "quarantined_since": null
@@ -13324,11 +13324,11 @@
     {
       "vendor": "RunMyJob",
       "url": "https://runjob.eu/",
-      "last_attempt_at": "2026-12-16",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "source_unusable",
       "last_error": "the page never names RunMyJob and is not served from its domain",
       "failure_category": "source_unusable",
-      "consecutive_failures": 10,
+      "consecutive_failures": 11,
       "last_success": null,
       "last_read_at": null,
       "quarantined_since": "2026-10-26"
@@ -13420,13 +13420,13 @@
     {
       "vendor": "Scale AI",
       "url": "https://scale.com/pricing",
-      "last_attempt_at": "2026-11-17",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "states_no_price",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": null,
-      "last_read_at": "2026-11-17",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -13516,13 +13516,13 @@
     {
       "vendor": "ScrapingAnt",
       "url": "https://scrapingant.com/",
-      "last_attempt_at": "2026-12-04",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-12-04",
-      "last_read_at": "2026-12-04",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -13672,11 +13672,11 @@
     {
       "vendor": "semanticdiff.com",
       "url": "https://app.semanticdiff.com/",
-      "last_attempt_at": "2026-12-16",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "fetch_failed",
       "last_error": "page content too short (likely JS-rendered SPA); a rendering client read 433 characters",
       "failure_category": "empty_page",
-      "consecutive_failures": 13,
+      "consecutive_failures": 14,
       "last_success": null,
       "last_read_at": null,
       "quarantined_since": "2026-10-05"
@@ -13744,14 +13744,14 @@
     {
       "vendor": "Sendpulse",
       "url": "https://sendpulse.com",
-      "last_attempt_at": "2026-12-05",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "unclear",
-      "last_error": "The pricing page text does not mention the free tier's specific limits (500 subscribers/month, 15,000 emails/month), so the stored deal info cannot be verified against it.",
+      "last_error": "The pricing page text provided does not contain any specific free-tier limits (subscriber count or monthly email volume) for SendPulse, so the stored deal info cannot be verified against it.",
       "failure_category": "ai_undecided",
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "last_success": "2026-10-21",
       "last_read_at": "2026-10-21",
-      "quarantined_since": null
+      "quarantined_since": "2026-12-24"
     },
     {
       "vendor": "SendStreak",
@@ -13948,11 +13948,11 @@
     {
       "vendor": "Shipfox",
       "url": "https://www.shipfox.io/",
-      "last_attempt_at": "2026-12-16",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "unclear",
-      "last_error": "The pricing page describes Shipfox as an open-source engine with Cloud and Self-hosted editions, but it does not mention any free tier, build minutes, or GitHub Actions acceleration matching the stored deal info.",
+      "last_error": "The pricing page describes Shipfox as an open-source engine with Cloud and Self-hosted editions, but it does not mention any free tier, build minutes, or GitHub Actions speedup, so the stored free-tier deal cannot be verified.",
       "failure_category": "ai_undecided",
-      "consecutive_failures": 9,
+      "consecutive_failures": 10,
       "last_success": null,
       "last_read_at": null,
       "quarantined_since": "2026-11-01"
@@ -14044,13 +14044,13 @@
     {
       "vendor": "SimpleLocalize",
       "url": "https://simplelocalize.io/pricing",
-      "last_attempt_at": "2026-12-04",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "changed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": null,
-      "last_read_at": "2026-12-04",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -14416,11 +14416,11 @@
     {
       "vendor": "SOOS",
       "url": "https://soos.io",
-      "last_attempt_at": "2026-12-16",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "fetch_failed",
       "last_error": "HTTP 410",
       "failure_category": "unreachable",
-      "consecutive_failures": 18,
+      "consecutive_failures": 19,
       "last_success": null,
       "last_read_at": null,
       "quarantined_since": "2026-08-28"
@@ -14728,13 +14728,13 @@
     {
       "vendor": "Stellate",
       "url": "https://stellate.co/pricing",
-      "last_attempt_at": "2026-12-04",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-12-04",
-      "last_read_at": "2026-12-04",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -14812,13 +14812,13 @@
     {
       "vendor": "Strapi",
       "url": "https://strapi.io/",
-      "last_attempt_at": "2026-11-17",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "states_no_price",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": null,
-      "last_read_at": "2026-11-17",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -15592,13 +15592,13 @@
     {
       "vendor": "The IP API",
       "url": "https://theipapi.com/",
-      "last_attempt_at": "2026-12-04",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-12-04",
-      "last_read_at": "2026-12-04",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -15796,11 +15796,11 @@
     {
       "vendor": "Toggled.dev",
       "url": "https://www.toggled.dev/pricing",
-      "last_attempt_at": "2026-12-05",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "fetch_failed",
       "last_error": "fetch failed",
       "failure_category": "network_error",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_success": "2026-11-11",
       "last_read_at": "2026-11-11",
       "quarantined_since": null
@@ -16168,26 +16168,26 @@
     {
       "vendor": "Tyk",
       "url": "https://tyk.io/pricing/",
-      "last_attempt_at": "2026-12-05",
-      "last_outcome": "changed",
+      "last_attempt_at": "2026-12-24",
+      "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-11-11",
-      "last_read_at": "2026-12-05",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
       "vendor": "Typeform.com",
       "url": "https://www.typeform.com/",
-      "last_attempt_at": "2026-12-05",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "unclear",
-      "last_error": "The pricing page text does not contain a free plan details or the free tier's limits (100 monthly responses, unlimited questions), so the stored deal info cannot be verified against the page.",
+      "last_error": "The pricing page text provided does not include any plan details, limits, or pricing information for the Free tier (or any tier). It only contains navigation, marketing copy, and product descriptions, so the stored deal info about unlimited questions and 100 monthly responses cannot be verified.",
       "failure_category": "ai_undecided",
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "last_success": null,
       "last_read_at": "2026-10-21",
-      "quarantined_since": null
+      "quarantined_since": "2026-12-24"
     },
     {
       "vendor": "Typesense Cloud",
@@ -16648,13 +16648,13 @@
     {
       "vendor": "Vera AWS",
       "url": "https://github.com/project-vera/vera-aws",
-      "last_attempt_at": "2026-11-17",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "changed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": null,
-      "last_read_at": "2026-11-17",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -16924,11 +16924,11 @@
     {
       "vendor": "Wachete",
       "url": "https://www.wachete.com",
-      "last_attempt_at": "2026-12-16",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "unclear",
       "last_error": "The pricing page text does not mention any free tier, plan limits, or the 'five pages / every 24 hours' terms, so the stored deal info cannot be verified.",
       "failure_category": "ai_undecided",
-      "consecutive_failures": 9,
+      "consecutive_failures": 10,
       "last_success": null,
       "last_read_at": null,
       "quarantined_since": "2026-11-01"
@@ -17260,11 +17260,11 @@
     {
       "vendor": "Whitespace",
       "url": "https://whitespace.dev",
-      "last_attempt_at": "2026-12-16",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "fetch_failed",
       "last_error": "fetch failed",
       "failure_category": "network_error",
-      "consecutive_failures": 6,
+      "consecutive_failures": 7,
       "last_success": null,
       "last_read_at": "2026-09-13",
       "quarantined_since": "2026-11-18"
@@ -17320,13 +17320,13 @@
     {
       "vendor": "Woodpecker CI",
       "url": "https://woodpecker-ci.org/",
-      "last_attempt_at": "2026-11-17",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "states_no_price",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": null,
-      "last_read_at": "2026-11-17",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -17692,13 +17692,13 @@
     {
       "vendor": "Zipcodebase",
       "url": "https://zipcodebase.com",
-      "last_attempt_at": "2026-12-04",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "confirmed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
-      "last_success": "2026-12-04",
-      "last_read_at": "2026-12-04",
+      "last_success": "2026-12-24",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -17728,13 +17728,13 @@
     {
       "vendor": "Zoho Assist",
       "url": "https://www.zoho.com/assist",
-      "last_attempt_at": "2026-11-17",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "states_no_price",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": null,
-      "last_read_at": "2026-11-17",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -17788,13 +17788,13 @@
     {
       "vendor": "Zoho Connect",
       "url": "https://zoho.com/connect",
-      "last_attempt_at": "2026-11-17",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "states_no_price",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": null,
-      "last_read_at": "2026-11-17",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -17872,13 +17872,13 @@
     {
       "vendor": "Zoho Showtime",
       "url": "https://zoho.com/showtime",
-      "last_attempt_at": "2026-11-17",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "changed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": null,
-      "last_read_at": "2026-11-17",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -17920,25 +17920,25 @@
     {
       "vendor": "Zoho Wiki",
       "url": "https://zoho.com/wiki",
-      "last_attempt_at": "2026-11-17",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "changed",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": null,
-      "last_read_at": "2026-11-17",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
       "vendor": "Zoho",
       "url": "https://www.zoho.com",
-      "last_attempt_at": "2026-11-17",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "states_no_price",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": null,
-      "last_read_at": "2026-11-17",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
@@ -18004,13 +18004,13 @@
     {
       "vendor": "Zulip",
       "url": "https://zulip.com/",
-      "last_attempt_at": "2026-11-16",
+      "last_attempt_at": "2026-12-24",
       "last_outcome": "states_no_price",
       "last_error": null,
       "failure_category": null,
       "consecutive_failures": 0,
       "last_success": null,
-      "last_read_at": "2026-11-16",
+      "last_read_at": "2026-12-24",
       "quarantined_since": null
     },
     {
