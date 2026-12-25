@@ -2171,13 +2171,13 @@
       "vendor": "Circum Icons",
       "change_type": "free_tier_removed",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-09-28 (removal_does_not_reach_the_licence) stated the same 2 figures, so the page showed these terms before the date this record gives",
-      "summary": "The vendor no longer offers a free tier. The pricing page states access to 1600+ icons costs $9.",
+      "detail": "the reading of this page refused on 2026-10-22 (repeats_a_refused_reading) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "The page no longer describes a free open-source icon library; it now sells access to 1600+ icons for $9 and directs users to a pricing page.",
       "previous_state": "Consistent open-source icons such as SVG for React, Vue, and Svelte.",
-      "current_state": "Access 1600+ Unique Icons for Just $9",
+      "current_state": "Access to 1600+ unique icons is offered for $9, with a 'See our pricing' link; no free tier or open-source SVG library for React, Vue, and Svelte is mentioned.",
       "source_url": "https://circumicons.com",
       "category": "Design",
-      "refused_date": "2026-10-22"
+      "refused_date": "2026-12-25"
     },
     {
       "vendor": "Circum Icons",
@@ -5373,6 +5373,18 @@
       "source_url": "https://gcore.com/pricing/edge-network",
       "category": "DNS & Domain Management",
       "refused_date": "2026-11-06"
+    },
+    {
+      "vendor": "Gcore DNS",
+      "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-12-04 (states_no_terms) stated the same 11 figures, so the page showed these terms before the date this record gives",
+      "summary": "The Managed DNS Free plan now lists 'Number Of Dynamic RRset' as 1 per account (stored info said 1 dynamic RRset per zone), and the page shows a new PRO tier with different limits.",
+      "previous_state": "Unlimited requests and unlimited zones on the Managed DNS Free plan, with Anycast across 210+ PoPs, IPv4/IPv6, 1 dynamic RRset per zone (3 records each), a 120-second minimum TTL and 1 health-check record checked every 300 seconds.",
+      "current_state": "Managed DNS FREE Forever plan: Anycast DNS 210+ PoPs, IPv4/IPv6, Unlimited requests, Unlimited zones, 1 dynamic RRset per account, 3 records dynamic RRset size, 120s minimum TTL, 1 health check record, 300s health check frequency. A separate PRO plan offers 10,000,000 requests, unlimited zones, unlimited dynamic RRsets, 9 records, 30s minimum TTL, 5 health checks, and 60s health check frequency.",
+      "source_url": "https://gcore.com/pricing/edge-network",
+      "category": "DNS & Domain Management",
+      "refused_date": "2026-12-25"
     },
     {
       "vendor": "Gcore DNS",
@@ -13572,13 +13584,13 @@
       "vendor": "StackBy",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-08-28 (unquantified_limit) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The page promotes a 'Free Forever Plan' and a '14 days Business Trial' but does not explicitly detail the limits of the free plan (editors, read-only guests, stacks, attachment size). It highlights features like AI and automations, which were not mentioned in the original description.",
+      "detail": "the reading of this vendor refused on 2026-10-08 (repeats_a_refused_claim) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The free plan's user limit has changed: the stored info says the free plan includes 5 editors plus 50 read-only guests, but the pricing page FAQ now states the free plan supports up to 5 users (no mention of 50 read-only guests).",
       "previous_state": "One tool that combines spreadsheets' flexibility, databases' power, and built-in integrations with your favorite business apps. The free plan includes 5 editors plus 50 read-only guests, 20 stacks, and a 2GB attachment per stack.",
-      "current_state": "The page mentions a 'Free Forever Plan' but does not specify the limits of editors, read-only guests, stacks, or attachment size.",
+      "current_state": "Stackby's free plan supports up to 5 users with unlimited databases (Stacks), 1,500 rows per Stack, 2 GB attachment storage, and access to all 6 views. No credit card required.",
       "source_url": "https://stackby.com/",
       "category": "Databases",
-      "refused_date": "2026-10-08"
+      "refused_date": "2026-12-25"
     },
     {
       "vendor": "StackBy",
@@ -14719,6 +14731,18 @@
       "source_url": "https://www.tomorrow.io/weather-api/",
       "category": "Dev Utilities",
       "refused_date": "2026-09-10"
+    },
+    {
+      "vendor": "Tomorrow.io Weather API",
+      "change_type": "limits_increased",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-10-20 (same_transition_graded_differently) claimed the same change, limits_increased, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The free tier's key features have changed: the stored info says the free tier includes a 5-Day Forecast, 24 hours of Historical Weather Data, and 1 automatically monitored Location, but the current page's Free plan lists a 5-Day Forecast, Weather Timelines and Trendlines, Weather API Access, Core Weather Data Layers, Industry-Based Insights Templates, 24 hours Historical Weather Data, 1 Automatically monitored Location, and 1 Weather-Based Alert. The free tier now also advertises access to 60+ data layers and up to 14-day forecasts in some API descriptions, while the Enterprise plan lists 14-Day Forecast, Custom SLAs, Premium Data Layers, and more.",
+      "previous_state": "Tomorrow.io offers a free tier with access to 60+ data layers, 5-Day Forecast, Weather Timelines, Core Weather Data Layers, Industry-Based Insights Templates, 24 hours Historical Weather Data, and 1 automatically monitored Location. Enterprise plans offer more features like 14-Day Forecast, Custom SLAs, and access to Premium Data Layers.",
+      "current_state": "Free plan includes 5-Day Forecast, Weather Timelines and Trendlines, Weather API Access, Core Weather Data Layers, Industry-Based Insights Templates, 24 hours Historical Weather Data, 1 Automatically monitored Location, and 1 Weather-Based Alert; the page also advertises 60+ data layers and up to 14-day forecasts in some API descriptions.",
+      "source_url": "https://www.tomorrow.io/weather-api/",
+      "category": "Dev Utilities",
+      "refused_date": "2026-12-25"
     },
     {
       "vendor": "Tomorrow.io Weather API",
