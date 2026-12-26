@@ -1308,6 +1308,23 @@ const ITS_ONE_LIMIT_REDUCTION = {
   recorded_date: daysAgo(30),
 } as unknown as DealChange;
 
+const A_LISTING_WITH_POSITIVE_CHANGE = {
+  ...A_LISTING_ALREADY_WITHHOLDING,
+  vendor: "Fixture Icon Cloud",
+  description: "Free plan includes 100 icons.",
+  url: "https://icons.example/pricing",
+} as Offer;
+
+const ITS_LIMIT_INCREASE = {
+  ...ITS_ONE_LIMIT_REDUCTION,
+  vendor: A_LISTING_WITH_POSITIVE_CHANGE.vendor,
+  change_type: "limits_increased",
+  summary: "The free plan now includes 200 icons. Previously 100 icons.",
+  previous_state: A_LISTING_WITH_POSITIVE_CHANGE.description,
+  current_state: "Free plan includes 200 icons.",
+  source_url: "https://icons.example/pricing",
+} as DealChange;
+
 describe("#1721 what the disclosure reads, and what it no longer reads", () => {
   const WITHHOLDING = supersededPagesRender();
   const NEEDED = new Map<string, string>();
@@ -1335,10 +1352,7 @@ describe("#1721 what the disclosure reads, and what it no longer reads", () => {
         ),
     ),
     already_withholding: A_LISTING_ALREADY_WITHHOLDING.vendor,
-    counted_positive: aSubjectThat(
-      "holds a record our own classification counts as positive",
-      ({ change }) => CHANGE_DIRECTION_OF[change.change_type] === "positive",
-    ),
+    counted_positive: A_LISTING_WITH_POSITIVE_CHANGE.vendor,
     summary_compares_the_wrong_rows: aSubjectThat(
       "holds a record whose summary states an arithmetic the reading does not, and whose meta sentence is long enough to quote the reading",
       ({ offer, change }) => {
@@ -1362,12 +1376,14 @@ describe("#1721 what the disclosure reads, and what it no longer reads", () => {
   };
 
   const offerFor = (vendor: string): Offer => {
-    const found = [...offers, A_LISTING_ALREADY_WITHHOLDING].find((o) => o.vendor === vendor)!;
+    const found = [...offers, A_LISTING_ALREADY_WITHHOLDING, A_LISTING_WITH_POSITIVE_CHANGE].find((o) => o.vendor === vendor)!;
     assert.ok(found, `${vendor} has left the catalogue — pick another subject for this test`);
     return found;
   };
   const changesOf = (vendor: string): DealChange[] =>
-    vendor === A_LISTING_ALREADY_WITHHOLDING.vendor ? [ITS_ONE_LIMIT_REDUCTION] : changesFor(vendor);
+    vendor === A_LISTING_ALREADY_WITHHOLDING.vendor ? [ITS_ONE_LIMIT_REDUCTION]
+      : vendor === A_LISTING_WITH_POSITIVE_CHANGE.vendor ? [ITS_LIMIT_INCREASE]
+      : changesFor(vendor);
   const changeFor = (vendor: string): DealChange => {
     const change = supersedingChange(offerFor(vendor), changesOf(vendor));
     assert.ok(change, `${vendor} no longer ${NEEDED.get(vendor) ?? "holds a record naming its stored terms as the previous ones"}`);
@@ -1379,9 +1395,9 @@ describe("#1721 what the disclosure reads, and what it no longer reads", () => {
   before(async () => {
     scratch = mkdtempSync(path.join(tmpdir(), "superseded-1721-"));
     const index = JSON.parse(readFileSync(path.join(REPO, "data", "index.json"), "utf-8"));
-    index.offers.push(A_LISTING_ALREADY_WITHHOLDING);
+    index.offers.push(A_LISTING_ALREADY_WITHHOLDING, A_LISTING_WITH_POSITIVE_CHANGE);
     const log = JSON.parse(readFileSync(path.join(REPO, "data", "deal_changes.json"), "utf-8"));
-    log.changes.push(ITS_ONE_LIMIT_REDUCTION);
+    log.changes.push(ITS_ONE_LIMIT_REDUCTION, ITS_LIMIT_INCREASE);
     writeFileSync(path.join(scratch, "index.json"), JSON.stringify(index));
     writeFileSync(path.join(scratch, "deal_changes.json"), JSON.stringify(log));
     server = await startServer({
