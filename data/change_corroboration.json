@@ -1,6 +1,17 @@
 {
   "held": [
     {
+      "vendor": "Bolt.new",
+      "change_type": "pricing_restructured",
+      "impact": "low",
+      "summary": "Free plan now lists 'Up to 3 collaborators' and 'Website hosting' included. The comparison table shows Free web requests/month as 333K, matching the stored 333,333. The page shows Pro $25/month and Teams $30/month/paid seat with yearly savings up to 28% but no explicit yearly per-month prices.",
+      "previous_state": "AI builder for websites, web apps and mobile apps by StackBlitz; it builds full-stack apps in the browser on WebContainers. Free plan ($0): 1M tokens per month with a 300K daily limit, public and private projects, unlimited databases, a 10MB file upload limit, and hosting on a bolt.host URL with up to 10 GB of bandwidth and 333,333 web requests a month, with Bolt branding. Pro is $25/month billed monthly ($18/month billed yearly), with no daily token limit and from 10M tokens a month. Teams is $30 per member a month ($27 billed yearly), and Enterprise is custom-priced.",
+      "current_state": "Free is $0/month with 1M tokens/month, 300K daily token limit (~3 prompts), public and private projects, up to 3 collaborators, unlimited databases, website hosting, 10MB file upload limit, 333K web requests/month, and no custom domains, limited hosting capacity, or custom branding. Pro is $25/month with 10M tokens/month with rollover, no daily token limit, custom domains, unlimited collaborators, expanded hosting capacity, choice of database provider, SOC 2 Type II secure data storage, connectors and MCPs, and access to newest AI models. Teams is $30/month/paid seat with everything in Pro plus collaboration tools, priority support, customizable publishing and sharing settings, private NPM registries support, design system tools, and simplified billing. Enterprise is custom pricing with unlimited tokens priced by usage, 24/7 Bolt support, SOC 2 Type II plus SSO and data governance, dedicated infrastructure and account manager, data governance & retention features, and custom contracts and invoicing.",
+      "source_url": "https://bolt.new/pricing",
+      "category": "AI Coding",
+      "first_read_date": "2026-12-26"
+    },
+    {
       "vendor": "GoFile.io",
       "change_type": "pricing_restructured",
       "impact": "medium",
@@ -10,6 +21,17 @@
       "source_url": "https://gofile.io/",
       "category": "Storage",
       "first_read_date": "2026-12-15"
+    },
+    {
+      "vendor": "HiveMQ",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The current pricing page no longer mentions the Serverless plan or its 2026-12-31 retirement, and the free offering is now the self-hosted Lab plan (25 connections, 25 msg/s, 30-day renewable license).",
+      "previous_state": "HiveMQ retires the HiveMQ Cloud Serverless plan on 2026-12-31. New Serverless clusters cannot be created. Existing Serverless clusters run until 2026-12-31, after which clients cannot connect and data is deleted. The Lab license is for learning, evaluation, and small-scale testing on your own infrastructure. It is free, allows one broker deployment, requires no credit card, and supports 25 connections and 25 messages per second with community support. The license is valid for 30 days and can be renewed manually at no charge. HiveMQ Cloud Starter costs from $0.34 an hour plus $0.80 per million messages, with a 15-day trial.",
+      "current_state": "Lab is a free self-hosted plan for learning, evaluation and small-scale testing on your own infrastructure, no credit card required, with 25 connections, 25 messages/sec, self-service support (Agent Bea), and a license valid for 30 days that can be renewed manually at no charge. Self-serve plans also include Factory Optimized ($299/month for 500 msg/s, $499/month for 1,000 msg/s) and Fleet Optimized ($299/month for 5,000 connections, $499/month for 10,000 connections). Cloud Starter is fully managed from $0.34/hour plus $0.80/million messages with a 15-day trial. The HiveMQ Cloud Serverless plan is not mentioned.",
+      "source_url": "https://www.hivemq.com/pricing/",
+      "category": "Messaging",
+      "first_read_date": "2026-12-26"
     },
     {
       "vendor": "OpenAI",
@@ -24,18 +46,6 @@
     }
   ],
   "resolved": [
-    {
-      "vendor": "OpenAI",
-      "change_type": "free_tier_removed",
-      "impact": "high",
-      "summary": "The free tier for flagship models has been removed. The moderation model omni-moderation-latest may still be free, the page details pricing for gpt-6-astra, gpt-6-sol, and gpt-6-luna, all of which are paid per token.",
-      "previous_state": "AI API platform. One model is priced Free in OpenAI's own table — the moderation model omni-moderation-latest. Everything else is per-token: embeddings from $0.02/1M, chat-latest $5.00/1M input and $30.00/1M output. Three further free amounts are sub-quotas inside paid tools: 1 GB per day of File search storage, 1 GB per account per month of ChatKit upload storage, and web-search content tokens on non-reasoning models. No free token allowance for the flagship models; trial credits for new accounts were discontinued in mid-2025.",
-      "source_url": "https://developers.openai.com/api/docs/pricing",
-      "first_read_date": "2026-09-26",
-      "outcome": "baseline_moved",
-      "detail": "the terms it was read against are no longer the terms we publish",
-      "resolved_date": "2026-09-27"
-    },
     {
       "vendor": "Bitrise",
       "change_type": "free_tier_removed",

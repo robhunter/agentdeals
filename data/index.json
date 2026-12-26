@@ -2911,7 +2911,7 @@
         "observability",
         "apm"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "referral_program": {
         "available": false,
         "referrer_benefit": "N/A",
@@ -2921,7 +2921,7 @@
         "notes": "Partner Network for resellers and system integrators. No individual referral program."
       },
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Datadog as \"datadog\" and states \"$ 0\""
       },
@@ -3086,9 +3086,9 @@
         "free tier",
         "datadog-alternative"
       ],
-      "verifiedDate": "2026-10-22",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Axiom as \"axiom\" and states \"500 GB/mo\" and \"500 GB / mo\" and \"10 GB-hours / mo\""
       },
@@ -3109,9 +3109,9 @@
         "reviewed": "2026-09-01"
       },
       "free_plan_excerpt": {
-        "text": "For individual developers and small projects. $0 / month Permanent. No credit card required. → 500 GB/mo data loading compute → 10 GB-hours query compute → 25 GB storage → 30-day retention",
+        "text": "Personal For individual developers and small projects. $0 / month Permanent. No credit card required. → 500 GB/mo data loading compute → 10 GB-hours query compute → 25 GB storage → 30-day retention",
         "url": "https://axiom.co/pricing",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -4286,16 +4286,16 @@
         "crawling",
         "free tier"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Firecrawl as \"firecrawl\" and states \"1,000 credits / month\""
       },
       "free_plan_excerpt": {
-        "text": "Free Plan A lightweight way to get started. No cost, no card, no hassle. 1,000 credits / month $ 0 /month Get started 500 searches or 1,000 pages scraped 2 concurrent requests Low rate limits",
+        "text": "Free Plan A lightweight way to get started. No cost, no card, no hassle. 1,000 credits / month $ 0 /month Get started 500 searches or 1,000 pages scraped 2 concurrent requests Low rate limits 2,500 extra credits per $5",
         "url": "https://www.firecrawl.dev/pricing",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -4528,7 +4528,7 @@
         "notes": "Hetzner's referral terms page no longer states referral terms, and its referral links open hetzner.com/promo-code, which offers new customers a €50 sign-up credit (read 2026-10-05)."
       },
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Hetzner as \"hetzner\" and states \"€ 5.49\" and \"€ 36.99\""
       },
@@ -6226,14 +6226,14 @@
         "program": "Brex Partner Perks"
       },
       "source_check": {
-        "checked": "2026-12-17",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Brex Partner Perks as \"partner\" and states \"$0\""
       },
       "free_plan_excerpt": {
         "text": "Plans start at $0 per user, per month, and more advanced features are available for $12 per user, per month.",
         "url": "https://www.brex.com/solutions/startups",
-        "read_on": "2026-12-17"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -6260,9 +6260,14 @@
         "program": "Mercury Perks"
       },
       "source_check": {
-        "checked": "2026-12-17",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Mercury Perks as \"perks\" and states \"$0\""
+      },
+      "free_plan_excerpt": {
+        "text": "Mercury Books Free through 2026 Accounting +1 more Accounting",
+        "url": "https://mercury.com/perks",
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -6346,14 +6351,14 @@
         "program": "SVB Startup Banking Offers"
       },
       "source_check": {
-        "checked": "2026-12-17",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names SVB Startup Banking Offers as \"startup\" and states \"$15,000\""
       },
       "free_plan_excerpt": {
         "text": "Spend $60K in your first 90 days and earn 90,000 rewards points, plus 160,000 additional bonus points for a total of 250,000 rewards points.",
         "url": "https://www.svb.com/startup-banking/",
-        "read_on": "2026-12-17"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -6547,9 +6552,9 @@
         "tax-compliance",
         "subscriptions"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Paddle as \"paddle\" and states amounts, none of which we matched to the terms we publish"
       }
@@ -8438,9 +8443,9 @@
         "open source",
         "appointments"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Cal.com as \"cal com\" and states amounts, none of which we matched to the terms we publish"
       },
@@ -8454,7 +8459,7 @@
       "free_plan_excerpt": {
         "text": "Individuals Free Everything you could need for scheduling as an individual. Use for free *Free forever Free features: 1 user Unlimited links & calendars",
         "url": "https://cal.com/pricing",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -8593,7 +8598,7 @@
         "aws",
         "kiro"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "eligibility": {
         "type": "startup",
         "conditions": [
@@ -8606,23 +8611,14 @@
         "program": "AWS Startups — Kiro Pro+"
       },
       "source_check": {
-        "checked": "2026-12-06",
-        "outcome": "ok",
-        "detail": "the page names Amazon Kiro (AWS Startups), renders \"Starter Tier\" and no amount, and its markup states 7 typed prices (Kiro Free USD 0, Kiro Pro USD 20, Kiro Pro+ USD 40, +4 more)",
-        "read": "markup",
-        "unrendered_prices": [
-          "Kiro Pro USD 20",
-          "Kiro Pro+ USD 40",
-          "Kiro Pro Max USD 100",
-          "Kiro Power USD 200",
-          "Teams and enterprises USD 20",
-          "USD 0.04"
-        ]
+        "checked": "2026-12-26",
+        "outcome": "states_no_amount",
+        "detail": "the page names Amazon Kiro (AWS Startups) and says \"Starter Tier\" but states no amount, rate or price we can read, and the 4 structured-data blocks in its markup state no price"
       },
       "free_plan_excerpt": {
-        "text": "For a limited time only, early stage to Series A startups globally can apply for up to 1-year’s worth of free Kiro Pro+ at three-tiered options.",
+        "text": "Up to one year’s worth of Kiro Pro+ credits for startups For a limited time only, early stage to Series A startups globally can apply for up to 1-year’s worth of free Kiro Pro+ at three-tiered options.",
         "url": "https://kiro.dev/startups/",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -8962,7 +8958,7 @@
       ],
       "verifiedDate": "2026-08-10",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Liveblocks as \"liveblocks\" and states amounts, none of which we matched to the terms we publish"
       },
@@ -8976,7 +8972,7 @@
       "free_plan_excerpt": {
         "text": "Free For personal development, prototyping, and testing. Free No credit card required Free monthly credits Realtime infrastructure Collaboration features Pre-built components",
         "url": "https://liveblocks.io/pricing",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -9431,16 +9427,16 @@
         "api",
         "data extraction"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
-        "detail": "the page names ScraperAPI as \"scraperapi\" and states amounts, none of which we matched to the terms we publish"
+        "detail": "the page names ScraperAPI as \"scraperapi\" and states \"1,000 credits a month\""
       },
       "free_plan_excerpt": {
-        "text": "Yes, ScraperAPI offers a free plan where you can sign up here and get 1,000 free API credits (with a maximum of 5 concurrent connections).",
+        "text": "Yes, ScraperAPI offers a free plan where you can sign up here and get 1,000 credits a month (with a maximum of 5 concurrent connections).",
         "url": "https://www.scraperapi.com/pricing/",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -9792,9 +9788,9 @@
         "self-hosted",
         "auth0-alternative"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names FusionAuth as \"fusionauth\" and states amounts, none of which we matched to the terms we publish"
       },
@@ -9808,7 +9804,7 @@
       "free_plan_excerpt": {
         "text": "Community Self-hosted: Free Download FusionAuth Community is free and unlimited. It has the core authentication features.",
         "url": "https://fusionauth.io/pricing",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -10855,7 +10851,7 @@
         "notes": "No public affiliate/referral program. Referral features reportedly in development but not launched."
       },
       "source_check": {
-        "checked": "2026-12-25",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names OpenAI as \"openai\" and states \"$8.00\" and \"$40.00\" and \"$0.40\" and \"$10.00\""
       },
@@ -12368,7 +12364,7 @@
       ],
       "verifiedDate": "2026-11-24",
       "source_check": {
-        "checked": "2026-12-25",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Roboflow as \"roboflow\" and states \"10 credits a month\""
       },
@@ -12687,9 +12683,9 @@
         "nlp",
         "api"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names AssemblyAI as \"assemblyai\" and states \"$50\""
       },
@@ -13172,9 +13168,9 @@
         "distributed",
         "cloud"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names CrateDB as \"cratedb\" and states amounts, none of which we matched to the terms we publish"
       },
@@ -13197,7 +13193,7 @@
       "free_plan_excerpt": {
         "text": "Free plan with 2 vCPUs, 2 GB RAM, and 8 GB storage (no credit card required)",
         "url": "https://cratedb.com/pricing",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -14611,7 +14607,7 @@
       ],
       "verifiedDate": "2026-08-02",
       "source_check": {
-        "checked": "2026-12-17",
+        "checked": "2026-12-26",
         "outcome": "states_a_free_price",
         "detail": "the page names framagit.org and states its price in words as \"free of charge\", and the 1 structured-data block in its markup states no price"
       }
@@ -14725,7 +14721,7 @@
       ],
       "verifiedDate": "2026-08-02",
       "source_check": {
-        "checked": "2026-11-18",
+        "checked": "2026-12-26",
         "outcome": "states_no_terms",
         "detail": "the page names savannah.gnu.org but states no amount, tier or rate we can read, and its markup carries no structured data"
       }
@@ -14742,7 +14738,7 @@
       ],
       "verifiedDate": "2026-07-31",
       "source_check": {
-        "checked": "2026-11-18",
+        "checked": "2026-12-26",
         "outcome": "states_no_terms",
         "detail": "the page names savannah.nongnu.org but states no amount, tier or rate we can read, and its markup carries no structured data"
       }
@@ -15697,7 +15693,7 @@
       ],
       "verifiedDate": "2026-09-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names IP Geolocation API by ipwho.org as \"geolocation\" and states \"$2.50\""
       },
@@ -15708,7 +15704,7 @@
       "free_plan_excerpt": {
         "text": "Free Perfect for testing. No credit card required. 2,000 requests/day with every field included.",
         "url": "https://ipwho.org/",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -16848,11 +16844,11 @@
       ],
       "verifiedDate": "2026-07-14",
       "source_check": {
-        "checked": "2026-12-17",
+        "checked": "2026-12-26",
         "outcome": "does_not_name_vendor",
         "detail": "the page never names Supportivekoala, on a domain that carries its name",
         "unrendered_prices": [
-          "QQEMAS Penyedia Layanan Hiburan QQ Gaming Terbaru Tahun 2027 IDR 15000"
+          "QQEMAS Menawarkan Hiburan Digital Dengan Promo Tahun 2027 IDR 15000"
         ]
       }
     },
@@ -17477,7 +17473,7 @@
       ],
       "verifiedDate": "2026-08-01",
       "source_check": {
-        "checked": "2026-11-18",
+        "checked": "2026-12-26",
         "outcome": "states_no_terms",
         "detail": "the page names cally.com but states no amount, tier or rate we can read, and its markup carries no structured data"
       }
@@ -17494,14 +17490,14 @@
       ],
       "verifiedDate": "2026-09-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names cDox as \"cdox\" and states \"$ 0\""
       },
       "free_plan_excerpt": {
         "text": "Free gives you 150 documents.",
         "url": "https://cdox.studio/pricing",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -17533,7 +17529,7 @@
       ],
       "verifiedDate": "2026-07-11",
       "source_check": {
-        "checked": "2026-11-18",
+        "checked": "2026-12-26",
         "outcome": "states_no_terms",
         "detail": "the page names DevToolLab but states no amount, tier or rate we can read, and the 3 structured-data blocks in its markup state no price"
       }
@@ -17567,7 +17563,7 @@
       ],
       "verifiedDate": "2026-08-03",
       "source_check": {
-        "checked": "2026-11-18",
+        "checked": "2026-12-26",
         "outcome": "states_no_terms",
         "detail": "the page names element.io but states no amount, tier or rate we can read, and the 1 structured-data block in its markup states no price"
       }
@@ -17668,14 +17664,14 @@
       ],
       "verifiedDate": "2026-08-01",
       "source_check": {
-        "checked": "2026-11-18",
+        "checked": "2026-12-26",
         "outcome": "states_no_terms",
         "detail": "the page names flock.com but states no amount, tier or rate we can read, and its markup carries no structured data"
       },
       "free_plan_excerpt": {
         "text": "Start Your 30-Day Free Trial of Flock",
         "url": "https://flock.com",
-        "read_on": "2026-11-18"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -17707,7 +17703,7 @@
       ],
       "verifiedDate": "2026-08-04",
       "source_check": {
-        "checked": "2026-11-18",
+        "checked": "2026-12-26",
         "outcome": "states_no_terms",
         "detail": "the page names gitter.im but states no amount, tier or rate we can read, and its markup carries no structured data"
       }
@@ -18202,7 +18198,7 @@
       ],
       "verifiedDate": "2026-07-08",
       "source_check": {
-        "checked": "2026-12-17",
+        "checked": "2026-12-26",
         "outcome": "does_not_name_vendor",
         "detail": "the page never names StreamBackdrops and is not served from its domain"
       },
@@ -18959,9 +18955,10 @@
       ],
       "verifiedDate": "2026-07-05",
       "source_check": {
-        "checked": "2026-11-18",
+        "checked": "2026-12-26",
         "outcome": "does_not_name_vendor",
-        "detail": "the page never names v0.dev, on a domain that carries its name"
+        "detail": "the page never names v0.dev, on a domain that carries its name",
+        "rendered": true
       }
     },
     {
@@ -18976,7 +18973,7 @@
       ],
       "verifiedDate": "2026-08-02",
       "source_check": {
-        "checked": "2026-11-18",
+        "checked": "2026-12-26",
         "outcome": "does_not_name_vendor",
         "detail": "the page never names beanstalkapp.com, on a domain that carries its name"
       }
@@ -19238,9 +19235,9 @@
         "developer-tools",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names houndci.com as \"houndci\" and states amounts, none of which we matched to the terms we publish"
       },
@@ -19569,7 +19566,7 @@
       ],
       "verifiedDate": "2026-07-09",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Mergify as \"mergify\" and states amounts, none of which we matched to the terms we publish"
       }
@@ -21546,7 +21543,7 @@
       ],
       "verifiedDate": "2026-08-07",
       "source_check": {
-        "checked": "2026-12-17",
+        "checked": "2026-12-26",
         "outcome": "unreadable",
         "detail": "HTTP 404"
       }
@@ -21564,9 +21561,9 @@
       ],
       "verifiedDate": "2026-10-22",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
-        "detail": "the page names HiveMQ as \"hivemq\" and states \"$0.34\" and \"$0.80\" and \"1 Connections 25 Messages / sec\""
+        "detail": "the page names HiveMQ as \"hivemq\" and states \"$0.34\" and \"$0.80\" and \"25 Messages / sec\""
       }
     },
     {
@@ -21604,16 +21601,16 @@
         "streaming",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Pingram.io as \"pingram io\" and states \"3,000 Emails / mo\" and \"100 SMS and Calls per month\""
       },
       "free_plan_excerpt": {
         "text": "Free Number 100 SMS & Calls / mo 3,000 Emails / mo",
         "url": "https://www.pingram.io/",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -21833,7 +21830,7 @@
       ],
       "verifiedDate": "2026-08-07",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names logflare.app as \"logflare\" and states amounts, none of which we matched to the terms we publish"
       }
@@ -21989,7 +21986,7 @@
       ],
       "verifiedDate": "2026-08-08",
       "source_check": {
-        "checked": "2026-12-17",
+        "checked": "2026-12-26",
         "outcome": "unreadable",
         "detail": "page content too short (likely JS-rendered SPA); a rendering client read 264 characters",
         "rendered": true
@@ -22649,9 +22646,10 @@
       ],
       "verifiedDate": "2026-07-10",
       "source_check": {
-        "checked": "2026-12-17",
-        "outcome": "does_not_name_product",
-        "detail": "the page names the platform in the domain we cite OntarioNet.ca CN Test from and never names CN Test"
+        "checked": "2026-12-26",
+        "outcome": "unreadable",
+        "detail": "page content too short (likely JS-rendered SPA); a rendering client read 33 characters",
+        "rendered": true
       },
       "product_subtypes": {
         "taxonomy": "Monitoring",
@@ -23738,7 +23736,7 @@
       ],
       "verifiedDate": "2026-07-12",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names DNSExit as \"dnsexit\" and states amounts, none of which we matched to the terms we publish"
       }
@@ -24044,7 +24042,7 @@
       ],
       "verifiedDate": "2026-07-12",
       "source_check": {
-        "checked": "2026-12-17",
+        "checked": "2026-12-26",
         "outcome": "unreadable",
         "detail": "page content too short (likely JS-rendered SPA); a rendering client read 174 characters",
         "rendered": true
@@ -24251,14 +24249,14 @@
       ],
       "verifiedDate": "2026-12-06",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names MailerSend.com as \"mailersend com\" and states \"500 emails/month\" and \"500 emails /month\""
       },
       "free_plan_excerpt": {
         "text": "Free For occasional email testing and sending Get started for free — includes: 500 emails /month 10 email verification credits Email threads support Drag & Drop email builder",
         "url": "https://www.mailersend.com",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       },
       "conditions": [
         {
@@ -25402,7 +25400,7 @@
       ],
       "verifiedDate": "2026-06-16",
       "source_check": {
-        "checked": "2026-12-17",
+        "checked": "2026-12-26",
         "outcome": "unreadable",
         "detail": "fetch failed"
       },
@@ -25693,7 +25691,7 @@
       ],
       "verifiedDate": "2026-12-06",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Lumenfall.ai as \"lumenfall\" and states \"$1\""
       },
@@ -25718,9 +25716,9 @@
         "reverted_on": "2026-09-27"
       },
       "free_plan_excerpt": {
-        "text": "Start Free with $1 Credit No credit card No commitment",
+        "text": "Start Free with $1 Credit No credit card No commitment Provider charges $0.04 = You pay $0.04 Zero markup. Zero fees. Zero catch.",
         "url": "https://lumenfall.ai/pricing",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -26253,7 +26251,7 @@
       ],
       "verifiedDate": "2026-08-31",
       "source_check": {
-        "checked": "2026-12-17",
+        "checked": "2026-12-26",
         "outcome": "does_not_name_vendor",
         "detail": "the page never names weserv and is not served from its domain"
       }
@@ -26327,9 +26325,9 @@
         "paas",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Apply.build as \"apply build\" and states amounts, none of which we matched to the terms we publish"
       },
@@ -26347,7 +26345,7 @@
       "free_plan_excerpt": {
         "text": "Free tier: 0.5 vCPU and 512 MiB No credit card. It stays active when you add paid packages, and after you cancel them.",
         "url": "https://apply.build/",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -27294,9 +27292,9 @@
         "paas",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Awardspace.com as \"awardspace com\" and states amounts, none of which we matched to the terms we publish"
       },
@@ -27321,7 +27319,7 @@
       "free_plan_excerpt": {
         "text": "Free forever  5GB Bandwidth  1000MB Disk Space  100% ad-free  Instant account activation, no fees f CMS auto installer  Free website builder  99.9% Uptime and 24/7 support  Full PHP & MySQL database support Free forever",
         "url": "https://www.awardspace.com",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -27503,9 +27501,9 @@
         "paas",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-12-25",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-25",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Neocities as \"neocities\" and states amounts, none of which we matched to the terms we publish"
       },
@@ -27697,9 +27695,9 @@
         "paas",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Serv00.com as \"serv00 com\" and states amounts, none of which we matched to the terms we publish"
       },
@@ -28161,9 +28159,9 @@
         "domain",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Zonomi as \"zonomi\" and states \"1 million DNS queries per month\""
       },
@@ -28177,7 +28175,7 @@
       "free_plan_excerpt": {
         "text": "Free DNS hosting 1 DNS zone (domain name). Up to 20 DNS records. Up to 1 million DNS queries per month. It's free!",
         "url": "https://zonomi.com/",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -28193,7 +28191,7 @@
       ],
       "verifiedDate": "2026-08-26",
       "source_check": {
-        "checked": "2026-12-25",
+        "checked": "2026-12-26",
         "outcome": "states_no_terms",
         "detail": "the page names DigitalPlat but states no amount, tier or rate we can read, and its markup carries no structured data"
       },
@@ -28360,9 +28358,9 @@
         "data",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names codehooks.io as \"codehooks io\" and states amounts, none of which we matched to the terms we publish"
       },
@@ -28387,7 +28385,7 @@
       "free_plan_excerpt": {
         "text": "Free 1 Developer API/Functions: 1/sec, 500/day 1 Worker per queue Worker timeout 30s 150 MB Database Storage 1 GB File Storage 1 Space Chat and Email Support No Credit Card Required",
         "url": "https://codehooks.io/",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -28940,7 +28938,7 @@
       ],
       "verifiedDate": "2026-09-28",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Basecamp as \"basecamp\" and states amounts, none of which we matched to the terms we publish"
       },
@@ -28952,9 +28950,9 @@
         "restated_on": "2026-09-20"
       },
       "free_plan_excerpt": {
-        "text": "Basecamp Personal One project, free forever. Invite up to 3 people. Limited, but plenty for personal use.",
+        "text": "One project, free forever. Invite up to 3 people. Limited, but plenty for personal use.",
         "url": "https://basecamp.com/personal",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -29164,16 +29162,16 @@
         "developer-tools",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-10-22",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names GForge as \"gforge\" and states amounts, none of which we matched to the terms we publish"
       },
       "free_plan_excerpt": {
         "text": "Free Up to 5 active users All features included Ideal for smaller teams and organizations evaluating GForge. No time limits, no credit card required.",
         "url": "https://gforge.com",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -29542,14 +29540,14 @@
       ],
       "verifiedDate": "2026-11-12",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Shake as \"shake\" and states \"$0\""
       },
       "free_plan_excerpt": {
         "text": "Free For indie developers and everyone who wants to try Shake. $0 forever Get started for free 20 per month Unlimited Unlimited Limited 1 3 seats 10 000 1 month Public access 1 000 logs 1 App on Dashboard",
         "url": "https://www.shakebugs.com/pricing",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -29851,16 +29849,16 @@
         "media",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names borgbase.com as \"borgbase com\" and states amounts, none of which we matched to the terms we publish"
       },
       "free_plan_excerpt": {
-        "text": "10 GB and 2 repositories free forever. No API or data transfer charges.",
+        "text": "10 GB free forever",
         "url": "https://www.borgbase.com/",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -29876,14 +29874,14 @@
       ],
       "verifiedDate": "2026-12-06",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names degoo.com as \"degoo com\" and states amounts, none of which we matched to the terms we publish"
       },
       "free_plan_excerpt": {
         "text": "Free 20 GB cloud space 3 devices [1] Access to web app 5 GB referral bonus 250 MB per referred friend 100% encrypted communication 90 days account inactivity Basic storage replication No ads Zero knowledge encryption Photo storage maximizer Choose this plan Free",
         "url": "https://degoo.com/",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -30082,9 +30080,9 @@
         "media",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names image-charts.com as \"image charts com\" and states amounts, none of which we matched to the terms we publish"
       }
@@ -30239,9 +30237,9 @@
         "media",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names npoint.io as \"npoint io\" and states amounts, none of which we matched to the terms we publish",
         "rendered": true
@@ -31052,9 +31050,9 @@
         "ui",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Flyon UI as \"flyonui\" and states amounts, none of which we matched to the terms we publish"
       }
@@ -31130,9 +31128,9 @@
         "ui",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Grapedrop as \"grapedrop\" and states amounts, none of which we matched to the terms we publish"
       },
@@ -31146,7 +31144,7 @@
       "free_plan_excerpt": {
         "text": "Starter Free / forever --> 5 Pages/Sites 100 Form Submissions 100 Custom blocks Unlimited Custom Domains Full Feature Editor Google Fonts",
         "url": "https://grapedrop.com/",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -31221,9 +31219,9 @@
         "ui",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Icon Horse as \"icon horse\" and states \"1,000 icons/month\""
       },
@@ -31237,7 +31235,7 @@
       "free_plan_excerpt": {
         "text": "Hobby Free Up to 1,000 icons/month Generic fallbacks for sites with no icons No account needed",
         "url": "https://icon.horse",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -31269,16 +31267,16 @@
         "ui",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Iconoir as \"iconoir\" and states amounts, none of which we matched to the terms we publish"
       },
       "free_plan_excerpt": {
         "text": "100% free icons. Iconoir is open source and we’re ready for your help.",
         "url": "https://iconoir.com",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -31930,9 +31928,9 @@
         "ui",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Shadcn Studio as \"shadcn studio\" and states amounts, none of which we matched to the terms we publish"
       }
@@ -32080,7 +32078,7 @@
     {
       "vendor": "tabler-icons.io",
       "category": "Design",
-      "description": "Over 5,800 free copy-and-paste SVG editable icons.",
+      "description": "Tabler Icons offers 6184+ free vector icons. Users can get the source code for free under the MIT License with a personal & commercial license and community support. There are also paid bundles available for $9 and $69.",
       "tier": "Free",
       "url": "https://tabler.io/icons",
       "tags": [
@@ -32090,14 +32088,21 @@
       ],
       "verifiedDate": "2026-12-06",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names tabler-icons.io as \"tabler icons\" and states amounts, none of which we matched to the terms we publish"
       },
       "free_plan_excerpt": {
-        "text": "Open Source Free Get the free source code of the icons Source code only 6850+ SVG icons MIT License Personal & Commercial License Free updates Community support",
+        "text": "Open Source Free Get the free source code of the icons Source code only 7050+ SVG icons MIT License Personal & Commercial License Free updates Community support",
         "url": "https://tabler.io/icons",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
+      },
+      "restated_from": {
+        "reading_date": "2026-08-28",
+        "source_url": "https://tabler.io/icons",
+        "record_date": "2026-08-28",
+        "change_type": "limits_increased",
+        "restated_on": "2026-12-26"
       }
     },
     {
@@ -32231,9 +32236,9 @@
         "ui",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names UI Avatars as \"ui avatars\" and states amounts, none of which we matched to the terms we publish"
       }
@@ -33799,16 +33804,16 @@
         "statistics",
         "free-for-dev"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names getinsights.io as \"getinsights io\" and states amounts, none of which we matched to the terms we publish"
       },
       "free_plan_excerpt": {
         "text": "Developer Free Up to 3k events or page views per month.",
         "url": "https://getinsights.io",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -34279,7 +34284,7 @@
       ],
       "verifiedDate": "2026-07-20",
       "source_check": {
-        "checked": "2026-12-16",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names inspectlet.com as \"inspectlet com\" and states amounts, none of which we matched to the terms we publish"
       }
@@ -34315,7 +34320,7 @@
       ],
       "verifiedDate": "2026-10-07",
       "source_check": {
-        "checked": "2026-12-16",
+        "checked": "2026-12-26",
         "outcome": "states_a_free_price",
         "detail": "the page names mouseflow.com and states its price in words as \"Free forever\", and the 1 structured-data block in its markup states no price"
       }
@@ -35078,7 +35083,7 @@
       ],
       "verifiedDate": "2026-07-21",
       "source_check": {
-        "checked": "2026-12-16",
+        "checked": "2026-12-26",
         "outcome": "does_not_name_vendor",
         "detail": "the page never names BackgroundStyler.com, on a domain that carries its name",
         "unrendered_prices": [
@@ -37287,9 +37292,9 @@
       ],
       "verifiedDate": "2026-12-06",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
-        "detail": "the page writes \"bolt\", the domain we cite Bolt.new from, and states \"$0\" and \"$25\" and \"$30\" and \"1M tokens per month\""
+        "detail": "the page writes \"bolt\", the domain we cite Bolt.new from, and states \"$0\" and \"$25\" and \"$30\" and \"1M tokens/month\""
       },
       "referral_program": {
         "available": true,
@@ -37302,9 +37307,9 @@
         "read_on": "2026-10-05"
       },
       "free_plan_excerpt": {
-        "text": "Free $0 /month Free forever, no card required Try Bolt with daily limits. No credit card. Start free You get: Public and private projects Up to 3 collaborators 300K tokens daily limit 1M tokens per month Bolt branding on websites 10MB file upload limit Website hosting Up to 333k web requests Unlimited databases",
+        "text": "Free $0 / month Build for free with usage and hosting limits. Start free 1M tokens/month 300K daily token limit (~3 prompts) Public and private projects Up to 3 collaborators Unlimited databases Website hosting",
         "url": "https://bolt.new/pricing",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -37639,7 +37644,7 @@
       ],
       "verifiedDate": "2026-09-12",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "states_a_free_price",
         "detail": "the page names Gemini CLI and states its price in words as \"free tier\", and its markup carries no structured data"
       },
@@ -41390,9 +41395,9 @@
         "self-hosted",
         "open source"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names authentik as \"authentik\" and states \"$5\" and \"$0.02\""
       },
@@ -41596,7 +41601,7 @@
         "microvm",
         "vercel"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "product_subtypes": {
         "taxonomy": "Cloud Hosting",
         "labels": [
@@ -41620,9 +41625,14 @@
         }
       ],
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Vercel Sandbox as \"vercel sandbox\" and states \"$0.128\" and \"$0.0212\" and \"5 hours/month\" and \"420 GB-hours/month\""
+      },
+      "free_plan_excerpt": {
+        "text": "Hobby Sandbox is free for Hobby users within the usage quotas detailed above. Vercel sends you notifications as you approach your usage quotas. You will not be charged for any additional usage. Once you exceed the quotas, sandbox creation is paused until 30 days have passed since you first used the feature.",
+        "url": "https://vercel.com/docs/sandbox/pricing",
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -41637,7 +41647,7 @@
         "agents",
         "ai"
       ],
-      "verifiedDate": "2026-12-06",
+      "verifiedDate": "2026-12-26",
       "product_subtypes": {
         "taxonomy": "AI / ML",
         "labels": [
@@ -41650,14 +41660,14 @@
         "reviewed": "2026-09-27"
       },
       "source_check": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-26",
         "outcome": "ok",
         "detail": "the page names Daytona as \"daytona\" and states \"$0.0504\" and \"$0.0162\" and \"$200\""
       },
       "free_plan_excerpt": {
         "text": "$200 in free compute included.",
         "url": "https://www.daytona.io/pricing",
-        "read_on": "2026-12-06"
+        "read_on": "2026-12-26"
       }
     },
     {
@@ -41893,7 +41903,7 @@
         "search",
         "free tier"
       ],
-      "verifiedDate": "2026-10-21",
+      "verifiedDate": "2026-12-26",
       "product_subtypes": {
         "taxonomy": "AI / ML",
         "labels": [
@@ -41906,14 +41916,14 @@
         "reviewed": "2026-10-09"
       },
       "source_check": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-26",
         "outcome": "ok",
-        "detail": "the page names Supermemory as \"supermemory\" and states \"$0\" and \"$5\" and \"$19\" and \"$20\""
+        "detail": "the page names Supermemory as \"supermemory\" and states \"$19\" and \"$20\" and \"$0\" and \"$5\""
       },
       "free_plan_excerpt": {
-        "text": "Free $0 $5 of usage included All plugins: Claude Code, Cursor, Hermes and more Full search and memory API 1 team seat, unlimited end users Email support",
+        "text": "Free $5 1M 5M 1M",
         "url": "https://supermemory.ai/pricing/",
-        "read_on": "2026-12-05"
+        "read_on": "2026-12-26"
       }
     },
     {

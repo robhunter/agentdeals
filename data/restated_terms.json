@@ -2990,6 +2990,19 @@
       "record_date": "2026-08-28",
       "change_type": "limits_reduced",
       "summary": "The free tier now includes 2 users, 5 workflows, and managed infrastructure. Previously 5 deployed workflows and 500 minutes of serverless compute credits per month."
+    },
+    {
+      "vendor": "tabler-icons.io",
+      "url": "https://tabler.io/icons",
+      "restated_on": "2026-12-26",
+      "previous_description": "Over 5,800 free copy-and-paste SVG editable icons.",
+      "description": "Tabler Icons offers 6184+ free vector icons. Users can get the source code for free under the MIT License with a personal & commercial license and community support. There are also paid bundles available for $9 and $69.",
+      "reading_date": "2026-08-28",
+      "reading_terms": "Tabler Icons offers 6184+ free vector icons. Users can get the source code for free under the MIT License with a personal & commercial license and community support. There are also paid bundles available for $9 and $69.",
+      "source_url": "https://tabler.io/icons",
+      "record_date": "2026-08-28",
+      "change_type": "limits_increased",
+      "summary": "While a free tier still exists, the number of icons has increased from 5,800 to 6184. There are also options to purchase bundles and support the project with optional payments."
     }
   ]
 }
