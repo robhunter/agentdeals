@@ -1030,15 +1030,15 @@
     },
     {
       "vendor": "Axiom",
-      "change_type": "limits_increased",
+      "change_type": "pricing_restructured",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-12 (repeats_a_refused_reading) stated the same 5 figures, so the page showed these terms before the date this record gives",
-      "summary": "The Personal plan's free allowance now includes 500 GB/mo data loading compute, 10 GB-hours query compute, and 25 GB storage with 30-day retention, but the stored description's other specifics (2 datasets, 1 user, 256 fields/dataset, 3 monitors, Email/Discord notifiers only) are no longer stated; the page now lists 'Soft limits' for datasets/fields/query concurrency and says alerting is included, and no longer mentions a 1-user cap or notifier restrictions.",
+      "detail": "the reading of this page refused on 2026-12-06 (repeats_a_refused_reading) stated the same 5 figures, so the page showed these terms before the date this record gives",
+      "summary": "The Personal plan's free allowance now includes 500 GB/mo data loading compute, 10 GB-hours query compute, 25 GB storage, and 30-day retention, but the stored description's other details (2 datasets, 1 user, 256 fields/dataset, 3 monitors, Email/Discord notifiers only) are no longer stated on the page; the page now lists full APL access, all integrations, and community support instead.",
       "previous_state": "Observability platform — 500 GB ingest/month, 25 GB storage, 30-day retention, 2 datasets, 1 user, 10 GB-hrs/mo query compute, 256 fields/dataset, 3 monitors, Email/Discord notifiers only",
-      "current_state": "Personal is $0/month permanent, no credit card required, with 500 GB/mo data loading compute, 10 GB-hours query compute, 25 GB storage, 30-day retention, full APL access, all integrations, community support, alerting included, and soft limits (can be lifted on request) for datasets/fields per dataset/query concurrency.",
+      "current_state": "Personal is $0/month permanent, no credit card required, with 500 GB/mo data loading compute, 10 GB-hours query compute, 25 GB storage, 30-day retention, full APL access, all integrations, and community support.",
       "source_url": "https://axiom.co/pricing",
       "category": "Monitoring",
-      "refused_date": "2026-12-06"
+      "refused_date": "2026-12-27"
     },
     {
       "vendor": "Axiom",
@@ -1104,13 +1104,13 @@
       "vendor": "Basecamp",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-12 (repeats_a_refused_claim) stated the same 3 figures, so the page showed these terms before the date this record gives",
-      "summary": "The free plan now allows only 3 users instead of 5, and the free tier is described as 'Basecamp Personal' with one project and 1 GB storage.",
+      "detail": "the reading of this page refused on 2026-12-06 (repeats_a_refused_reading) stated the same 3 figures, so the page showed these terms before the date this record gives",
+      "summary": "The free plan is now 'Basecamp Personal' with 1 project, 1 GB storage, and a maximum of 3 users (previously 5 users).",
       "previous_state": "To-do lists, milestone management, forum-like messaging, file sharing, and time tracking — Free plan includes 1 project, 1 GB of storage space, and a maximum of 5 users.",
-      "current_state": "One project, free forever. Invite up to 3 people. 1 GB storage space. 3 users max.",
+      "current_state": "Basecamp Personal: One project, free forever. Invite up to 3 people. 1 GB storage space, 3 users max.",
       "source_url": "https://basecamp.com/personal",
       "category": "Project Management",
-      "refused_date": "2026-12-06"
+      "refused_date": "2026-12-27"
     },
     {
       "vendor": "Basecamp",
@@ -1915,15 +1915,15 @@
     },
     {
       "vendor": "cDox",
-      "change_type": "pricing_restructured",
+      "change_type": "limits_increased",
       "reason": "confirmed_unchanged",
-      "detail": "The stored description already said the free plan includes 150 pages and sheets; the report only restates that as 150 documents and adds plan details the stored description never claimed.",
-      "summary": "The Free plan now includes 150 documents (pages, sheets, slides) rather than 150 pages and sheets; the page also lists a Pro plan at CAD $8/month or $49 first year, and a Team plan at $150/month for up to 20 people.",
+      "detail": "Stored description says 150 pages and sheets; current page says 150 documents (Pages, Sheets, Slides), which is a wording/detail expansion, not a different limit.",
+      "summary": "The Free plan now includes 150 documents (pages, sheets, slides) rather than 150 pages and sheets.",
       "previous_state": "Private document editor hosted in Canada. Write, format, collaborate, and publish documents with clean public links. Data is never used for AI training. Free plan includes 150 pages and sheets and unlimited public links.",
-      "current_state": "Free plan costs $0 and includes 150 documents, unlimited public links, unlimited sharing and shared folders, real-time collaboration, sync across all devices, export to PDF/Word/Excel/PowerPoint/Markdown/CSV, dark mode, no AI training on content, API access at 100 req/min, and support up to three days. Pro is $8 per month CAD or $49 first year (then $70 a year) and adds unlimited documents, ebooks and print-ready books, guest editing, image uploads up to 1 GB, Pro templates, Pro fonts, and API access at 300 req/min. Team is $150 a month for up to 20 people on one invoice.",
+      "current_state": "Free plan is $0 and includes 150 documents (Pages, Sheets, Slides), unlimited public links, unlimited sharing and shared folders, real-time collaboration, sync across all devices, export to PDF/Word/Excel/PowerPoint/Markdown/CSV, dark mode, no AI training on content, API access at 100 req/min, and support up to three days.",
       "source_url": "https://cdox.studio/pricing",
       "category": "Team Collaboration",
-      "refused_date": "2026-12-06"
+      "refused_date": "2026-12-27"
     },
     {
       "vendor": "cDox",
@@ -3846,6 +3846,18 @@
       "refused_date": "2026-11-12"
     },
     {
+      "vendor": "degoo.com",
+      "change_type": "pricing_restructured",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-11-12 (confirmed_unchanged) stated the same 7 figures, so the page showed these terms before the date this record gives",
+      "summary": "The free tier now offers 20 GB (matching the stored description), but the page no longer mentions the 5 GB referral bonus as a single bonus; it now lists '5 GB referral bonus' with '250 MB per referred friend' for Free, and the headline claims '100 GB free cloud storage' which conflicts with the plan card's '20 GB cloud space'.",
+      "previous_state": "AI based cloud storage with free up to 20 GB, three devices, 5 GB referral bonus (90 days account inactivity).",
+      "current_state": "Free plan: 20 GB cloud space, 3 devices, access to web app, 5 GB referral bonus (250 MB per referred friend), 100% encrypted communication, 90 days account inactivity, basic storage replication, no ads, zero knowledge encryption, photo storage maximizer. The page headline also states '100 GB free cloud storage'.",
+      "source_url": "https://degoo.com/",
+      "category": "Storage",
+      "refused_date": "2026-12-27"
+    },
+    {
       "vendor": "Deno Deploy",
       "change_type": "product_deprecated",
       "reason": "confirmed_unchanged",
@@ -5448,6 +5460,18 @@
     },
     {
       "vendor": "Gemini CLI",
+      "change_type": "free_tier_removed",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-12-06 (confirmed_unchanged) claimed the same change, free_tier_removed, against the same stored description",
+      "summary": "The README now states Gemini CLI is for enterprise Gemini Code Assist Standard/Enterprise licenses and Code Assist for GitHub on Google Cloud only, with no free tier or Google AI plans; free individual access and Google AI Pro/Ultra moved to Antigravity CLI on June 18, 2026.",
+      "previous_state": "Open-source terminal AI coding agent by Google, Apache 2.0 licensed. Since 2026-06-18, Login with Google no longer works for personal accounts, according to Google's Gemini Code Assist deprecation notice. The README advertised 60 requests a minute and 1,000 a day with a personal Google account until October 16, 2026, when Google removed it. For unpaid-tier and Google One users, Google says Gemini CLI was replaced by Antigravity CLI on June 18, 2026. Google says Gemini CLI is not tuned for the Gemini 4 series and points users to Antigravity CLI for Gemini 4 models. With a Gemini API key, use counts against the Gemini API's own free tier and pricing. Google stopped selling new Gemini Code Assist Standard and Enterprise subscriptions on 2026-10-09, so a team cannot buy one now to use Gemini CLI. Subscriptions bought before then still work with Gemini CLI. Annual Gemini Code Assist Standard and Enterprise subscriptions can be renewed until 2027-01-31 and monthly ones until 2027-12-31. Google points personal users to its Antigravity products, including Antigravity CLI. Supports MCP tools, shell commands and file editing.",
+      "current_state": "README states: 'Enterprise Code Assist only: Designed for Gemini Code Assist Standard / Enterprise licenses and Code Assist for GitHub on Google Cloud (your access remains unchanged). No free tier or Google AI plans: Free individual access and Google AI Pro / Ultra (Google One) moved to Antigravity CLI on June 18, 2026.' It also states Gemini CLI is not optimized for Gemini 4+ and is not for model benchmarks, and directs free/Google AI Pro & Ultra accounts to Antigravity CLI.",
+      "source_url": "https://github.com/google-gemini/gemini-cli",
+      "category": "AI Coding",
+      "refused_date": "2026-12-27"
+    },
+    {
+      "vendor": "Gemini CLI",
       "change_type": "restriction",
       "reason": "states_no_narrowing",
       "detail": "a restriction was recorded by a summary that reports the free tier still standing and names no term that moved",
@@ -5544,15 +5568,15 @@
     },
     {
       "vendor": "GForge",
-      "change_type": "open_source_killed",
+      "change_type": "pricing_restructured",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-12 (dangling_reference) stated the same 3 figures, so the page showed these terms before the date this record gives",
-      "summary": "The stored description says the SaaS free plan offers the first five users free and is free for Open Source Projects. The current page no longer mentions any free-for-Open-Source-Projects benefit; the SaaS plan is now described as starting at $6/user/month with the first 5 users free, and the only free offering is a self-hosted Free edition limited to 5 active users.",
+      "detail": "the reading of this page refused on 2026-12-06 (repeats_a_refused_reading) stated the same 3 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored description says the SaaS free plan offers the first five users free and is free for Open Source Projects. The current pricing page no longer mentions a free SaaS plan or free Open Source Projects; the hosted (SaaS) plan is now paid starting at $6/user/month with the first 5 users free, and the only free offering is a self-hosted Free edition limited to 5 active users.",
       "previous_state": "Project Management and issue Tracking toolset for complex projects with self-premises and SaaS options. SaaS free plan offers the first five users free & free for Open Source Projects.",
-      "current_state": "SaaS is priced starting at $6/user/month with the first 5 users free, public and private projects, hosted by GForge. A separate Self-Hosted Free edition supports up to 5 active users with all features included, no time limits, no credit card required.",
+      "current_state": "Hosted by GForge, starting at $6/user/month, first 5 users free, public and private projects. A separate Self-Hosted Free edition supports up to 5 active users with all features included. No free Open Source Projects option is mentioned.",
       "source_url": "https://gforge.com",
       "category": "Project Management",
-      "refused_date": "2026-12-06"
+      "refused_date": "2026-12-27"
     },
     {
       "vendor": "GitBook",
@@ -7445,6 +7469,18 @@
     },
     {
       "vendor": "IP Geolocation API by ipwho.org",
+      "change_type": "pricing_restructured",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-12-06 (states_no_terms) claimed the same change, pricing_restructured, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored deal info says commercial use requires a paid plan at $2.50/mo, but the page now lists the paid entry tier as 'Launch — from $2.50/mo' with 5,000 requests/day for businesses and apps in production, and the free tier is described as 'Perfect for testing' with 2,000 requests/day. The free tier's positioning has shifted from 'free forever for side projects, learning and non-profits' to a testing-oriented plan, and the paid tier now explicitly covers production/business use at the same $2.50/mo starting price.",
+      "previous_state": "IP geolocation API. Free forever for side projects, learning and non-profits: 2,000 lookups/day, all features, 100 requests/second burst cap, no card, no support. Commercial use needs a paid plan: $2.50/mo clears you for business use. 16 global data centres.",
+      "current_state": "Free plan: 'Perfect for testing. No credit card required. 2,000 requests/day with every field included.' Launch plan: 'from $2.50/mo ... 5,000 requests/day for businesses and apps in production.' Startup: from $10/mo, 250,000 requests/day. Enterprise: from $69/mo, unlimited requests, 99.9% uptime SLA.",
+      "source_url": "https://ipwho.org/",
+      "category": "Dev Utilities",
+      "refused_date": "2026-12-27"
+    },
+    {
+      "vendor": "IP Geolocation API by ipwho.org",
       "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
       "detail": "the reading of this page refused on 2026-09-10 (same_transition_graded_differently) stated the same 2 figures, so the page showed these terms before the date this record gives",
@@ -8294,13 +8330,13 @@
       "vendor": "Liveblocks",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-22 (repeats_a_refused_claim) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "Free tier monthly active rooms dropped from unlimited to 500, and the free tier now lists 3M realtime data storage updates included; the stored description said unlimited monthly active rooms.",
+      "detail": "the reading of this vendor refused on 2026-12-06 (repeats_a_refused_reading) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "Free tier monthly active rooms dropped from unlimited to 500, and simultaneous connections per room is now 10.",
       "previous_state": "Real-time collaboration infrastructure — Free tier includes: Unlimited MAU, Unlimited monthly active rooms, 3,000 realtime collaboration minutes, 200 comments, 1 GB realtime data storage, 512 MB file storage, 3 dashboard seats, 10 projects.",
-      "current_state": "Free plan: Unlimited monthly active users, 500 monthly active rooms, 10 simultaneous connections per room, 3,000 realtime collaboration minutes included, 1 GB realtime data stored included, 3M realtime data storage updates included, 200 comments included, 512 MB file storage, 10 projects, 3 dashboard seats.",
+      "current_state": "Free plan includes: Unlimited monthly active users, 500 monthly active rooms, 10 simultaneous connections per room, 3,000 realtime collaboration minutes, 200 comments created, 1 GB realtime data stored, 512 MB file storage, 3 dashboard seats, 10 projects.",
       "source_url": "https://liveblocks.io/pricing",
       "category": "Team Collaboration",
-      "refused_date": "2026-11-12"
+      "refused_date": "2026-12-27"
     },
     {
       "vendor": "Liveblocks",
@@ -8543,6 +8579,18 @@
       "source_url": "https://logflare.app/",
       "category": "Logging",
       "refused_date": "2026-09-30"
+    },
+    {
+      "vendor": "logflare.app",
+      "change_type": "free_tier_removed",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-09-30 (removal_read_from_root) claimed the same change, free_tier_removed, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The pricing page no longer shows a free tier with 12,960,000 entries/month and 3-day retention. It now lists a metered plan with unlimited events, 30 days retention, and pricing of $15 per million (or $10 per million for BYOB), plus a Team plan at $520/month.",
+      "previous_state": "Free for up to 12,960,000 entries per app per month, 3 days retention",
+      "current_state": "The page shows a 'Logflare Metered' plan with Unlimited events, 30 days or BYOB retention, and pricing of $15 per million ($10 per million for BYOB), and a 'Sentry Team' plan with 50,000 exceptions, 10,000,000 transactions, 90 days retention, and $520 per month. No free tier with 12,960,000 entries/month and 3-day retention is listed.",
+      "source_url": "https://logflare.app/",
+      "category": "Logging",
+      "refused_date": "2026-12-27"
     },
     {
       "vendor": "logflare.app",
@@ -13852,13 +13900,13 @@
       "vendor": "StreamBackdrops",
       "change_type": "rebranded",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-12-03 (repeats_a_refused_claim) stated the same figure, so the page showed these terms before the date this record gives",
-      "summary": "The vendor name on the page is MeetBackdrops, not StreamBackdrops, and the free sample offer is still present but the page now also lists HD editions from $4.99, matching the stored description. The stored vendor name appears to be incorrect/rebranded.",
+      "detail": "the reading of this page refused on 2026-12-10 (repeats_a_refused_reading) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "The vendor appears to have rebranded from StreamBackdrops to MeetBackdrops, and the free sample offer is now stated as 'Free samples — no signup' with HD editions from $4.99, matching the stored description's pricing but under a new brand name.",
       "previous_state": "HD editions are available from $4.99. Free samples are available with no signup.",
       "current_state": "Free samples are available with no signup; HD editions are available from $4.99.",
       "source_url": "https://meetbackdrops.com/",
       "category": "Dev Utilities",
-      "refused_date": "2026-12-10"
+      "refused_date": "2026-12-27"
     },
     {
       "vendor": "Stripe Atlas",
@@ -13998,13 +14046,13 @@
       "vendor": "Supportivekoala",
       "change_type": "product_deprecated",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-12-03 (repeats_a_refused_reading) stated the same figure, so the page showed these terms before the date this record gives",
-      "summary": "The stored deal info says the domain now redirects to an unrelated online gambling site, and the current page is indeed a gambling site (QQemas), confirming the product is gone.",
+      "detail": "the reading of this page refused on 2026-12-17 (repeats_a_refused_reading) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal info says the Supportivekoala domain now redirects to buyingpropertysingapore.com, an online gambling site. The current page is a QQemas online gambling site, not Supportivekoala, and contains no free-tier or image-generation product information.",
       "previous_state": "There is no free tier: supportivekoala.com no longer serves the product. Checked 2026-09-01, the domain redirects to buyingpropertysingapore.com, which serves an online gambling site, so the expired domain has been taken over by an unrelated party. The former offer was template-based image autogeneration with 50 images per month on the free plan.",
-      "current_state": "The page is a QQemas online gambling site selling a Rp. 10.000 product, with no mention of Supportivekoala or any image autogeneration service.",
+      "current_state": "The page is for QQemas, an online gambling/QQ games site, offering a product priced at Rp. 10.000 with login/registration and no free tier or image autogeneration service mentioned.",
       "source_url": "https://supportivekoala.com/",
       "category": "Dev Utilities",
-      "refused_date": "2026-12-17"
+      "refused_date": "2026-12-27"
     },
     {
       "vendor": "SuprSend",

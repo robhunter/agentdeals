@@ -1424,6 +1424,31 @@
       "detected_by": "reverify-ai",
       "recorded_date": "2026-12-24",
       "restatement": []
+    },
+    {
+      "proposal_id": "2026-12-27/vercel-sandbox/limits_increased",
+      "proposed_on": "2026-12-27",
+      "vendor": "Vercel Sandbox",
+      "change_type": "limits_increased",
+      "date": "2026-12-27",
+      "date_source": "discovered",
+      "summary": "The Hobby plan's included Sandbox Data Transfer quota is now 20 GB/month. The page also lists new Drive Storage, Drive Reads, and Drive Writes quotas (15 GB lifetime, 30 GB/month, 30 GB/month) that. Additionally, the page states that once Hobby quotas are exceeded, sandbox creation is paused until 30 days have passed since first use.",
+      "tier": "Hobby",
+      "tier_direction": "widened",
+      "previous_state": "Isolated Linux microVMs for running untrusted or agent-generated code, metered by active CPU, memory, sandbox creations and data transfer. The Hobby plan includes each month at no cost: 5 hours of Active CPU, 420 GB-hours of provisioned memory, 5,000 sandbox creations and 20 GB of data transfer, plus 15 GB of snapshot storage for the life of the account. Hobby sandboxes run for at most 45 minutes, 10 at a time. Past the quota, sandbox creation pauses and nothing is charged. On Pro, Active CPU costs $0.128 an hour and memory $0.0212 per GB-hour.",
+      "current_state": "Hobby includes per month at no cost: 5 hours Sandbox Active CPU, 420 GB-hours Provisioned Memory, 5,000 Sandbox Creations, 20 GB Sandbox Data Transfer, 15 GB lifetime Snapshot Storage, 15 GB lifetime Drive Storage, 30 GB/month Drive Reads, and 30 GB/month Drive Writes. Max session duration is 45 minutes and concurrent sandboxes are 10. Once quotas are exceeded, sandbox creation is paused until 30 days have passed since first use.",
+      "impact": "low",
+      "source_url": "https://vercel.com/docs/sandbox/pricing",
+      "category": "Cloud Hosting",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-27",
+      "restatement": [
+        {
+          "url": "https://vercel.com/docs/sandbox/pricing",
+          "refused": "reading_answers_for_something_else"
+        }
+      ]
     }
   ],
   "dropped": [
