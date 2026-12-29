@@ -1746,6 +1746,18 @@
     {
       "vendor": "Bugsink",
       "change_type": "limits_increased",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-12-07 (repeats_a_refused_claim) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored free tier described 'up to 5,000 errors/month' for the hosted product, but the pricing page now shows a free evaluation tier of 15K monthly events (single user, 5K events retained), and self-hosted remains free with unlimited users. The hosted free tier's event limit increased from 5,000 to 15,000.",
+      "previous_state": "Error-tracking with Sentry-SDK compatability. Free for up to 5,000 errors/month, or unlimited use when self-hosted.",
+      "current_state": "Managed Self-Hosted 15K / Evaluation Free 15K monthly events Single user 5K events retained Chat/email alerts Start for Free; Self-hosted Free Unlimited users All Features Volume based on hardware",
+      "source_url": "https://www.bugsink.com/",
+      "category": "Error Tracking",
+      "refused_date": "2026-12-29"
+    },
+    {
+      "vendor": "Bugsink",
+      "change_type": "limits_increased",
       "reason": "unquantified_limit",
       "detail": "limits_increased claimed, but the current state names no quantity for anything the stored state measured (5,000 error)",
       "summary": "The stored free tier described 'Free for up to 5,000 errors/month, or unlimited use when self-hosted.' The page now shows a free 'Evaluation' plan with 15K monthly events, single user, and 5K events retained, while self-hosted is listed as Free with unlimited users and all features. The free hosted limit increased from 5,000 to 15,000 events/month, and self-hosting remains free.",
@@ -2980,13 +2992,13 @@
       "vendor": "CoinMarketCap",
       "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-13 (repeats_a_refused_reading) stated the same figure, so the page showed these terms before the date this record gives",
-      "summary": "The free tier is now called 'Basic' and offers 15K monthly call credits instead of the stored 10K, with 50 requests per minute and commercial use.",
+      "detail": "the reading of this page refused on 2026-12-07 (repeats_a_refused_reading) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "The free tier's monthly call credits increased from 10K to 15K, and the plan is now named 'Basic Plan' with 50 requests per minute, historical data, and commercial use.",
       "previous_state": "Provides cryptocurrency market data including the latest crypto and fiat currency exchange rates. The free tier offers 10K call credits/month.",
-      "current_state": "Basic Plan is free forever with 15K monthly call credits, 50 requests per minute, historical data, and commercial use.",
+      "current_state": "Basic Plan is free forever with 15K monthly call credits, 50 requests per minute, historical data, and commercial use, available by signing up for a free Developer Portal account.",
       "source_url": "https://coinmarketcap.com/api/",
       "category": "Payments",
-      "refused_date": "2026-12-07"
+      "refused_date": "2026-12-29"
     },
     {
       "vendor": "CoinMarketCap",
@@ -3993,13 +4005,13 @@
       "vendor": "DhiWise",
       "change_type": "rebranded",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-12-11 (page_does_not_name_vendor) claimed the same change, rebranded, against the same stored description",
-      "summary": "The pricing page is now for Rocket.new, a plain-text-to-app builder, and contains no mention of DhiWise or its Figma-to-Flutter/React conversion product. The stored vendor/product appears to have been rebranded or replaced.",
+      "detail": "the reading of this vendor refused on 2026-12-19 (repeats_a_refused_claim) claimed the same change, rebranded, against the same stored description",
+      "summary": "The pricing page is now for Rocket (Rocket.new), not DhiWise, and contains no information about DhiWise or its Figma-to-Flutter/React code generation free tier.",
       "previous_state": "Converts Figma designs into dynamic Flutter and React applications. Its code generation technology is designed to optimize workflows for building production-ready mobile and web experiences.",
-      "current_state": "The page describes Rocket.new, which builds production-ready apps and websites from plain text prompts, with no coding required. It mentions templates, backend setup, deployment, and an FAQ that asks 'Do you offer free plans?' but does not state any free tier terms or limits.",
+      "current_state": "The page describes Rocket, a tool that builds full apps from plain text with no coding required, offering production-ready apps and websites in minutes, with backend, integrations, templates, and deployment features; it mentions FAQs including 'Do you offer free plans?' but does not state any free tier terms or DhiWise-related features.",
       "source_url": "https://www.dhiwise.com/",
       "category": "IDE & Code Editors",
-      "refused_date": "2026-12-19"
+      "refused_date": "2026-12-29"
     },
     {
       "vendor": "Diawi",
@@ -6877,13 +6889,13 @@
       "vendor": "Hotjar",
       "change_type": "rebranded",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-13 (repeats_a_refused_claim) stated the same 3 figures, so the page showed these terms before the date this record gives",
-      "summary": "Hotjar has been rebranded/merged into Contentsquare; the free plan is now Contentsquare Free with 200k sessions/month, and it is no longer possible to create a new Hotjar account.",
+      "detail": "the reading of this page refused on 2026-12-07 (repeats_a_refused_reading) stated the same 3 figures, so the page showed these terms before the date this record gives",
+      "summary": "Hotjar has been rebranded/merged into Contentsquare; the free tier is now Contentsquare Free with 200k sessions/month, heatmaps, session replay, surveys, error monitoring, funnels, and 10+ integrations, plus a 15-day Growth trial. New Hotjar accounts can no longer be created.",
       "previous_state": "Website Analytics and Reports — The Contentsquare Free plan includes 200k sessions per month, heatmaps, session replay, surveys, error monitoring, funnels, and 10+ integrations. It also includes a 15-day trial of the Growth plan.",
-      "current_state": "Contentsquare Free includes 200k sessions per month, heatmaps, session replay, surveys, error monitoring, funnels, and 10+ integrations, plus a 15-day trial of the Growth plan; new users sign up on Contentsquare, not Hotjar.",
+      "current_state": "Contentsquare Free includes 200k sessions per month, heatmaps, session replay, surveys, error monitoring, funnels, and 10+ integrations, plus a 15-day trial of the Growth plan; no credit card required. It is no longer possible to create a new account on Hotjar.",
       "source_url": "https://hotjar.com",
       "category": "Analytics",
-      "refused_date": "2026-12-07"
+      "refused_date": "2026-12-29"
     },
     {
       "vendor": "Hotjar",
@@ -7349,13 +7361,13 @@
       "vendor": "Imitate Email",
       "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-10-23 (repeats_a_refused_reading) stated the same figure, so the page showed these terms before the date this record gives",
-      "summary": "The free tier's email allowance changed from 15 emails a day forever to 450 test emails a month, free forever.",
+      "detail": "the reading of this page refused on 2026-12-07 (repeats_a_refused_reading) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "The free tier's email allowance changed from 15 emails a day to 450 emails a month.",
       "previous_state": "Sandbox Email Server for testing email functionality across build/qa and ci/cd. Free accounts get 15 emails a day forever.",
       "current_state": "Free accounts get 450 test emails a month, free forever.",
       "source_url": "https://imitate.email",
       "category": "Email",
-      "refused_date": "2026-12-07"
+      "refused_date": "2026-12-29"
     },
     {
       "vendor": "incidenthub.cloud",
@@ -8233,13 +8245,13 @@
       "vendor": "Letta",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-13 (restates_stored_quantities) stated the same 3 figures, so the page showed these terms before the date this record gives",
-      "summary": "The Free plan no longer includes limited use of Letta Auto or a limited number of LLM requests on rotating free models; the page now says the Free plan has no included model usage and requires bringing your own API keys/external coding plan or purchasing credits. Pro now includes $20/month in credits and 50 MiB storage per memory repository, and Teams Pro is $20/seat/month.",
+      "detail": "the reading of this page refused on 2026-12-07 (repeats_a_refused_reading) stated the same 3 figures, so the page showed these terms before the date this record gives",
+      "summary": "The Free plan no longer includes limited use of Letta Auto or a limited number of LLM requests on rotating free models; the page now states the Free plan has no included model usage and requires bringing your own API keys/external coding plan or purchasing credits. Pro now includes $20/month in credits and 50 MiB storage per memory repository (previously 20 stateful agents only, no credits mentioned).",
       "previous_state": "Stateful AI agents that keep their memory across sessions. The Free plan is $0/month for the Letta app, CLI and web app: up to 3 stateful agents, 5 MiB of storage per memory repository, limited use of Letta Auto, a limited number of LLM requests on rotating free models, and your own model API keys or coding plans. Free is a Personal Plan; API-key access to the Letta API is sold as a Developer Plan, the API Plan at $20/month plus $0.10 per active agent a month and pay-as-you-go model usage. Pro is $20/month for up to 20 stateful agents. The Letta agent harness is open source (Apache 2.0) and runs on your own infrastructure with no Letta account.",
       "current_state": "Free is $0/month with up to 3 stateful agents, 5 MiB of storage per memory repository, bring your own API keys and external coding plans, and the ability to purchase credits for Letta-hosted models and cloud sandboxes. The Free plan has no included model usage.",
       "source_url": "https://docs.letta.com/pricing",
       "category": "AI / ML",
-      "refused_date": "2026-12-07"
+      "refused_date": "2026-12-29"
     },
     {
       "vendor": "Letta",
@@ -8317,13 +8329,13 @@
       "vendor": "linkok.com",
       "change_type": "pricing_restructured",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-23 (repeats_a_refused_reading) claimed the same change, pricing_restructured, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The stored deal info says paid tiers range from $4/month to $400/month, but the pricing page now shows monthly (non-annual) paid plans starting at $5/month and going up to $400/month, with annual billing offering lower effective monthly rates (e.g., $4/month billed annually). The free tier itself still exists as described.",
+      "detail": "the reading of this vendor refused on 2026-12-07 (repeats_a_refused_claim) claimed the same change, pricing_restructured, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored description says paid tiers range from $4/month to $400/month. The page now shows monthly-billing paid tiers starting at $5/month (weekly scans, 100 pages) and going up to $400/month (daily scans, 100,000 pages), with yearly billing offering $4/month for the entry weekly plan. The free tier still exists as described (free forever, up to 100 pages, monthly scans, email reports), but the paid pricing structure has shifted.",
       "previous_state": "Free forever for small sites (up to 100 pages) with monthly scans and email reports. Paid tiers available for weekly and daily scans, ranging from $4/month to $400/month depending on the number of pages scanned.",
-      "current_state": "Free forever for small sites (up to 100 pages) with monthly scans, email reports, unlimited links, public reports, and email support; no credit card required. Paid plans include Weekly scans at $5/month (or $4/month billed annually at $50) and Daily scans at $10/month (or $8/month billed annually at $100) for up to 100 pages, with higher tiers scaling up to $400/month for 100,000 pages.",
+      "current_state": "Free tier remains: monthly scans for a website with up to 100 pages, free, no credit card required, with report email notifications, link retries, unlimited links, public reports, and email support. Paid tiers on monthly billing start at $5/month for weekly scans (up to 100 pages) and go up to $400/month for daily scans (up to 100,000 pages). Yearly billing offers 2 months free, with weekly scans (up to 100 pages) at $4/month billed annually at $50, and daily scans (up to 100,000 pages) at $333/month billed annually at $4,000.",
       "source_url": "https://linkok.com",
       "category": "Monitoring",
-      "refused_date": "2026-12-07"
+      "refused_date": "2026-12-29"
     },
     {
       "vendor": "linkok.com",
@@ -11136,13 +11148,13 @@
       "vendor": "Pipedream",
       "change_type": "product_deprecated",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-24 (confirmed_unchanged) claimed the same change, product_deprecated, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The stored info describes Pipedream Workflows (Legacy Free) and its shutdown timeline, but the current pricing page no longer mentions Workflows at all — it only documents Pipedream Connect plans (Free, Startup, Business). The Free plan is now described as development-only with no production environment, and production requires the Startup plan at $99/month billed annually or $150/month billed monthly, with 100 users and 10,000 usage credits included.",
+      "detail": "the reading of this vendor refused on 2026-11-14 (repeats_a_refused_claim) claimed the same change, product_deprecated, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored deal info describes Pipedream Workflows (Legacy Free) shutting down, but the current pricing page no longer mentions Workflows at all. It now presents Connect plans: Free ($0, development only), Startup ($99/mo annual or $150/mo monthly, 100 users, 10,000 credits), and Business (custom). The legacy Workflows free tier and its shutdown dates are absent from the page.",
       "previous_state": "Pipedream Workflows stopped taking new signups and subscriptions on 2026-09-30 and shuts down on 2027-03-31; Workflows data is deleted by 2027-04-30. Workspaces that already exist keep running workflows until then, the free ones within a daily credit limit and limits on active workflows and connected accounts. Pipedream Connect, its API for adding integrations and MCP tools to apps and AI agents, is not affected: its Free plan is $0 with no credit card for development only, and production needs the Startup plan at $99 a month billed annually or $150 billed monthly, with 100 users and 10,000 usage credits included.",
-      "current_state": "The page documents only Pipedream Connect plans: Free ($0, no credit card, development only, every feature in development, 3,000+ connectors, 10,000+ prebuilt tools and triggers, unlimited team members, community support); Startup ($99/month billed annually or $150/month billed monthly, includes production environment, 100 users included then $2 per user, 10,000 usage credits included, email support); and Business (custom annual billing with volume pricing, enterprise security, SLAs, dedicated support, SSO, SCIM, HIPAA, dedicated static egress IPs). No Workflows product or Legacy Free tier is mentioned.",
+      "current_state": "The page lists Connect plans only: Free ($0, no credit card, development only, unlimited team members, community support), Startup ($99/month billed annually or $150/month billed monthly, includes production environment, 100 users then $2 per user, 10,000 usage credits then $0.012 each, email support), and Business (custom annual billing with volume pricing, SSO, SCIM, HIPAA, dedicated static egress IPs, SLAs, dedicated Slack support). No Workflows plan or shutdown dates are mentioned.",
       "source_url": "https://pipedream.com/pricing",
       "category": "Workflow Automation",
-      "refused_date": "2026-11-14"
+      "refused_date": "2026-12-29"
     },
     {
       "vendor": "Pixela",
@@ -12496,6 +12508,18 @@
       "source_url": "https://docs.roboflow.com/platform/billing-and-plans/plans",
       "category": "AI / ML",
       "refused_date": "2026-12-28"
+    },
+    {
+      "vendor": "Roboflow",
+      "change_type": "pricing_restructured",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-12-28 (confirmed_unchanged) claimed the same change, pricing_restructured, against the same stored description",
+      "summary": "The stored deal info describes a September 18, 2026 Core free tier with 10 monthly credits, private projects, and model weight download. The current page describes a separate 'Free Tier' that replaced the Public plan (10 credits/month, unlimited admin seats, model weights download, private projects allowed), while Core is now a paid plan that adds a monthly credit pack on top of the Free Tier. The page also states the data-use setting starts on for Workspaces created on or after December 11, 2026, and stays off for older Workspaces until an admin turns it on, which differs from the stored claim that Core's data licensing and model training setting is on by default.",
+      "previous_state": "Computer vision platform for labeling, training and deploying models. On September 18, 2026 Roboflow announced a free tier for its Core plan: 10 credits that refresh every month, private projects and models, and model weight download. More credits can be bought. Credits pay for storage, labeling, training and cloud deployment; running models on your own hardware with Roboflow Inference uses none. Core's data licensing and model training setting is on by default, including for private projects; a workspace can turn it off. Public plan workspaces are moving to the Core free tier.",
+      "current_state": "The Free Tier replaced the Public plan; it costs nothing, needs no credit card, and includes 10 credits a month, unlimited admin seats, and model weights download, and can have private projects. Core adds a monthly credit pack to the Free Tier, and the pack's credit total already includes the 10 free credits. On the Free Tier, Core, and earlier Basic and Starter plans, Workspace admins can switch 'Help Improve Computer Vision' on or off under Settings > Project Settings > Data use; the setting starts on for Workspaces created on or after December 11, 2026, and for older Workspaces it stays off until an admin turns it on.",
+      "source_url": "https://docs.roboflow.com/platform/billing-and-plans/plans",
+      "category": "AI / ML",
+      "refused_date": "2026-12-29"
     },
     {
       "vendor": "Roboflow",

@@ -1,28 +1,6 @@
 {
   "held": [
     {
-      "vendor": "Cognee",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "The current pricing page no longer shows a 'Free forever' plan with included tokens. The entry-level plan is now 'Enterprise' at $0/month with $10 free usage to start, then $0.10 per 1M tokens, and the paid tiers are Premium ($99/month) and Business ($499/month). The token overage price has dropped from $1.00 to $0.10 per 1M tokens, and the free plan's included-token model has been replaced by a $10 usage credit.",
-      "previous_state": "Open-source memory engine that turns documents and data into a knowledge graph agents can query. Cognee Cloud's Free plan is $0/month, labelled \"Free forever\", with no card required: 1 workspace, unlimited users and API calls, and 1M tokens included (Cognee's billing docs say 10M). Cognee does not say the tokens renew; when the balance runs out, uploads, graph processing and search are refused. Tokens beyond it cost $1.00 per 1M on every plan, and Standard adds workspaces at $5 a month each. The open-source engine (Apache 2.0) is free to self-host.",
-      "current_state": "The page shows an 'Enterprise' plan at $0/month with $10 free usage to start, then $0.10 per 1M tokens, unlimited users and API calls, Claude Code/Codex/MCP client support, Slack/Notion/Linear/Google/Microsoft integrations, and in-app support. Premium is $99/month and Business is $499/month, both with $10 free usage to start (Business gets $250 free usage every month) and then $0.10 per 1M tokens.",
-      "source_url": "https://www.cognee.ai/pricing",
-      "category": "AI / ML",
-      "first_read_date": "2026-12-28"
-    },
-    {
-      "vendor": "Coupler",
-      "change_type": "restriction",
-      "impact": "medium",
-      "summary": "The current pricing page confirms the Free plan still exists with 1 account, 1 destination, manual refresh, and 100 rows per run. The comparison table now lists Free plan data retention as 30 days after each run, and the FAQ states that on the Free plan scheduled refresh is off and data flows using more than 1 account, 1 source app, or 1 destination stop with an error.",
-      "previous_state": "Data integration tool that syncs between apps. It can create live dashboards and reports, transform and manipulate values, and collect and back up insights. The free plan is limited to one user, data connection, data source, and data destination, with 100 rows per run. Also requires manual data refresh.",
-      "current_state": "Free plan: 1 account, 1 destination, manual refresh, 100 rows per run, 30 days data retention after each run. After the 7-day trial, scheduled refresh is off, and data flows that use more than 1 account, 1 source app or 1 destination stop with an error until extras are removed or the plan is upgraded. If more than 1 user is in the account, it becomes view-only until users are removed or the plan is upgraded.",
-      "source_url": "https://www.coupler.io/pricing",
-      "category": "Notebooks & Data Science",
-      "first_read_date": "2026-12-28"
-    },
-    {
       "vendor": "GoFile.io",
       "change_type": "pricing_restructured",
       "impact": "medium",
@@ -34,15 +12,26 @@
       "first_read_date": "2026-12-15"
     },
     {
-      "vendor": "Jina AI",
-      "change_type": "restriction",
-      "impact": "medium",
-      "summary": "The free 10M-token tier is now labeled 'Non-commercial use only (CC-BY-NC)'.",
-      "previous_state": "Search, Reader, embeddings and reranker APIs. Each new API key comes with 10M free tokens, shared across these APIs; no page says they renew. Jina's FAQ states for the hosted API: \"No separate license needed. Commercial use is covered by the service terms: sign up and pay through this site or the cloud marketplace.\" CC BY-NC 4.0 covers self-hosting the model weights. The exception is jina-embeddings-v4, which is non-commercial only even through the API. Search (s.jina.ai) needs a key and costs at least 10,000 tokens a request, so the free tokens cover at most 1,000 searches. Search allows 100 requests a minute with a free key and the same with a paid key; only a premium key raises it, to 1,000. Reader (r.jina.ai), which converts a URL to LLM-friendly text, allows 500 requests a minute with a free or paid key, 5,000 with a premium key, and 20 without a key. Reader without a key is free and uses no tokens, so it keeps working after a key's free tokens run out. Paid tokens are prepaid: 1 billion for $50 ($0.05 per million), or 11 billion for $500 with a premium key. Jina AI has been part of Elastic since October 2025.",
-      "current_state": "The free tier is listed as 'Toy experiment — 10 million tokens — Free — Non-commercial use only (CC-BY-NC)'. The FAQ states the Reader models (ReaderLM-v2, jina-vlm) are licensed CC-BY-NC 4.0, not an open-source license, free to download and use non-commercially, and that commercial production use requires a commercial license, which Elastic has sold separately since August 10, 2026. Token purchases on the site cover the hosted APIs and do not license running model weights in your own infrastructure; Jina On-Prem is a commercial license sold by Elastic as its own SKU since August 10, 2026.",
-      "source_url": "https://jina.ai/reader/",
-      "category": "AI / ML",
-      "first_read_date": "2026-12-28"
+      "vendor": "Logo.dev",
+      "change_type": "pricing_restructured",
+      "impact": "low",
+      "summary": "Still matches. The paid plan pricing has changed: Startup is now $33/mo billed yearly (1M CDN requests, $15 API credits) and Pro is now $150/mo billed yearly (5M CDN requests, $150 API credits).",
+      "previous_state": "500K Logo CDN requests a month and $5 of API credits a month for the Brand API and the Logo.dev MCP. Logo images from img.logo.dev count as Logo CDN requests. One credit is 1 cent. A Brand API request costs 5 credits. No credit card is needed. The free plan allows 100 API requests per minute. Paid plans include Startup at $50 a month or $400 a year and Pro at $180 a month or $1,800 a year.",
+      "current_state": "Community is free with 500K Logo CDN requests and $5 API credits per month, no credit card required, attribution required for commercial projects, 100 API requests per minute. Startup is $33/mo billed yearly with 1M Logo CDN requests and $15 API credits. Pro is $150/mo billed yearly with 5M Logo CDN requests and $150 API credits.",
+      "source_url": "https://www.logo.dev/pricing",
+      "category": "Design",
+      "first_read_date": "2026-12-29"
+    },
+    {
+      "vendor": "robusta.dev",
+      "change_type": "pricing_restructured",
+      "impact": "high",
+      "summary": "The pricing page no longer describes a free tier with up to 20 Kubernetes nodes or the listed alerting/integration features. It now presents Robusta as an AI SRE with per-incident pricing and no free-tier node limit mentioned.",
+      "previous_state": "Powerful Kubernetes monitoring based on Prometheus. Bring your own Prometheus or install the all-in-one bundle. The free tier includes up to 20 Kubernetes nodes. Alerts via Slack, Microsoft Teams, Discord, and more. Integrations with PagerDuty, OpsGenie, VictorOps, DataDog, and many other tools.",
+      "current_state": "The page describes Robusta as an AI SRE that groups duplicate alerts and investigates unique incidents, with pricing based on $2.50 per investigation and examples of annual costs. It mentions self-hosting as optional and lists many integrations, but does not state a free tier or any node limit.",
+      "source_url": "https://home.robusta.dev/",
+      "category": "Monitoring",
+      "first_read_date": "2026-12-29"
     },
     {
       "vendor": "Screen Sharing via Browser",
@@ -56,150 +45,18 @@
       "first_read_date": "2026-12-28"
     },
     {
-      "vendor": "Valyu",
-      "change_type": "restriction",
-      "impact": "medium",
-      "summary": "The free tier's monthly credit amounts and card requirement are unchanged, but the page adds a one-time first-month allowance and a new restriction: free monthly credits now cover only web search, arXiv and PubMed, with other sources requiring a plan. It also states Monitor will require a paid subscription from 1 January 2027.",
-      "previous_state": "Search and research API for AI agents: one credit balance covers Search, Contents and DeepResearch. Accounts without a plan get free credits every month, which reset and do not roll over: 2,000 with a work email, no card needed; 1,000 with a personal or university email, which needs a card on the account from the second month (adding one charges nothing; one card unlocks free credits for one account, and prepaid cards don't count). Free monthly credits cover web search, arXiv and PubMed; other sources need a plan. A web search returning ten results uses 1 credit. Then pay as you go: $10 buys 1,600 credits, which last 12 months; Ridiculously Cheap is $29 a month for 5,000 credits. There are no overage charges: a request the balance cannot cover gets HTTP 402.",
-      "current_state": "Accounts without a plan get free credits every month: 2,000 with a work (company) email, no card needed; 1,000 with a personal or university email, nothing for the first month, then a card is required to keep them coming (adding a card doesn't charge it; one card unlocks free credits for one account, and prepaid cards don't count). Free credits reset each month and unused free credits don't roll over. In the first month, the first 1,000 free credits with a work email (500 with a personal email) work on every source on the standard plans; after that, free monthly credits cover the pay-as-you-go sources: web search, arXiv and PubMed, and a plan unlocks the rest. Monitor is available on every plan, including free and pay-as-you-go, until 1 January 2027; from that date it needs a subscription plan (Ridiculously Cheap, Comfortably Pro or Serious Business), and an organisation without one receives 403 subscription_required and its active monitors pause.",
-      "source_url": "https://docs.valyu.ai/pricing",
-      "category": "AI / ML",
-      "first_read_date": "2026-12-28"
+      "vendor": "ScrumFast",
+      "change_type": "pricing_model_change",
+      "impact": "high",
+      "summary": "The pricing page now states a paid price of $4 per person per month, contradicting previously 'No paid options.'.",
+      "previous_state": "Up to 15 Users Free. No paid options.",
+      "current_state": "Up to 15 Users Free, but the page also states 'At only $4 per person per month - no ifs and or buts' and shows a 'Price (per person / per month)' comparison row, indicating a paid option exists.",
+      "source_url": "https://www.scrumfast.com",
+      "category": "Project Management",
+      "first_read_date": "2026-12-29"
     }
   ],
   "resolved": [
-    {
-      "vendor": "Aionda Mail",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "The Plus tier pricing has changed from €1.99/month to €18.49/year. The Plus tier also now includes 5 GB of encrypted drive space. The free tier still includes up to 25 disposable addresses, encrypted mailbox, calendar & contacts.",
-      "previous_state": "Free tier includes up to 25 disposable addresses, encrypted mailbox, calendar & contacts. Plus tier is €1.99/month for up to 10,000 disposable addresses, unlimited forwarding, custom domains, calendar invitations, and 1 GB encrypted drive. Enterprise tier starts at €1.49/employee/month.",
-      "source_url": "https://mail.aionda.com/",
-      "first_read_date": "2026-09-28",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-30 read it as pricing_restructured too",
-      "resolved_date": "2026-09-30"
-    },
-    {
-      "vendor": "DNSExit",
-      "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "The free tier for email now offers unlimited email addresses.",
-      "previous_state": "Up to 2 Email addresses under your domain for free with 100MB of storage space. IMAP, POP3, SMTP, SPF/DKIM support.",
-      "source_url": "https://dnsexit.com/",
-      "first_read_date": "2026-09-28",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-09-30 read a change the gate refused as states_no_terms",
-      "resolved_date": "2026-09-30"
-    },
-    {
-      "vendor": "EmailOctopus",
-      "change_type": "free_tier_removed",
-      "impact": "high",
-      "summary": "The page focuses on paid plans starting at $480/year for 100,000 subscribers. Multiple customer testimonials mention using the free service.",
-      "previous_state": "Up to 2,500 subscribers and 10,000 emails per month free",
-      "source_url": "https://emailoctopus.com",
-      "first_read_date": "2026-09-28",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-09-30 read a change the gate refused as unquantified_limit",
-      "resolved_date": "2026-09-30"
-    },
-    {
-      "vendor": "ImgBB",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "A free tier still exists, ImgBB now prominently advertises paid 'Pro' plans with features like unlimited space and larger file sizes (64MB vs 32MB). The free tier is still available.",
-      "previous_state": "ImgBB is an unlimited image hosting servce. Drag and drop your image anywhere on the screen. 32 MB / image limit. Receive Direct image links, BBCode and HTML thumbnails after uploading image. Login to see the upload history.",
-      "source_url": "https://imgbb.com/",
-      "first_read_date": "2026-09-28",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-09-30 read it as new_tier",
-      "resolved_date": "2026-09-30"
-    },
-    {
-      "vendor": "linkok.com",
-      "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "The free tier now offers weekly and daily scans at $4/month and $8/month respectively, billed annually at $50 and $100.",
-      "previous_state": "Free forever for small sites (up to 100 pages) with monthly scans and email reports. Paid tiers available for weekly and daily scans, ranging from $4/month to $400/month depending on the number of pages scanned.",
-      "source_url": "https://linkok.com",
-      "first_read_date": "2026-09-28",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-30 read it as pricing_restructured too",
-      "resolved_date": "2026-09-30"
-    },
-    {
-      "vendor": "MDBootstrap",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "A free offering exists, the description is significantly broader. The free tier is now more focused on components and less on a complete UI kit with templates. MDB GO, a free hosting and deployment tool, is also offered.",
-      "previous_state": "Free for personal & commercial use Bootstrap, Angular, React, and Vue UI Kits with over 700 components, stunning templates, 1-min installation, extensive tutorials & colossal community.",
-      "source_url": "https://mdbootstrap.com/",
-      "first_read_date": "2026-09-28",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-09-30 read a change the gate refused as states_no_difference",
-      "resolved_date": "2026-09-30"
-    },
-    {
-      "vendor": "serveravatar.com",
-      "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "The 'Lite' plan is still offered as a free plan.",
-      "previous_state": "Manage and monitor PHP-based web servers with automated configurations — ServerAvatar Lite is a free cloud server management platform designed to help developers and businesses deploy, manage, and scale unlimited websites and applications with ease.",
-      "source_url": "https://serveravatar.com",
-      "first_read_date": "2026-09-28",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-09-30 read a change the gate refused as confirmed_unchanged",
-      "resolved_date": "2026-09-30"
-    },
-    {
-      "vendor": "xcloud.host",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "The free tier now offers 1 server and 10 sites. Is associated with 'Self-Managed Hosting' rather than being a standalone 'Free' tier.",
-      "previous_state": "Server management and deployment platform with a user-friendly interface — Free: 1 server and 10 sites included",
-      "source_url": "https://xcloud.host",
-      "first_read_date": "2026-09-28",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-09-30 read a change the gate refused as confirmed_unchanged",
-      "resolved_date": "2026-09-30"
-    },
-    {
-      "vendor": "Mockerito",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "The 'Developer' plan is now $15/month instead of $10/month.",
-      "previous_state": "There is a free 7-day trial, then $10/month for the 'Developer' plan which includes 50,000 API calls/month and 20 projects. A free tier with 200+ endpoints across 9 domains is also available with no signup required. API key authentication is used.",
-      "source_url": "https://mockerito.com/",
-      "first_read_date": "2026-09-26",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-30 read it as pricing_restructured too",
-      "resolved_date": "2026-09-30"
-    },
-    {
-      "vendor": "ScraperAPI",
-      "change_type": "free_tier_removed",
-      "impact": "high",
-      "summary": "The free tier is now a 7-day trial with 5,000 API credits instead of a permanent free tier with 1,000 API credits.",
-      "previous_state": "Web scraping API with proxy rotation and CAPTCHA handling. Free plan: 1,000 API credits/month, 5 concurrent connections. No credit card required",
-      "source_url": "https://www.scraperapi.com/pricing/",
-      "first_read_date": "2026-09-26",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-09-30 read it as free_tier_removed too",
-      "resolved_date": "2026-09-30"
-    },
-    {
-      "vendor": "Amazon Kiro (AWS Startups)",
-      "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "The AWS Startups program now offers up to $200,000 in AWS Activate Credits, a change from $480/year of Kiro Pro+.",
-      "previous_state": "Up to 1 year of free Kiro Pro+ (worth $480/year) through AWS Startups program. Three tiers: Starter (up to 2 users), Growth (up to 50 users), Scale (up to 100 users). Eligible: early-stage to Series B companies. Application via AWS Startups portal.",
-      "source_url": "https://aws.amazon.com/startups/",
-      "first_read_date": "2026-09-30",
-      "outcome": "baseline_moved",
-      "detail": "the terms it was read against are no longer the terms we publish",
-      "resolved_date": "2026-09-30"
-    },
     {
       "vendor": "Bench",
       "change_type": "pricing_restructured",
@@ -3709,6 +3566,54 @@
       "outcome": "contradicted",
       "detail": "a reading on 2026-12-28 read a change the gate refused as confirmed_unchanged",
       "resolved_date": "2026-12-28"
+    },
+    {
+      "vendor": "Cognee",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The current pricing page no longer shows a 'Free forever' plan with included tokens. The entry-level plan is now 'Enterprise' at $0/month with $10 free usage to start, then $0.10 per 1M tokens, and the paid tiers are Premium ($99/month) and Business ($499/month). The token overage price has dropped from $1.00 to $0.10 per 1M tokens, and the free plan's included-token model has been replaced by a $10 usage credit.",
+      "previous_state": "Open-source memory engine that turns documents and data into a knowledge graph agents can query. Cognee Cloud's Free plan is $0/month, labelled \"Free forever\", with no card required: 1 workspace, unlimited users and API calls, and 1M tokens included (Cognee's billing docs say 10M). Cognee does not say the tokens renew; when the balance runs out, uploads, graph processing and search are refused. Tokens beyond it cost $1.00 per 1M on every plan, and Standard adds workspaces at $5 a month each. The open-source engine (Apache 2.0) is free to self-host.",
+      "source_url": "https://www.cognee.ai/pricing",
+      "first_read_date": "2026-12-28",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-29 read it as pricing_restructured too",
+      "resolved_date": "2026-12-29"
+    },
+    {
+      "vendor": "Coupler",
+      "change_type": "restriction",
+      "impact": "medium",
+      "summary": "The current pricing page confirms the Free plan still exists with 1 account, 1 destination, manual refresh, and 100 rows per run. The comparison table now lists Free plan data retention as 30 days after each run, and the FAQ states that on the Free plan scheduled refresh is off and data flows using more than 1 account, 1 source app, or 1 destination stop with an error.",
+      "previous_state": "Data integration tool that syncs between apps. It can create live dashboards and reports, transform and manipulate values, and collect and back up insights. The free plan is limited to one user, data connection, data source, and data destination, with 100 rows per run. Also requires manual data refresh.",
+      "source_url": "https://www.coupler.io/pricing",
+      "first_read_date": "2026-12-28",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-29 read it as limits_reduced",
+      "resolved_date": "2026-12-29"
+    },
+    {
+      "vendor": "Jina AI",
+      "change_type": "restriction",
+      "impact": "medium",
+      "summary": "The free 10M-token tier is now labeled 'Non-commercial use only (CC-BY-NC)'.",
+      "previous_state": "Search, Reader, embeddings and reranker APIs. Each new API key comes with 10M free tokens, shared across these APIs; no page says they renew. Jina's FAQ states for the hosted API: \"No separate license needed. Commercial use is covered by the service terms: sign up and pay through this site or the cloud marketplace.\" CC BY-NC 4.0 covers self-hosting the model weights. The exception is jina-embeddings-v4, which is non-commercial only even through the API. Search (s.jina.ai) needs a key and costs at least 10,000 tokens a request, so the free tokens cover at most 1,000 searches. Search allows 100 requests a minute with a free key and the same with a paid key; only a premium key raises it, to 1,000. Reader (r.jina.ai), which converts a URL to LLM-friendly text, allows 500 requests a minute with a free or paid key, 5,000 with a premium key, and 20 without a key. Reader without a key is free and uses no tokens, so it keeps working after a key's free tokens run out. Paid tokens are prepaid: 1 billion for $50 ($0.05 per million), or 11 billion for $500 with a premium key. Jina AI has been part of Elastic since October 2025.",
+      "source_url": "https://jina.ai/reader/",
+      "first_read_date": "2026-12-28",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-29 read the page as unchanged",
+      "resolved_date": "2026-12-29"
+    },
+    {
+      "vendor": "Valyu",
+      "change_type": "restriction",
+      "impact": "medium",
+      "summary": "The free tier's monthly credit amounts and card requirement are unchanged, but the page adds a one-time first-month allowance and a new restriction: free monthly credits now cover only web search, arXiv and PubMed, with other sources requiring a plan. It also states Monitor will require a paid subscription from 1 January 2027.",
+      "previous_state": "Search and research API for AI agents: one credit balance covers Search, Contents and DeepResearch. Accounts without a plan get free credits every month, which reset and do not roll over: 2,000 with a work email, no card needed; 1,000 with a personal or university email, which needs a card on the account from the second month (adding one charges nothing; one card unlocks free credits for one account, and prepaid cards don't count). Free monthly credits cover web search, arXiv and PubMed; other sources need a plan. A web search returning ten results uses 1 credit. Then pay as you go: $10 buys 1,600 credits, which last 12 months; Ridiculously Cheap is $29 a month for 5,000 credits. There are no overage charges: a request the balance cannot cover gets HTTP 402.",
+      "source_url": "https://docs.valyu.ai/pricing",
+      "first_read_date": "2026-12-28",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-29 read it as restriction too",
+      "resolved_date": "2026-12-29"
     }
   ]
 }

@@ -1519,6 +1519,61 @@
           "refused": "tier_is_not_one_we_record_as_free"
         }
       ]
+    },
+    {
+      "proposal_id": "2026-12-29/cognee/pricing_restructured",
+      "proposed_on": "2026-12-29",
+      "vendor": "Cognee",
+      "change_type": "pricing_restructured",
+      "date": "2026-12-29",
+      "date_source": "discovered",
+      "summary": "The stored free plan terms no longer match the pricing page: the page now shows a $0/month Enterprise Standard plan with $10 free usage to start, then $0.10 per 1M tokens, rather than the described 'Free forever' plan with 1M (or 10M) included tokens and $1.00 per 1M overage.",
+      "tier": "Enterprise Standard",
+      "tier_direction": "narrowed",
+      "previous_state": "Open-source memory engine that turns documents and data into a knowledge graph agents can query. Cognee Cloud's Free plan is $0/month, labelled \"Free forever\", with no card required: 1 workspace, unlimited users and API calls, and 1M tokens included (Cognee's billing docs say 10M). Cognee does not say the tokens renew; when the balance runs out, uploads, graph processing and search are refused. Tokens beyond it cost $1.00 per 1M on every plan, and Standard adds workspaces at $5 a month each. The open-source engine (Apache 2.0) is free to self-host.",
+      "current_state": "Enterprise Standard is $0/month with $10 free usage to start, then $0.10 per 1M tokens; it includes unlimited users and API calls, Claude Code, Codex and any MCP client, Slack, Notion, Linear, Google and Microsoft, and in-app support.",
+      "impact": "medium",
+      "source_url": "https://www.cognee.ai/pricing",
+      "category": "AI / ML",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-29",
+      "restatement": [
+        {
+          "url": "https://www.cognee.ai/pricing",
+          "refused": "tier_is_not_one_we_record_as_free"
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-29/valyu/restriction",
+      "proposed_on": "2026-12-29",
+      "vendor": "Valyu",
+      "change_type": "restriction",
+      "date": "2027-01-01",
+      "date_source": "vendor_page",
+      "summary": "The free tier's monthly credit amounts and card requirement are unchanged, but the page now states that free monthly credits only cover web search, arXiv and PubMed, and adds a one-time first-month allowance (1,000 credits with a work email, 500 with a personal email) usable on all standard-plan sources. It also introduces a Monitor restriction: Monitor is free-plan-eligible only until 1 January 2027, after which a subscription plan is required.",
+      "tier": "Free",
+      "tier_direction": "unchanged",
+      "previous_state": "Search and research API for AI agents: one credit balance covers Search, Contents and DeepResearch. Accounts without a plan get free credits every month, which reset and do not roll over: 2,000 with a work email, no card needed; 1,000 with a personal or university email, which needs a card on the account from the second month (adding one charges nothing; one card unlocks free credits for one account, and prepaid cards don't count). Free monthly credits cover web search, arXiv and PubMed; other sources need a plan. A web search returning ten results uses 1 credit. Then pay as you go: $10 buys 1,600 credits, which last 12 months; Ridiculously Cheap is $29 a month for 5,000 credits. There are no overage charges: a request the balance cannot cover gets HTTP 402.",
+      "current_state": "Accounts without a plan get free credits every month: 2,000 with a work (company) email, arriving at sign-up with no card; 1,000 with a personal or university email, free for the first month, then a card must be added to keep them coming (adding a card doesn't charge it; one card unlocks free credits for one account; prepaid cards don't count). Free credits reset monthly and don't roll over. In the first month, the first 1,000 free credits with a work email (500 with a personal email) work on every source on the standard plans; after that, free monthly credits cover the pay-as-you-go sources: web search, arXiv and PubMed, with a plan unlocking the rest. Monitor is available on every plan, including free and pay-as-you-go, until 1 January 2027; from that date it needs a subscription plan (Ridiculously Cheap, Comfortably Pro or Serious Business), and an organisation without one receives 403 subscription_required and its active monitors pause.",
+      "impact": "medium",
+      "source_url": "https://docs.valyu.ai/pricing",
+      "category": "AI / ML",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-29",
+      "restatement": [
+        {
+          "url": "https://docs.valyu.ai/pricing",
+          "refused": "reading_drops_a_figure_our_source_check_found",
+          "figures": [
+            "$10",
+            "$29",
+            "5,000 credits / month"
+          ]
+        }
+      ]
     }
   ],
   "dropped": [
