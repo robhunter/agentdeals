@@ -1574,6 +1574,184 @@
           ]
         }
       ]
+    },
+    {
+      "proposal_id": "2026-12-30/postman/record_corrected",
+      "proposed_on": "2026-12-30",
+      "vendor": "Postman",
+      "change_type": "record_corrected",
+      "date": "2026-12-30",
+      "date_source": "discovered",
+      "summary": "The page also now states that Free accounts receive 50 PCU one time for agent usage, and that AI credits are monthly with pay-as-you-go overages available on paid plans only.",
+      "tier": "Free",
+      "tier_direction": "unchanged",
+      "previous_state": "Free plan for one user: the API client and core tools, specs and mock servers, native Git, unlimited manual Flows, automated API testing with the Collection Runner (without data files), unlimited local performance testing and 1,000 API monitoring requests a month. Postman's Free plan card lists 100 AI credits; the plan comparison table on the same page lists 50 a month. Credits renew monthly without rolling over. Cloud performance testing is on paid plans only, at $0.04 per virtual-user hour. Team collaboration needs the Team plan ($19 per user a month, billed annually).",
+      "current_state": "Free is $0 per month for individuals, with 100 AI credits / month listed in both the plan card and the comparison table; it includes the API client and core tools, specs and mock servers, native Git, Collection Runner and Performance Testing runs, unlimited manual Flows, 1,000 production API monitoring requests per team per month, 25 Automation Flows credits / month, 1 user, up to 5 integrations, and 10,000 calls to the Postman API monthly. Cloud performance testing is $0.04 / VuH. A free account also gets 50 PCU one time for agent usage, on top of the Free plan's allowances.",
+      "impact": "low",
+      "source_url": "https://www.postman.com/pricing/",
+      "category": "Testing",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-30",
+      "restatement": [
+        {
+          "url": "https://www.postman.com/pricing/",
+          "refused": "reading_drops_a_figure_our_source_check_found",
+          "figures": [
+            "$19"
+          ]
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-30/loops/limits_increased",
+      "proposed_on": "2026-12-30",
+      "vendor": "Loops",
+      "change_type": "limits_increased",
+      "date": "2026-12-30",
+      "date_source": "discovered",
+      "summary": "The page now says the free plan stores unlimited contacts and includes 4,000 total marketing and transactional sends per rolling 30 days to your first 1,000 contacts.",
+      "tier": "Free",
+      "tier_direction": "widened",
+      "previous_state": "1,000 contacts, 4,000 emails per 30 days (marketing + transactional). All features included. Transactional-only recipients don't count toward contact limit",
+      "current_state": "Free plan: $0, up to 10 emails per second, unlimited stored contacts, up to 1,000 subscribed contacts, 4,000 total marketing and transactional sends per rolling 30 days to your first 1,000 contacts, transactional sends included, Powered by Loops branding.",
+      "impact": "low",
+      "source_url": "https://loops.so/pricing",
+      "category": "Email",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-30",
+      "restatement": [
+        {
+          "url": "https://loops.so/pricing",
+          "description": "Free plan: $0, up to 10 emails per second, unlimited stored contacts, up to 1,000 subscribed contacts, 4,000 total marketing and transactional sends per rolling 30 days to your first 1,000 contacts, transactional sends included, Powered by Loops branding."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-30/simplescraper/limits_increased",
+      "proposed_on": "2026-12-30",
+      "vendor": "Simplescraper",
+      "change_type": "limits_increased",
+      "date": "2026-12-30",
+      "date_source": "discovered",
+      "summary": "The stored free tier description says the free plan includes 100 cloud scrape credits, but the pricing page now states browser runs of up to 5 pages are free and users start with 150 free credits for longer runs and cloud scraping.",
+      "tier": "Free",
+      "tier_direction": "widened",
+      "previous_state": "Trigger your webhook after each operation. The free plan includes 100 cloud scrape credits.",
+      "current_state": "Browser runs of up to 5 pages are free. Start with 150 credits for longer runs and cloud scraping.",
+      "impact": "low",
+      "source_url": "https://simplescraper.io",
+      "category": "Web Scraping",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-30",
+      "restatement": [
+        {
+          "url": "https://simplescraper.io",
+          "description": "Trigger your webhook after each operation — Browser runs of up to 5 pages are free. Start with 150 credits for longer runs and cloud scraping."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-30/mantledb/limits_increased",
+      "proposed_on": "2026-12-30",
+      "vendor": "MantleDB",
+      "change_type": "limits_increased",
+      "date": "2026-12-30",
+      "date_source": "discovered",
+      "summary": "Previously info describes a 72h inactivity scavenger policy for the free tier. The free tier limits also differ: the page specifies up to 100 entries, 64 KB each, 1 MB total, and a 10,000 requests/24h rate limit. Previously 1 bucket with a 1MB limit.",
+      "tier": "Unclaimed",
+      "tier_direction": "widened",
+      "previous_state": "Anonymous JSON storage for scripts and tiny apps. No signup required; uses Master AID for updates and Read-Only RID for public fetching. Free tier includes 1 bucket (1MB limit) with a 72h inactivity scavenger policy.",
+      "current_state": "Unclaimed namespaces: anyone can read and write, no key needed; up to 100 entries, 64 KB each, 1 MB in total; rate-limited above 10,000 requests/24h; kept indefinitely — no inactivity purge. Claimed namespaces have the same limits but require X-Mantle-Key for writes and reads are private unless marked public_read. Claimed + Credits adds unlimited entries and storage, 1 MB per entry, full namespace export, TTL entries, version history, webhooks, and no rate limit.",
+      "impact": "medium",
+      "source_url": "https://mantledb.sh",
+      "category": "Storage",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-30",
+      "restatement": [
+        {
+          "url": "https://mantledb.sh",
+          "refused": "reading_answers_for_something_else"
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-30/logo-dev/pricing_restructured",
+      "proposed_on": "2026-12-30",
+      "vendor": "Logo.dev",
+      "change_type": "pricing_restructured",
+      "date": "2026-12-30",
+      "date_source": "discovered",
+      "summary": "The free Community plan still exists with 500K Logo CDN requests and $5 API credits. The page now states a hard Logo CDN request limit, attribution required for commercial projects, and a 500 requests/minute per-account (100 per IP) CDN rate limit.",
+      "tier": "Community",
+      "tier_direction": "narrowed",
+      "previous_state": "500K Logo CDN requests a month and $5 of API credits a month for the Brand API and the Logo.dev MCP. Logo images from img.logo.dev count as Logo CDN requests. One credit is 1 cent. A Brand API request costs 5 credits. No credit card is needed. The free plan allows 100 API requests per minute. Paid plans include Startup at $50 a month or $400 a year and Pro at $180 a month or $1,800 a year.",
+      "current_state": "Community is free with no credit card, 500K Logo CDN requests per month, $5 API credits, a hard Logo CDN request limit, attribution required, community support, 500 Logo CDN requests per minute per account (100 per IP), 100 API requests per minute, 500 search requests per minute, 5 concurrent API requests, and no webhooks. Startup is $33/mo billed yearly with 1M CDN requests and $15 API credits; Pro is $150/mo billed yearly with 5M CDN requests and $150 API credits.",
+      "impact": "low",
+      "source_url": "https://www.logo.dev/pricing",
+      "category": "Design",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-30",
+      "restatement": [
+        {
+          "url": "https://www.logo.dev/pricing",
+          "description": "Community is free with no credit card, 500K Logo CDN requests per month, $5 API credits, a hard Logo CDN request limit, attribution required, community support, 500 Logo CDN requests per minute per account (100 per IP), 100 API requests per minute, 500 search requests per minute, 5 concurrent API requests, and no webhooks. Startup is $33/mo billed yearly with 1M CDN requests and $15 API credits; Pro is $150/mo billed yearly with 5M CDN requests and $150 API credits."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-30/screen-sharing-via-browser/product_deprecated",
+      "proposed_on": "2026-12-30",
+      "vendor": "Screen Sharing via Browser",
+      "change_type": "product_deprecated",
+      "date": "2026-12-30",
+      "date_source": "discovered",
+      "summary": "The domain screensharing.net has expired and the site is now a Namecheap domain-expiration notice, so the free browser screen sharing tool is no longer available.",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "Free screen sharing tool, share your screen with collabrators right from your browser, no download or registration needed. For free.",
+      "current_state": "screensharing.net is registered at Namecheap and its domain registration has expired; the page only offers renewal instructions and domain auction listings.",
+      "impact": "high",
+      "source_url": "https://screensharing.net",
+      "category": "Team Collaboration",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-30",
+      "restatement": [
+        {
+          "url": "https://screensharing.net",
+          "refused": "reading_describes_the_page_not_the_terms"
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-30/scrumfast/pricing_model_change",
+      "proposed_on": "2026-12-30",
+      "vendor": "ScrumFast",
+      "change_type": "pricing_model_change",
+      "date": "2026-12-30",
+      "date_source": "discovered",
+      "summary": "The pricing page now states a paid price of $4 per person per month, contradicting previously there are no paid options.",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "Up to 15 Users Free. No paid options.",
+      "current_state": "Up to 15 Users Free. No paid options. Price (per person / per month) $12 to $25 + Add-ons. At only $4 per person per month - no ifs and or buts.",
+      "impact": "high",
+      "source_url": "https://www.scrumfast.com",
+      "category": "Project Management",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-30",
+      "restatement": [
+        {
+          "url": "https://www.scrumfast.com",
+          "description": "Up to 15 Users Free. No paid options. Price (per person / per month) $12 to $25 + Add-ons. At only $4 per person per month - no ifs and or buts."
+        }
+      ]
     }
   ],
   "dropped": [

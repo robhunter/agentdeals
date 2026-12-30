@@ -1,6 +1,17 @@
 {
   "held": [
     {
+      "vendor": "Cerebras",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "The Free Trial tier still exists with the same $5/30-day credit terms. The model lineup and rate limits have changed: the page now lists inkling-2-small as a Free Trial model, and gpt-oss-120b's Free Trial limits differ from previously (stored: 5 RPM and 1M tokens/day. Page: 5 RPM, 30K uncached TPM, 90K total TPM, 1M TPH, 1M TPD). Previously's claim that the public API serves only gpt-oss-120b and qwen-3.8-27b is also outdated, since inkling-2-small.",
+      "previous_state": "Ultra-fast LLM inference API — no permanent free tier. New accounts get $5 in free credits after adding a verified payment method, expiring 30 days after they are granted. On the $5 Free Trial, gpt-oss-120b allows 5 requests a minute and 1M tokens/day. qwen-3.8-27b allows 300 requests a minute and 150K uncached tokens a minute with no hourly or daily cap, the same as Pay as You Go. Pay as you go after: GPT OSS 120B $0.35/$0.75 per M tokens, Qwen 3.8 27B $0.99/$1.49 per M tokens. Cerebras's public API now serves only gpt-oss-120b and qwen-3.8-27b, and a request to a model ID it has deprecated fails with 404 model not found. Model IDs Cerebras deprecated in 2026: zai-glm-4.6 on 2026-01-20; llama-3.3-70b on 2026-02-16, replaced by gpt-oss-120b; qwen-3-32b on 2026-02-16, replaced by gpt-oss-120b; llama3.1-8b on 2026-05-27, replaced by gpt-oss-120b; qwen-3-235b-a22b-instruct-2507 on 2026-05-27, replaced by gpt-oss-120b; zai-glm-4.7 on 2026-08-17, with no replacement named; gemma-4-31b on 2026-09-03, replaced by qwen-3.8-27b (Gemma 4 31B stays available on Dedicated Inference). Multi-thousand tokens/sec inference speed.",
+      "current_state": "Free Trial: $5 in free credits after adding a verified payment method, expiring 30 days after granted, usable across all public models. Free Trial rate limits: inkling-2-small 15 RPM, 30K uncached TPM, 150K total TPM, 1M TPH, 1M TPD; gpt-oss-120b 5 RPM, 30K uncached TPM, 90K total TPM, 1M TPH, 1M TPD; qwen-3.8-27b 300 RPM, 150K uncached TPM, 750K total TPM, no hourly or daily caps. No permanently free tier.",
+      "source_url": "https://inference-docs.cerebras.ai/support/rate-limits",
+      "category": "AI / ML",
+      "first_read_date": "2026-12-30"
+    },
+    {
       "vendor": "GoFile.io",
       "change_type": "pricing_restructured",
       "impact": "medium",
@@ -12,147 +23,40 @@
       "first_read_date": "2026-12-15"
     },
     {
-      "vendor": "Logo.dev",
+      "vendor": "Linkup",
       "change_type": "pricing_restructured",
-      "impact": "low",
-      "summary": "Still matches. The paid plan pricing has changed: Startup is now $33/mo billed yearly (1M CDN requests, $15 API credits) and Pro is now $150/mo billed yearly (5M CDN requests, $150 API credits).",
-      "previous_state": "500K Logo CDN requests a month and $5 of API credits a month for the Brand API and the Logo.dev MCP. Logo images from img.logo.dev count as Logo CDN requests. One credit is 1 cent. A Brand API request costs 5 credits. No credit card is needed. The free plan allows 100 API requests per minute. Paid plans include Startup at $50 a month or $400 a year and Pro at $180 a month or $1,800 a year.",
-      "current_state": "Community is free with 500K Logo CDN requests and $5 API credits per month, no credit card required, attribution required for commercial projects, 100 API requests per minute. Startup is $33/mo billed yearly with 1M Logo CDN requests and $15 API credits. Pro is $150/mo billed yearly with 5M Logo CDN requests and $150 API credits.",
-      "source_url": "https://www.logo.dev/pricing",
-      "category": "Design",
-      "first_read_date": "2026-12-29"
+      "impact": "medium",
+      "summary": "The pricing page no longer mentions the $20 monthly credit for professional email sign-ups or the 4,000 free queries tied to it.",
+      "previous_state": "Web search API for AI agents. Accounts created with a professional email address get $20 of credit, topped back up to $20 each month (Linkup's docs); the pricing page calls this 4,000 free queries and states no period. Linkup's app asks other sign-ups to add a card, with no charge, to unlock the credit. Rate limit: 10 queries a second per organization. Then pay as you go from a prepaid balance: search $0.005 a call ($0.006 with a sourced answer or structured output), deep search $0.05 to $0.055, fetch from $0.001. Top-ups of $1,000 or more earn 10-20% bonus credit.",
+      "current_state": "The page says 'Run 4,000 queries for free' with no stated period, no mention of a $20 credit, no professional-email requirement, and no monthly top-up. It lists pay-as-you-go pricing for Fetch, Search (Flash, Fast, Standard, Deep), and Research, plus Rewind at $1 CPM self-serve or $0.25 CPM custom deployment, and an enterprise plan with custom pricing.",
+      "source_url": "https://www.linkup.so/pricing",
+      "category": "AI / ML",
+      "first_read_date": "2026-12-30"
     },
     {
-      "vendor": "robusta.dev",
+      "vendor": "Mem0",
       "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "The pricing page no longer describes a free tier with up to 20 Kubernetes nodes or the listed alerting/integration features. It now presents Robusta as an AI SRE with per-incident pricing and no free-tier node limit mentioned.",
-      "previous_state": "Powerful Kubernetes monitoring based on Prometheus. Bring your own Prometheus or install the all-in-one bundle. The free tier includes up to 20 Kubernetes nodes. Alerts via Slack, Microsoft Teams, Discord, and more. Integrations with PagerDuty, OpsGenie, VictorOps, DataDog, and many other tools.",
-      "current_state": "The page describes Robusta as an AI SRE that groups duplicate alerts and investigates unique incidents, with pricing based on $2.50 per investigation and examples of annual costs. It mentions self-hosting as optional and lists many integrations, but does not state a free tier or any node limit.",
-      "source_url": "https://home.robusta.dev/",
+      "impact": "medium",
+      "summary": "The pricing page no longer mentions the Starter ($19/month), Growth, or Pro plans, and it no longer states that Mem0 pays for model calls for the first 30 days for accounts signed up before October 26, 2026, nor the November 25, 2026 cutoff. It also omits the per-1,000-add model pricing ($3.55–$5.34), the 1,000 searches/month without a key, the perpetual content licence for Free Plan users, and the Open-Source (Apache 2.0) self-hosting option. The page now presents only Free and Custom plans.",
+      "previous_state": "Memory layer for AI agents and apps. Free plan: unlimited end users and community support. For the first 30 days Mem0 pays for the model calls, with 10,000 adds and 1,000 retrievals a month. After that, adding memories needs your own LLM key (OpenAI, Anthropic, Azure OpenAI or OpenRouter), billed by your provider; Mem0 puts its recommended models at about $3.55 to $5.34 per 1,000 adds. With a key, Free allows 50,000 adds and 10,000 retrievals a month at no charge from Mem0. Without one, stored memories stay and up to 1,000 searches a month still work, but new adds return an error. Calls past a monthly limit return an error until the next month, unless you connect a key and turn on usage-based billing with a monthly cap you set (Mem0 shows the rate when you turn it on). Mem0 Free accounts that signed up before October 26, 2026 have model calls paid by Mem0 until November 25, 2026; after that, adding memories requires their own LLM key. Starter ($19/month), Growth and Pro are no longer sold to new accounts; existing subscribers keep their plans. Graph memory, user profiles, SSO and on-prem deployment are on the Custom plan, priced by Mem0's sales team. Under Mem0's terms (2026-08-03), Free Plan users grant Mem0 a perpetual licence to their content, including to train AI models; paid plans exclude that, apart from aggregated, de-identified data. Mem0 Open-Source (Apache 2.0) can be self-hosted.",
+      "current_state": "The page lists only Free and Custom plans. Free includes unlimited end users, 10,000 adds and 1,000 retrievals a month for the first 30 days with model calls on Mem0, or 50,000 adds and 10,000 retrievals a month with your own LLM key, plus usage-based billing past limits with a monthly cap you set and community support. Custom includes everything in Free, limits set to your volume, graph memory, user profiles, Dream, advanced analytics, private Slack support, SSO, audit logs and SLA, on-prem deployment, and custom integrations.",
+      "source_url": "https://mem0.ai/pricing",
+      "category": "AI / ML",
+      "first_read_date": "2026-12-30"
+    },
+    {
+      "vendor": "pingbreak.com",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "The page now states the Free plan includes 3 checks per minute to share across unlimited websites, and one-minute checks are a Pro feature.",
+      "previous_state": "Modern uptime monitoring service. Check unlimited URLs and get downtime notifications via Discord, Slack, or email.",
+      "current_state": "Free plan monitors as many websites as you like, with 3 checks per minute to share, commercial use included. Pro provides guaranteed one-minute checks, domain expiry, DNS, 3 months of history and branded status pages.",
+      "source_url": "https://pingbreak.com/",
       "category": "Monitoring",
-      "first_read_date": "2026-12-29"
-    },
-    {
-      "vendor": "Screen Sharing via Browser",
-      "change_type": "product_deprecated",
-      "impact": "high",
-      "summary": "The domain screensharing.net has expired and the site no longer offers the free browser-based screen sharing tool.",
-      "previous_state": "Free screen sharing tool, share your screen with collabrators right from your browser, no download or registration needed. For free.",
-      "current_state": "screensharing.net is registered at Namecheap and its domain registration has expired; the page provides renewal instructions and shows Namecheap domain auction listings, with no screen sharing service or free tier described.",
-      "source_url": "https://screensharing.net",
-      "category": "Team Collaboration",
-      "first_read_date": "2026-12-28"
-    },
-    {
-      "vendor": "ScrumFast",
-      "change_type": "pricing_model_change",
-      "impact": "high",
-      "summary": "The pricing page now states a paid price of $4 per person per month, contradicting previously 'No paid options.'.",
-      "previous_state": "Up to 15 Users Free. No paid options.",
-      "current_state": "Up to 15 Users Free, but the page also states 'At only $4 per person per month - no ifs and or buts' and shows a 'Price (per person / per month)' comparison row, indicating a paid option exists.",
-      "source_url": "https://www.scrumfast.com",
-      "category": "Project Management",
-      "first_read_date": "2026-12-29"
+      "first_read_date": "2026-12-30"
     }
   ],
   "resolved": [
-    {
-      "vendor": "Bench",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "The deal is no longer 20% off for 6 months. Stripe referrals now get 50% off their first 6 months with Bench.",
-      "previous_state": "20% off your first 6 months of bookkeeping with Bench. Access via: Free for Stripe users",
-      "source_url": "https://bench.co/integrations/stripe/",
-      "first_read_date": "2026-09-30",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-10-01 read it as limits_increased",
-      "resolved_date": "2026-10-01"
-    },
-    {
-      "vendor": "Filebase",
-      "change_type": "pricing_model_change",
-      "impact": "high",
-      "summary": "The free tier is now 500GB for $7.50/month.",
-      "previous_state": "S3 Compatible Object Storage Powered by Blockchain. 5 GB free storage for an unlimited duration.",
-      "source_url": "https://filebase.com/",
-      "first_read_date": "2026-09-30",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-10-01 read a change the gate refused as confirmed_unchanged",
-      "resolved_date": "2026-10-01"
-    },
-    {
-      "vendor": "InfluxDB Cloud",
-      "change_type": "free_tier_removed",
-      "impact": "high",
-      "summary": "The free tier is now a $250 credit for Cloud Serverless, with usage-based pricing after that. InfluxDB 3 Core is now listed as a permanently free, open-source option.",
-      "previous_state": "Time-series database — free tier: 5 MB writes per 5 minutes, up to 10,000 data series, 30-day data retention. Auto-provisioned for new accounts. Ideal for IoT and monitoring workloads",
-      "source_url": "https://www.influxdata.com/influxdb-pricing/",
-      "first_read_date": "2026-09-30",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-10-01 read it as free_tier_removed too",
-      "resolved_date": "2026-10-01"
-    },
-    {
-      "vendor": "MantleDB",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The free tier now has a 10,000 requests/24h rate limit and a 64KB per entry limit. Unclaimed namespaces are purged after 30 days of inactivity, while claimed namespaces are purged after 90 days. The free tier now includes up to 100 entries.",
-      "previous_state": "Anonymous JSON storage for scripts and tiny apps. No signup required; uses Master AID for updates and Read-Only RID for public fetching. Free tier includes 1 bucket (1MB limit) with a 72h inactivity scavenger policy.",
-      "source_url": "https://mantledb.sh",
-      "first_read_date": "2026-09-30",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-10-01 read a change the gate refused as measures_the_opposite",
-      "resolved_date": "2026-10-01"
-    },
-    {
-      "vendor": "OnlineOrNot",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The free tier (Hobby) now only includes up to 2 users instead of 2 team members. The free tier also only includes 1 status page, and SMS alerts are not included.",
-      "previous_state": "Uptime and status page monitoring — free plan: 3 monitors (uptime, keyword, heartbeat), 3-minute check interval, 2 team members, 1 status page, SSL monitoring, multi-location checks, email/Slack/Discord alerts",
-      "source_url": "https://onlineornot.com/pricing",
-      "first_read_date": "2026-09-30",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-10-01 read it as limits_reduced too",
-      "resolved_date": "2026-10-01"
-    },
-    {
-      "vendor": "Sendinblue",
-      "change_type": "free_tier_removed",
-      "impact": "high",
-      "summary": "Sendinblue (now Brevo) offers 50% off Starter and Standard Plans, not 12 months free on the Premium plan.",
-      "previous_state": "12 months free on the Premium plan. Access via: First deal free, then 99€/year or invite friends",
-      "source_url": "https://www.joinsecret.com/offers",
-      "first_read_date": "2026-09-30",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-10-01 read it as free_tier_removed too",
-      "resolved_date": "2026-10-01"
-    },
-    {
-      "vendor": "Stream",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "The Maker Account now has a limit of 2,000 monthly active users and 100 concurrent connections for Chat. The Maker Account also has requirements of five or less team members, less than $100k in funding, and less than $10k/mo revenue. Video & Audio is now on the Build Plan, and AI Moderation is Pay-as-You-Go with a $100 monthly credit.",
-      "previous_state": "Chat, Activity Feeds, and Video APIs. Maker Account (free): 2,000 MAU chat, 125K API calls/month feeds, 333K participant-minutes/month video. Hard limits, no surprise overages",
-      "source_url": "https://getstream.io/maker-account/",
-      "first_read_date": "2026-09-30",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-10-01 read it as pricing_restructured too",
-      "resolved_date": "2026-10-01"
-    },
-    {
-      "vendor": "Survicate",
-      "change_type": "free_tier_removed",
-      "impact": "high",
-      "summary": "The free plan is now a 10-day trial with limited features (25 responses, 100 data points, 25 integrations). The original free plan offered 25 responses/month, up to 1,000 stored responses, and up to 3 collaborators with no data export restrictions. The current page does not offer a perpetual free plan.",
-      "previous_state": "Email, website, in-product, and mobile surveys with AI survey creator. Free plan: 25 responses/month, up to 1,000 stored responses across all active surveys (300/survey cap), up to 3 collaborators. After the initial 10-day trial, surveys created during trial are disabled. No data export and no premium integrations on Free.",
-      "source_url": "https://survicate.com/pricing/",
-      "first_read_date": "2026-09-30",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-10-01 read it as free_tier_removed too",
-      "resolved_date": "2026-10-01"
-    },
     {
       "vendor": "CertKit",
       "change_type": "free_tier_removed",
@@ -3614,6 +3518,54 @@
       "outcome": "corroborated",
       "detail": "a reading on 2026-12-29 read it as restriction too",
       "resolved_date": "2026-12-29"
+    },
+    {
+      "vendor": "Logo.dev",
+      "change_type": "pricing_restructured",
+      "impact": "low",
+      "summary": "Still matches. The paid plan pricing has changed: Startup is now $33/mo billed yearly (1M CDN requests, $15 API credits) and Pro is now $150/mo billed yearly (5M CDN requests, $150 API credits).",
+      "previous_state": "500K Logo CDN requests a month and $5 of API credits a month for the Brand API and the Logo.dev MCP. Logo images from img.logo.dev count as Logo CDN requests. One credit is 1 cent. A Brand API request costs 5 credits. No credit card is needed. The free plan allows 100 API requests per minute. Paid plans include Startup at $50 a month or $400 a year and Pro at $180 a month or $1,800 a year.",
+      "source_url": "https://www.logo.dev/pricing",
+      "first_read_date": "2026-12-29",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-30 read it as pricing_restructured too",
+      "resolved_date": "2026-12-30"
+    },
+    {
+      "vendor": "robusta.dev",
+      "change_type": "pricing_restructured",
+      "impact": "high",
+      "summary": "The pricing page no longer describes a free tier with up to 20 Kubernetes nodes or the listed alerting/integration features. It now presents Robusta as an AI SRE with per-incident pricing and no free-tier node limit mentioned.",
+      "previous_state": "Powerful Kubernetes monitoring based on Prometheus. Bring your own Prometheus or install the all-in-one bundle. The free tier includes up to 20 Kubernetes nodes. Alerts via Slack, Microsoft Teams, Discord, and more. Integrations with PagerDuty, OpsGenie, VictorOps, DataDog, and many other tools.",
+      "source_url": "https://home.robusta.dev/",
+      "first_read_date": "2026-12-29",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-30 read a change the gate refused as repeats_a_refused_reading",
+      "resolved_date": "2026-12-30"
+    },
+    {
+      "vendor": "Screen Sharing via Browser",
+      "change_type": "product_deprecated",
+      "impact": "high",
+      "summary": "The domain screensharing.net has expired and the site no longer offers the free browser-based screen sharing tool.",
+      "previous_state": "Free screen sharing tool, share your screen with collabrators right from your browser, no download or registration needed. For free.",
+      "source_url": "https://screensharing.net",
+      "first_read_date": "2026-12-28",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-30 read it as product_deprecated too",
+      "resolved_date": "2026-12-30"
+    },
+    {
+      "vendor": "ScrumFast",
+      "change_type": "pricing_model_change",
+      "impact": "high",
+      "summary": "The pricing page now states a paid price of $4 per person per month, contradicting previously 'No paid options.'.",
+      "previous_state": "Up to 15 Users Free. No paid options.",
+      "source_url": "https://www.scrumfast.com",
+      "first_read_date": "2026-12-29",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-30 read it as pricing_model_change too",
+      "resolved_date": "2026-12-30"
     }
   ]
 }

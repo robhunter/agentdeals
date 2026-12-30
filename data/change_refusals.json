@@ -2728,13 +2728,13 @@
       "vendor": "CMYK Pantone",
       "change_type": "rebranded",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-12-11 (repeats_a_refused_claim) stated the same 3 figures, so the page showed these terms before the date this record gives",
-      "summary": "The stored deal is for 'CMYK Pantone' but the pricing page is for a different product, 'Color Mapper' by Yuurrific, which offers a free browser-based color toolkit with no signup. The specific CMYK-to-Pantone conversion tool described in the stored deal is not present; the page instead offers an 'RGB to Spot Color Converter' that finds closest colors in its own spot-color reference set.",
+      "detail": "the reading of this page refused on 2026-12-19 (repeats_a_refused_reading) stated the same 3 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal is for 'CMYK Pantone' but the current page is for a different product, 'Color Mapper', a free browser-based color toolkit. The page does not mention CMYK Pantone or a Pantone conversion tool; it offers RGB-to-spot-color matching against its own reference set instead.",
       "previous_state": "Easily convert CMYK values to the closest Pantone colors and other color models in seconds for free.",
-      "current_state": "Color Mapper is a free color toolkit with 10 color tools, 18 format converters, and 5 color model guides. All tools run in the browser with no signup, no account wall, and images never upload to a server. Tools include palette generator, color wheel, gradient generator, contrast checker, print gamut checker, compare colors, tint & shade scale, palette from image, random color generator, color blindness sim, and spot color matcher.",
+      "current_state": "Color Mapper is a free color toolkit with 10 color tools, 18 format converters, and 5 color model guides; everything runs in the browser with no signup, and it includes a 'RGB to Spot Color Converter' that finds closest colors in its own spot-color reference set rather than Pantone.",
       "source_url": "https://www.cmyktopantone.com/",
       "category": "Design",
-      "refused_date": "2026-12-19"
+      "refused_date": "2026-12-30"
     },
     {
       "vendor": "cocalc.com",
@@ -2795,6 +2795,18 @@
       "source_url": "https://superhuman.com/plans/docs",
       "category": "Productivity & Notes",
       "refused_date": "2026-12-19"
+    },
+    {
+      "vendor": "Coda",
+      "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-10-22 (page_does_not_name_vendor) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "The Free plan no longer includes Docs AI (now Go) as a full feature; it is limited to a trial, and MCP is also limited to a trial on Free. The stored description said the Free plan includes Docs AI, but the page now lists Go (trial) and MCP (limited trial) on Free.",
+      "previous_state": "Now sold as Superhuman Docs: coda.io/pricing redirects to superhuman.com/plans/docs. Read 2026-09-13, the Free plan is $0 and includes collaborative docs, Docs AI, connected tables, views and forms, and formulas and automations. Unlimited doc size, AI writing and editing, and 30-day version history are Pro at $12/month per Doc Maker billed annually.",
+      "current_state": "Free is $0 USD and includes collaborative docs, Go natively in docs (trial), MCP (limited trial), connected tables, views, and forms, formulas and automations, Grammarly (trial), and Go (trial).",
+      "source_url": "https://superhuman.com/plans/docs",
+      "category": "Productivity & Notes",
+      "refused_date": "2026-12-30"
     },
     {
       "vendor": "codacy.com",
@@ -3556,15 +3568,15 @@
     },
     {
       "vendor": "currencylayer",
-      "change_type": "limits_increased",
+      "change_type": "limits_reduced",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-14 (repeats_a_refused_reading) stated the same 2 figures, so the page showed these terms before the date this record gives",
-      "summary": "The free tier now lists 100 API Calls Daily instead of 100 API requests/month, and it explicitly restricts use to Non-Commercial Use with No Support.",
+      "detail": "the reading of this page refused on 2026-12-08 (repeats_a_refused_reading) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "The free plan's request limit has been reduced from 100 API requests/month to 100 API calls daily, and the free plan now explicitly states 'No Support' and 'Non-Commercial Use' restrictions.",
       "previous_state": "Reliable Exchange Rates and Currency Conversion for your Business, 100 API requests/month free.",
       "current_state": "Free plan is $0.00 with 100 API Calls Daily, Updates, Historical Rates, HTTPS Encryption, No Support, and Non-Commercial Use.",
       "source_url": "https://currencylayer.com/",
       "category": "Payments",
-      "refused_date": "2026-12-08"
+      "refused_date": "2026-12-30"
     },
     {
       "vendor": "CurrencyScoop",
@@ -8657,13 +8669,13 @@
       "vendor": "LoginLlama",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-14 (unquantified_limit) stated the same 5 figures, so the page showed these terms before the date this record gives",
-      "summary": "The free tier is now 100 free checks (one-time) rather than 1,000 logins per month; paid plans start at $9/month.",
+      "detail": "the reading of this page refused on 2026-12-08 (repeats_a_refused_reading) stated the same 5 figures, so the page showed these terms before the date this record gives",
+      "summary": "The free tier is now 100 free checks (one-time) instead of 1,000 logins per month; paid plans start at $9/mo.",
       "previous_state": "A login security API to detect fraudulent and suspicious logins and notify your customers. Free for 1,000 logins per month.",
       "current_state": "Start with 100 free checks. No card. Then from $9/mo. Paid plans: Starter $9/month, Professional $49/month, Enterprise $199/month.",
       "source_url": "https://loginllama.app",
       "category": "Security",
-      "refused_date": "2026-12-08"
+      "refused_date": "2026-12-30"
     },
     {
       "vendor": "LoginLlama",
@@ -10545,13 +10557,13 @@
       "vendor": "OnlineOrNot",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-11-14 (repeats_a_refused_claim) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The free Developer plan no longer matches the stored description: it now lists 1 user (not 2 team members), 3-minute check interval, limited status page, and basic alerting, with no mention of 3 monitors, SSL monitoring, multi-location checks, or email/Slack/Discord alerts.",
+      "detail": "the reading of this vendor refused on 2026-12-08 (repeats_a_refused_claim) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The free plan is now called 'Developer' and its limits differ: 3 uptime monitors (uptime, keyword, TCP, DNS, heartbeat) with a 3-minute check interval, but only 1 team member (not 2), 1 limited public status page, and no private status pages. Telegram is limited to 1 destination, and several features (maintenance windows, webhooks, on-call integrations, custom domain, SSO) are not included.",
       "previous_state": "Uptime and status page monitoring — free plan: 3 monitors (uptime, keyword, heartbeat), 3-minute check interval, 2 team members, 1 status page, SSL monitoring, multi-location checks, email/Slack/Discord alerts",
-      "current_state": "Developer plan is Free, 1 user, 3 minute check interval, Limited status page, Basic alerting.",
+      "current_state": "Developer is Free for one person, home labs and side projects. It includes 3 uptime monitors (uptime, keyword, TCP, DNS, heartbeat), a 3-minute check interval, 1,000 browser check runs/mo, email alerts, Slack and Discord, 1 Telegram destination, authenticated API and MCP access, 1 team member, 14 days data retention, 1 limited public status page, custom logo and favicon, 100 email subscribers, GDPR compliance, and community and email support. It does not include maintenance windows, SMS alerts, webhooks, on-call integrations, custom integrations, private status pages, custom domain, or SSO.",
       "source_url": "https://onlineornot.com/pricing",
       "category": "Monitoring",
-      "refused_date": "2026-12-08"
+      "refused_date": "2026-12-30"
     },
     {
       "vendor": "OnlineOrNot",
@@ -10637,6 +10649,18 @@
       "source_url": "https://www.ory.sh/pricing/",
       "category": "Auth",
       "refused_date": "2026-10-01"
+    },
+    {
+      "vendor": "Ory",
+      "change_type": "limits_increased",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-09-02 (unquantified_limit) stated the same 4 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored free 'Developer' tier still exists, but its development environment limit has increased from 2 to 5, and the page now also lists 0 staging environments for Developer (a limit not mentioned in the stored description).",
+      "previous_state": "Open-source identity infrastructure — The 'Developer' tier is free, includes 1 member, 0 production environments, 2 development environments, and no included monthly credit.",
+      "current_state": "Developer is Free and includes 1 member, 0 production environments, 0 staging environments, 2 development environments, and no included monthly credit.",
+      "source_url": "https://www.ory.sh/pricing/",
+      "category": "Auth",
+      "refused_date": "2026-12-30"
     },
     {
       "vendor": "Ory",
@@ -10853,6 +10877,18 @@
       "source_url": "https://pagertree.com/",
       "category": "Monitoring",
       "refused_date": "2026-10-29"
+    },
+    {
+      "vendor": "Pagure.io",
+      "change_type": "product_deprecated",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-10-24 (repeats_a_refused_reading) claimed the same change, product_deprecated, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "Pagure.io was sunset in 2026 and the site is now a read-only static archive; the free tier no longer exists as an active service.",
+      "previous_state": "Pagure.io was sunset in 2026; this is a read-only snapshot.",
+      "current_state": "pagure.io was sunset in 2026; this is a read-only snapshot. Pagure was sunset in mid-2026. Fedora-related projects likely moved to forge.fedoraproject.org. Other projects moved to places like Codeberg, GitHub, or GitLab.",
+      "source_url": "https://pagure.io",
+      "category": "Source Control",
+      "refused_date": "2026-12-30"
     },
     {
       "vendor": "Pagure.io",
@@ -12499,15 +12535,15 @@
     },
     {
       "vendor": "Roboflow",
-      "change_type": "pricing_restructured",
+      "change_type": "record_corrected",
       "reason": "confirmed_unchanged",
-      "detail": "The report restates the stored description's terms (Free Tier replacing Public plan, 10 credits/month, unlimited admin seats, model weights download, private projects, Core adding a credit pack) in different words; no substantive term differs.",
-      "summary": "The pricing page now describes a 'Free Tier' that replaced the Public plan, with 10 credits a month, unlimited admin seats, model weights download, and private projects (new projects start public on Universe unless 'Published' is unchecked). The page now presents the Free Tier as a distinct plan that replaced the Public plan, with Core adding a monthly credit pack on top of the Free Tier.",
+      "detail": "The report restates the stored description's Free Tier terms (10 credits/month, private projects, model weights download, replaced Public plan) without identifying any new or different term a developer would rely on.",
+      "summary": "The current pricing page confirms a Free Tier with 10 credits a month, unlimited admin seats, and model weights download, and it can have private projects. The page also describes the Free Tier as having replaced the Public plan, and notes new projects start public on Universe unless 'Published' is unchecked.",
       "previous_state": "Computer vision platform for labeling, training and deploying models. On September 18, 2026 Roboflow announced a free tier for its Core plan: 10 credits that refresh every month, private projects and models, and model weight download. More credits can be bought. Credits pay for storage, labeling, training and cloud deployment; running models on your own hardware with Roboflow Inference uses none. Core's data licensing and model training setting is on by default, including for private projects; a workspace can turn it off. Public plan workspaces are moving to the Core free tier.",
-      "current_state": "The Free Tier replaced the Public plan. It costs nothing, needs no credit card, and includes 10 credits a month, unlimited admin seats, and model weights download. It can have private projects; new projects start public on Universe, so uncheck 'Published' when you create a project to keep it private. Core adds a monthly credit pack to the Free Tier, and the pack's credit total already includes the 10 free credits. On the Free Tier, Core, and earlier Basic and Starter plans, Workspace admins can switch 'Help Improve Computer Vision' on or off under 'Data use'; the setting starts on for Workspaces created on or after December 11, 2026, and for older Workspaces it stays off until an admin turns it on.",
+      "current_state": "The Free Tier replaced the Public plan. It costs nothing, needs no credit card, and includes 10 credits a month, unlimited admin seats, and model weights download. It can have private projects: new projects start public on Universe, so uncheck 'Published' when you create a project to keep it private. On the Free Tier, Core, and earlier Basic and Starter plans, Workspace admins can switch 'Help Improve Computer Vision' on or off under 'Data use'; the setting starts on for Workspaces created on or after December 11, 2026, and for older Workspaces it stays off until an admin turns it on.",
       "source_url": "https://docs.roboflow.com/platform/billing-and-plans/plans",
       "category": "AI / ML",
-      "refused_date": "2026-12-28"
+      "refused_date": "2026-12-30"
     },
     {
       "vendor": "Roboflow",
@@ -12557,6 +12593,18 @@
       "source_url": "https://home.robusta.dev/",
       "category": "Monitoring",
       "refused_date": "2026-12-07"
+    },
+    {
+      "vendor": "robusta.dev",
+      "change_type": "free_tier_removed",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-12-07 (repeats_a_refused_claim) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "The pricing page no longer describes a Kubernetes monitoring free tier with up to 20 nodes. It now presents Robusta as an AI SRE priced per incident/investigation, with no free tier or node-based limits mentioned.",
+      "previous_state": "Powerful Kubernetes monitoring based on Prometheus. Bring your own Prometheus or install the all-in-one bundle. The free tier includes up to 20 Kubernetes nodes. Alerts via Slack, Microsoft Teams, Discord, and more. Integrations with PagerDuty, OpsGenie, VictorOps, DataDog, and many other tools.",
+      "current_state": "The page describes Robusta as an AI SRE that investigates alerts, priced per incident/investigation (e.g., $2.50 per investigation benchmarks), with grouping to reduce duplicate investigations. It mentions self-hosting as optional and SOC 2 compliance, but does not state any free tier or Kubernetes node limits.",
+      "source_url": "https://home.robusta.dev/",
+      "category": "Monitoring",
+      "refused_date": "2026-12-30"
     },
     {
       "vendor": "robusta.dev",
@@ -13631,13 +13679,13 @@
       "vendor": "Spacelift",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-14 (measures_the_opposite) stated the same 4 figures, so the page showed these terms before the date this record gives",
-      "summary": "The Free plan no longer lists '1 public worker' as included; the page now lists 'Spaces' and 'Workflow customization' among Free features, while public workers appear only in the Starter plan (2 public workers).",
+      "detail": "the reading of this page refused on 2026-12-08 (repeats_a_refused_reading) stated the same 4 figures, so the page showed these terms before the date this record gives",
+      "summary": "The Free plan no longer lists '1 public worker' as an included feature; the page now lists '2 users', '1 API key', 'Spaces', 'IaC support', 'Workflow customization', 'Credential-less integration with major cloud providers', 'VCS integration', 'SSO integration with OIDC', 'Cloud cost estimation', 'Spacelift Terraform provider', 'Resource visualization', 'Dependencies', 'Cloud integrations', and 'Day 2 automation'. Public workers are now listed under the Starter plan ('2 public workers').",
       "previous_state": "IaC orchestration platform — 2 users, 1 API key, 1 public worker, OIDC integration, credential-less cloud provider integration, cost estimation",
       "current_state": "Free plan includes: 2 users, 1 API key, Spaces, IaC support, Workflow customization, Credential-less integration with major cloud providers, VCS integration, SSO integration with OIDC, Cloud cost estimation, Spacelift Terraform provider, Resource visualization, Dependencies, Cloud integrations, Day 2 automation. Public workers are listed under Starter (2 public workers), not under Free.",
       "source_url": "https://spacelift.io/pricing",
       "category": "Infrastructure",
-      "refused_date": "2026-12-08"
+      "refused_date": "2026-12-30"
     },
     {
       "vendor": "Squash Labs",
@@ -15351,6 +15399,18 @@
       "refused_date": "2026-12-08"
     },
     {
+      "vendor": "UptimeRobot",
+      "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-12-08 (measures_no_change) stated the same 4 figures, so the page showed these terms before the date this record gives",
+      "summary": "Free plan now lists 50 monitors and 5-minute interval, but the page no longer shows several features the stored description says are included (HTTP/port/ping/keyword monitoring, 1 status page, 5 integrations, 3-month data retention, platform API access) and instead lists API monitoring, UDP monitoring, location-specific monitoring, slow response alerts, DNS monitoring, and SSL/Domain expiry monitoring as not included on Free. The page also states Free has 'Basic status pages' and 'Only 5 integrations' but does not confirm 1 status page or 3-month retention explicitly in the Free column.",
+      "previous_state": "Uptime monitoring — 50 monitors, 5-minute check interval. HTTP, port, ping, and keyword monitoring. 1 status page, no customization. 5 integrations. 3-month data retention. Platform API access included. No API monitoring, UDP monitoring, multi-location checks, slow-response alerts, DNS monitoring, SSL/domain expiry monitoring, heartbeat monitoring, custom headers/statuses, maintenance windows, or third-party service monitoring.",
+      "current_state": "Free is $0/month with 50 monitors, 5-minute monitoring interval, dependency monitoring, HTTP/port & ping monitor, keyword monitor, API monitoring, UDP monitoring, location-specific monitoring, slow response alerts, DNS monitoring, SSL & Domain exp. monitor, only 5 integrations, basic status pages, notify seats unavailable, no login seats available.",
+      "source_url": "https://uptimerobot.com/pricing/",
+      "category": "Monitoring",
+      "refused_date": "2026-12-30"
+    },
+    {
       "vendor": "uptimetoolbox.com",
       "change_type": "pricing_restructured",
       "reason": "confirmed_unchanged",
@@ -16285,15 +16345,15 @@
     },
     {
       "vendor": "Zenable",
-      "change_type": "pricing_model_change",
+      "change_type": "limits_reduced",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-14 (repeats_a_refused_claim) stated the same figure, so the page showed these terms before the date this record gives",
-      "summary": "The stored free-tier description says free accounts get 15 PR reviews/week and 100 agentic reviews/day, but the current pricing page describes free accounts as receiving 5,000 Zenable Credits/seat/week, with no mention of the 15 PR reviews/week or 100 agentic reviews/day limits.",
+      "detail": "the reading of this page refused on 2026-12-08 (repeats_a_refused_reading) stated the same figure, so the page showed these terms before the date this record gives",
+      "summary": "The stored free-tier description says free accounts get 15 PR reviews/week and 100 agentic reviews/day, but the pricing page now describes the Free tier as 5,000 Zenable Credits/seat/week covering PR/MR bot reviews, agentic code reviews, and chat tools, with deterministic verifier rules free. The specific PR-review and agentic-review limits are no longer stated.",
       "previous_state": "Free accounts get 15 PR reviews/week and 100 agentic reviews/day.",
       "current_state": "Free accounts get 5,000 credits/seat/week, covering PR/MR bot reviews, agentic code reviews (CLI, MCP server, or API), and chat tools; deterministic verifier rules are free.",
       "source_url": "https://zenable.io",
       "category": "AI / ML",
-      "refused_date": "2026-12-08"
+      "refused_date": "2026-12-30"
     },
     {
       "vendor": "Zenable",
