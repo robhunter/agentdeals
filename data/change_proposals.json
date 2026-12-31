@@ -1752,6 +1752,59 @@
           "description": "Up to 15 Users Free. No paid options. Price (per person / per month) $12 to $25 + Add-ons. At only $4 per person per month - no ifs and or buts."
         }
       ]
+    },
+    {
+      "proposal_id": "2026-12-31/render/limits_increased",
+      "proposed_on": "2026-12-31",
+      "vendor": "Render",
+      "change_type": "limits_increased",
+      "date": "2026-12-31",
+      "date_source": "discovered",
+      "summary": "The page lists the free Postgres instance as 'free $0/month' with 'limitations apply' and no expiry, and the free Key Value instance is likewise listed as 'free $0/month' with 'limitations apply'. Previously's 30-day Postgres expiry.",
+      "tier": "Hobby",
+      "tier_direction": "widened",
+      "previous_state": "Hobby plan, $0 a month plus compute. Free web services (512 MB RAM, 0.1 CPU) spin down after 15 minutes without traffic, with 750 free instance hours per workspace a month. One free Postgres database (256 MB RAM, 1 GB storage, 30-day expiry) and one free Key Value instance (25 MB, not continuously persisted to disk) per workspace. 5 GB bandwidth/month included then $0.15/GB; without a payment method on file, Render suspends Free services for the rest of the month instead. 500 build minutes/month. Up to 25 services, unlimited projects with 2 environments each. Pro is $25 a month plus compute. New Render customers at Series A or earlier can apply to Render for Startups for credits from $500 to $100,000 by funding stage and investor; credits last one year.",
+      "current_state": "Hobby is $0/mo + compute, includes up to 25 services, 5 GB bandwidth included per month then $0.15 per GB, 2 custom domains included then $0.25/domain/month, 500 build minutes per month then $5 per 1K mins, 2 environments per project, 1 team seat, 1 workspace, 7-day log retention, and 5 builds retained for instant rollbacks. Free compute instance is 512 MB RAM at $0/month with limitations applying. Free Postgres is 256 MB RAM, 100 connections, free $0/month with limitations applying. Free Key Value is 25 MB, 50 connections, free $0/month with limitations applying.",
+      "impact": "low",
+      "source_url": "https://render.com/pricing",
+      "category": "Cloud Hosting",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-31",
+      "restatement": [
+        {
+          "url": "https://render.com/pricing",
+          "refused": "reading_drops_a_figure_our_source_check_found",
+          "figures": [
+            "$25"
+          ]
+        }
+      ]
+    },
+    {
+      "proposal_id": "2026-12-31/linkup/pricing_restructured",
+      "proposed_on": "2026-12-31",
+      "vendor": "Linkup",
+      "change_type": "pricing_restructured",
+      "date": "2026-12-31",
+      "date_source": "discovered",
+      "summary": "The pricing page no longer mentions the $20 monthly credit for professional-email sign-ups; it now advertises 'Run 4,000 queries for free' with no period stated, and the free-credit/startup program is now '$20,000 in free credits for startups' rather than the $20 credit described.",
+      "tier": "Free",
+      "tier_direction": "unchanged",
+      "previous_state": "Web search API for AI agents. Accounts created with a professional email address get $20 of credit, topped back up to $20 each month (Linkup's docs); the pricing page calls this 4,000 free queries and states no period. Linkup's app asks other sign-ups to add a card, with no charge, to unlock the credit. Rate limit: 10 queries a second per organization. Then pay as you go from a prepaid balance: search $0.005 a call ($0.006 with a sourced answer or structured output), deep search $0.05 to $0.055, fetch from $0.001. Top-ups of $1,000 or more earn 10-20% bonus credit.",
+      "current_state": "The page states 'Run 4,000 queries for free' with no period specified, and offers 'Apply for $20,000 in free credits for startups.' It lists pay-as-you-go pricing: Fetch $0.001-$0.006, Search Flash/Standard/Deep $0.005-$0.006 (Deep $0.05-$0.055), Research $0.25-$2.50, plus Rewind at $1 CPM self-serve and $0.25 CPM custom deployment.",
+      "impact": "medium",
+      "source_url": "https://www.linkup.so/pricing",
+      "category": "AI / ML",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2026-12-31",
+      "restatement": [
+        {
+          "url": "https://www.linkup.so/pricing",
+          "refused": "reading_describes_the_page_not_the_terms"
+        }
+      ]
     }
   ],
   "dropped": [

@@ -12,6 +12,17 @@
       "first_read_date": "2026-12-30"
     },
     {
+      "vendor": "fivenines.io",
+      "change_type": "pricing_restructured",
+      "impact": "low",
+      "summary": "The pricing page now shows Starter at €15/month, Pro from €40/month, and Business from €80/month. The 14-day free trial with no credit card required still exists.",
+      "previous_state": "Linux server monitoring with real-time dashboards and alerting — no permanent free tier. 14-day free trial with no credit card required; paid plans from €19/month.",
+      "current_state": "Every plan starts with a 14-day free trial, no credit card required. Starter is €15/month (15 monitors, 1 team member, Telegram & Discord alerts, 24 months data retention); Pro from €40/month; Business from €80/month; Enterprise custom.",
+      "source_url": "https://fivenines.io/",
+      "category": "Monitoring",
+      "first_read_date": "2026-12-31"
+    },
+    {
       "vendor": "GoFile.io",
       "change_type": "pricing_restructured",
       "impact": "medium",
@@ -23,160 +34,29 @@
       "first_read_date": "2026-12-15"
     },
     {
-      "vendor": "Linkup",
+      "vendor": "Othor AI",
       "change_type": "pricing_restructured",
       "impact": "medium",
-      "summary": "The pricing page no longer mentions the $20 monthly credit for professional email sign-ups or the 4,000 free queries tied to it.",
-      "previous_state": "Web search API for AI agents. Accounts created with a professional email address get $20 of credit, topped back up to $20 each month (Linkup's docs); the pricing page calls this 4,000 free queries and states no period. Linkup's app asks other sign-ups to add a card, with no charge, to unlock the credit. Rate limit: 10 queries a second per organization. Then pay as you go from a prepaid balance: search $0.005 a call ($0.006 with a sourced answer or structured output), deep search $0.05 to $0.055, fetch from $0.001. Top-ups of $1,000 or more earn 10-20% bonus credit.",
-      "current_state": "The page says 'Run 4,000 queries for free' with no stated period, no mention of a $20 credit, no professional-email requirement, and no monthly top-up. It lists pay-as-you-go pricing for Fetch, Search (Flash, Fast, Standard, Deep), and Research, plus Rewind at $1 CPM self-serve or $0.25 CPM custom deployment, and an enterprise plan with custom pricing.",
-      "source_url": "https://www.linkup.so/pricing",
+      "summary": "The stored free tier description no longer matches the pricing page. The page now describes Free as $0/month for 1 user, with 20 numbers watched after a 14-day Scale trial, 50k AI tokens/month, and unlimited data sources.",
+      "previous_state": "Free $0 Forever. Including 2 Analytical Agents, 2 Data Sources, Up to 2 Team Members, 2 Dashboards. Usage Limits 20 requests / day · 50,000 tokens / month",
+      "current_state": "Free is $0/month for 1 user. It includes 20 numbers watched after a 14-day Scale trial, 50k AI tokens a month, unlimited data sources, Morning Brief, Action plan, Sweep, Business Model, Ask Othor AI, Big Picture, and Help centre.",
+      "source_url": "https://othor.ai/pricing",
       "category": "AI / ML",
-      "first_read_date": "2026-12-30"
+      "first_read_date": "2026-12-31"
     },
     {
-      "vendor": "Mem0",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "The pricing page no longer mentions the Starter ($19/month), Growth, or Pro plans, and it no longer states that Mem0 pays for model calls for the first 30 days for accounts signed up before October 26, 2026, nor the November 25, 2026 cutoff. It also omits the per-1,000-add model pricing ($3.55–$5.34), the 1,000 searches/month without a key, the perpetual content licence for Free Plan users, and the Open-Source (Apache 2.0) self-hosting option. The page now presents only Free and Custom plans.",
-      "previous_state": "Memory layer for AI agents and apps. Free plan: unlimited end users and community support. For the first 30 days Mem0 pays for the model calls, with 10,000 adds and 1,000 retrievals a month. After that, adding memories needs your own LLM key (OpenAI, Anthropic, Azure OpenAI or OpenRouter), billed by your provider; Mem0 puts its recommended models at about $3.55 to $5.34 per 1,000 adds. With a key, Free allows 50,000 adds and 10,000 retrievals a month at no charge from Mem0. Without one, stored memories stay and up to 1,000 searches a month still work, but new adds return an error. Calls past a monthly limit return an error until the next month, unless you connect a key and turn on usage-based billing with a monthly cap you set (Mem0 shows the rate when you turn it on). Mem0 Free accounts that signed up before October 26, 2026 have model calls paid by Mem0 until November 25, 2026; after that, adding memories requires their own LLM key. Starter ($19/month), Growth and Pro are no longer sold to new accounts; existing subscribers keep their plans. Graph memory, user profiles, SSO and on-prem deployment are on the Custom plan, priced by Mem0's sales team. Under Mem0's terms (2026-08-03), Free Plan users grant Mem0 a perpetual licence to their content, including to train AI models; paid plans exclude that, apart from aggregated, de-identified data. Mem0 Open-Source (Apache 2.0) can be self-hosted.",
-      "current_state": "The page lists only Free and Custom plans. Free includes unlimited end users, 10,000 adds and 1,000 retrievals a month for the first 30 days with model calls on Mem0, or 50,000 adds and 10,000 retrievals a month with your own LLM key, plus usage-based billing past limits with a monthly cap you set and community support. Custom includes everything in Free, limits set to your volume, graph memory, user profiles, Dream, advanced analytics, private Slack support, SSO, audit logs and SLA, on-prem deployment, and custom integrations.",
-      "source_url": "https://mem0.ai/pricing",
-      "category": "AI / ML",
-      "first_read_date": "2026-12-30"
-    },
-    {
-      "vendor": "pingbreak.com",
+      "vendor": "Survicate",
       "change_type": "limits_reduced",
       "impact": "medium",
-      "summary": "The page now states the Free plan includes 3 checks per minute to share across unlimited websites, and one-minute checks are a Pro feature.",
-      "previous_state": "Modern uptime monitoring service. Check unlimited URLs and get downtime notifications via Discord, Slack, or email.",
-      "current_state": "Free plan monitors as many websites as you like, with 3 checks per minute to share, commercial use included. Pro provides guaranteed one-minute checks, domain expiry, DNS, 3 months of history and branded status pages.",
-      "source_url": "https://pingbreak.com/",
-      "category": "Monitoring",
-      "first_read_date": "2026-12-30"
+      "summary": "The Free plan's terms have changed: the page now states the Free plan includes 1 active survey at a time and 30-day data retention. Previously up to 1,000 stored responses across all active surveys (300/survey cap) and did not mention a 1-active-survey limit or 30-day retention.",
+      "previous_state": "Email, website, in-product, and mobile surveys with AI survey creator. Free plan: 25 responses/month, up to 1,000 stored responses across all active surveys (300/survey cap), up to 3 collaborators. After the initial 10-day trial, surveys created during trial are disabled. No data export and no premium integrations on Free.",
+      "current_state": "Free Plan includes up to 25 responses per month, 1 active survey at a time, basic CRM integrations, collaboration for up to 3 team members, 30-day data retention, and survey limits of 300 responses per survey and 1000 responses per organization.",
+      "source_url": "https://survicate.com/pricing/",
+      "category": "Forms",
+      "first_read_date": "2026-12-31"
     }
   ],
   "resolved": [
-    {
-      "vendor": "CertKit",
-      "change_type": "free_tier_removed",
-      "impact": "high",
-      "summary": "The free tier is now called 'Homelab' and is for personal, non-commercial use. It appears the original 'Free' tier after beta is no longer available.",
-      "previous_state": "Manage SSL Certificate issuance, renewal, and monitoring. Search the Certificate Transparency Logs. Free for 3 certificates and 1 user after the beta.",
-      "source_url": "https://www.certkit.io/certificate-management",
-      "first_read_date": "2026-10-01",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-10-02 read it as new_free_tier",
-      "resolved_date": "2026-10-02"
-    },
-    {
-      "vendor": "Cohere",
-      "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "The free trial is still mentioned. The pricing for Command models has changed significantly.",
-      "previous_state": "AI model API for Command chat models, Embed, Rerank, Transcribe and Parse. Every account starts with a Trial API key: calls made with it are free, limited to 1,000 API calls a month, and may not be used for production or commercial purposes. Trial rate limits: 20 requests a minute per Chat model, 2,000 Embed inputs a minute and 10 Rerank requests a minute. Trial keys can use all of Cohere's models and APIs. Production keys are pay-as-you-go. Prices per 1M tokens: Command R7B $0.0375/$0.15; Command R $0.15/$0.60. The pricing page lists Command A+ (Apache 2.0) at $0 through an API key and as a model download.",
-      "source_url": "https://cohere.com/pricing",
-      "first_read_date": "2026-10-01",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-10-02 read it as free_tier_removed",
-      "resolved_date": "2026-10-02"
-    },
-    {
-      "vendor": "Conversion Tools",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The free tier now allows conversions of files up to 10 MB, a reduction from 20 MB. The free tier also now includes 100 free API calls/month + 100 AI credits/month.",
-      "previous_state": "Online File Converter for documents, images, video, audio, and eBooks. REST API is available. Libraries for Node.js, PHP, Python. Support files up to 50 GB (for paid plans). Registered free users get 10 conversions a day (100 a month) and a 20 MB file size limit.",
-      "source_url": "https://conversiontools.io/",
-      "first_read_date": "2026-10-01",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-10-02 read it as limits_reduced too",
-      "resolved_date": "2026-10-02"
-    },
-    {
-      "vendor": "DatoCMS",
-      "change_type": "free_tier_removed",
-      "impact": "high",
-      "summary": "The page mentions 5M API calls and 2TB traffic monthly as a general benefit. It does mention a starting price of €39/month for agency partners.",
-      "previous_state": "Offers free tier for small projects. DatoCMS is a GraphQL-based CMS. On the lower tier, you have 100k/month calls.",
-      "source_url": "https://www.datocms.com/",
-      "first_read_date": "2026-10-01",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-10-02 read it as limits_increased",
-      "resolved_date": "2026-10-02"
-    },
-    {
-      "vendor": "Doppler",
-      "change_type": "limits_reduced",
-      "impact": "high",
-      "summary": "The free tier now has a 14-day trial for the Team plan, and the limits for projects, environments, and config syncs have changed.",
-      "previous_state": "Secrets management — up to 3 users, 10 projects, 4 environments per project. CLI, SDKs, and integrations included",
-      "source_url": "https://www.doppler.com/pricing",
-      "first_read_date": "2026-10-01",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-10-02 read it as limits_reduced too",
-      "resolved_date": "2026-10-02"
-    },
-    {
-      "vendor": "Fly.io",
-      "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "The Legacy Free tier is mentioned as 'Discontinued Plans' and the page details pricing for volumes and snapshots, indicating a paid service. The free tier for volume snapshots is now only available until January 1st, 2026, after which charges will apply.",
-      "previous_state": "Pay-as-you-go only — no free tier for new accounts (since Oct 2024). Legacy accounts (Hobby/Launch/Scale plans) retain: 3 shared-cpu-1x VMs (256 MB RAM), 3 GB volume storage, 100 GB transfer/month. Volume snapshots: first 10 GB free, then $0.08/GB/month.",
-      "source_url": "https://fly.io/docs/about/pricing/",
-      "first_read_date": "2026-10-01",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-10-02 read a change the gate refused as confirmed_unchanged",
-      "resolved_date": "2026-10-02"
-    },
-    {
-      "vendor": "Hex",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The Community plan now has limitations on shared collections and components, and version history is limited to 7 days. The free tier now includes compute profiles (Small: 4 GB RAM, 0.5 CPU).",
-      "previous_state": "Collaborative data platform for notebooks, data apps, and knowledge libraries. Community plan: up to 5 notebooks, up to 5 published apps, Small compute (4 GB RAM, 0.5 CPU), unlimited users, connect any data source, notebook agent trial (limited AI agent access).",
-      "source_url": "https://hex.tech/pricing",
-      "first_read_date": "2026-10-01",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-10-02 read a change the gate refused as unquantified_limit",
-      "resolved_date": "2026-10-02"
-    },
-    {
-      "vendor": "Koyeb",
-      "change_type": "free_tier_removed",
-      "impact": "high",
-      "summary": "The Legacy Free tier is no longer available. The page details a 'Free' Postgres tier with limited compute (5h/month, 0.25 vCPU, 1 GB RAM, 1 GB storage) and a 'Small' tier with more resources at a cost of $29.76/month.",
-      "previous_state": "Serverless platform for web services, workers and Postgres databases. No free plan for new users since February 2026: new organizations must subscribe to Pro ($29 a month plus compute, with $10 of compute included) or a higher plan. Every plan can run one small Postgres instance (0.25 vCPU, 1 GB RAM, 1 GB storage, 5 hours of compute a month) at no extra charge. Organizations already on the Starter plan keep it.",
-      "source_url": "https://www.koyeb.com/pricing",
-      "first_read_date": "2026-10-01",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-10-02 read it as free_tier_removed too",
-      "resolved_date": "2026-10-02"
-    },
-    {
-      "vendor": "Render",
-      "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "The free tier now includes compute options with specific RAM and CPU allocations, and associated pricing. Bandwidth is still 5GB included, then $0.15/GB.",
-      "previous_state": "Hobby plan, $0 a month plus compute. Free web services (512 MB RAM, 0.1 CPU) spin down after 15 minutes without traffic, with 750 free instance hours per workspace a month. One free Postgres database (256 MB RAM, 1 GB storage, 30-day expiry) and one free Key Value instance (25 MB, not continuously persisted to disk) per workspace. 5 GB bandwidth/month included then $0.15/GB; without a payment method on file, Render suspends Free services for the rest of the month instead. 500 build minutes/month. Up to 25 services, unlimited projects with 2 environments each. Pro is $25 a month plus compute.",
-      "source_url": "https://render.com/pricing",
-      "first_read_date": "2026-10-01",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-10-02 read the page as unchanged",
-      "resolved_date": "2026-10-02"
-    },
-    {
-      "vendor": "TimeCamp",
-      "change_type": "limits_reduced",
-      "impact": "high",
-      "summary": "The page no longer prominently features a free tier for unlimited users.",
-      "previous_state": "Free time tracking software for unlimited users. Easily integrates with PM tools like Jira, Trello, Asana, etc.",
-      "source_url": "https://www.timecamp.com/",
-      "first_read_date": "2026-10-01",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-10-02 read a change the gate refused as dangling_reference",
-      "resolved_date": "2026-10-02"
-    },
     {
       "vendor": "Apify",
       "change_type": "pricing_restructured",
@@ -3566,6 +3446,42 @@
       "outcome": "corroborated",
       "detail": "a reading on 2026-12-30 read it as pricing_model_change too",
       "resolved_date": "2026-12-30"
+    },
+    {
+      "vendor": "Linkup",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The pricing page no longer mentions the $20 monthly credit for professional email sign-ups or the 4,000 free queries tied to it.",
+      "previous_state": "Web search API for AI agents. Accounts created with a professional email address get $20 of credit, topped back up to $20 each month (Linkup's docs); the pricing page calls this 4,000 free queries and states no period. Linkup's app asks other sign-ups to add a card, with no charge, to unlock the credit. Rate limit: 10 queries a second per organization. Then pay as you go from a prepaid balance: search $0.005 a call ($0.006 with a sourced answer or structured output), deep search $0.05 to $0.055, fetch from $0.001. Top-ups of $1,000 or more earn 10-20% bonus credit.",
+      "source_url": "https://www.linkup.so/pricing",
+      "first_read_date": "2026-12-30",
+      "outcome": "corroborated",
+      "detail": "a reading on 2026-12-31 read it as pricing_restructured too",
+      "resolved_date": "2026-12-31"
+    },
+    {
+      "vendor": "Mem0",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The pricing page no longer mentions the Starter ($19/month), Growth, or Pro plans, and it no longer states that Mem0 pays for model calls for the first 30 days for accounts signed up before October 26, 2026, nor the November 25, 2026 cutoff. It also omits the per-1,000-add model pricing ($3.55–$5.34), the 1,000 searches/month without a key, the perpetual content licence for Free Plan users, and the Open-Source (Apache 2.0) self-hosting option. The page now presents only Free and Custom plans.",
+      "previous_state": "Memory layer for AI agents and apps. Free plan: unlimited end users and community support. For the first 30 days Mem0 pays for the model calls, with 10,000 adds and 1,000 retrievals a month. After that, adding memories needs your own LLM key (OpenAI, Anthropic, Azure OpenAI or OpenRouter), billed by your provider; Mem0 puts its recommended models at about $3.55 to $5.34 per 1,000 adds. With a key, Free allows 50,000 adds and 10,000 retrievals a month at no charge from Mem0. Without one, stored memories stay and up to 1,000 searches a month still work, but new adds return an error. Calls past a monthly limit return an error until the next month, unless you connect a key and turn on usage-based billing with a monthly cap you set (Mem0 shows the rate when you turn it on). Mem0 Free accounts that signed up before October 26, 2026 have model calls paid by Mem0 until November 25, 2026; after that, adding memories requires their own LLM key. Starter ($19/month), Growth and Pro are no longer sold to new accounts; existing subscribers keep their plans. Graph memory, user profiles, SSO and on-prem deployment are on the Custom plan, priced by Mem0's sales team. Under Mem0's terms (2026-08-03), Free Plan users grant Mem0 a perpetual licence to their content, including to train AI models; paid plans exclude that, apart from aggregated, de-identified data. Mem0 Open-Source (Apache 2.0) can be self-hosted.",
+      "source_url": "https://mem0.ai/pricing",
+      "first_read_date": "2026-12-30",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-31 read it as limits_reduced",
+      "resolved_date": "2026-12-31"
+    },
+    {
+      "vendor": "pingbreak.com",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "The page now states the Free plan includes 3 checks per minute to share across unlimited websites, and one-minute checks are a Pro feature.",
+      "previous_state": "Modern uptime monitoring service. Check unlimited URLs and get downtime notifications via Discord, Slack, or email.",
+      "source_url": "https://pingbreak.com/",
+      "first_read_date": "2026-12-30",
+      "outcome": "contradicted",
+      "detail": "a reading on 2026-12-31 read the page as unchanged",
+      "resolved_date": "2026-12-31"
     }
   ]
 }

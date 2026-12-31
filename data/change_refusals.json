@@ -1067,6 +1067,18 @@
     {
       "vendor": "Back4App",
       "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-11-15 (states_no_difference) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The free tier still exists with the same core limits (25K requests, 250MB database, 1GB transfer, 1GB files), but the stored description says 'up to 5 apps' while the pricing page's feature table now lists 'Apps per subscription: 1' for the Free plan. The FAQ still says 'You can have up to five projects on the free tier,' creating an internal inconsistency, but the plan table shows 1 app.",
+      "previous_state": "Parse-based backend platform — free tier: 25K API requests/month, 250 MB database, 1 GB file storage, 1 GB transfer, up to 5 apps. REST + GraphQL APIs",
+      "current_state": "Free plan: 25K Requests, 250MB Data Storage, 1GB Data Transfer, 1GB File Storage, Apps per subscription: 1, Access Log Retention 1 day, Cloud Code Jobs 1, Max Upload File Size 20 MB, REST API, GraphQL API, Custom Schema Included, NPM Packages, SSL Certificate, Shared resources, USA region, AWS and Digital Ocean. FAQ separately states up to five projects on the free tier.",
+      "source_url": "https://www.back4app.com/pricing/backend-as-a-service",
+      "category": "Cloud Hosting",
+      "refused_date": "2026-12-31"
+    },
+    {
+      "vendor": "Back4App",
+      "change_type": "limits_reduced",
       "reason": "states_no_difference",
       "detail": "the summary states that the page agrees with what we hold, and names no figure the stored description did not already carry",
       "summary": "The free tier still exists with the same core limits (25K requests, 250MB database, 1GB transfer, 1GB files), but the stored description says 'up to 5 apps' while the pricing page's feature table lists 'Apps per subscription: 1' for the Free plan. The FAQ separately states 'You can have up to five projects on the free tier,' creating an internal inconsistency on the page.",
@@ -1515,15 +1527,15 @@
     },
     {
       "vendor": "Brave Search API",
-      "change_type": "free_tier_removed",
+      "change_type": "pricing_restructured",
       "reason": "confirmed_unchanged",
-      "detail": "The stored description already stated the 2,000 queries/mo free tier was eliminated Feb 2026 and that $5 in credits were included.",
-      "summary": "The free tier of 2,000 queries/mo has been eliminated. The page now states a $5 credit per month is included with both the Search and Answers API plans.",
-      "previous_state": "$5 prepaid metered credits ($0.003-$0.005 per query depending on endpoint). Web search, news, videos, images, LLM context endpoints. 50 req/sec rate limit. Attribution required. Credit card required, overages billed with no spending cap. Free tier (2,000 queries/mo) eliminated Feb 2026",
-      "current_state": "Includes $5 in free credits every month.",
+      "detail": "The report restates the stored description; the page still shows the same $5-per-plan free credits, prepaid credits, and credit card requirement, and the stored description never claimed the page would mention the old free plan or brave_summarizer deprecation.",
+      "summary": "The page now lists a headline of 'Up to $20 in free calls every month' and describes prepaid credits with no subscription, and it no longer mentions the earlier free plan (2,000 queries/mo) or the deprecation of brave_summarizer.",
+      "previous_state": "$5 in free credits every month, applied automatically. Brave's \"up to $20\" figure is $5 on each of four plans: Search, Answers, Spellcheck and Autosuggest. Search is $5 per 1,000 requests; Answers is $4 per 1,000 requests plus $5 per million tokens. Web search, news, videos, images, LLM context endpoints. The Search plan allows 50 queries per second, and the Answers plan allows 2 queries per second. Credit card required. The earlier free plan (2,000 queries/mo) ended Feb 2026. The tools of Brave's MCP server include brave_web_search, brave_news_search, brave_image_search, brave_llm_context and brave_answers. brave_answers requires an Answers plan. On November 19, 2026, Brave deprecated brave_summarizer. It still works for existing Pro AI subscribers. New integrations should use brave_answers.",
+      "current_state": "The page states 'Up to $20 in free calls every month · Prepaid credits, no subscription' and for the Search plan 'Includes $5 in free credits every month' and for the Answers plan 'Includes $5 in free credits every month'. It also states 'Why do you ask for a credit card? To prevent abuse. Brave uses prepaid credits, not subscriptions, so you're only charged for credits you choose to buy.'",
       "source_url": "https://brave.com/search/api/",
-      "category": "Search",
-      "refused_date": "2026-09-19"
+      "category": "AI / ML",
+      "refused_date": "2026-12-31"
     },
     {
       "vendor": "Brevo",
@@ -1899,6 +1911,18 @@
       "source_url": "https://carapi.dev",
       "category": "Dev Utilities",
       "refused_date": "2026-12-09"
+    },
+    {
+      "vendor": "CarAPI.dev",
+      "change_type": "limits_increased",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-12-09 (repeats_a_refused_claim) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored description says the free tier includes 100 requests/month across all 9 endpoints, but the pricing page now lists 16 endpoints and the free tier is described as '100 requests/month' with 'All API endpoints' — the endpoint count has grown from 9 to 16.",
+      "previous_state": "Comprehensive automotive data API with VIN decoding, stolen vehicle checks, vehicle valuation, inspection data, and more. Free tier includes 100 requests/month across all 9 endpoints.",
+      "current_state": "Free plan: 100 requests/month, All API endpoints, Basic support. The page lists 16 endpoints total.",
+      "source_url": "https://carapi.dev",
+      "category": "Dev Utilities",
+      "refused_date": "2026-12-31"
     },
     {
       "vendor": "Carbon.now.sh",
@@ -3112,13 +3136,13 @@
       "vendor": "Conversion Tools",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-11-15 (states_no_difference) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
-      "summary": "The stored description says free registered users get 10 conversions a day (100 a month) and a 20 MB file size limit, and that paid plans support files up to 50 GB. The current page instead states free users can convert files up to 10 MB, or 20 MB with a free account, and that paid plans support files up to 20 GB (100+ GB on request). The daily/monthly free conversion quota is no longer mentioned; the page now advertises 100 free API calls/month plus 100 AI credits/month.",
+      "detail": "the reading of this vendor refused on 2026-12-09 (repeats_a_refused_claim) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "Stored info says free users get 10 conversions/day (100/month) and a 20 MB file size limit, and paid plans support files up to 50 GB. The pricing page now states free users can convert files up to 10 MB, or 20 MB with a free account, and paid plans support files up to 20 GB (100 GB+ on request). The page no longer mentions the 10 conversions/day (100/month) free limit.",
       "previous_state": "Online File Converter for documents, images, video, audio, and eBooks. REST API is available. Libraries for Node.js, PHP, Python. Support files up to 50 GB (for paid plans). Registered free users get 10 conversions a day (100 a month) and a 20 MB file size limit.",
-      "current_state": "Free users can convert files up to 10 MB, or 20 MB with a free account. Paid plans support files up to 20 GB, and files of 100 GB and more on request. The API section advertises 100 free API calls/month + 100 AI credits/month. No daily or monthly free conversion count is stated.",
+      "current_state": "Free users can convert files up to 10 MB, or 20 MB with a free account. Paid plans support files up to 20 GB, and files of 100 GB and more on request.",
       "source_url": "https://conversiontools.io/",
       "category": "Dev Utilities",
-      "refused_date": "2026-12-09"
+      "refused_date": "2026-12-31"
     },
     {
       "vendor": "Conversion Tools",
@@ -3921,13 +3945,13 @@
       "vendor": "deployhq.com",
       "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-08-29 (measures_no_change) stated the same 2 figures, so the page showed these terms before the date this record gives",
-      "summary": "The stored free plan terms (1 project, 3 deployments/day, 5 servers, 1 concurrent deployment, 30 build minutes, 1 user) are not stated on the current page. The page now advertises a free tier with 3 projects and unlimited deployments, and paid plans starting at $9/month for unlimited deployments.",
+      "detail": "the reading of this page refused on 2026-12-09 (repeats_a_refused_reading) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "The pricing page no longer states the free plan's limits (1 project, 3 deployments per day, 5 servers, 1 concurrent deployment, 30 build minutes, 1 user). It now advertises a free tier with 3 projects and unlimited deployments, and paid plans starting at $9/month for unlimited deployments.",
       "previous_state": "Automated deployment platform — free plan: 1 project, 3 deployments per day, 5 servers, 1 concurrent deployment, 30 build minutes, 1 user. Unlimited deployments and 3 projects start at $9/mo (Solo). Open-source projects can ask for a free account with unlimited deployments. Git-based workflow with support for FTP/SFTP/SSH deployment targets",
-      "current_state": "The page says users can 'Start free with 3 projects and unlimited deployments' and 'Unlimited deployments from $9/month.' It does not state the free plan's server, concurrent deployment, build minute, or user limits.",
+      "current_state": "Start free with 3 projects and unlimited deployments; unlimited deployments from $9/month.",
       "source_url": "https://www.deployhq.com/",
       "category": "CI/CD",
-      "refused_date": "2026-12-09"
+      "refused_date": "2026-12-31"
     },
     {
       "vendor": "deployhq.com",
@@ -8064,13 +8088,13 @@
       "vendor": "LangWatch",
       "change_type": "limits_increased",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-15 (repeats_a_refused_claim) stated the same 7 figures, so the page showed these terms before the date this record gives",
-      "summary": "The free plan is now called 'Developer' at €0 with 50k events/month, 14-day data access, 2 users, and 3 scenarios/simulations/custom evals; the stored description's '1k traces/month' and '1 workflow DSPy optimizers' are not mentioned, and DSPy is only listed as an integration.",
+      "detail": "the reading of this page refused on 2026-12-09 (repeats_a_refused_reading) stated the same 7 figures, so the page showed these terms before the date this record gives",
+      "summary": "The free tier has been renamed and its limits changed: the stored 'Free' plan (1k traces/month, 1 workflow DSPy optimizer) is now the 'Developer' plan at €0 free forever with 50k events/month, 14-day data access, 2 users, and 3 scenarios/simulations/custom evals. The DSPy optimizer allowance is no longer mentioned.",
       "previous_state": "A LLMOps platform helping AI teams measure, monitor, and optimize LLM applications for reliability, cost-efficiency, and performance. With a powerful DSPy component, we enable seamless collaboration between engineers and non-technical teams to fine-tune and productionize GenAI products. Free plan includes all platform features, 1k traces/month and 1 workflow DSPy optimizers. [#opensource](https://github.com/langwatch/langwatch)",
-      "current_state": "Developer plan is €0 free forever with 50k events/month, 14-day data access, 2 users, 3 scenarios, 3 simulations, 3 custom evals, and community support; no credit card required.",
+      "current_state": "Developer plan: €0 free forever, 50k events / month, 14-day data access, 2 users, 3 scenarios, 3 simulations, 3 custom evals, community support (GitHub & Discord). No credit card required.",
       "source_url": "https://langwatch.ai/pricing",
       "category": "AI / ML",
-      "refused_date": "2026-12-09"
+      "refused_date": "2026-12-31"
     },
     {
       "vendor": "LangWatch",
@@ -9505,13 +9529,13 @@
       "vendor": "Microsoft Ajax",
       "change_type": "product_deprecated",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-12 (no_price_signal) claimed the same change, product_deprecated, against the same stored description",
-      "summary": "The Microsoft Ajax CDN is no longer being actively updated and will be decommissioned in the future; consumers are advised to transition to a resource with updated assets.",
+      "detail": "the reading of this vendor refused on 2026-11-21 (repeats_a_refused_claim) claimed the same change, product_deprecated, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The Microsoft Ajax CDN is deprecated and will be fully deactivated on February 1st 2027; the page warns it is no longer actively updated and that consumers should transition to updated assets immediately.",
       "previous_state": "The Microsoft Ajax CDN hosts popular third-party JavaScript libraries such as jQuery and enables you to easily add them to your Web application",
-      "current_state": "The Microsoft Ajax CDN is no longer being actively updated. Consumers should transition to a resource with updated assets at their first opportunity. The CDN itself will be decommissioned in the future with notifications posted here as appropriate.",
+      "current_state": "The Microsoft Ajax CDN is no longer being actively updated and will be fully deactivated on February 1st 2027. Consumers should transition to a resource with updated assets immediately. Production applications should not take a hard dependency on CDN assets; applications should test for the CDN asset referenced and use a fallback asset when the CDN is not available. The Microsoft Ajax CDN has no SLA above and beyond using an Azure CDN.",
       "source_url": "https://docs.microsoft.com/en-us/aspnet/ajax/cdn/overview",
       "category": "CDN",
-      "refused_date": "2026-11-21"
+      "refused_date": "2026-12-31"
     },
     {
       "vendor": "Microsoft for Startups",
@@ -12318,15 +12342,15 @@
     },
     {
       "vendor": "ReportGPT",
-      "change_type": "free_tier_removed",
+      "change_type": "pricing_restructured",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-09-30 (removal_read_from_root) stated the same 3 figures, so the page showed these terms before the date this record gives",
-      "summary": "The platform is no longer entirely free with your own API key. While a 'Free Demo Document' is available, it's a one-time use. There are now paid one-time purchase options for generating 1, 3, or 10 reports. The original description stated the entire platform was free with your own API key, which is no longer the case.",
+      "detail": "the reading of this page refused on 2026-11-14 (states_no_terms) stated the same 9 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal info says the entire platform is free with your own API key, but the current page now shows a free demo limited to 1 document and paid one-time plans ($5/$10/$25) for additional reports; the FAQ still mentions using your own OpenAI API key without additional cost, but the pricing section no longer presents the whole platform as free.",
       "previous_state": "AI Powered Writing Assistant. The entire platform is free as long as you bring your own API key.",
-      "current_state": "ReportGPT offers a 'Free Demo Document' which allows you to generate one document structure, chapters, and run AI-Plagiarism Checks. Beyond that, access requires a one-time purchase of 1, 3, or 10 AI-Reports. If you have your own OpenAI API key, you can use it on our platform without any additional cost.",
+      "current_state": "1 Free Demo Document for $0 one-time, including document structures, chapters, and AI-plagiarism checks; paid one-time plans are 1 AI-Report for $5, 3 AI-Reports for $10, and 10 AI-Reports for $25, each with access to GPT-5, unlimited document structures, unlimited generated chapters, and unlimited AI-plagiarism checks.",
       "source_url": "https://ReportGPT.app",
       "category": "AI / ML",
-      "refused_date": "2026-10-23"
+      "refused_date": "2026-12-31"
     },
     {
       "vendor": "ReportGPT",
@@ -12549,13 +12573,13 @@
       "vendor": "Roboflow",
       "change_type": "pricing_restructured",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-12-28 (confirmed_unchanged) claimed the same change, pricing_restructured, against the same stored description",
-      "summary": "The stored deal info describes a September 18, 2026 Core free tier with 10 monthly credits, private projects, and model weight download. The current page describes a separate 'Free Tier' that replaced the Public plan (10 credits/month, unlimited admin seats, model weights download, private projects allowed), while Core is now a paid plan that adds a monthly credit pack on top of the Free Tier. The page also states the data-use setting starts on for Workspaces created on or after December 11, 2026, and stays off for older Workspaces until an admin turns it on, which differs from the stored claim that Core's data licensing and model training setting is on by default.",
+      "detail": "the reading of this vendor refused on 2026-12-29 (repeats_a_refused_claim) claimed the same change, pricing_restructured, against the same stored description",
+      "summary": "The stored info says the free tier is the Core plan with 10 monthly credits, private projects/models, and model weight download, and that data licensing/model training is on by default. The page now describes a separate 'Free Tier' that replaced the Public plan (10 credits/month, unlimited admin seats, model weights download, private projects possible), while Core is now a paid plan that adds a monthly credit pack on top of the Free Tier. The page also says the data-use 'Help Improve Computer Vision' setting starts on only for Workspaces created on or after December 11, 2026, and stays off for older Workspaces until an admin turns it on, rather than being on by default as stored.",
       "previous_state": "Computer vision platform for labeling, training and deploying models. On September 18, 2026 Roboflow announced a free tier for its Core plan: 10 credits that refresh every month, private projects and models, and model weight download. More credits can be bought. Credits pay for storage, labeling, training and cloud deployment; running models on your own hardware with Roboflow Inference uses none. Core's data licensing and model training setting is on by default, including for private projects; a workspace can turn it off. Public plan workspaces are moving to the Core free tier.",
-      "current_state": "The Free Tier replaced the Public plan; it costs nothing, needs no credit card, and includes 10 credits a month, unlimited admin seats, and model weights download, and can have private projects. Core adds a monthly credit pack to the Free Tier, and the pack's credit total already includes the 10 free credits. On the Free Tier, Core, and earlier Basic and Starter plans, Workspace admins can switch 'Help Improve Computer Vision' on or off under Settings > Project Settings > Data use; the setting starts on for Workspaces created on or after December 11, 2026, and for older Workspaces it stays off until an admin turns it on.",
+      "current_state": "The Free Tier replaced the Public plan; it costs nothing, needs no credit card, and includes 10 credits a month, unlimited admin seats, and model weights download, and can have private projects. Core adds a monthly credit pack to the Free Tier, and the pack's credit total already includes the 10 free credits. On the Free Tier, Core, and earlier Basic and Starter plans, admins can switch 'Help Improve Computer Vision' on or off under Settings > Project Settings > Data use; the setting starts on for Workspaces created on or after December 11, 2026, and for older Workspaces it stays off until an admin turns it on.",
       "source_url": "https://docs.roboflow.com/platform/billing-and-plans/plans",
       "category": "AI / ML",
-      "refused_date": "2026-12-29"
+      "refused_date": "2026-12-31"
     },
     {
       "vendor": "Roboflow",
@@ -14953,13 +14977,13 @@
       "vendor": "toranproxy.com",
       "change_type": "product_deprecated",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-10-12 (no_price_signal) claimed the same change, product_deprecated, against the same stored description",
+      "detail": "the reading of this vendor refused on 2026-11-21 (repeats_a_refused_claim) claimed the same change, product_deprecated, against the same stored description",
       "summary": "The page states Toran Proxy is being phased out and directs users to Private Packagist instead; the free personal-use tier terms are no longer described.",
       "previous_state": "Proxy for Packagist and GitHub. Never fail CD. Free for personal use, one developer, no support",
-      "current_state": "Toran Proxy is being phased out; users are directed to try Private Packagist, the newer improved version available as SaaS and on-premise self-hosted. The page lists features and server requirements but no free personal-use tier or pricing terms.",
+      "current_state": "Toran Proxy is being phased out; users are directed to try Private Packagist instead, which is offered as both a Software-as-a-Service and an on-premise self-hosted version.",
       "source_url": "https://toranproxy.com/",
       "category": "CDN",
-      "refused_date": "2026-11-21"
+      "refused_date": "2026-12-31"
     },
     {
       "vendor": "TraceLog",
