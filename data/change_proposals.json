@@ -1805,6 +1805,81 @@
           "refused": "reading_describes_the_page_not_the_terms"
         }
       ]
+    },
+    {
+      "proposal_id": "2027-01-01/cerebras/limits_reduced",
+      "proposed_on": "2027-01-01",
+      "vendor": "Cerebras",
+      "change_type": "limits_reduced",
+      "date": "2027-01-01",
+      "date_source": "discovered",
+      "summary": "The Free Trial tier still exists with the same $5/30-day terms. The model lineup and rate limits have changed: the page now lists inkling-2-small as a Free Trial model, and gpt-oss-120b's Free Trial limits differ from previously (stored: 5 RPM and 1M tokens/day. Page: 5 RPM, 30K uncached TPM, 90K total TPM, 1M TPH, 1M TPD). qwen-3.8-27b's Free Trial limits also differ (stored: 300 RPM, 150K uncached tokens/min, no hourly/daily cap. Page: 300 RPM, 150K uncached TPM, 750K total TPM, N/A TPH/TPD).",
+      "tier": "Free Trial",
+      "tier_direction": "narrowed",
+      "previous_state": "Ultra-fast LLM inference API — no permanent free tier. New accounts get $5 in free credits after adding a verified payment method, expiring 30 days after they are granted. On the $5 Free Trial, gpt-oss-120b allows 5 requests a minute and 1M tokens/day. qwen-3.8-27b allows 300 requests a minute and 150K uncached tokens a minute with no hourly or daily cap, the same as Pay as You Go. Pay as you go after: GPT OSS 120B $0.35/$0.75 per M tokens, Qwen 3.8 27B $0.99/$1.49 per M tokens. Cerebras's public API now serves only gpt-oss-120b and qwen-3.8-27b, and a request to a model ID it has deprecated fails with 404 model not found. Model IDs Cerebras deprecated in 2026: zai-glm-4.6 on 2026-01-20; llama-3.3-70b on 2026-02-16, replaced by gpt-oss-120b; qwen-3-32b on 2026-02-16, replaced by gpt-oss-120b; llama3.1-8b on 2026-05-27, replaced by gpt-oss-120b; qwen-3-235b-a22b-instruct-2507 on 2026-05-27, replaced by gpt-oss-120b; zai-glm-4.7 on 2026-08-17, with no replacement named; gemma-4-31b on 2026-09-03, replaced by qwen-3.8-27b (Gemma 4 31B stays available on Dedicated Inference). Multi-thousand tokens/sec inference speed.",
+      "current_state": "Free Trial: $5 in credits after adding a verified payment method, expiring 30 days after granted. Free Trial rate limits: inkling-2-small 15 RPM / 30K uncached TPM / 150K total TPM / 1M TPH / 1M TPD; gpt-oss-120b 5 RPM / 30K uncached TPM / 90K total TPM / 1M TPH / 1M TPD; qwen-3.8-27b 300 RPM / 150K uncached TPM / 750K total TPM / N/A TPH / N/A TPD. No permanently free tier.",
+      "impact": "medium",
+      "source_url": "https://inference-docs.cerebras.ai/support/rate-limits",
+      "category": "AI / ML",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2027-01-01",
+      "restatement": [
+        {
+          "url": "https://inference-docs.cerebras.ai/support/rate-limits",
+          "refused": "tier_is_not_one_we_record_as_free"
+        }
+      ]
+    },
+    {
+      "proposal_id": "2027-01-01/othor-ai/pricing_restructured",
+      "proposed_on": "2027-01-01",
+      "vendor": "Othor AI",
+      "change_type": "pricing_restructured",
+      "date": "2027-01-01",
+      "date_source": "discovered",
+      "summary": "The stored free tier description no longer matches the pricing page. The page's Free plan is now for 1 user (not up to 2 team members), watches 20 numbers (not 2 dashboards/2 analytical agents/2 data sources), and includes 50k AI tokens a month. Data sources are now unlimited on every plan, and the free tier no longer lists 2 analytical agents, 2 data sources, or 2 dashboards.",
+      "tier": "Free",
+      "tier_direction": "narrowed",
+      "previous_state": "Free $0 Forever. Including 2 Analytical Agents, 2 Data Sources, Up to 2 Team Members, 2 Dashboards. Usage Limits 20 requests / day · 50,000 tokens / month",
+      "current_state": "Free is $0/month for 1 user, includes the nightly run and every detector, Morning Brief, Action plan, Sweep, Business Model, Ask Othor AI, 50k AI tokens a month, unlimited data sources, and watches 20 numbers after a 14-day Scale trial (up to 100 numbers).",
+      "impact": "medium",
+      "source_url": "https://othor.ai/pricing",
+      "category": "AI / ML",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2027-01-01",
+      "restatement": [
+        {
+          "url": "https://othor.ai/pricing",
+          "description": "Free is $0/month for 1 user, includes the nightly run and every detector, Morning Brief, Action plan, Sweep, Business Model, Ask Othor AI, 50k AI tokens a month, unlimited data sources, and watches 20 numbers after a 14-day Scale trial (up to 100 numbers)."
+        }
+      ]
+    },
+    {
+      "proposal_id": "2027-01-01/survicate/limits_reduced",
+      "proposed_on": "2027-01-01",
+      "vendor": "Survicate",
+      "change_type": "limits_reduced",
+      "date": "2027-01-01",
+      "date_source": "discovered",
+      "summary": "The Free plan now lists 1 active survey at a time, 30-day data retention, and basic CRM integrations. Previously up to 1,000 stored responses across all active surveys (300/survey cap) and up to 3 collaborators. The page also states 25 responses/month and 300 responses per survey/1,000 per organization.",
+      "tier": "Free Plan",
+      "tier_direction": "narrowed",
+      "previous_state": "Email, website, in-product, and mobile surveys with AI survey creator. Free plan: 25 responses/month, up to 1,000 stored responses across all active surveys (300/survey cap), up to 3 collaborators. After the initial 10-day trial, surveys created during trial are disabled. No data export and no premium integrations on Free.",
+      "current_state": "Free Plan includes up to 25 responses per month, 1 active survey at a time, basic CRM integrations, collaboration for up to 3 team members, 30-day data retention, and survey limits of 300 responses per survey and 1000 responses per organization.",
+      "impact": "medium",
+      "source_url": "https://survicate.com/pricing/",
+      "category": "Forms",
+      "alternatives": [],
+      "detected_by": "reverify-ai",
+      "recorded_date": "2027-01-01",
+      "restatement": [
+        {
+          "url": "https://survicate.com/pricing/",
+          "description": "Email, website, in-product, and mobile surveys with AI survey creator — Free Plan includes up to 25 responses per month, 1 active survey at a time, basic CRM integrations, collaboration for up to 3 team members, 30-day data retention, and survey limits of 300 responses per survey and 1000 responses per organization."
+        }
+      ]
     }
   ],
   "dropped": [

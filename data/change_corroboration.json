@@ -1,26 +1,26 @@
 {
   "held": [
     {
-      "vendor": "Cerebras",
+      "vendor": "BuddyNS",
       "change_type": "limits_reduced",
       "impact": "medium",
-      "summary": "The Free Trial tier still exists with the same $5/30-day credit terms. The model lineup and rate limits have changed: the page now lists inkling-2-small as a Free Trial model, and gpt-oss-120b's Free Trial limits differ from previously (stored: 5 RPM and 1M tokens/day. Page: 5 RPM, 30K uncached TPM, 90K total TPM, 1M TPH, 1M TPD). Previously's claim that the public API serves only gpt-oss-120b and qwen-3.8-27b is also outdated, since inkling-2-small.",
-      "previous_state": "Ultra-fast LLM inference API — no permanent free tier. New accounts get $5 in free credits after adding a verified payment method, expiring 30 days after they are granted. On the $5 Free Trial, gpt-oss-120b allows 5 requests a minute and 1M tokens/day. qwen-3.8-27b allows 300 requests a minute and 150K uncached tokens a minute with no hourly or daily cap, the same as Pay as You Go. Pay as you go after: GPT OSS 120B $0.35/$0.75 per M tokens, Qwen 3.8 27B $0.99/$1.49 per M tokens. Cerebras's public API now serves only gpt-oss-120b and qwen-3.8-27b, and a request to a model ID it has deprecated fails with 404 model not found. Model IDs Cerebras deprecated in 2026: zai-glm-4.6 on 2026-01-20; llama-3.3-70b on 2026-02-16, replaced by gpt-oss-120b; qwen-3-32b on 2026-02-16, replaced by gpt-oss-120b; llama3.1-8b on 2026-05-27, replaced by gpt-oss-120b; qwen-3-235b-a22b-instruct-2507 on 2026-05-27, replaced by gpt-oss-120b; zai-glm-4.7 on 2026-08-17, with no replacement named; gemma-4-31b on 2026-09-03, replaced by qwen-3.8-27b (Gemma 4 31B stays available on Dedicated Inference). Multi-thousand tokens/sec inference speed.",
-      "current_state": "Free Trial: $5 in free credits after adding a verified payment method, expiring 30 days after granted, usable across all public models. Free Trial rate limits: inkling-2-small 15 RPM, 30K uncached TPM, 150K total TPM, 1M TPH, 1M TPD; gpt-oss-120b 5 RPM, 30K uncached TPM, 90K total TPM, 1M TPH, 1M TPD; qwen-3.8-27b 300 RPM, 150K uncached TPM, 750K total TPM, no hourly or daily caps. No permanently free tier.",
-      "source_url": "https://inference-docs.cerebras.ai/support/rate-limits",
-      "category": "AI / ML",
-      "first_read_date": "2026-12-30"
+      "summary": "Free tier now limited to up to 5 zones (was 10) and 0.3 million queries/month (was 300,000), with no support and no mobile notifications; commercial use still allowed.",
+      "previous_state": "Free secondary DNS: up to 10 zones and 300,000 queries/month with DNSCurve encryption. Commercial use allowed.",
+      "current_state": "Free plan: up to 5 zones, 0.3 Million queries/month, DNSCurve, \"Free\"-branded delegation, no support, no mobile notifications, for all including commercial use.",
+      "source_url": "https://www.buddyns.com/services/",
+      "category": "DNS & Domain Management",
+      "first_read_date": "2027-01-01"
     },
     {
-      "vendor": "fivenines.io",
+      "vendor": "Cloudflare R2",
       "change_type": "pricing_restructured",
-      "impact": "low",
-      "summary": "The pricing page now shows Starter at €15/month, Pro from €40/month, and Business from €80/month. The 14-day free trial with no credit card required still exists.",
-      "previous_state": "Linux server monitoring with real-time dashboards and alerting — no permanent free tier. 14-day free trial with no credit card required; paid plans from €19/month.",
-      "current_state": "Every plan starts with a 14-day free trial, no credit card required. Starter is €15/month (15 monitors, 1 team member, Telegram & Discord alerts, 24 months data retention); Pro from €40/month; Business from €80/month; Enterprise custom.",
-      "source_url": "https://fivenines.io/",
-      "category": "Monitoring",
-      "first_read_date": "2026-12-31"
+      "impact": "medium",
+      "summary": "The free tier still exists with the same limits (10 GB-month storage, 1M Class A, 10M Class B, free egress), but Standard storage pricing is increasing from $0.015/GB-month to $0.0185/GB-month. New pay-as-you-go subscriptions on or after January 1, 2027 pay $0.0185 from the start; existing subscriptions keep $0.015 until March 15, 2027, then move to $0.0185.",
+      "previous_state": "Object storage with zero egress fees — 10 GB storage, 1M writes, 10M reads/month free. Standard storage beyond the free tier is $0.015 per GB-month, Class A operations $4.50 per million, Class B $0.36 per million. Standard has no egress or retrieval fee. Infrequent Access is $0.01 per GB-month, Class A $9.00 per million, Class B $0.90 per million, and retrieval $0.01 per GB. The free tier does not apply to Infrequent Access.",
+      "current_state": "Free tier: 10 GB-month storage, 1 million Class A requests, 10 million Class B requests, free egress, applies only to Standard storage. Standard storage is $0.0185/GB-month (increasing from $0.015/GB-month), Class A $4.50/million, Class B $0.36/million, no data retrieval fee, free egress. Infrequent Access is $0.01/GB-month, Class A $9.00/million, Class B $0.90/million, retrieval $0.01/GB, 30-day minimum storage duration, and the free tier does not apply.",
+      "source_url": "https://developers.cloudflare.com/r2/pricing/",
+      "category": "Storage",
+      "first_read_date": "2027-01-01"
     },
     {
       "vendor": "GoFile.io",
@@ -34,137 +34,29 @@
       "first_read_date": "2026-12-15"
     },
     {
-      "vendor": "Othor AI",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "The stored free tier description no longer matches the pricing page. The page now describes Free as $0/month for 1 user, with 20 numbers watched after a 14-day Scale trial, 50k AI tokens/month, and unlimited data sources.",
-      "previous_state": "Free $0 Forever. Including 2 Analytical Agents, 2 Data Sources, Up to 2 Team Members, 2 Dashboards. Usage Limits 20 requests / day · 50,000 tokens / month",
-      "current_state": "Free is $0/month for 1 user. It includes 20 numbers watched after a 14-day Scale trial, 50k AI tokens a month, unlimited data sources, Morning Brief, Action plan, Sweep, Business Model, Ask Othor AI, Big Picture, and Help centre.",
-      "source_url": "https://othor.ai/pricing",
-      "category": "AI / ML",
-      "first_read_date": "2026-12-31"
-    },
-    {
-      "vendor": "Survicate",
+      "vendor": "Netlify",
       "change_type": "limits_reduced",
       "impact": "medium",
-      "summary": "The Free plan's terms have changed: the page now states the Free plan includes 1 active survey at a time and 30-day data retention. Previously up to 1,000 stored responses across all active surveys (300/survey cap) and did not mention a 1-active-survey limit or 30-day retention.",
-      "previous_state": "Email, website, in-product, and mobile surveys with AI survey creator. Free plan: 25 responses/month, up to 1,000 stored responses across all active surveys (300/survey cap), up to 3 collaborators. After the initial 10-day trial, surveys created during trial are disabled. No data export and no premium integrations on Free.",
-      "current_state": "Free Plan includes up to 25 responses per month, 1 active survey at a time, basic CRM integrations, collaboration for up to 3 team members, 30-day data retention, and survey limits of 300 responses per survey and 1000 responses per organization.",
-      "source_url": "https://survicate.com/pricing/",
-      "category": "Forms",
-      "first_read_date": "2026-12-31"
+      "summary": "The Free plan's credit allowance has been reduced from 300 credits/month to a 300 credit limit, and the Personal plan now includes 1,000 credits (matching previously). The page shows the Free plan now has a 300 credit limit (not 300 credits per month as a recurring allowance), and the credit costs for production deploys changed from 15 credits each to 10 credits each in the calculator. The page also shows new credit costs for server compute (3 credits per GB-hour) and AI inference (180 credits per $1) not mentioned in previously.",
+      "previous_state": "The Free plan is $0 with a limit of 300 credits per month, covering production deploys (15 credits each), compute (10 credits per GB-hour), bandwidth (20 credits per GB) and web requests (2 credits per 10k requests). Netlify's Free plan allows 1.5 million web requests a month if no other feature uses credits. Netlify says the Free plan is always free, with hard monthly limits that cannot be exceeded or incur costs; extra credits need a paid plan. Personal is $9 a month with 1,000 credits.",
+      "current_state": "The Free plan is $0/forever with a 300 credit limit. Production deploys cost 10 credits each, compute (Functions, Agent Runners, Database) costs 10 credits per GB-hour, server compute costs 3 credits per GB-hour, bandwidth costs 20 credits per GB, web requests cost 2 credits per 10k requests, and AI inference costs 180 credits per $1 of model usage. The Free plan is always free with hard monthly limits that cannot be exceeded or incur costs. Personal is $9/month with 1,000 credits included.",
+      "source_url": "https://www.netlify.com/pricing/",
+      "category": "Cloud Hosting",
+      "first_read_date": "2027-01-01"
+    },
+    {
+      "vendor": "Remote for Startups",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The current page instead advertises a self-serve startup offer: 15% off Employer of Record and Contractor Management for the first 12 months for startups that have raised pre-seed, seed, or Series A, with bigger savings available via VC partners.",
+      "previous_state": "A partner-referred discount on Remote's global payroll, benefits and compliance platform. The page states the discount reaches up to 20%, with an additional 5% for introducing an investor who becomes a partner. No headline rate is published for startups without a partner referral.",
+      "current_state": "Startups that have raised pre-seed, seed, or Series A get 15% off Employer of Record and Contractor Management for their first 12 months; bigger savings are available through VC partners.",
+      "source_url": "https://remote.com/global-hr/startups",
+      "category": "Startup Perks",
+      "first_read_date": "2027-01-01"
     }
   ],
   "resolved": [
-    {
-      "vendor": "Apify",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "The free plan now includes a $5 prepaid usage. Also states that unused credits expire at the end of the billing cycle. The description of Actors in the Apify Store has been expanded to include 'Pay per event' and 'Pay per usage' models.",
-      "previous_state": "Web scraping and automation platform. The Free plan is $0 with $5 of prepaid usage a month to spend in Apify Store or on your own Actors, at $0.2 per compute unit, with up to 16 GB of Actor RAM and community support; no credit card is required. Starter is $19/month with $19 of usage a month. The Creator plan, for developers who run their own Actors, costs $1/month paid six months in advance, adds a one-time $500 of usage for those six months, and limits access to Apify Store Actors.",
-      "source_url": "https://apify.com/pricing",
-      "first_read_date": "2026-10-02",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-10-03 read a change the gate refused as confirmed_unchanged",
-      "resolved_date": "2026-10-03"
-    },
-    {
-      "vendor": "CircleCI",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The Free plan now includes up to 6,000 build minutes when using a small Docker resource class, and 30,000 credits/month. The concurrency for Docker, Linux, Arm, and Windows VM is 30x. MacOS VM is 1x.",
-      "previous_state": "The Free plan includes 30,000 credits/month, 5 active users, and options for different resource classes (Docker, Windows, Linux, Arm, macOS) with varying concurrency levels (30x for Docker, Linux, Arm, Windows VM, and macOS VM).",
-      "source_url": "https://circleci.com/pricing/",
-      "first_read_date": "2026-10-02",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-10-03 read a change the gate refused as measures_the_opposite",
-      "resolved_date": "2026-10-03"
-    },
-    {
-      "vendor": "Google Cloud BigQuery",
-      "change_type": "limits_reduced",
-      "impact": "high",
-      "summary": "The Always Free tier now only provides 1 TiB of queries per month, but the pricing page details on-demand query pricing as $6.25 / TiB after the first TiB.",
-      "previous_state": "Always Free: 1 TiB queries/month, 10 GiB storage. Serverless data warehouse with SQL, ML, and BI built in. No infrastructure to manage",
-      "source_url": "https://cloud.google.com/bigquery/pricing",
-      "first_read_date": "2026-10-02",
-      "outcome": "contradicted",
-      "detail": "a reading on 2026-10-03 read a change the gate refused as confirmed_unchanged",
-      "resolved_date": "2026-10-03"
-    },
-    {
-      "vendor": "Grafana",
-      "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "The free tier is now associated with Grafana Cloud, not the self-hosted OSS version. The free tier now includes 10k metrics, 50GB logs, 50GB traces, 50GB profiles, 50k frontend sessions, and 500VUh of k6 testing for 3 users.",
-      "previous_state": "Grafana OSS — the self-hosted dashboarding and alerting front end, free under AGPL-3.0-only with Apache-2.0 exceptions. Unifies 150+ data sources into one dashboard and supports observability-as-code. You set up, administer and maintain the installation yourself; Grafana Cloud is the hosted product and is priced separately.",
-      "source_url": "https://grafana.com/oss/grafana/",
-      "first_read_date": "2026-10-02",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-10-03 read it as pricing_restructured too",
-      "resolved_date": "2026-10-03"
-    },
-    {
-      "vendor": "Mockoon",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "The free OSS tier is still available. The pricing for the Team plan has changed. It is now €10/license/month billed at €120/license/year. The previous pricing of $100/month annually for 5 members, 3 deployed mocks and 100,000 calls/month is no longer listed. A 14-day free trial is still available with a work email.",
-      "previous_state": "Free and open-source desktop app for creating local API mocks — dynamic responses, request logging, record/replay and OpenAPI import. Mockoon Cloud adds hosted mocks and collaboration: Team is $100/month billed annually for 5 members, 3 deployed mocks and 100,000 calls/month, with a 14-day trial on a work email (7 days and a card otherwise).",
-      "source_url": "https://mockoon.com/pricing/",
-      "first_read_date": "2026-10-02",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-10-03 read it as pricing_restructured too",
-      "resolved_date": "2026-10-03"
-    },
-    {
-      "vendor": "ScaleGrid Startup Program",
-      "change_type": "limits_reduced",
-      "impact": "medium",
-      "summary": "The Startup Saver program now has eligibility criteria of less than $1.5M in revenue and less than $1.5M in funding. Small plan sizes receive 50% off BYOC and 25% off Dedicated Hosting for 3 months.",
-      "previous_state": "ScaleGrid's startup offer is now called Startup Saver: up to 50% off for 12 months on managed MySQL, PostgreSQL, Redis and MongoDB. Bring Your Own Cloud plans get 50% off at medium size or larger; Dedicated Hosting gets 25% off at medium or larger. Small plan sizes get 50% off BYOC and 25% off Dedicated Hosting for 3 months.",
-      "source_url": "https://scalegrid.io/pricing/offers/startup-saver/",
-      "first_read_date": "2026-10-02",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-10-03 read it as limits_reduced too",
-      "resolved_date": "2026-10-03"
-    },
-    {
-      "vendor": "Storj",
-      "change_type": "pricing_restructured",
-      "impact": "high",
-      "summary": "Object Mount is now a separately priced product with tiers ($29/license/mo for Teams, $39/license/mo for Any S3). The free trial now includes Object Mount with 2 licenses and 25GB of storage. The minimum monthly fee of $5 now applies to Storj Object Storage accounts and is waived for accounts paying with USDC or on custom contracts. There is a 30-day minimum storage retention period with early deletion fees unless using Object Mount.",
-      "previous_state": "Distributed S3-compatible object storage. Free trial only: 25 GB free storage for 30 days, no credit card required, and 2 Object Mount licenses. After the trial, $7/TB storage and $7/TB egress with a $5 monthly minimum fee (waived while the trial is running and for accounts paying in STORJ token).",
-      "source_url": "https://storj.io/pricing",
-      "first_read_date": "2026-10-02",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-10-03 read it as pricing_restructured too",
-      "resolved_date": "2026-10-03"
-    },
-    {
-      "vendor": "Vast.ai",
-      "change_type": "pricing_model_change",
-      "impact": "high",
-      "summary": "The startup program now offers a credit *match* up to the amount spent, rather than a fixed $2,500 in credits. The program matches dollar-for-dollar on verified compute spend.",
-      "previous_state": "GPU marketplace — startup program offers $2,500 in free GPU credits. Access to A100s, H200s, and consumer cards. Up to 81% savings vs. major cloud GPU providers. 24/7 priority support during credit period. No long-term contracts",
-      "source_url": "https://vast.ai/startup",
-      "first_read_date": "2026-10-02",
-      "outcome": "corroborated",
-      "detail": "a reading on 2026-10-03 read it as pricing_model_change too",
-      "resolved_date": "2026-10-03"
-    },
-    {
-      "vendor": "LocalStack",
-      "change_type": "pricing_restructured",
-      "impact": "medium",
-      "summary": "The Hobby plan is still free. The pricing for the Base and Ultimate plans has changed. The Base plan is now $39/month billed annually or $45/month, up from $29/$35.",
-      "previous_state": "AWS cloud emulator for local development — Hobby plan is free and includes 30+ emulated services, 1 personal sandbox, and CI testing. Base plan is $29/month (billed annually) or $35/month. Ultimate is $89/month. LocalStack for Snowflake also has tiers and pricing.",
-      "source_url": "https://www.localstack.cloud/pricing",
-      "first_read_date": "2026-10-03",
-      "outcome": "baseline_moved",
-      "detail": "the terms it was read against are no longer the terms we publish",
-      "resolved_date": "2026-10-03"
-    },
     {
       "vendor": "Apidog",
       "change_type": "restriction",
@@ -3482,6 +3374,54 @@
       "outcome": "contradicted",
       "detail": "a reading on 2026-12-31 read the page as unchanged",
       "resolved_date": "2026-12-31"
+    },
+    {
+      "vendor": "Cerebras",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "The Free Trial tier still exists with the same $5/30-day credit terms. The model lineup and rate limits have changed: the page now lists inkling-2-small as a Free Trial model, and gpt-oss-120b's Free Trial limits differ from previously (stored: 5 RPM and 1M tokens/day. Page: 5 RPM, 30K uncached TPM, 90K total TPM, 1M TPH, 1M TPD). Previously's claim that the public API serves only gpt-oss-120b and qwen-3.8-27b is also outdated, since inkling-2-small.",
+      "previous_state": "Ultra-fast LLM inference API — no permanent free tier. New accounts get $5 in free credits after adding a verified payment method, expiring 30 days after they are granted. On the $5 Free Trial, gpt-oss-120b allows 5 requests a minute and 1M tokens/day. qwen-3.8-27b allows 300 requests a minute and 150K uncached tokens a minute with no hourly or daily cap, the same as Pay as You Go. Pay as you go after: GPT OSS 120B $0.35/$0.75 per M tokens, Qwen 3.8 27B $0.99/$1.49 per M tokens. Cerebras's public API now serves only gpt-oss-120b and qwen-3.8-27b, and a request to a model ID it has deprecated fails with 404 model not found. Model IDs Cerebras deprecated in 2026: zai-glm-4.6 on 2026-01-20; llama-3.3-70b on 2026-02-16, replaced by gpt-oss-120b; qwen-3-32b on 2026-02-16, replaced by gpt-oss-120b; llama3.1-8b on 2026-05-27, replaced by gpt-oss-120b; qwen-3-235b-a22b-instruct-2507 on 2026-05-27, replaced by gpt-oss-120b; zai-glm-4.7 on 2026-08-17, with no replacement named; gemma-4-31b on 2026-09-03, replaced by qwen-3.8-27b (Gemma 4 31B stays available on Dedicated Inference). Multi-thousand tokens/sec inference speed.",
+      "source_url": "https://inference-docs.cerebras.ai/support/rate-limits",
+      "first_read_date": "2026-12-30",
+      "outcome": "corroborated",
+      "detail": "a reading on 2027-01-01 read it as limits_reduced too",
+      "resolved_date": "2027-01-01"
+    },
+    {
+      "vendor": "fivenines.io",
+      "change_type": "pricing_restructured",
+      "impact": "low",
+      "summary": "The pricing page now shows Starter at €15/month, Pro from €40/month, and Business from €80/month. The 14-day free trial with no credit card required still exists.",
+      "previous_state": "Linux server monitoring with real-time dashboards and alerting — no permanent free tier. 14-day free trial with no credit card required; paid plans from €19/month.",
+      "source_url": "https://fivenines.io/",
+      "first_read_date": "2026-12-31",
+      "outcome": "contradicted",
+      "detail": "a reading on 2027-01-01 read the page as unchanged",
+      "resolved_date": "2027-01-01"
+    },
+    {
+      "vendor": "Othor AI",
+      "change_type": "pricing_restructured",
+      "impact": "medium",
+      "summary": "The stored free tier description no longer matches the pricing page. The page now describes Free as $0/month for 1 user, with 20 numbers watched after a 14-day Scale trial, 50k AI tokens/month, and unlimited data sources.",
+      "previous_state": "Free $0 Forever. Including 2 Analytical Agents, 2 Data Sources, Up to 2 Team Members, 2 Dashboards. Usage Limits 20 requests / day · 50,000 tokens / month",
+      "source_url": "https://othor.ai/pricing",
+      "first_read_date": "2026-12-31",
+      "outcome": "corroborated",
+      "detail": "a reading on 2027-01-01 read it as pricing_restructured too",
+      "resolved_date": "2027-01-01"
+    },
+    {
+      "vendor": "Survicate",
+      "change_type": "limits_reduced",
+      "impact": "medium",
+      "summary": "The Free plan's terms have changed: the page now states the Free plan includes 1 active survey at a time and 30-day data retention. Previously up to 1,000 stored responses across all active surveys (300/survey cap) and did not mention a 1-active-survey limit or 30-day retention.",
+      "previous_state": "Email, website, in-product, and mobile surveys with AI survey creator. Free plan: 25 responses/month, up to 1,000 stored responses across all active surveys (300/survey cap), up to 3 collaborators. After the initial 10-day trial, surveys created during trial are disabled. No data export and no premium integrations on Free.",
+      "source_url": "https://survicate.com/pricing/",
+      "first_read_date": "2026-12-31",
+      "outcome": "corroborated",
+      "detail": "a reading on 2027-01-01 read it as limits_reduced too",
+      "resolved_date": "2027-01-01"
     }
   ]
 }
