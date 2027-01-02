@@ -234,13 +234,13 @@
       "vendor": "Aiven",
       "change_type": "limits_reduced",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-10-30 (repeats_a_refused_reading) stated the same 5 figures, so the page showed these terms before the date this record gives",
-      "summary": "The stored deal info describes a free tier with one free service of each type (PostgreSQL, MySQL, Valkey, Kafka, OpenSearch) and specific resource limits. The current pricing page shows the Free plan now only lists PostgreSQL, OpenSearch, Kafka, and Valkey (MySQL is no longer mentioned as a free plan option), and the free plan resource details have changed: it now shows 1 dedicated VM, 1 CPU per VM, 1 GB RAM per VM, 1 GB total storage, cannot select a specific cloud or region, and no integrations or connection pooling. The detailed per-service free tier limits (e.g., PostgreSQL 20 connections, Kafka 250 KiB/s ingress/egress and 5 topics with two partitions, OpenSearch 4 GB RAM/20 GB storage, Valkey 1 CPU/1 GB RAM) are no longer present on the page.",
+      "detail": "the reading of this page refused on 2026-12-11 (repeats_a_refused_reading) stated the same 5 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal info describes a single Aiven Free tier covering PostgreSQL, MySQL, Valkey, Kafka, and OpenSearch with specific per-service limits. The current pricing page's Free plan is documented only for PostgreSQL (and the FAQ lists Free plans for PostgreSQL, OpenSearch, Kafka, and Valkey — MySQL is not mentioned). The page's Free plan terms differ from the stored description: it shows 1 dedicated VM, 1 CPU per VM, 1 GB RAM per VM, 1 GB total storage, cannot select a specific cloud or region, and no integrations or connection pooling. The stored description's per-service details (e.g., PostgreSQL 20 connections, Valkey 1 CPU/1 GB RAM, Kafka 250 KiB/s ingress/egress with up to 5 topics and two partitions each, OpenSearch 4 GB RAM/20 GB storage) are not stated on this page. The Developer plan is still $5/month with 8 GB storage, matching the stored info.",
       "previous_state": "Managed PostgreSQL, MySQL, Valkey (Redis-compatible), Apache Kafka, or OpenSearch — one free service of each type per organization. PostgreSQL and MySQL: 1 CPU, 1 GB RAM, 1 GB disk; PostgreSQL has 20 connections and no connection pooling. Valkey: 1 CPU, 1 GB RAM. Apache Kafka: 250 KiB/s ingress and 250 KiB/s egress, up to 5 topics with two partitions each. OpenSearch: 4 GB RAM, 20 GB storage. No credit card, no time limit. Developer plan for PostgreSQL is $5 a month with 8 GB storage.",
-      "current_state": "Free plan is $0/month with 1 dedicated VM, 1 CPU per VM, 1 GB RAM per VM, 1 GB total storage, cannot select a specific cloud or region, and no integrations or connection pooling. Free plans are available for PostgreSQL, OpenSearch, Kafka, and Valkey.",
+      "current_state": "Free plan is $0/month with 1 dedicated VM, 1 CPU per VM, 1 GB RAM per VM, 1 GB total storage, cannot select a specific cloud or region, and no integrations or connection pooling. The FAQ states Free plans are available for PostgreSQL, OpenSearch, Kafka, and Valkey, with capped resources, no time limitations, and Aiven reserving the right to shut down services that violate the acceptable use policy or are unused for an extended period.",
       "source_url": "https://aiven.io/pricing",
       "category": "Databases",
-      "refused_date": "2026-12-11"
+      "refused_date": "2027-01-02"
     },
     {
       "vendor": "Algolia",
@@ -3642,13 +3642,13 @@
       "vendor": "CurrencyScoop",
       "change_type": "rebranded",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-12-07 (repeats_a_refused_reading) stated the same 2 figures, so the page showed these terms before the date this record gives",
-      "summary": "The stored deal info names the vendor 'CurrencyScoop', but the pricing page is for 'CurrencyBeacon'. The free tier still exists with 5,000 requests/month, but the vendor name differs.",
+      "detail": "the reading of this page refused on 2026-12-22 (repeats_a_refused_reading) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "The vendor is now CurrencyBeacon, not CurrencyScoop; the free plan still exists at $0/month with 5,000 API requests per month, but the page describes it as a 'Developer sandbox' with hourly updates and REST/MCP calls sharing the quota.",
       "previous_state": "Realtime currency data API for fintech apps. The free plan includes 5,000 calls per month.",
-      "current_state": "The page describes a 'Developer sandbox Free' plan at $0/month with 5,000 API requests per month, hourly updates, and REST and MCP calls sharing this quota.",
+      "current_state": "CurrencyBeacon offers a free 'Developer sandbox' plan at $0/month with 5,000 API requests per month, hourly updates, and REST and MCP calls sharing the quota.",
       "source_url": "https://currencybeacon.com/",
       "category": "Dev Utilities",
-      "refused_date": "2026-12-22"
+      "refused_date": "2027-01-02"
     },
     {
       "vendor": "Cursor",
@@ -5726,13 +5726,13 @@
       "vendor": "GitDailies",
       "change_type": "free_tier_removed",
       "reason": "repeats_a_refused_reading",
-      "detail": "the reading of this page refused on 2026-11-16 (repeats_a_refused_claim) stated the same 11 figures, so the page showed these terms before the date this record gives",
+      "detail": "the reading of this page refused on 2026-12-10 (repeats_a_refused_reading) stated the same 11 figures, so the page showed these terms before the date this record gives",
       "summary": "The stored free tier no longer exists. The pricing page now lists only paid plans (Pro $59/mo, Team $149/mo, Max $349/mo) with 14-day free trials; there is no free tier with unlimited users, three repos, and 3 alert configs.",
       "previous_state": "Daily reports of your team's Commit and Pull Request activity on GitHub. Includes Push visualizer, peer recognition system, and custom alert builder. The free tier has unlimited users, three repos, and 3 alert configs.",
-      "current_state": "Pricing lists Pro at $59/month (up to 15 contributors, unlimited repos and PRs, 3 months history, daily digests, up to 50 alert rules), Team at $149/month (up to 60 contributors, 6 months history, unlimited alert rules), and Max at $349/month (up to 200 contributors, 18 months history, Metrics API). Pro and Team include a 14-day free trial; no free tier is offered.",
+      "current_state": "Pricing page lists Pro ($59/month, up to 15 contributors, unlimited repos and PRs, 3 months history, up to 50 alert rules), Team ($149/month, up to 60 contributors, 6 months history, unlimited alert rules), and Max ($349/month, up to 200 contributors, 18 months history, Metrics API). Pro and Team include a 14-day free trial. No free tier is listed.",
       "source_url": "https://gitdailies.com",
       "category": "Team Collaboration",
-      "refused_date": "2026-12-10"
+      "refused_date": "2027-01-02"
     },
     {
       "vendor": "GitDailies",
@@ -9308,6 +9308,18 @@
       "collided_with": "MATLAB and Simulink for Startups|pricing_restructured|2026-10-04|https://mathworks.com/products/startups.html"
     },
     {
+      "vendor": "Maxim AI",
+      "change_type": "rebranded",
+      "reason": "confirmed_unchanged",
+      "detail": "The stored description already names Bifrost Enterprise and the OSS tier; the live page adds feature detail and self-hosting specifics but does not change the free-tier terms or vendor identity.",
+      "summary": "The current pricing page is for 'Bifrost' (by H3 Labs Inc.) and describes a 'Free Forever OSS' tier. The free tier still exists but the product/vendor has been rebranded from Maxim AI to Bifrost, and the free tier is now explicitly self-hosted (Docker/K8s/Go binary) with a 14-day Bifrost Enterprise trial.",
+      "previous_state": "Simulate, evaluate, and observe your AI agents — The 'OSS' tier is free forever for developers, small teams, and self-managed deployments. It includes features like a drop-in replacement, OTel compatibility, metrics & traces, built-in observability, budget management, and more. A 14-day free trial of 'Bifrost Enterprise' is available.",
+      "current_state": "The page presents 'Bifrost' pricing with a 'Free Forever OSS' tier for developers, small teams, and self-managed deployments (self-hosted: Docker, K8s, Go binary), including features like drop-in replacement, OTel compatibility, metrics & traces, built-in observability, budget management & rate limits with virtual keys, custom routing rules & flows, Bifrost CLI, automatic fallbacks, semantic caching, MCP Gateway with Code Mode, prompt repository, custom plugins, and Maxim AI integration. A 14-day free trial of Bifrost Enterprise is available.",
+      "source_url": "https://getmaxim.ai/pricing",
+      "category": "AI / ML",
+      "refused_date": "2027-01-02"
+    },
+    {
       "vendor": "MConverter",
       "change_type": "restriction",
       "reason": "states_no_difference",
@@ -12319,6 +12331,18 @@
     {
       "vendor": "RepoForge",
       "change_type": "restriction",
+      "reason": "repeats_a_refused_reading",
+      "detail": "the reading of this page refused on 2026-10-03 (confirmed_unchanged) stated the same 2 figures, so the page showed these terms before the date this record gives",
+      "summary": "The stored deal info describes RepoForge's free plan as offering 100MB storage and unlimited public packages. The current pricing page shows the Free plan still exists with 100 MB storage and unlimited public packages, but adds a restriction: 'Not for commercial use.' The page also shows the free tier is 'For open source projects' and 'Free forever.'",
+      "previous_state": "Private cloud-hosted repository for Python, Debian, NPM packages and Docker registries. Free plan: 100MB storage, unlimited public packages.",
+      "current_state": "Free plan: £0/user/mo, 100 MB storage, Free forever, Unlimited public packages, Not for commercial use.",
+      "source_url": "https://repoforge.io",
+      "category": "CI/CD",
+      "refused_date": "2027-01-02"
+    },
+    {
+      "vendor": "RepoForge",
+      "change_type": "restriction",
       "reason": "restates_stored_quantities",
       "detail": "narrowing claimed, and every quantity the current state names is one the stored description already held at the same value (100 MB storage)",
       "summary": "The free tier now has restrictions. It is only for open source projects and is not for commercial use.",
@@ -12597,13 +12621,13 @@
       "vendor": "Roboflow",
       "change_type": "pricing_restructured",
       "reason": "repeats_a_refused_claim",
-      "detail": "the reading of this vendor refused on 2026-12-29 (repeats_a_refused_claim) claimed the same change, pricing_restructured, against the same stored description",
-      "summary": "The stored info says the free tier is the Core plan with 10 monthly credits, private projects/models, and model weight download, and that data licensing/model training is on by default. The page now describes a separate 'Free Tier' that replaced the Public plan (10 credits/month, unlimited admin seats, model weights download, private projects possible), while Core is now a paid plan that adds a monthly credit pack on top of the Free Tier. The page also says the data-use 'Help Improve Computer Vision' setting starts on only for Workspaces created on or after December 11, 2026, and stays off for older Workspaces until an admin turns it on, rather than being on by default as stored.",
+      "detail": "the reading of this vendor refused on 2027-01-01 (repeats_a_refused_reading) claimed the same change, pricing_restructured, against the same stored description",
+      "summary": "The stored deal info says the free tier was announced on September 18, 2026 and describes it as the Core plan's free tier with 10 monthly credits, private projects/models, and model weight download. The current pricing page instead describes a separate 'Free Tier' that replaced the Public plan, with 10 credits a month, unlimited admin seats, model weights download, and private projects. It also says Core is a paid plan that adds a monthly credit pack to the Free Tier, and that the data-use setting starts on for Workspaces created on or after December 11, 2026, not on by default for all private projects as the stored info states.",
       "previous_state": "Computer vision platform for labeling, training and deploying models. On September 18, 2026 Roboflow announced a free tier for its Core plan: 10 credits that refresh every month, private projects and models, and model weight download. More credits can be bought. Credits pay for storage, labeling, training and cloud deployment; running models on your own hardware with Roboflow Inference uses none. Core's data licensing and model training setting is on by default, including for private projects; a workspace can turn it off. Public plan workspaces are moving to the Core free tier.",
-      "current_state": "The Free Tier replaced the Public plan; it costs nothing, needs no credit card, and includes 10 credits a month, unlimited admin seats, and model weights download, and can have private projects. Core adds a monthly credit pack to the Free Tier, and the pack's credit total already includes the 10 free credits. On the Free Tier, Core, and earlier Basic and Starter plans, admins can switch 'Help Improve Computer Vision' on or off under Settings > Project Settings > Data use; the setting starts on for Workspaces created on or after December 11, 2026, and for older Workspaces it stays off until an admin turns it on.",
+      "current_state": "The Free Tier replaced the Public plan. It costs nothing, needs no credit card, and includes 10 credits a month, unlimited admin seats, and model weights download. It can have private projects: new projects start public on Universe, so uncheck 'Published' when you create a project to keep it private. Core adds a monthly credit pack to the Free Tier, and the pack's credit total already includes the 10 free credits. On the Free Tier, Core, and earlier Basic and Starter plans, Workspace admins can switch 'Help Improve Computer Vision' on or off under 'Data use'; the setting starts on for Workspaces created on or after December 11, 2026, and for older Workspaces it stays off until an admin turns it on.",
       "source_url": "https://docs.roboflow.com/platform/billing-and-plans/plans",
       "category": "AI / ML",
-      "refused_date": "2026-12-31"
+      "refused_date": "2027-01-02"
     },
     {
       "vendor": "Roboflow",
@@ -13903,6 +13927,18 @@
       "source_url": "https://statcounter.com/",
       "category": "Analytics",
       "refused_date": "2026-10-14"
+    },
+    {
+      "vendor": "Stategraph",
+      "change_type": "limits_reduced",
+      "reason": "states_no_terms",
+      "detail": "every clause of the summary states bookkeeping or restatement rather than a term the page carries, so it reports the reading rather than a change",
+      "summary": "The stored description says the self-hosted open-source edition is free for up to 3 active users a month per GitHub or GitLab installation, with unlimited runs and concurrent workers. The page now states self-hosted Free has a limit of 3 people a month who can run plans and applies in each GitHub organization or GitLab group, and that RBAC, CODEOWNERS enforcement, Gatekeeper, and centralized configuration are not included in self-hosted Free (only on Cloud).",
+      "previous_state": "Stategraph, formerly Terrateam: terrateam.io redirects to stategraph.com. Infrastructure-as-code orchestration for GitHub and GitLab, with Terraform, OpenTofu, Terragrunt, Pulumi, CDKTF or any CLI. Free hosted plan: 3 users, 50 runs (plans or applies) a month, 1 concurrent worker, 30-day audit retention and community support, with every Orchestration feature, including SSO, RBAC, drift detection, cost estimation and OPA, Conftest and Checkov policies. No credit card. The self-hosted open-source edition (MPL-2.0) is free for up to 3 active users a month per GitHub or GitLab installation, with unlimited runs and concurrent workers.",
+      "current_state": "Self-hosted Free is open source under MPL-2.0 with unlimited runs and concurrent workers, but in each GitHub organization or GitLab group only 3 people a month can run plans and applies. RBAC, CODEOWNERS enforcement, Gatekeeper, and centralized configuration are available on Cloud Free but not self-hosted Free.",
+      "source_url": "https://stategraph.com/pricing",
+      "category": "CI/CD",
+      "refused_date": "2027-01-02"
     },
     {
       "vendor": "StatusCake",
@@ -15362,6 +15398,18 @@
     },
     {
       "vendor": "UniRateAPI",
+      "change_type": "restriction",
+      "reason": "restates_stored_quantities",
+      "detail": "narrowing claimed, and every quantity the current state names is one the stored description already held at the same value (0 currency/mo, 870 currency, 200 request/day)",
+      "summary": "The Free tier now lists 200 requests/day and 30 requests/min, but the stored description's 'Precious metals API' feature is now shown as a Pro tier feature, so the free tier no longer includes precious metals.",
+      "previous_state": "Free Tier $0 /month Perfect for testing and personal projects 870+ currencies (FIAT + Crypto) Historical forex data 200 requests/day EU VAT rates included Precious metals API",
+      "current_state": "Free Tier $0 /month: Perfect for testing and personal projects; 870+ currencies (FIAT + Crypto); Historical forex data; 200 requests/day; EU VAT rates included; IBAN validation API. Precious metals API is listed under Pro Tier.",
+      "source_url": "https://unirateapi.com",
+      "category": "Dev Utilities",
+      "refused_date": "2027-01-02"
+    },
+    {
+      "vendor": "UniRateAPI",
       "change_type": "limits_reduced",
       "reason": "states_no_terms",
       "detail": "every clause of the summary states bookkeeping rather than a term the page carries, so it reports the reading rather than a change",
@@ -15433,6 +15481,18 @@
       "source_url": "https://upstash.com/pricing",
       "category": "Databases",
       "refused_date": "2026-09-05"
+    },
+    {
+      "vendor": "Upstash",
+      "change_type": "limits_reduced",
+      "reason": "repeats_a_refused_claim",
+      "detail": "the reading of this vendor refused on 2026-12-11 (confirmed_unchanged) claimed the same change, limits_reduced, against the same stored description, and the two readings state different figures, so the vendor may have changed since",
+      "summary": "The stored deal info describes a free tier with 500K commands/month and 250MB data, which the page still confirms. However, the stored description also claims 'Vector: 200M vectors × dimensions and 10K queries a day free' and 'QStash: 1,000 messages/day free' — the current pricing page no longer mentions these Vector or QStash free-tier allowances. The page now only documents Redis pricing (Redis, Vector, QStash, Workflow, Box, Blob tabs exist but only Redis pricing details are shown), and the free tier is described solely as 250MB data size and 500K commands per month.",
+      "previous_state": "Serverless Redis — 500K commands/month (250MB data). Vector: 200M vectors × dimensions and 10K queries a day free. QStash: 1,000 messages/day free",
+      "current_state": "Free tier: $0/month, 250 MB data size, 10 GB monthly bandwidth, 500K monthly commands, 1 database. No mention of free Vector (200M vectors / 10K queries per day) or free QStash (1,000 messages/day) allowances.",
+      "source_url": "https://upstash.com/pricing",
+      "category": "Databases",
+      "refused_date": "2027-01-02"
     },
     {
       "vendor": "UptimeObserver.com",
